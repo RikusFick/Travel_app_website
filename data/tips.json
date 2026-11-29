@@ -92,6 +92,43 @@
         "galata-tower",
         "bosphorus-cruise"
       ]
+    },
+    {
+      "id": "athens",
+      "href": "/tips/athens/",
+      "title": "What to do in Athens",
+      "teaser": "The Acropolis and its museum, the Ancient Agora, the Roman Agora, the Temple of Olympian Zeus, Kerameikos, the National Archaeological Museum, and a walk through Plaka and Anafiotika.",
+      "country": "Greece",
+      "image": "/img/guides/acropolis.jpg",
+      "imageAlt": "The Parthenon and Propylaea crowning the rocky hill of the Athens Acropolis",
+      "guides": [
+        "acropolis",
+        "acropolis-museum",
+        "ancient-agora",
+        "roman-agora",
+        "olympieion",
+        "kerameikos",
+        "national-archaeological-museum",
+        "athens-old-town"
+      ]
+    },
+    {
+      "id": "barcelona",
+      "href": "/tips/barcelona/",
+      "title": "What to do in Barcelona",
+      "teaser": "The Sagrada Família, Park Güell, Casa Batlló and Casa Milà, the Gothic Quarter, La Rambla and La Boqueria, and Camp Nou.",
+      "country": "Spain",
+      "image": "/img/guides/sagrada-familia.jpg",
+      "imageAlt": "The Passion Façade of the Sagrada Família, Barcelona",
+      "guides": [
+        "sagrada-familia",
+        "park-guell",
+        "casa-batllo",
+        "casa-mila",
+        "gothic-quarter",
+        "la-rambla",
+        "camp-nou"
+      ]
     }
   ]
 }
