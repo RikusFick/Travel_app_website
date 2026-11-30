@@ -1,0 +1,6 @@
+[mid]
+basicConstraints=critical,CA:true
+1.2.840.113635.100.6.2.1=ASN1:NULL
+[leaf]
+basicConstraints=critical,CA:false
+1.2.840.113635.100.6.11.1=ASN1:NULL

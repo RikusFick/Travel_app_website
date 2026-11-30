@@ -3,6 +3,7 @@
    Secrets stay in Worker env — never in the static site. */
 import prices from "./prices.json";
 import currencyRules from "./currency.json";
+import { handleIapVerify, handleAppleNotification, handleGoogleRtdn, pollGoogleVoided } from "./iap.js";
 
 const SITE_ORIGINS = [
   "https://getearwise.com",
@@ -236,13 +237,26 @@ function bearer(request) {
 
 async function readEntitlements(env, uid) {
   const raw = await env.ENTITLEMENTS.get("user:" + uid);
-  if (!raw) return { guides: {} };
+  if (!raw) return { guides: {}, passes: {}, regions: {} };
   try {
     const data = JSON.parse(raw);
-    return { guides: data.guides || {} };
+    return { guides: data.guides || {}, passes: data.passes || {}, regions: data.regions || {} };
   } catch (err) {
-    return { guides: {} };
+    return { guides: {}, passes: {}, regions: {} };
   }
+}
+
+/* App store purchases: kind is "guide", "pass" (country) or "region". Same KV record as website purchases. */
+async function writeItem(env, uid, kind, id, record) {
+  const bucket = kind === "guide" ? "guides" : kind === "pass" ? "passes" : "regions";
+  const current = await readEntitlements(env, uid);
+  const existing = current[bucket][id];
+  if (existing && existing.reference === record.reference) return existing;
+  if (existing && kind === "guide" && existing.source === "paystack") return existing; // keep the original website record
+  current[bucket][id] = { ...record, [kind === "guide" ? "guideId" : "id"]: id };
+  current.updatedAt = new Date().toISOString();
+  await env.ENTITLEMENTS.put("user:" + uid, JSON.stringify(current));
+  return current[bucket][id];
 }
 
 async function writePurchase(env, uid, purchase) {
@@ -437,7 +451,7 @@ async function handleMe(request, env) {
   const user = await lookupFirebaseUser(bearer(request), env);
   if (!user) return json(request, { ok: false, message: "Please sign in." }, 401);
   const entitlements = await readEntitlements(env, user.uid);
-  return json(request, { ok: true, uid: user.uid, guides: entitlements.guides });
+  return json(request, { ok: true, uid: user.uid, guides: entitlements.guides, passes: entitlements.passes, regions: entitlements.regions });
 }
 
 async function handleWebhook(request, env) {
@@ -494,6 +508,15 @@ export default {
       if (request.method === "POST" && (path === "/quote" || path.endsWith("/quote"))) {
         return await handleQuote(request, env);
       }
+      if (request.method === "POST" && path === "/iap/apple/notify") {
+        return await handleAppleNotification(request, env, { json });
+      }
+      if (request.method === "POST" && path === "/iap/google/rtdn") {
+        return await handleGoogleRtdn(request, env, { json });
+      }
+      if (request.method === "POST" && path === "/iap/verify") {
+        return await handleIapVerify(request, env, { json, lookupFirebaseUser, bearer, writeItem });
+      }
       if (request.method === "POST" && (path === "/verify" || path.endsWith("/verify"))) {
         return await handleVerify(request, env);
       }
@@ -510,5 +533,9 @@ export default {
     } catch (err) {
       return json(request, { ok: false, message: "Server error." }, 500);
     }
+  },
+  /* Cron safety net for Google refunds (enable [triggers] crons in wrangler.toml). */
+  async scheduled(_event, env, ctx) {
+    ctx.waitUntil(pollGoogleVoided(env).catch(() => null));
   }
 };

@@ -126,8 +126,8 @@
     "region": "florence",
     "stops": 8,
     "minutes": 9,
-    "price": 3.99,
-    "priceLabel": "€3.99"
+    "price": 2.99,
+    "priceLabel": "€2.99"
   },
   {
     "id": "siena",

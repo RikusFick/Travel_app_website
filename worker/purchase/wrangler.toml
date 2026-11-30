@@ -16,8 +16,20 @@ kv_namespaces = [
 #     (random HMAC-SHA256 key for stateless checkout quotes; pipe from stdin, never print or commit)
 # Optional:
 #   wrangler secret put PAYSTACK_WEBHOOK_SECRET
+# In-app purchases (pipe from the files Rikus puts in /home/box/secrets, never print):
+#   wrangler secret put APPLE_IAP_KEY_P8       < SubscriptionKey_<KEYID>.p8
+#   wrangler secret put APPLE_IAP_KEY_ID
+#   wrangler secret put GOOGLE_SERVICE_ACCOUNT_JSON < play-service-account.json
+#   wrangler secret put RTDN_TOKEN   (random; Pub/Sub push URL = /iap/google/rtdn?token=<it>)
+# Apple ASSN v2 URL (App Store Connect > App Information): https://earwise-purchase.earwise.workers.dev/iap/apple/notify
+# Google refund safety net, enable when Google is configured:
+# [triggers]
+# crons = ["17 */6 * * *"]
 # Vars that are not secret:
 [vars]
 FIREBASE_PROJECT_ID = "earwise-app"
 SITE_ORIGIN = "https://getearwise.com"
+APPLE_ISSUER_ID = "3ab02956-2ac2-4090-89ab-7ea9062718f1"
+IOS_BUNDLE_ID = "com.getearwise.app"
+ANDROID_PACKAGE = "com.getearwise.app"
 # Charge currency is ZAR at a daily EUR to ZAR rate (see src/currency.json). 19.25 is only a fallback.
