@@ -42,7 +42,14 @@ ENGLISH_BODY = {"privacy.html", "terms.html", "credits.html"}
 
 def is_english_body(rel: str) -> bool:
     # Article pages stay in English; the /tips/ hub is translated as usual.
-    return rel in ENGLISH_BODY or (rel.startswith("tips/") and rel != "tips/index.html")
+    return rel in ENGLISH_BODY or is_tips_article(rel)
+
+
+def is_tips_article(rel: str) -> bool:
+    # A travel-tips article (English text in every language). Its copies under
+    # /<lang>/tips/ point their canonical at the English page, carry no hreflang
+    # links and stay out of sitemap.xml, so Google keeps one page per article.
+    return rel.startswith("tips/") and rel != "tips/index.html"
 TEXT_ATTRS = ("alt", "aria-label", "placeholder", "title", "data-title")
 BLOCKS = ("p", "li", "summary", "label", "h1", "h2", "h3", "h4", "span", "small", "a", "button", "td", "th", "dd", "dt", "strong", "figcaption", "div", "option")
 PICKER_RE = re.compile(r"<!--i18n:picker-->.*?<!--/i18n:picker-->\s*", re.S)
@@ -214,7 +221,7 @@ def c_code(code: str) -> str:
 def head_html(rel: str, code: str) -> str:
     path = url_of(rel)
     links = []
-    if rel not in NOINDEX:
+    if rel not in NOINDEX and not is_tips_article(rel):
         for c in ORDER:
             links.append(f'<link rel="alternate" hreflang="{LANGS[c]["html"]}" data-lang="{c}" href="{SITE}{localized(path, c)}">')
         links.append(f'<link rel="alternate" hreflang="x-default" href="{SITE}{path}">')
@@ -484,6 +491,8 @@ def build_page(rel: str, code: str, en_text: str, strings: Strings, gdata: dict,
     if can is not None:
         can["href"] = SITE + localized(url_of(rel), code)
     rewrite_urls(soup, rel, code)
+    if can is not None and is_tips_article(rel):
+        can["href"] = SITE + url_of(rel)  # set after rewrite_urls, which would localize it again
     translate_jsonld(soup, t, code)
     # Search: the localized attraction list.
     for sc in soup.find_all("script", src=True):
@@ -562,7 +571,7 @@ def write_sitemap(pages):
             continue
         for loc in en_locs:
             path = loc[len(SITE):] or "/"
-            if is_page(path):
+            if is_page(path) and not is_tips_article(path.lstrip("/") + ("index.html" if path.endswith("/") else "")):
                 lines.append(f"  <url><loc>{SITE}{localized(path, c)}</loc></url>")
     lines.append("</urlset>")
     sm.write_text("\n".join(lines) + "\n", encoding="utf-8")

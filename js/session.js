@@ -323,7 +323,7 @@
           '<div class="own-copy"><h2>' + esc(title) + "</h2>" +
           (place ? '<p class="fine">' + esc(place) + "</p>" : "") +
           '<div class="own-actions"><a class="btn" href="' + href + '">' + T("Open guide") + '</a>' +
-          '<a class="btn btn-ghost" href="index.html#download">' + T("Listen in the app") + '</a></div></div></article>';
+          '<a class="btn btn-ghost" href="' + (window.earwisePath ? window.earwisePath("/") : "/") + '#download">' + T("Listen in the app") + '</a></div></div></article>';
       }).join("");
     });
   }
