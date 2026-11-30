@@ -4,7 +4,7 @@
     {
       "id": "petra-tips",
       "href": "/tips/petra-tips/",
-      "title": "Petra tips: which route to take, and how long you need",
+      "title": "First time in Petra",
       "teaser": "The official main trail, two serious climbs, the Royal Tombs and a quieter canyon to the north.",
       "country": "Jordan",
       "image": "/img/guides/petra-main-trail.jpg",
@@ -20,7 +20,7 @@
     {
       "id": "kusadasi",
       "href": "/tips/kusadasi/",
-      "title": "What to do in Kuşadası",
+      "title": "Day trips from Kuşadası",
       "teaser": "Ephesus, the town of Selçuk, the House of the Virgin Mary, Şirince, and a classic longer day to Priene, Miletus and Didyma.",
       "country": "Turkey",
       "image": "/img/guides/ephesus.jpg",
@@ -38,7 +38,7 @@
     {
       "id": "rome",
       "href": "/tips/rome/",
-      "title": "What to do in Rome",
+      "title": "Ancient Rome and the Vatican",
       "teaser": "The Colosseum and the Forum, the Pantheon, a free walk past Navona, Trevi and the Spanish Steps, the Vatican, and a day trip to Tivoli.",
       "country": "Italy",
       "image": "/img/guides/colosseum.jpg",
@@ -58,7 +58,7 @@
     {
       "id": "paris",
       "href": "/tips/paris/",
-      "title": "What to do in Paris",
+      "title": "Paris classics and Versailles",
       "teaser": "The Eiffel Tower, the Louvre, Notre-Dame and the Sainte-Chapelle, the Musée d’Orsay, Montmartre, the Arc de Triomphe, and a day at Versailles.",
       "country": "France",
       "image": "/img/guides/eiffel-tower.jpg",
@@ -77,7 +77,7 @@
     {
       "id": "istanbul",
       "href": "/tips/istanbul/",
-      "title": "What to do in Istanbul",
+      "title": "Old Istanbul and the Bosphorus",
       "teaser": "Hagia Sophia, the Blue Mosque and the Hippodrome, the Basilica Cistern, Topkapı Palace, the Grand Bazaar, Galata Tower and the Bosphorus.",
       "country": "Turkey",
       "image": "/img/guides/hagia-sophia.jpg",
@@ -96,7 +96,7 @@
     {
       "id": "athens",
       "href": "/tips/athens/",
-      "title": "What to do in Athens",
+      "title": "Ancient Athens, from the Acropolis to Plaka",
       "teaser": "The Acropolis and its museum, the Ancient Agora, the Roman Agora, the Temple of Olympian Zeus, Kerameikos, the National Archaeological Museum, and a walk through Plaka and Anafiotika.",
       "country": "Greece",
       "image": "/img/guides/acropolis.jpg",
@@ -115,7 +115,7 @@
     {
       "id": "barcelona",
       "href": "/tips/barcelona/",
-      "title": "What to do in Barcelona",
+      "title": "Gaudí’s Barcelona and the old town",
       "teaser": "The Sagrada Família, Park Güell, Casa Batlló and Casa Milà, the Gothic Quarter, La Rambla and La Boqueria, and Camp Nou.",
       "country": "Spain",
       "image": "/img/guides/sagrada-familia.jpg",
@@ -133,7 +133,7 @@
     {
       "id": "cairo",
       "href": "/tips/cairo/",
-      "title": "What to do in Cairo",
+      "title": "The pyramids and old Cairo",
       "teaser": "The Great Pyramid and the Sphinx at Giza, Tutankhamun at the Grand Egyptian Museum, the Egyptian Museum, Khan el-Khalili, the Citadel, Al-Muizz Street, Coptic Cairo, and the Step Pyramid at Saqqara.",
       "country": "Egypt",
       "image": "/img/guides/great-pyramid-khufu.jpg",
@@ -154,7 +154,7 @@
     {
       "id": "dubai",
       "href": "/tips/dubai/",
-      "title": "What to do in Dubai",
+      "title": "Dubai, old and new",
       "teaser": "The Burj Khalifa, a free walk through Al Fahidi and across Dubai Creek, Al Shindagha, Jumeirah Mosque and the coast, and the Dubai Desert Conservation Reserve.",
       "country": "United Arab Emirates",
       "image": "/img/guides/burj-khalifa.jpg?v=20261126d",
