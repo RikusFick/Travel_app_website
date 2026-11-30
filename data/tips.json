@@ -129,6 +129,43 @@
         "la-rambla",
         "camp-nou"
       ]
+    },
+    {
+      "id": "cairo",
+      "href": "/tips/cairo/",
+      "title": "What to do in Cairo",
+      "teaser": "The Great Pyramid and the Sphinx at Giza, Tutankhamun at the Grand Egyptian Museum, the Egyptian Museum, Khan el-Khalili, the Citadel, Al-Muizz Street, Coptic Cairo, and the Step Pyramid at Saqqara.",
+      "country": "Egypt",
+      "image": "/img/guides/great-pyramid-khufu.jpg",
+      "imageAlt": "The stepped limestone face of the Great Pyramid of Giza",
+      "guides": [
+        "great-pyramid-khufu",
+        "khafre-menkaure",
+        "sphinx-valley-temples",
+        "gem-tutankhamun",
+        "egyptian-museum-tahrir",
+        "khan-el-khalili-hussein",
+        "cairo-citadel",
+        "islamic-cairo-muizz-north",
+        "coptic-cairo",
+        "djoser-saqqara"
+      ]
+    },
+    {
+      "id": "dubai",
+      "href": "/tips/dubai/",
+      "title": "What to do in Dubai",
+      "teaser": "The Burj Khalifa, a free walk through Al Fahidi and across Dubai Creek, Al Shindagha, Jumeirah Mosque and the coast, and the Dubai Desert Conservation Reserve.",
+      "country": "United Arab Emirates",
+      "image": "/img/guides/burj-khalifa.jpg?v=20261126d",
+      "imageAlt": "The Dubai skyline with the Burj Khalifa at night",
+      "guides": [
+        "burj-khalifa",
+        "al-fahidi-dubai-creek",
+        "al-shindagha",
+        "jumeirah-mosque-coast",
+        "dubai-desert-conservation-reserve"
+      ]
     }
   ]
 }
