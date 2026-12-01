@@ -166,6 +166,44 @@
         "jumeirah-mosque-coast",
         "dubai-desert-conservation-reserve"
       ]
+    },
+    {
+      "id": "lisbon",
+      "href": "/tips/lisbon/",
+      "title": "Lisbon, then Sintra",
+      "teaser": "Free walks through Alfama and the Baixa, São Jorge Castle, the riverfront and monuments of Belém, and the palaces of Sintra.",
+      "country": "Portugal",
+      "image": "/img/guides/alfama-walk.jpg",
+      "imageAlt": "Red roofs of Alfama below the white dome of the National Pantheon in Lisbon",
+      "guides": [
+        "alfama-walk",
+        "baixa-chiado",
+        "sao-jorge-castle",
+        "belem-riverfront",
+        "jeronimos",
+        "belem-tower",
+        "sintra-palace",
+        "pena",
+        "moorish-castle",
+        "regaleira"
+      ]
+    },
+    {
+      "id": "florence",
+      "href": "/tips/florence/",
+      "title": "Florence, with Pisa and Siena",
+      "teaser": "A free walk through the old town, the Duomo, the Uffizi, Michelangelo’s David at the Accademia, and days out to Pisa and Siena.",
+      "country": "Italy",
+      "image": "/img/guides/florence-duomo.jpg",
+      "imageAlt": "The dome of Florence Cathedral and Giotto’s bell tower above the city rooftops",
+      "guides": [
+        "florence-old-town-walk",
+        "florence-duomo",
+        "uffizi",
+        "accademia",
+        "pisa-piazza-dei-miracoli",
+        "siena"
+      ]
     }
   ]
 }
