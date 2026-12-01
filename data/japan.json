@@ -1,0 +1,1356 @@
+[
+  {
+    "id": "meiji-jingu",
+    "title": "Meiji Jingū",
+    "place": "Tokyo",
+    "region": "tokyo",
+    "stops": 6,
+    "minutes": 13,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "A forest shrine planted by a nation for its emperor",
+    "anchor": {
+      "latitude": 35.66958,
+      "longitude": 139.70221
+    },
+    "image": {
+      "file": "img/guides/meiji-jingu.jpg",
+      "sha256": "7c52aadb8e335a5bb2680b981d8207d0058f092743385aaad848385283220ebc",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meiji-jing%C5%AB_grand_torii_clair.jpg",
+      "title": "Meiji-jingū grand torii clair",
+      "author": "Hyppolyte de Saint-Rambert",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "senso-ji-asakusa",
+    "title": "Sensō-ji & Asakusa",
+    "place": "Asakusa",
+    "region": "tokyo",
+    "stops": 8,
+    "minutes": 13,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "Tokyo's oldest temple, from Thunder Gate to Kannon",
+    "anchor": {
+      "latitude": 35.71111,
+      "longitude": 139.79639
+    },
+    "image": {
+      "file": "img/guides/senso-ji-asakusa.jpg",
+      "sha256": "df2345c27d6e5bc2e3f038a7adeae84100366c8b00b1428da3b725175f798e70",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hozomon_Gate,_Tokyo,_South_view_from_Nakamise_Shopping_Street_20190420_1.jpg",
+      "title": "Hozomon Gate, Tokyo, South view from Nakamise Shopping Street 20190420 1",
+      "author": "DXR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "shibuya",
+    "title": "Shibuya",
+    "place": "Shibuya",
+    "region": "tokyo",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "Hachiko, the Scramble and the streets where Tokyo's trends begin",
+    "anchor": {
+      "latitude": 35.6591,
+      "longitude": 139.7006
+    },
+    "image": {
+      "file": "img/guides/shibuya.jpg",
+      "sha256": "e58ec528030cd0d938edce8163390fbdec4631a91ad5fae22592a6cf06e892f5",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shibuya_scramble_square_sky_view_of_crossing_(48995414042).jpg",
+      "title": "Shibuya scramble square sky view of crossing (48995414042)",
+      "author": "Real Estate Japan from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  {
+    "id": "shinjuku",
+    "title": "Shinjuku and Shinjuku Gyoen",
+    "place": "Shinjuku",
+    "region": "tokyo",
+    "stops": 8,
+    "minutes": 11,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "An imperial garden, a twin-towered city hall and post-war alleys around the world's busiest station",
+    "anchor": {
+      "latitude": 35.68833,
+      "longitude": 139.70746
+    },
+    "image": {
+      "file": "img/guides/shinjuku.jpg",
+      "sha256": "989f19a1542ac49bb7b4ea4bfc90c539680a2b9c4fb4fb5a63924b6c30813471",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shinjuku_Gyoen_National_Garden_and_NTT_DoCoMo_Yoyogi_Building,_Tokyo,_Japan.jpg",
+      "title": "Shinjuku Gyoen National Garden and NTT DoCoMo Yoyogi Building, Tokyo, Japan",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "ueno",
+    "title": "Ueno Park and the Tokyo National Museum",
+    "place": "Ueno",
+    "region": "tokyo",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "Temple hill turned public park, with Japan's oldest museum at its heart",
+    "anchor": {
+      "latitude": 35.7116,
+      "longitude": 139.7742
+    },
+    "image": {
+      "file": "img/guides/ueno.jpg",
+      "sha256": "10a16f2504bb9800616ae70c997c106d5a79b8c861720cec50811663267b8506",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ueno_Park_-_New_Year%27s_Day_2021_(50786252431).jpg",
+      "title": "Ueno Park - New Year's Day 2021 (50786252431)",
+      "author": "Real Estate Japan from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  {
+    "id": "imperial-east-gardens",
+    "title": "Imperial Palace East Gardens",
+    "place": "Tokyo",
+    "region": "tokyo",
+    "stops": 8,
+    "minutes": 12,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "Walk the heart of the shoguns' vanished castle",
+    "anchor": {
+      "latitude": 35.6859,
+      "longitude": 139.76008
+    },
+    "image": {
+      "file": "img/guides/imperial-east-gardens.jpg",
+      "sha256": "f4583a0235c8ae7c65e5e1f0625a8e347188fa262e841ad3d29abbfa0d980efa",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:IMPERIAL_JAPANESE_HOUSE_TOKYO_ON_WALL.jpg",
+      "title": "IMPERIAL JAPANESE HOUSE TOKYO ON WALL",
+      "author": "Øyvind Holmstad",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "kamakura",
+    "title": "Kamakura",
+    "place": "Kamakura",
+    "region": "tokyo",
+    "stops": 7,
+    "minutes": 13,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "The samurai capital between the hills and the sea",
+    "anchor": {
+      "latitude": 35.33794,
+      "longitude": 139.54782
+    },
+    "image": {
+      "file": "img/guides/kamakura.jpg",
+      "sha256": "a00a1fe668b6b0698cd32204aec6002b8e609c5723d378bdda9c2c2e475bd5ed",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Daibutsu_or_Great_Buddha_of_Kamakura_(9412296776).jpg",
+      "title": "The Daibutsu or Great Buddha of Kamakura (9412296776)",
+      "author": "Maarten Heerlien from Voorschoten, The Netherlands",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  {
+    "id": "nikko",
+    "title": "Nikko: Toshogu, Futarasan and Rinno-ji",
+    "place": "Nikko",
+    "region": "tokyo",
+    "stops": 8,
+    "minutes": 11,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "Gold, carving and cedar at the Tokugawa shrines of Nikko",
+    "anchor": {
+      "latitude": 36.75332,
+      "longitude": 139.60404
+    },
+    "image": {
+      "file": "img/guides/nikko.jpg",
+      "sha256": "9816df33d18a6cb5179508b4832761832981af40a6e897df32835a1b16c59839",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikko_Toshogu_Yomeimon_gate_(9411949884).jpg",
+      "title": "Nikko Toshogu Yomeimon gate (9411949884)",
+      "author": "Maarten Heerlien from Voorschoten, The Netherlands",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  {
+    "id": "mt-fuji-five-lakes",
+    "title": "Mount Fuji & Fuji Five Lakes",
+    "place": "Mount Fuji",
+    "region": "tokyo",
+    "stops": 6,
+    "minutes": 11,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "Japan's sacred mountain, seen from its shrines and lakes",
+    "anchor": {
+      "latitude": 35.50119,
+      "longitude": 138.80139
+    },
+    "image": {
+      "file": "img/guides/mt-fuji-five-lakes.jpg",
+      "sha256": "6444089ee3dbd0ae5c21bb25035af046e34673cd475b64ef8198341e67e10e89",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chureito_Pagoda_and_Mount_Fuji_20241022.jpg",
+      "title": "Chureito Pagoda and Mount Fuji 20241022",
+      "author": "Supanut Arunoprayote",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+  },
+  {
+    "id": "fushimi-inari",
+    "title": "Fushimi Inari Taisha",
+    "place": "Kyoto",
+    "region": "kyoto",
+    "stops": 6,
+    "minutes": 11,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "Ten thousand vermilion gates up a sacred mountain",
+    "anchor": {
+      "latitude": 34.96714,
+      "longitude": 135.77267
+    },
+    "image": {
+      "file": "img/guides/fushimi-inari.jpg",
+      "sha256": "30fb59d8026fab726836a575c18dd5443bf2790806499b3b145ca068db8d82df",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:KyotoFushimiInariLarge.jpg",
+      "title": "KyotoFushimiInariLarge",
+      "author": "Paul Vlaar",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "kiyomizu-higashiyama",
+    "title": "Kiyomizu-dera & Higashiyama",
+    "place": "Kyoto",
+    "region": "kyoto",
+    "stops": 9,
+    "minutes": 15,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "A cliffside temple of pure water above old Kyoto",
+    "anchor": {
+      "latitude": 34.99855,
+      "longitude": 135.77924
+    },
+    "image": {
+      "file": "img/guides/kiyomizu-higashiyama.jpg",
+      "sha256": "bb4567052b01d31cf86871d5a7e46c8bb97ef0309d0b202a07186497574a6340",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kiyomizu-dera,_Kyoto,_November_2016_-01.jpg",
+      "title": "Kiyomizu-dera, Kyoto, November 2016 -01",
+      "author": "Martin Falbisoner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "gion-pontocho",
+    "title": "Gion and Pontochō",
+    "place": "Gion",
+    "region": "kyoto",
+    "stops": 7,
+    "minutes": 9,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": null,
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "Kyoto's geiko quarters, from Yasaka Shrine to the river",
+    "anchor": {
+      "latitude": 35.00372,
+      "longitude": 135.77758
+    },
+    "image": {
+      "file": "img/guides/gion-pontocho.jpg",
+      "sha256": "d9ff71015da05244baf2a8c9446647254daad03d6d6f160eb9d1ae9dd44cdce3",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pontocho_Kaburenjo_Theater_-_Kyoto,_Japan_-_DSC07304.jpg",
+      "title": "Pontocho Kaburenjo Theater - Kyoto, Japan - DSC07304",
+      "author": "Daderot",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  {
+    "id": "kinkaku-ji",
+    "title": "Kinkaku-ji (Golden Pavilion)",
+    "place": "Kyoto",
+    "region": "kyoto",
+    "stops": 8,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "A shogun's golden pavilion mirrored in a Zen pond",
+    "anchor": {
+      "latitude": 35.03909,
+      "longitude": 135.72894
+    },
+    "image": {
+      "file": "img/guides/kinkaku-ji.jpg",
+      "sha256": "98b0a1d9288278b32d46cd5ec20df9d31fd9dd885a29a47470edba8b5af718b7",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shariden,_Kinkaku-ji,_Kyoto,_East_View_20190416_2.jpg",
+      "title": "Shariden, Kinkaku-ji, Kyoto, East View 20190416 2",
+      "author": "DXR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "arashiyama",
+    "title": "Arashiyama",
+    "place": "Arashiyama",
+    "region": "kyoto",
+    "stops": 5,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "Moon Crossing Bridge, a Zen garden and a bamboo grove",
+    "anchor": {
+      "latitude": 35.0128,
+      "longitude": 135.6778
+    },
+    "image": {
+      "file": "img/guides/arashiyama.jpg",
+      "sha256": "3b377d79feff573305955b0164250b1a603162e5a08a2908e986914e1a3a9fd2",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bamboo_Forest,_Arashiyama,_Kyoto,_Japan.jpg",
+      "title": "Bamboo Forest, Arashiyama, Kyoto, Japan",
+      "author": "Basile Morin",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "nijo-castle",
+    "title": "Nijō Castle",
+    "place": "Kyoto",
+    "region": "kyoto",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "Where the Tokugawa shogunate began and ended",
+    "anchor": {
+      "latitude": 35.01302,
+      "longitude": 135.75111
+    },
+    "image": {
+      "file": "img/guides/nijo-castle.jpg",
+      "sha256": "b4b714c940260d2b873f0e439e66a034450aa84e3f5c61c51143d42cb95f0f3a",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ninomaru_Palace,_November_2016.jpg",
+      "title": "Ninomaru Palace, November 2016",
+      "author": "Martin Falbisoner",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "philosophers-path",
+    "title": "Philosopher's Path",
+    "place": "Kyoto",
+    "region": "kyoto",
+    "stops": 8,
+    "minutes": 12,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "A canal-side walk under the eastern hills, from the Silver Pavilion to a great Zen temple",
+    "anchor": {
+      "latitude": 35.02658,
+      "longitude": 135.79809
+    },
+    "image": {
+      "file": "img/guides/philosophers-path.jpg",
+      "sha256": "f125b014faea1fd4f20bb6b3b8e60d7fc00c59e1a67ec1256db1f3607d2cc891",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nyakuojicho,_Sakyo_Ward,_Kyoto,_Kyoto_Prefecture_606-8444,_Japan_-_panoramio.jpg",
+      "title": "Nyakuojicho, Sakyo Ward, Kyoto, Kyoto Prefecture 606-8444, Japan - panoramio",
+      "author": "米田賢一",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  {
+    "id": "ryoanji-ninnaji",
+    "title": "Ryōan-ji and Ninna-ji",
+    "place": "Kyoto",
+    "region": "kyoto",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "Fifteen stones in raked gravel, and an imperial temple of palace halls and late cherries",
+    "anchor": {
+      "latitude": 35.03362,
+      "longitude": 135.71847
+    },
+    "image": {
+      "file": "img/guides/ryoanji-ninnaji.jpg",
+      "sha256": "271465ef50ded69ff87cb8b86c2980024467cc9b60b301dc1ebbcd6e3faacf24",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kare-sansui_zen_garden,_Ry%C5%8Dan-ji,_Kyoto_20190416_1.jpg",
+      "title": "Kare-sansui zen garden, Ryōan-ji, Kyoto 20190416 1",
+      "author": "DXR",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "dotonbori",
+    "title": "Dōtonbori and Hōzenji Yokochō",
+    "place": "Osaka",
+    "region": "kansai",
+    "stops": 7,
+    "minutes": 9,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": null,
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "Osaka's canal-side theatre street, where the city eats until it drops",
+    "anchor": {
+      "latitude": 34.66907,
+      "longitude": 135.5013
+    },
+    "image": {
+      "file": "img/guides/dotonbori.jpg",
+      "sha256": "6213f1e6f93952a123af42a9edeef15cc2f6a8ec6f578389013ea37e36859dab",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:D%C5%8Dtonbori_canal_at_sunset,_in_Osaka;_October_2018.jpg",
+      "title": "Dōtonbori canal at sunset, in Osaka; October 2018",
+      "author": "blieusong",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    }
+  },
+  {
+    "id": "osaka-castle",
+    "title": "Osaka Castle",
+    "place": "Osaka",
+    "region": "kansai",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "Hideyoshi's castle, the Tokugawa walls and a modern tower",
+    "anchor": {
+      "latitude": 34.6837,
+      "longitude": 135.52244
+    },
+    "image": {
+      "file": "img/guides/osaka-castle.jpg",
+      "sha256": "d10a2d4ffb6840a5b8bce726a6b1bc2a2b0dc28f706ea59158cb39455c749aa2",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Osaka_Castle_and_walls.jpg",
+      "title": "Osaka Castle and walls",
+      "author": "Ian G Shingler",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "nara-park",
+    "title": "Nara Park",
+    "place": "Nara",
+    "region": "kansai",
+    "stops": 5,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "Sacred deer, a giant Buddha and 3,000 lanterns",
+    "anchor": {
+      "latitude": 34.68257,
+      "longitude": 135.83212
+    },
+    "image": {
+      "file": "img/guides/nara-park.jpg",
+      "sha256": "9ac2a42baca5e39ba30a381a38314649fb63f584525c54d33b64a2b4d1f73823",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nara_2020_at_Ch%C5%ABmon,_Todaiji.jpg",
+      "title": "Nara 2020 at Chūmon, Todaiji",
+      "author": "Chainwit.",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "horyu-ji",
+    "title": "Horyū-ji",
+    "place": "Kansai",
+    "region": "kansai",
+    "stops": 8,
+    "minutes": 12,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "Prince Shotoku's temple and the oldest wooden buildings in the world",
+    "anchor": {
+      "latitude": 34.61264,
+      "longitude": 135.73464
+    },
+    "image": {
+      "file": "img/guides/horyu-ji.jpg",
+      "sha256": "db4bc120381c56931ea2e03567aaad1e6de39a2a26390232254a4b9e3e84023c",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Horyu-ji10s3200.jpg",
+      "title": "Horyu-ji10s3200",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
+    "id": "himeji-castle",
+    "title": "Himeji Castle",
+    "place": "Himeji",
+    "region": "kansai",
+    "stops": 5,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "The White Heron castle that survived war and time",
+    "anchor": {
+      "latitude": 34.83861,
+      "longitude": 134.6924
+    },
+    "image": {
+      "file": "img/guides/himeji-castle.jpg",
+      "sha256": "d63d92c89904cee592a75084243cbb1deb46227c76f1269b178df5e595d5f172",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ch%C3%A2teau_de_Himeji02.jpg",
+      "title": "Château de Himeji02",
+      "author": "Bernard Gagnon",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "koyasan",
+    "title": "Koyasan",
+    "place": "Koyasan",
+    "region": "kansai",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "The mountain monastery of Kobo Daishi, from the Garan to the lantern-lit Okunoin",
+    "anchor": {
+      "latitude": 34.21349,
+      "longitude": 135.59533
+    },
+    "image": {
+      "file": "img/guides/koyasan.jpg",
+      "sha256": "6793844ce12691e5543f039c421b8747ce22cae892ad507e9e728b6e1c758f67",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Pagoda_d%E2%80%99Daito_(par_Jean-Marie_Hullot).jpg",
+      "title": "Grand Pagoda d’Daito (par Jean-Marie Hullot)",
+      "author": "Jean-Marie Hullot",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  {
+    "id": "kumano-kodo",
+    "title": "Kumano Kodo and the Three Grand Shrines",
+    "place": "Kumano",
+    "region": "kansai",
+    "stops": 8,
+    "minutes": 12,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "A thousand years of pilgrim footsteps through the mountains of the Kii Peninsula",
+    "anchor": {
+      "latitude": 33.77553,
+      "longitude": 135.50369
+    },
+    "image": {
+      "file": "img/guides/kumano-kodo.jpg",
+      "sha256": "10d6d06a28379963e9e6314a594c3fec152fa8ad1a47b291532eef79fe957d0c",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nachikatsuura_Nachi_Falls_04.jpg",
+      "title": "Nachikatsuura Nachi Falls 04",
+      "author": "Zairon",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    }
+  },
+  {
+    "id": "kanazawa",
+    "title": "Kanazawa",
+    "place": "Kanazawa",
+    "region": "japan-alps",
+    "stops": 7,
+    "minutes": 12,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "The Maeda clan's castle town of gardens, samurai and teahouses",
+    "anchor": {
+      "latitude": 36.57187,
+      "longitude": 136.65578
+    },
+    "image": {
+      "file": "img/guides/kanazawa.jpg",
+      "sha256": "9ef03dc371f506f17249f79fffef2b96717d1a619fd2bce0a3c5abdd95a62fdf",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:131109_Kenrokuen_Kanazawa_Ishikawa_pref_Japan05s3.jpg",
+      "title": "131109 Kenrokuen Kanazawa Ishikawa pref Japan05s3",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
+    "id": "shirakawago-gokayama",
+    "title": "Shirakawa-go & Gokayama",
+    "place": "Shirakawa-go",
+    "region": "japan-alps",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "Thatched farmhouses built like hands in prayer",
+    "anchor": {
+      "latitude": 36.26295,
+      "longitude": 136.90796
+    },
+    "image": {
+      "file": "img/guides/shirakawago-gokayama.jpg",
+      "sha256": "d6c9111f02c113a252a3a86b744ab650d39e4caf2a59117712f43349ff66f5a8",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ogi_Shirakawa-g%C5%8D,_Gifu,_Japan.jpg",
+      "title": "Ogi Shirakawa-gō, Gifu, Japan",
+      "author": "663highland",
+      "license": "CC BY 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5"
+    }
+  },
+  {
+    "id": "takayama",
+    "title": "Takayama",
+    "place": "Takayama",
+    "region": "japan-alps",
+    "stops": 8,
+    "minutes": 13,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "A merchant town of the Hida mountains",
+    "anchor": {
+      "latitude": 36.1392,
+      "longitude": 137.2583
+    },
+    "image": {
+      "file": "img/guides/takayama.jpg",
+      "sha256": "1de897fa1dee661daae5543b449486d73fb88ebcffedf517e80a0f27390d5c59",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hida_Takayama_old_town_streets_(48519369602).jpg",
+      "title": "Hida Takayama old town streets (48519369602)",
+      "author": "Raita Futo from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  {
+    "id": "matsumoto",
+    "title": "Matsumoto Castle",
+    "place": "Matsumoto",
+    "region": "japan-alps",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "A black original castle keep, a Meiji schoolhouse and the frogs of Nawate Street",
+    "anchor": {
+      "latitude": 36.23825,
+      "longitude": 137.96803
+    },
+    "image": {
+      "file": "img/guides/matsumoto.jpg",
+      "sha256": "cbfa6bdd92b1bbdeb6635e45ebc4d7d008f587291252f31c68072ace417d0c95",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matsumoto_castle,_stitched_(69119).jpg",
+      "title": "Matsumoto castle, stitched (69119)",
+      "author": "Syced",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  {
+    "id": "hiroshima-peace-park",
+    "title": "Hiroshima Peace Memorial Park",
+    "place": "Hiroshima",
+    "region": "japan-west",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "The Dome, the Cenotaph and the city's call for peace",
+    "anchor": {
+      "latitude": 34.3955,
+      "longitude": 132.4536
+    },
+    "image": {
+      "file": "img/guides/hiroshima-peace-park.jpg",
+      "sha256": "5c44b693df57d086a26adb31d89caf19536d50e6cb77b4e800476118042d37cc",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20181111_Atomic_Bomb_Dome-5.jpg",
+      "title": "20181111 Atomic Bomb Dome-5",
+      "author": "Balon Greyjoy",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  {
+    "id": "miyajima",
+    "title": "Miyajima",
+    "place": "Miyajima",
+    "region": "japan-west",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "The shrine over the sea, Hideyoshi's thousand-mat hall and the sacred peak of Misen",
+    "anchor": {
+      "latitude": 34.2967,
+      "longitude": 132.3187
+    },
+    "image": {
+      "file": "img/guides/miyajima.jpg",
+      "sha256": "f727f6e25bc4d1ded9bf8356b73bed02610a45ba2a4c7a9e9158392f59292fde",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Itsukushima_Gate.jpg",
+      "title": "Itsukushima Gate",
+      "author": "JordyMeow",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "nagasaki",
+    "title": "Nagasaki",
+    "place": "Nagasaki",
+    "region": "japan-west",
+    "stops": 8,
+    "minutes": 12,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    },
+    "languages": [
+      "en",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "it",
+      "ja",
+      "pt",
+      "ru",
+      "zh"
+    ],
+    "blurb": "A city of remembrance, of hidden faith, and of Japan's window on the West",
+    "anchor": {
+      "latitude": 32.77375,
+      "longitude": 129.86325
+    },
+    "image": {
+      "file": "img/guides/nagasaki.jpg",
+      "sha256": "01376ea12491b6832608211b8071a2cc53132f4e9bd0e2af8d15e6e648ee789d",
+      "width": 1600,
+      "height": 1067,
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oura_Church_-_panoramio.jpg",
+      "title": "Oura Church - panoramio",
+      "author": "Masoud Akbari",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  }
+]
