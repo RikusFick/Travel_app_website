@@ -2526,5 +2526,222 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Egitto",
   "href": "/it/wadi-el-hitan/",
   "q": "wadi el hitan valley of the whales fayoum egypt wadi el-hitan (valley of the whales), fayoum wadi el-hitan, la valle delle balene, fayyum egitto"
+ },
+ {
+  "title": "Meiji Jingū",
+  "place": "Tokyo",
+  "country": "Giappone",
+  "href": "/it/meiji-jingu/",
+  "q": "meiji jingū meiji jingu tokyo tokyo japan meiji jingū meiji jingū giappone"
+ },
+ {
+  "title": "Sensō-ji & Asakusa",
+  "place": "Asakusa",
+  "country": "Giappone",
+  "href": "/it/senso-ji-asakusa/",
+  "q": "sensō ji asakusa senso ji asakusa asakusa tokyo japan sensō-ji & asakusa sensō-ji & asakusa giappone"
+ },
+ {
+  "title": "Shibuya",
+  "place": "Shibuya",
+  "country": "Giappone",
+  "href": "/it/shibuya/",
+  "q": "shibuya shibuya shibuya tokyo japan shibuya shibuya giappone"
+ },
+ {
+  "title": "Shinjuku and Shinjuku Gyoen",
+  "place": "Shinjuku",
+  "country": "Giappone",
+  "href": "/it/shinjuku/",
+  "q": "shinjuku and shinjuku gyoen shinjuku shinjuku tokyo japan shinjuku and shinjuku gyoen shinjuku and shinjuku gyoen giappone"
+ },
+ {
+  "title": "Ueno Park and the Tokyo National Museum",
+  "place": "Ueno",
+  "country": "Giappone",
+  "href": "/it/ueno/",
+  "q": "ueno park and the tokyo national museum ueno ueno tokyo japan ueno park and the tokyo national museum ueno park and the tokyo national museum giappone"
+ },
+ {
+  "title": "Imperial Palace East Gardens",
+  "place": "Tokyo",
+  "country": "Giappone",
+  "href": "/it/imperial-east-gardens/",
+  "q": "imperial palace east gardens imperial east gardens tokyo tokyo japan imperial palace east gardens imperial palace east gardens giappone"
+ },
+ {
+  "title": "Kamakura",
+  "place": "Kamakura",
+  "country": "Giappone",
+  "href": "/it/kamakura/",
+  "q": "kamakura kamakura kamakura tokyo japan kamakura kamakura giappone"
+ },
+ {
+  "title": "Nikko: Toshogu, Futarasan and Rinno-ji",
+  "place": "Nikko",
+  "country": "Giappone",
+  "href": "/it/nikko/",
+  "q": "nikko toshogu futarasan and rinno ji nikko nikko tokyo japan nikko: toshogu, futarasan and rinno-ji nikko: toshogu, futarasan and rinno-ji giappone"
+ },
+ {
+  "title": "Mount Fuji & Fuji Five Lakes",
+  "place": "Mount Fuji",
+  "country": "Giappone",
+  "href": "/it/mt-fuji-five-lakes/",
+  "q": "mount fuji fuji five lakes mt fuji five lakes mount fuji tokyo japan mount fuji & fuji five lakes mount fuji & fuji five lakes giappone"
+ },
+ {
+  "title": "Fushimi Inari Taisha",
+  "place": "Kyoto",
+  "country": "Giappone",
+  "href": "/it/fushimi-inari/",
+  "q": "fushimi inari taisha fushimi inari kyoto kyoto japan fushimi inari taisha fushimi inari taisha giappone"
+ },
+ {
+  "title": "Kiyomizu-dera & Higashiyama",
+  "place": "Kyoto",
+  "country": "Giappone",
+  "href": "/it/kiyomizu-higashiyama/",
+  "q": "kiyomizu dera higashiyama kiyomizu higashiyama kyoto kyoto japan kiyomizu-dera & higashiyama kiyomizu-dera & higashiyama giappone"
+ },
+ {
+  "title": "Gion and Pontochō",
+  "place": "Gion",
+  "country": "Giappone",
+  "href": "/it/gion-pontocho/",
+  "q": "gion and pontochō gion pontocho gion kyoto japan gion and pontochō gion and pontochō giappone"
+ },
+ {
+  "title": "Kinkaku-ji (Golden Pavilion)",
+  "place": "Kyoto",
+  "country": "Giappone",
+  "href": "/it/kinkaku-ji/",
+  "q": "kinkaku ji golden pavilion kinkaku ji kyoto kyoto japan kinkaku-ji (golden pavilion) kinkaku-ji (golden pavilion) giappone"
+ },
+ {
+  "title": "Arashiyama",
+  "place": "Arashiyama",
+  "country": "Giappone",
+  "href": "/it/arashiyama/",
+  "q": "arashiyama arashiyama arashiyama kyoto japan arashiyama arashiyama giappone"
+ },
+ {
+  "title": "Nijō Castle",
+  "place": "Kyoto",
+  "country": "Giappone",
+  "href": "/it/nijo-castle/",
+  "q": "nijō castle nijo castle kyoto kyoto japan nijō castle nijō castle giappone"
+ },
+ {
+  "title": "Philosopher's Path",
+  "place": "Kyoto",
+  "country": "Giappone",
+  "href": "/it/philosophers-path/",
+  "q": "philosopher s path philosophers path kyoto kyoto japan philosopher's path philosopher's path giappone"
+ },
+ {
+  "title": "Ryōan-ji and Ninna-ji",
+  "place": "Kyoto",
+  "country": "Giappone",
+  "href": "/it/ryoanji-ninnaji/",
+  "q": "ryōan ji and ninna ji ryoanji ninnaji kyoto kyoto japan ryōan-ji and ninna-ji ryōan-ji and ninna-ji giappone"
+ },
+ {
+  "title": "Dōtonbori and Hōzenji Yokochō",
+  "place": "Osaka",
+  "country": "Giappone",
+  "href": "/it/dotonbori/",
+  "q": "dōtonbori and hōzenji yokochō dotonbori osaka kansai japan dōtonbori and hōzenji yokochō dōtonbori and hōzenji yokochō giappone"
+ },
+ {
+  "title": "Osaka Castle",
+  "place": "Osaka",
+  "country": "Giappone",
+  "href": "/it/osaka-castle/",
+  "q": "osaka castle osaka castle osaka kansai japan osaka castle osaka castle giappone"
+ },
+ {
+  "title": "Nara Park",
+  "place": "Nara",
+  "country": "Giappone",
+  "href": "/it/nara-park/",
+  "q": "nara park nara park nara kansai japan nara park nara park giappone"
+ },
+ {
+  "title": "Horyū-ji",
+  "place": "Kansai",
+  "country": "Giappone",
+  "href": "/it/horyu-ji/",
+  "q": "horyū ji horyu ji kansai kansai japan horyū-ji horyū-ji giappone"
+ },
+ {
+  "title": "Himeji Castle",
+  "place": "Himeji",
+  "country": "Giappone",
+  "href": "/it/himeji-castle/",
+  "q": "himeji castle himeji castle himeji kansai japan himeji castle himeji castle giappone"
+ },
+ {
+  "title": "Koyasan",
+  "place": "Koyasan",
+  "country": "Giappone",
+  "href": "/it/koyasan/",
+  "q": "koyasan koyasan koyasan kansai japan koyasan koyasan giappone"
+ },
+ {
+  "title": "Kumano Kodo and the Three Grand Shrines",
+  "place": "Kumano",
+  "country": "Giappone",
+  "href": "/it/kumano-kodo/",
+  "q": "kumano kodo and the three grand shrines kumano kodo kumano kansai japan kumano kodo and the three grand shrines kumano kodo and the three grand shrines giappone"
+ },
+ {
+  "title": "Kanazawa",
+  "place": "Kanazawa",
+  "country": "Giappone",
+  "href": "/it/kanazawa/",
+  "q": "kanazawa kanazawa kanazawa japan alps japan kanazawa kanazawa giappone"
+ },
+ {
+  "title": "Shirakawa-go & Gokayama",
+  "place": "Shirakawa-go",
+  "country": "Giappone",
+  "href": "/it/shirakawago-gokayama/",
+  "q": "shirakawa go gokayama shirakawago gokayama shirakawa go japan alps japan shirakawa-go & gokayama shirakawa-go & gokayama giappone"
+ },
+ {
+  "title": "Takayama",
+  "place": "Takayama",
+  "country": "Giappone",
+  "href": "/it/takayama/",
+  "q": "takayama takayama takayama japan alps japan takayama takayama giappone"
+ },
+ {
+  "title": "Matsumoto Castle",
+  "place": "Matsumoto",
+  "country": "Giappone",
+  "href": "/it/matsumoto/",
+  "q": "matsumoto castle matsumoto matsumoto japan alps japan matsumoto castle matsumoto castle giappone"
+ },
+ {
+  "title": "Hiroshima Peace Memorial Park",
+  "place": "Hiroshima",
+  "country": "Giappone",
+  "href": "/it/hiroshima-peace-park/",
+  "q": "hiroshima peace memorial park hiroshima peace park hiroshima west japan japan hiroshima peace memorial park hiroshima peace memorial park giappone"
+ },
+ {
+  "title": "Miyajima",
+  "place": "Miyajima",
+  "country": "Giappone",
+  "href": "/it/miyajima/",
+  "q": "miyajima miyajima miyajima west japan japan miyajima miyajima giappone"
+ },
+ {
+  "title": "Nagasaki",
+  "place": "Nagasaki",
+  "country": "Giappone",
+  "href": "/it/nagasaki/",
+  "q": "nagasaki nagasaki nagasaki west japan japan nagasaki nagasaki giappone"
  }
 ];
