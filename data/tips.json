@@ -204,6 +204,42 @@
         "pisa-piazza-dei-miracoli",
         "siena"
       ]
+    },
+    {
+      "id": "kyoto",
+      "href": "/tips/kyoto/",
+      "title": "Kyoto’s shrines, temples and old lanes",
+      "teaser": "Fushimi Inari’s gates, Kiyomizu-dera, a free walk through Gion and Pontochō, the Golden Pavilion, Arashiyama, Nijō Castle and the Philosopher’s Path.",
+      "country": "Japan",
+      "image": "/img/guides/fushimi-inari.jpg",
+      "imageAlt": "Fushimi Inari Taisha in Kyoto",
+      "guides": [
+        "fushimi-inari",
+        "kiyomizu-higashiyama",
+        "gion-pontocho",
+        "kinkaku-ji",
+        "arashiyama",
+        "nijo-castle",
+        "philosophers-path"
+      ]
+    },
+    {
+      "id": "tokyo",
+      "href": "/tips/tokyo/",
+      "title": "Tokyo, from Asakusa to Shibuya",
+      "teaser": "Sensō-ji in Asakusa, Meiji Jingū, Shibuya and Hachikō, Shinjuku, Ueno Park, the Imperial Palace East Gardens, and a day in Kamakura.",
+      "country": "Japan",
+      "image": "/img/guides/senso-ji-asakusa.jpg",
+      "imageAlt": "Sensō-ji and Asakusa in Tokyo",
+      "guides": [
+        "senso-ji-asakusa",
+        "meiji-jingu",
+        "shibuya",
+        "shinjuku",
+        "ueno",
+        "imperial-east-gardens",
+        "kamakura"
+      ]
     }
   ]
 }
