@@ -240,6 +240,43 @@
         "imperial-east-gardens",
         "kamakura"
       ]
+    },
+    {
+      "id": "madrid",
+      "href": "/tips/madrid/",
+      "title": "Madrid’s art and palaces, with Toledo and Segovia",
+      "teaser": "The Prado, the Royal Palace, Guernica at the Reina Sofía, a free walk from the Puerta del Sol, the Bernabéu, and day trips to Toledo, Segovia and El Escorial.",
+      "country": "Spain",
+      "image": "/img/guides/royal-palace-madrid.jpg",
+      "imageAlt": "The Royal Palace of Madrid",
+      "guides": [
+        "madrid-walk",
+        "prado",
+        "royal-palace-madrid",
+        "reina-sofia",
+        "bernabeu",
+        "toledo",
+        "segovia",
+        "el-escorial"
+      ]
+    },
+    {
+      "id": "marrakech",
+      "href": "/tips/marrakech/",
+      "title": "A first walk through Marrakech",
+      "teaser": "The Koutoubia and Jemaa el-Fna, a free walk through the souks, the Bahia and El Badi palaces, the Saadian Tombs, Ben Youssef Madrasa and Jardin Majorelle.",
+      "country": "Morocco",
+      "image": "/img/guides/koutoubia-jemaa-el-fna.jpg",
+      "imageAlt": "The Koutoubia minaret in Marrakech",
+      "guides": [
+        "koutoubia-jemaa-el-fna",
+        "marrakech-souks",
+        "bahia-palace",
+        "el-badi",
+        "saadian-tombs",
+        "ben-youssef-madrasa",
+        "majorelle"
+      ]
     }
   ]
 }
