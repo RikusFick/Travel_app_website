@@ -277,6 +277,40 @@
         "ben-youssef-madrasa",
         "majorelle"
       ]
+    },
+    {
+      "id": "venice",
+      "href": "/tips/venice/",
+      "title": "Three ways into Venice",
+      "teaser": "St Mark’s Square and its golden basilica, the Doge’s Palace and the Bridge of Sighs, and the Grand Canal from a public waterbus.",
+      "country": "Italy",
+      "image": "/img/guides/grand-canal-vaporetto.jpg",
+      "imageAlt": "Palaces along the Grand Canal in Venice",
+      "guides": [
+        "st-marks-square-basilica",
+        "doges-palace",
+        "grand-canal-vaporetto"
+      ]
+    },
+    {
+      "id": "cappadocia",
+      "href": "/tips/cappadocia/",
+      "title": "Cappadocia’s rock churches and underground cities",
+      "teaser": "Göreme’s painted churches, Uçhisar and the valleys, fairy chimneys at Paşabağ and Zelve, two underground cities, free walks in Çavuşin and Avanos, and Ihlara Valley.",
+      "country": "Turkey",
+      "image": "/img/guides/cappadocia-valleys-uchisar.jpg",
+      "imageAlt": "The rock castle of Uçhisar above the valleys of Cappadocia",
+      "guides": [
+        "goreme-open-air-museum",
+        "cappadocia-valleys-uchisar",
+        "zelve-pasabag",
+        "cavusin",
+        "avanos",
+        "ortahisar",
+        "kaymakli-underground-city",
+        "derinkuyu-underground-city",
+        "ihlara-selime"
+      ]
     }
   ]
 }
