@@ -311,6 +311,41 @@
         "derinkuyu-underground-city",
         "ihlara-selime"
       ]
+    },
+    {
+      "id": "naples-pompeii",
+      "href": "/tips/naples-pompeii/",
+      "title": "Pompeii and the Bay of Naples",
+      "teaser": "The Roman streets of Pompeii and Herculaneum, the Veiled Christ and the Alexander Mosaic in Naples, a day on Capri, and the drive along the Amalfi Coast.",
+      "country": "Italy",
+      "image": "/img/guides/pompeii.jpg?v=20261126d",
+      "imageAlt": "The amphitheatre at Pompeii at sunset",
+      "guides": [
+        "pompeii",
+        "herculaneum",
+        "naples-centre-mann",
+        "capri",
+        "amalfi-coast-drive"
+      ]
+    },
+    {
+      "id": "andalusia",
+      "href": "/tips/andalusia/",
+      "title": "Andalusia: Seville, Córdoba and Granada",
+      "teaser": "Seville’s Real Alcázar, cathedral and Plaza de España, the Mosque-Cathedral and Medina Azahara in Córdoba, the Alhambra and the Albaicín in Granada, and Ronda on its gorge.",
+      "country": "Spain",
+      "image": "/img/guides/alhambra.jpg",
+      "imageAlt": "The Alhambra and Sierra Nevada viewed from Mirador de San Nicolás in Granada",
+      "guides": [
+        "seville-alcazar",
+        "seville-cathedral",
+        "plaza-espana-seville",
+        "mezquita-cordoba",
+        "medina-azahara",
+        "alhambra",
+        "albaicin",
+        "ronda"
+      ]
     }
   ]
 }
