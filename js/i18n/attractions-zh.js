@@ -2381,11 +2381,11 @@ window.EARWISE_ATTRACTIONS = [
   "q": "ramesseum mortuary temple of ramesses ii luxor egypt ramesseum (mortuary temple of ramesses ii) 拉美西姆，拉美西斯二世祭庙 埃及"
  },
  {
-  "title": "门农巨像与阿蒙霍特普三世神庙 语音导览脚本",
+  "title": "门农巨像与阿蒙霍特普三世神庙",
   "place": "Luxor",
   "country": "埃及",
   "href": "/zh/colossi-memnon/",
-  "q": "colossi of memnon temple amenhotep iii luxor egypt colossi of memnon & temple of amenhotep iii 门农巨像与阿蒙霍特普三世神庙 语音导览脚本 埃及"
+  "q": "colossi of memnon temple amenhotep iii luxor egypt colossi of memnon & temple of amenhotep iii 门农巨像与阿蒙霍特普三世神庙 埃及"
  },
  {
   "title": "阿拜多斯：塞提一世神庙与奥西里翁",
@@ -2472,11 +2472,11 @@ window.EARWISE_ATTRACTIONS = [
   "q": "citadel of qaitbay pharos site alexandria egypt citadel of qaitbay (pharos site) 盖特贝城堡，法罗斯灯塔遗址 埃及"
  },
  {
-  "title": "孔姆舒卡法地下墓穴 语音导览脚本",
+  "title": "孔姆舒卡法地下墓穴",
   "place": "Alexandria",
   "country": "埃及",
   "href": "/zh/catacombs-kom-el-shoqafa/",
-  "q": "catacombs of kom el shoqafa alexandria egypt catacombs of kom el-shoqafa 孔姆舒卡法地下墓穴 语音导览脚本 埃及"
+  "q": "catacombs of kom el shoqafa alexandria egypt catacombs of kom el-shoqafa 孔姆舒卡法地下墓穴 埃及"
  },
  {
   "title": "希腊罗马博物馆，亚历山大",
