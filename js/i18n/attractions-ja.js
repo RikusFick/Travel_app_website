@@ -2381,11 +2381,11 @@ window.EARWISE_ATTRACTIONS = [
   "q": "ramesseum mortuary temple of ramesses ii luxor egypt ramesseum (mortuary temple of ramesses ii) ラメセウム、ラムセス2世の葬祭殿 エジプト"
  },
  {
-  "title": "メムノンの巨像とアメンヘテプ3世の神殿 音声ガイド",
+  "title": "メムノンの巨像とアメンヘテプ3世の神殿",
   "place": "Luxor",
   "country": "エジプト",
   "href": "/ja/colossi-memnon/",
-  "q": "colossi of memnon temple amenhotep iii luxor egypt colossi of memnon & temple of amenhotep iii メムノンの巨像とアメンヘテプ3世の神殿 音声ガイド エジプト"
+  "q": "colossi of memnon temple amenhotep iii luxor egypt colossi of memnon & temple of amenhotep iii メムノンの巨像とアメンヘテプ3世の神殿 エジプト"
  },
  {
   "title": "アビドス：セティ1世神殿とオシレイオン",
@@ -2472,11 +2472,11 @@ window.EARWISE_ATTRACTIONS = [
   "q": "citadel of qaitbay pharos site alexandria egypt citadel of qaitbay (pharos site) カーイトベイの城塞、ファロス灯台の跡 エジプト"
  },
  {
-  "title": "コム・エル・シュカファのカタコンベ 音声ガイド",
+  "title": "コム・エル・シュカファのカタコンベ",
   "place": "Alexandria",
   "country": "エジプト",
   "href": "/ja/catacombs-kom-el-shoqafa/",
-  "q": "catacombs of kom el shoqafa alexandria egypt catacombs of kom el-shoqafa コム・エル・シュカファのカタコンベ 音声ガイド エジプト"
+  "q": "catacombs of kom el shoqafa alexandria egypt catacombs of kom el-shoqafa コム・エル・シュカファのカタコンベ エジプト"
  },
  {
   "title": "グレコ・ローマン博物館、アレクサンドリア",

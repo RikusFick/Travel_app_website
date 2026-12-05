@@ -22,6 +22,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 LANG_DIRS = {"de": "de", "es": "es", "fr": "fr", "it": "it", "pt": "pt", "ru": "ru", "ja": "ja", "hi": "hi", "zh": "zh-Hans"}
 SUFFIX = re.compile(r"\s*(?:[:：–—-]|——)\s*(?:[^:：–—]*?(?:script|skript|guion|guião|roteiro|copione|testo|сценарий|текст|台本|原稿|脚本|导览稿|ऑडियो\s*गाइड|audio\s*guide|audioguide|audioguía|audioguida|audioguia|áudio-guia|аудиогид|音声ガイド|オーディオガイド|语音导览|guide audio|guia áudio)[^:：–—]*)$", re.I)
+# Chinese and Japanese headings sometimes add the suffix after a plain space,
+# with no colon or dash, e.g. "门农巨像与阿蒙霍特普三世神庙 语音导览脚本" or
+# "メムノンの巨像 音声ガイド". The page template adds its own "audio guide".
+CJK_SUFFIX = re.compile(r"\s+(?:(?:语音|音频)?导览(?:脚本|稿|文稿)?|脚本|文稿|(?:音声|オーディオ)ガイド(?:台本|原稿|スクリプト)?|台本|原稿)$")
 
 
 def norm(text: str) -> str:
@@ -86,6 +90,7 @@ def strip_heading(h: str) -> str:
     while prev != h:
         prev = h
         h = SUFFIX.sub("", h).strip()
+        h = CJK_SUFFIX.sub("", h).strip()
     return h.strip(" :：–—")
 
 
