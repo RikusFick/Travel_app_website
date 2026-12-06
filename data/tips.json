@@ -346,6 +346,38 @@
         "albaicin",
         "ronda"
       ]
+    },
+    {
+      "id": "luxor",
+      "href": "/tips/luxor/",
+      "title": "Luxor’s two banks, from Karnak to the Valley of the Kings",
+      "teaser": "Karnak, the Avenue of Sphinxes and Luxor Temple on the east bank; the Valley of the Kings, Tutankhamun’s tomb, Hatshepsut’s temple and Medinet Habu on the west.",
+      "country": "Egypt",
+      "image": "/img/guides/karnak-amun-ra.jpg",
+      "imageAlt": "Columns, statues and an obelisk at Karnak",
+      "guides": [
+        "karnak-amun-ra",
+        "avenue-of-sphinxes",
+        "luxor-temple",
+        "valley-of-kings-open-tombs",
+        "valley-of-kings-kv62",
+        "hatshepsut-deir-el-bahri",
+        "medinet-habu",
+        "colossi-memnon"
+      ]
+    },
+    {
+      "id": "santorini-tips",
+      "href": "/tips/santorini-tips/",
+      "title": "From Fira to Oia, and down to Akrotiri",
+      "teaser": "The clifftop caldera path from Fira through Imerovigli to Oia, and Akrotiri, the Bronze Age town buried by the volcano.",
+      "country": "Greece",
+      "image": "/img/guides/santorini.jpg",
+      "imageAlt": "Whitewashed cliff villages overlooking the volcanic caldera on Santorini",
+      "guides": [
+        "santorini",
+        "akrotiri"
+      ]
     }
   ]
 }
