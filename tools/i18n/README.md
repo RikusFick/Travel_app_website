@@ -27,7 +27,19 @@ Each guide's stop text and read-along come from the translated script for that l
 
 The privacy, terms and credits pages keep their English body. They get a short translated note saying so. `404.html` stays English.
 
-Pages under `tips/<article>/` keep their English article body in every language, with a short note that the page is in English. The Travel tips hub at `/tips/` is translated as a normal page. The header, footer and language picker are translated, and the pages are listed in every language in `sitemap.xml`.
+Travel-tips articles under `tips/<article>/` are English only. They are not copied into other languages: each `/<lang>/tips/<article>/` address is a small page that sends the reader to the English article (canonical and an instant redirect), so old links keep working. The translated tips hub and the "Read before you go" cards link straight to the English articles. `about.html` is English only too. English-only pages are listed in `sitemap.xml` once, in English.
+
+## Coming-soon countries
+
+A country page (`guides/<country>/index.html`) with no guide card linking to a guide page is treated as coming soon. In every language it gets `<meta name="robots" content="noindex, follow">`, no hreflang, and it is left out of `sitemap.xml`. Once a guide card is added the page is indexed again on the next build.
+
+## Sitemap dates
+
+Each `sitemap.xml` entry has a `<lastmod>`: the date of the last commit that changed that file (today for a file that is not committed yet).
+
+## About this place
+
+Short guide pages carry a free `section.about-place` paragraph. Its text lives in `data/about-place.json` and is copied word for word from the owner-approved script (checked against the approved hash) by `tools/i18n/about_place.py`. A language without an approved translation gets no paragraph; the build removes the section on that page.
 
 ## Adding a travel-tips article
 

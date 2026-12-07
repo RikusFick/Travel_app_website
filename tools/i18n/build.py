@@ -28,7 +28,9 @@ import json
 import posixpath
 import re
 import shutil
+import subprocess
 import sys
+from datetime import date
 from pathlib import Path
 
 from bs4 import BeautifulSoup, Comment, Doctype, NavigableString, Tag
@@ -46,10 +48,47 @@ def is_english_body(rel: str) -> bool:
 
 
 def is_tips_article(rel: str) -> bool:
-    # A travel-tips article (English text in every language). Its copies under
-    # /<lang>/tips/ point their canonical at the English page, carry no hreflang
-    # links and stay out of sitemap.xml, so Google keeps one page per article.
+    # A travel-tips article. Articles are written in English only: translated
+    # pages link straight to the English article, and /<lang>/tips/<id>/ is a
+    # small redirect page (see redirect_stub), kept so old links still work.
     return rel.startswith("tips/") and rel != "tips/index.html"
+
+
+# Pages that exist in English only and get no translated copy at all.
+ENGLISH_ONLY = {"about.html"}
+
+
+def is_english_only(rel: str) -> bool:
+    """English-only pages: no hreflang, no translated copy in sitemap.xml, and
+    links to them from translated pages go to the English URL."""
+    return rel in ENGLISH_ONLY or is_tips_article(rel)
+
+
+def rel_of(path: str) -> str:
+    """Page file for a site path: /guides/ -> guides/index.html."""
+    p = path.split("#")[0].split("?")[0].lstrip("/")
+    return p + "index.html" if (p == "" or p.endswith("/")) else p
+
+
+COUNTRY_RE = re.compile(r"^guides/[a-z0-9-]+/index\.html$")
+
+
+def find_coming_soon(pages) -> set:
+    """Country pages with no published guide yet ("coming soon" pages).
+
+    A country page counts as open as soon as it has at least one guide card
+    (<a class="guide-card" href="...">) that points to a guide page in this
+    site, so it is indexed and listed in sitemap.xml again automatically when
+    its first guides go live."""
+    out = set()
+    for rel in pages:
+        if not COUNTRY_RE.match(rel):
+            continue
+        text = (ROOT / rel).read_text(encoding="utf-8")
+        cards = re.findall(r'<a class="guide-card[^"]*" href="([^"#?]+)"', text)
+        if not any((resolve(rel, h).lstrip("/") + "index.html") in PAGE_SET for h in cards):
+            out.add(rel)
+    return out
 TEXT_ATTRS = ("alt", "aria-label", "placeholder", "title", "data-title")
 BLOCKS = ("p", "li", "summary", "label", "h1", "h2", "h3", "h4", "span", "small", "a", "button", "td", "th", "dd", "dt", "strong", "figcaption", "div", "option")
 PICKER_RE = re.compile(r"<!--i18n:picker-->.*?<!--/i18n:picker-->\s*", re.S)
@@ -198,8 +237,12 @@ def picker_html(rel: str, code: str, t) -> str:
     for c in ORDER:
         l = LANGS[c]
         current = ' aria-current="true"' if c == code else ""
+        href = localized(path, c)
+        if is_english_only(rel) and c != "en":
+            # No translated copy: offer that language's Travel tips hub or home page.
+            href = localized("/tips/" if is_tips_article(rel) else "/", c)
         items.append(
-            f'<li><a href="{localized(path, c)}" hreflang="{l["html"]}" lang="{l["html"]}" data-lang="{c}"{current}>'
+            f'<li><a href="{href}" hreflang="{l["html"]}" lang="{l["html"]}" data-lang="{c}"{current}>'
             f'<img src="/img/flags/{l["flag"]}.svg" alt="" width="20" height="14">'
             f'<span>{htmllib.escape(l["name"])}</span></a></li>'
         )
@@ -221,7 +264,10 @@ def c_code(code: str) -> str:
 def head_html(rel: str, code: str) -> str:
     path = url_of(rel)
     links = []
-    if rel not in NOINDEX and not is_tips_article(rel):
+    if rel in COMING_SOON:
+        # Data-driven: disappears on the next build once the country has guides.
+        links.append('<meta name="robots" content="noindex, follow">')
+    elif rel not in NOINDEX and not is_english_only(rel):
         for c in ORDER:
             links.append(f'<link rel="alternate" hreflang="{LANGS[c]["html"]}" data-lang="{c}" href="{SITE}{localized(path, c)}">')
         links.append(f'<link rel="alternate" hreflang="x-default" href="{SITE}{path}">')
@@ -361,6 +407,20 @@ def rewrite_urls(soup, rel: str, code: str):
 def fix_url(v: str, rel: str, code: str, asset_only=False) -> str:
     if v.startswith(("#", "mailto:", "tel:", "data:", "javascript:", "//")):
         return v
+    if not asset_only and code != "en":
+        if v.startswith(SITE + "/") or v == SITE:
+            tgt = v[len(SITE):] or "/"
+        elif v.startswith("/"):
+            tgt = v
+        elif re.match(r"^[a-z]+:", v):
+            tgt = None
+        else:
+            tgt = resolve(rel, v)
+        base = tgt.split("#")[0].split("?")[0] if tgt else ""
+        if tgt and is_page(base) and is_english_only(rel_of(base)):
+            # English-only page (tips article, About): link to the English URL.
+            m = re.search(r"[?#].*$", v)
+            return (SITE + base if v.startswith(SITE) else base) + (m.group(0) if m else "")
     if v.startswith(SITE + "/") or v == SITE:
         path = v[len(SITE):] or "/"
         if not asset_only and is_page(path.split("#")[0].split("?")[0]):
@@ -412,8 +472,64 @@ def translate_jsonld(soup, t, code: str):
         sc.string = "\n" + json.dumps(data, ensure_ascii=False, indent=2) + "\n"
 
 
+def redirect_stub(rel: str, code: str, en_text: str, t) -> str:
+    """Small page at an old /<lang>/tips/<id>/ address that sends visitors (and
+    Google) to the English article."""
+    lang = LANGS[code]
+    target = url_of(rel)
+    m = re.search(r"<title>(.*?)</title>", en_text, re.S)
+    title = htmllib.unescape(m.group(1).strip()) if m else "Earwise"
+    note = t("This article is in English.")
+    link = t("Read the article")
+    return (
+        "<!doctype html>\n"
+        f'<html lang="{lang["html"]}" data-lang="{code}">\n<head>\n<meta charset="utf-8">\n'
+        f"<title>{htmllib.escape(title)}</title>\n"
+        f'<link rel="canonical" href="{SITE}{target}">\n'
+        f'<meta http-equiv="refresh" content="0; url={target}">\n'
+        '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+        "</head>\n<body>\n"
+        f'<p>{htmllib.escape(note)} <a href="{target}" lang="en">{htmllib.escape(link)}</a></p>\n'
+        "</body>\n</html>\n"
+    )
+
+
+def about_section(soup, gid: str, code: str):
+    """'About this place' on short guide pages: the approved translated text from
+    data/about-place.json, or no section at all when that language has none."""
+    sec = soup.find("section", class_="about-place")
+    if sec is None:
+        return
+    text = (ABOUT.get(gid) or {}).get(code)
+    p = sec.find("p")
+    if not text or p is None:
+        prev = sec.previous_sibling
+        if isinstance(prev, NavigableString) and not prev.strip():
+            prev.extract()  # keep the page exactly as it was without the section
+        sec.decompose()
+        return
+    p.string = text
+    p["data-i18n-done"] = "1"
+
+
+def mark_english_cards(soup, t):
+    """Tips titles and teasers stay in English (articles are English only):
+    label them so browsers and screen readers read them as English."""
+    for el in soup.select("a.tips-card h2, a.tips-card p.teaser, aside.tips-read h2, aside.tips-read p.fine"):
+        txt = norm(el.get_text())
+        if txt and t(txt, record=False) == txt and re.search(r"[A-Za-z]{2}", txt):
+            el["lang"] = "en"
+
+
 def build_page(rel: str, code: str, en_text: str, strings: Strings, gdata: dict, report: dict):
     global CURRENT_GID
+    if rel in ENGLISH_ONLY:
+        return  # English only, no translated copy
+    if is_tips_article(rel):
+        dest = ROOT / LANGS[code]["path"] / rel
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(redirect_stub(rel, code, en_text, Translator(strings)), encoding="utf-8")
+        return
     soup = BeautifulSoup(en_text, "html.parser")
     t = Translator(strings)
     gid = rel.split("/")[0] if rel.endswith("/index.html") and rel.count("/") == 1 else ""
@@ -462,7 +578,15 @@ def build_page(rel: str, code: str, en_text: str, strings: Strings, gdata: dict,
 
     for old in soup.select("details.lang-pick"):
         old.decompose()
-    translate_tree(soup, t, skip=skip if body_en else None)
+    about_section(soup, gid, code)
+
+    def skip_done(el):
+        return el.get("data-i18n-done") == "1" or any(x.get("data-i18n-done") == "1" for x in el.parents if hasattr(x, "get"))
+
+    translate_tree(soup, t, skip=skip if body_en else skip_done)
+    for el in soup.select("[data-i18n-done]"):
+        del el["data-i18n-done"]
+    mark_english_cards(soup, t)
     if body_en and main is not None:
         main["lang"] = "en"
         wrap = main.find("div", class_="wrap") or main
@@ -558,27 +682,69 @@ def write_js_dict(code: str, table: dict, keys: set):
     )
 
 
+def git_lastmod() -> dict:
+    """Last commit date (YYYY-MM-DD) of every tracked file, newest first."""
+    try:
+        out = subprocess.run(
+            ["git", "-C", str(ROOT), "log", "--format=@%cs", "--name-only", "--no-renames", "--", "."],
+            capture_output=True, text=True, check=True,
+        ).stdout
+    except Exception:
+        return {}
+    dates, day = {}, ""
+    for line in out.splitlines():
+        if line.startswith("@"):
+            day = line[1:]
+        elif line.strip():
+            dates.setdefault(line.strip(), day)
+    return dates
+
+
 def write_sitemap(pages):
+    """sitemap.xml: every indexable page in every language, with <lastmod>.
+
+    English URLs come from the existing sitemap plus every country page and
+    ENGLISH_ONLY page, so a country leaves the sitemap while it is coming soon
+    and comes back by itself once it has guides. <lastmod> is the date of the
+    page file's last commit (today for a page that is not committed yet)."""
     sm = ROOT / "sitemap.xml"
     text = sm.read_text(encoding="utf-8")
     locs = re.findall(r"<loc>(.*?)</loc>", text)
     en_locs = [l for l in locs if not re.match(re.escape(SITE) + r"/(" + "|".join(LANG_PATHS) + r")/", l)]
-    lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    extra = sorted(SITE + url_of(r) for r in pages if COUNTRY_RE.match(r) or r in ENGLISH_ONLY)
+    for loc in extra:
+        if loc not in en_locs:
+            en_locs.append(loc)
+    dates = git_lastmod()
+    today = date.today().isoformat()
+
+    def entry(path: str) -> str:
+        f = rel_of(path)
+        d = dates.get(f) or (today if (ROOT / f).exists() else "")
+        return f"  <url><loc>{SITE}{path}</loc>" + (f"<lastmod>{d}</lastmod>" if d else "") + "</url>"
+
+    keep = []
     for loc in en_locs:
-        lines.append(f"  <url><loc>{loc}</loc></url>")
+        path = loc[len(SITE):] or "/"
+        rel = rel_of(path)
+        if rel in COMING_SOON or rel in NOINDEX or not is_page(path):
+            continue
+        keep.append(path)
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    for path in keep:
+        lines.append(entry(path))
     for c in ORDER:
         if c == "en":
             continue
-        for loc in en_locs:
-            path = loc[len(SITE):] or "/"
-            if is_page(path) and not is_tips_article(path.lstrip("/") + ("index.html" if path.endswith("/") else "")):
-                lines.append(f"  <url><loc>{SITE}{localized(path, c)}</loc></url>")
+        for path in keep:
+            if not is_english_only(rel_of(path)):
+                lines.append(entry(localized(path, c)))
     lines.append("</urlset>")
     sm.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def main():
-    global LANGS, ORDER, LANG_PATHS, PAGE_SET, VERSION, AUDIO_LANGS, NOINDEX, CODE
+    global LANGS, COMING_SOON, ABOUT, ORDER, LANG_PATHS, PAGE_SET, VERSION, AUDIO_LANGS, NOINDEX, CODE
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", default="", help="comma-separated language codes")
     ap.add_argument("--missing", action="store_true", help="list text that has no translation")
@@ -603,8 +769,11 @@ def main():
     AUDIO_LANGS = {g: {k: v for k, v in (info.get("languages") or {}).items() if v} for g, info in load_json(ROOT / "data/audio.json")["guides"].items()}
     NOINDEX = set()
     for rel in pages:
-        if re.search(r'<meta name="robots" content="[^"]*noindex', (ROOT / rel).read_text(encoding="utf-8")):
+        # Ignore the generated head block, which carries the coming-soon noindex.
+        if re.search(r'<meta name="robots" content="[^"]*noindex', HEAD_RE.sub("", (ROOT / rel).read_text(encoding="utf-8"))):
             NOINDEX.add(rel)
+    COMING_SOON = find_coming_soon(pages)
+    ABOUT = load_json(ROOT / "data/about-place.json", {}) or {}
     (ROOT / "js/i18n").mkdir(exist_ok=True)
     keys = js_strings()
     en_strings = Strings({})
@@ -653,6 +822,8 @@ PAGE_SET = set()
 VERSION = "1"
 AUDIO_LANGS = {}
 NOINDEX = set()
+COMING_SOON = set()
+ABOUT = {}
 CURRENT_GID = ""
 CODE = "en"
 

@@ -77,7 +77,7 @@ def read_card_html(art: dict, href: str) -> str:
     return (
         "\n    <aside class=\"tips-read\">\n"
         f"      <a href=\"{html.escape(href, quote=True)}\">\n"
-        f"        <img src=\"{html.escape(art['image'], quote=True)}\" alt=\"{html.escape(art['imageAlt'], quote=True)}\" width=\"320\" height=\"214\">\n"
+        f"        <img src=\"{html.escape(art['image'], quote=True)}\" alt=\"{html.escape(art['imageAlt'], quote=True)}\" width=\"320\" height=\"214\" loading=\"lazy\" decoding=\"async\">\n"
         "        <div class=\"body\">\n"
         "          <p class=\"eyebrow\">Read before you go</p>\n"
         f"          <h2>{html.escape(art['title'])}</h2>\n"
