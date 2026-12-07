@@ -378,6 +378,40 @@
         "santorini",
         "akrotiri"
       ]
+    },
+    {
+      "id": "porto",
+      "href": "/tips/porto/",
+      "title": "Porto by the river, and up the Douro",
+      "teaser": "From São Bento and the Ribeira to Clérigos Tower, Livraria Lello and the Stock Exchange Palace, then across the bridge to Gaia’s port lodges and up the Douro Valley.",
+      "country": "Portugal",
+      "image": "/img/guides/porto-ribeira.jpg",
+      "imageAlt": "Colourful riverside houses of the Ribeira in Porto",
+      "guides": [
+        "porto-ribeira",
+        "clerigos",
+        "livraria-lello",
+        "palacio-bolsa",
+        "gaia-serra-pilar",
+        "douro-valley"
+      ]
+    },
+    {
+      "id": "abu-dhabi",
+      "href": "/tips/abu-dhabi/",
+      "title": "Abu Dhabi beyond the Grand Mosque",
+      "teaser": "The Sheikh Zayed Grand Mosque, then Qasr Al Hosn, Qasr Al Watan, Louvre Abu Dhabi and Saadiyat Island, and the Corniche by Emirates Palace.",
+      "country": "United Arab Emirates",
+      "image": "/img/guides/sheikh-zayed-grand-mosque.jpg",
+      "imageAlt": "White marble domes and colonnades of Sheikh Zayed Grand Mosque in Abu Dhabi",
+      "guides": [
+        "sheikh-zayed-grand-mosque",
+        "qasr-al-hosn",
+        "qasr-al-watan",
+        "louvre-abu-dhabi",
+        "saadiyat-cultural-district",
+        "corniche-heritage-village-emirates-palace"
+      ]
     }
   ]
 }
