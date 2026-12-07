@@ -1,10 +1,11 @@
 (function () {
+  // Coming-soon countries are marked data-soon by tools/i18n/build.py: they stay hidden and out of search.
   var input = document.getElementById("q");
   var block = document.getElementById("hit-block");
   var hits = document.getElementById("hits");
   var empty = document.getElementById("empty");
-  var regions = Array.prototype.slice.call(document.querySelectorAll("[data-region]"));
-  var cards = Array.prototype.slice.call(document.querySelectorAll(".country-card"));
+  var regions = Array.prototype.slice.call(document.querySelectorAll("[data-region]:not([data-soon])"));
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".country-card:not([data-soon])"));
   var list = window.EARWISE_ATTRACTIONS || [];
   if (!input) return;
 
@@ -27,7 +28,7 @@
     var countryCount = 0;
     regions.forEach(function (region) {
       var any = false;
-      Array.prototype.forEach.call(region.querySelectorAll(".country-card"), function (card) {
+      Array.prototype.forEach.call(region.querySelectorAll(".country-card:not([data-soon])"), function (card) {
         var hay = (card.getAttribute("data-guide") || "").toLowerCase();
         var show = hay.indexOf(q) !== -1;
         card.hidden = !show;

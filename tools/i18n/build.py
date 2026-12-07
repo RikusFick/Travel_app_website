@@ -278,9 +278,45 @@ def head_html(rel: str, code: str) -> str:
     return "<!--i18n:head-->" + "".join(links) + "".join(scripts) + "<!--/i18n:head-->\n"
 
 
+COUNTRY_CARD_RE = re.compile(r'<a class="guide-card country-card"[^>]*>')
+REGION_RE = re.compile(r'(<section class="region-block"[^>]*>)(.*?)(</section>)', re.S)
+SOON_ATTRS = re.compile(r' hidden(?:="")?| data-soon="1"')
+
+
+def hide_coming_soon_countries(rel: str, text: str) -> str:
+    """On the /guides/ hub, hide the card of every country that is coming soon.
+
+    Rule-based, like the noindex: a card gets `hidden data-soon="1"` while its
+    country page has no guide card, and loses both on the next build once the
+    country has guides. A region whose cards are all hidden is hidden too. The
+    country page itself stays reachable by URL (noindex, see head_html). The
+    search box (js/guides-search.js) skips anything marked data-soon."""
+    if rel != "guides/index.html":
+        return text
+
+    def is_soon(tag: str) -> bool:
+        href = re.search(r'href="([^"#?]+)"', tag)
+        return bool(href) and (resolve(rel, href.group(1)).lstrip("/") + "index.html") in COMING_SOON
+
+    def card(m):
+        tag = SOON_ATTRS.sub("", m.group(0))
+        return tag[:-1] + ' hidden data-soon="1">' if is_soon(tag) else tag
+
+    def region(m):
+        head, body, tail = m.group(1), COUNTRY_CARD_RE.sub(card, m.group(2)), m.group(3)
+        head = SOON_ATTRS.sub("", head)
+        tags = COUNTRY_CARD_RE.findall(body)
+        if tags and all('data-soon="1"' in t for t in tags):
+            head = head[:-1] + ' hidden data-soon="1">'
+        return head + body + tail
+
+    return REGION_RE.sub(region, text)
+
+
 def inject_english(rel: str, text: str, t_en) -> str:
     text = HEAD_RE.sub("", text)
     text = PICKER_RE.sub("", text)
+    text = hide_coming_soon_countries(rel, text)
     text = text.replace("</head>", head_html(rel, "en") + "</head>", 1)
     m = re.search(r'(\s*)<button type="button" class="nav-toggle"', text)
     if m:

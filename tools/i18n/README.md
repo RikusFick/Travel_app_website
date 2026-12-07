@@ -31,7 +31,7 @@ Travel-tips articles under `tips/<article>/` are English only. They are not copi
 
 ## Coming-soon countries
 
-A country page (`guides/<country>/index.html`) with no guide card linking to a guide page is treated as coming soon. In every language it gets `<meta name="robots" content="noindex, follow">`, no hreflang, and it is left out of `sitemap.xml`. Once a guide card is added the page is indexed again on the next build.
+A country page (`guides/<country>/index.html`) with no guide card linking to a guide page is treated as coming soon. In every language it gets `<meta name="robots" content="noindex, follow">`, no hreflang, and it is left out of `sitemap.xml`. Once a guide card is added the page is indexed again on the next build. The same rule hides the country's card on the `/guides/` hub (and any region left with no visible card) in every language, and keeps it out of the hub search; the page itself stays reachable by URL.
 
 ## Sitemap dates
 
