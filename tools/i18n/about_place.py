@@ -10,8 +10,9 @@ Rules (nothing is written, translated or summarised here):
   * English: the owner-approved script only. The script's guide_gate hash
     (sha1 of script.md + pins.csv, first 12 hex) must equal the
     rikus_approved hash in the signoff state, or the guide is skipped.
-  * One unbroken run of whole narration paragraphs from a single paid stop
-    (stop 2 or later; stop 1 is already free on the page), 80-150 words.
+  * One unbroken run of whole narration paragraphs from stop 1, the free
+    sample, 80-150 words. Paid stops are never used, so nothing that is
+    sold is given away.
     Paragraphs with directions or second-person text ("you", "look", "turn",
     "on your left"...) are not used, and the run must not open with a word
     that points back to earlier narration ("It", "This", "He"...).
@@ -49,9 +50,7 @@ def gate_hash(script: Path) -> set[str]:
 
 
 def pick(en: dict):
-    for num in sorted(en["stops"]):
-        if num == 1:
-            continue
+    for num in sorted(en["stops"])[:1]:  # stop 1 only: the free sample
         ps = en["stops"][num]["paragraphs"]
         for i in range(len(ps)):
             first = IMP.first_sentence(ps[i])
