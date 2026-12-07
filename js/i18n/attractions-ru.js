@@ -2743,5 +2743,208 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Япония",
   "href": "/ru/nagasaki/",
   "q": "nagasaki nagasaki nagasaki west japan japan nagasaki nagasaki япония"
+ },
+ {
+  "title": "Пляж Боулдерс и Саймонстаун",
+  "place": "Simon's Town",
+  "country": "ЮАР",
+  "href": "/ru/boulders-simons-town/",
+  "q": "boulders beach simon's town south africa boulders beach пляж боулдерс и саймонстаун юар"
+ },
+ {
+  "title": "Мыс Кейп-Пойнт и мыс Доброй Надежды",
+  "place": "Cape Peninsula",
+  "country": "ЮАР",
+  "href": "/ru/cape-point/",
+  "q": "cape point peninsula south africa cape point мыс кейп-пойнт и мыс доброй надежды юар"
+ },
+ {
+  "title": "Cape Town centre",
+  "place": "Cape Town",
+  "country": "ЮАР",
+  "href": "/ru/cape-town-centre/",
+  "q": "cape town centre south africa cape town centre cape town centre юар"
+ },
+ {
+  "title": "Хаут-Бей и дорога Чапманс-Пик",
+  "place": "Hout Bay",
+  "country": "ЮАР",
+  "href": "/ru/chapmans-peak/",
+  "q": "hout bay and chapman's peak drive south africa hout bay & chapman's peak drive хаут-бей и дорога чапманс-пик юар"
+ },
+ {
+  "title": "Китовое побережье Херманус",
+  "place": "Hermanus",
+  "country": "ЮАР",
+  "href": "/ru/hermanus/",
+  "q": "hermanus whale coast south africa hermanus whale coast китовое побережье херманус юар"
+ },
+ {
+  "title": "Львиная Голова и Сигнальный холм",
+  "place": "Cape Town",
+  "country": "ЮАР",
+  "href": "/ru/lions-head-signal-hill/",
+  "q": "lion's head and signal hill cape town south africa lion's head & signal hill львиная голова и сигнальный холм юар"
+ },
+ {
+  "title": "Столовая гора",
+  "place": "Cape Town",
+  "country": "ЮАР",
+  "href": "/ru/table-mountain/",
+  "q": "table mountain cape town south africa table mountain столовая гора юар"
+ },
+ {
+  "title": "Набережная Виктории и Альфреда",
+  "place": "Cape Town",
+  "country": "ЮАР",
+  "href": "/ru/va-waterfront/",
+  "q": "vanda waterfront cape town south africa v&a waterfront набережная виктории и альфреда юар"
+ },
+ {
+  "title": "Стелленбос и Франсхук",
+  "place": "Cape Winelands",
+  "country": "ЮАР",
+  "href": "/ru/winelands/",
+  "q": "winelands cape south africa winelands стелленбос и франсхук юар"
+ },
+ {
+  "title": "Национальный парк слонов Аддо",
+  "place": "Addo",
+  "country": "ЮАР",
+  "href": "/ru/addo-elephant-park/",
+  "q": "addo elephant national park south africa addo elephant national park национальный парк слонов аддо юар"
+ },
+ {
+  "title": "Аудтсхорн и пещеры Канго",
+  "place": "Oudtshoorn",
+  "country": "ЮАР",
+  "href": "/ru/cango-caves-oudtshoorn/",
+  "q": "cango caves oudtshoorn south africa cango caves аудтсхорн и пещеры канго юар"
+ },
+ {
+  "title": "Найсна-Хедс и лагуна",
+  "place": "Knysna",
+  "country": "ЮАР",
+  "href": "/ru/knysna/",
+  "q": "knysna south africa knysna найсна-хедс и лагуна юар"
+ },
+ {
+  "title": "Цицикамма",
+  "place": "Tsitsikamma",
+  "country": "ЮАР",
+  "href": "/ru/tsitsikamma-storms-river/",
+  "q": "tsitsikamma south africa tsitsikamma цицикамма юар"
+ },
+ {
+  "title": "Центральный Крюгер",
+  "place": "Kruger National Park",
+  "country": "ЮАР",
+  "href": "/ru/kruger-central/",
+  "q": "kruger central national park south africa kruger central центральный крюгер юар"
+ },
+ {
+  "title": "Северный Крюгер",
+  "place": "Kruger National Park",
+  "country": "ЮАР",
+  "href": "/ru/kruger-north/",
+  "q": "kruger north national park south africa kruger north северный крюгер юар"
+ },
+ {
+  "title": "Южный Крюгер",
+  "place": "Kruger National Park",
+  "country": "ЮАР",
+  "href": "/ru/kruger-south/",
+  "q": "kruger south national park africa kruger south южный крюгер юар"
+ },
+ {
+  "title": "Юго-запад Крюгера: руины Албазини, Преториускоп",
+  "place": "Kruger National Park",
+  "country": "ЮАР",
+  "href": "/ru/kruger-southwest/",
+  "q": "kruger south-west national park south africa kruger south-west юго-запад крюгера: руины албазини, преториускоп юар"
+ },
+ {
+  "title": "Каньон реки Блайд и Три Рондавеля",
+  "place": "Panorama Route",
+  "country": "ЮАР",
+  "href": "/ru/blyde-river-canyon/",
+  "q": "blyde river canyon panorama route south africa blyde river canyon каньон реки блайд и три рондавеля юар"
+ },
+ {
+  "title": "Бёркс Лак Потхолс",
+  "place": "Panorama Route",
+  "country": "ЮАР",
+  "href": "/ru/bourkes-luck-potholes/",
+  "q": "bourke's luck panorama route south africa bourke's luck бёркс лак потхолс юар"
+ },
+ {
+  "title": "Божье окно и Вандер-Вью",
+  "place": "Panorama Route",
+  "country": "ЮАР",
+  "href": "/ru/gods-window/",
+  "q": "god's window panorama route south africa god's window божье окно и вандер-вью юар"
+ },
+ {
+  "title": "Граскоп",
+  "place": "Graskop",
+  "country": "ЮАР",
+  "href": "/ru/graskop-panorama-waterfalls/",
+  "q": "graskop and the waterfalls south africa graskop & the waterfalls граскоп юар"
+ },
+ {
+  "title": "Пилигримс-Рест",
+  "place": "Pilgrim's Rest",
+  "country": "ЮАР",
+  "href": "/ru/pilgrims-rest/",
+  "q": "pilgrim's rest south africa pilgrim's rest пилигримс-рест юар"
+ },
+ {
+  "title": "Конститьюшн-Хилл",
+  "place": "Johannesburg",
+  "country": "ЮАР",
+  "href": "/ru/constitution-hill/",
+  "q": "constitution hill johannesburg south africa constitution hill конститьюшн-хилл юар"
+ },
+ {
+  "title": "Колыбель человечества",
+  "place": "Cradle of Humankind",
+  "country": "ЮАР",
+  "href": "/ru/cradle-of-humankind/",
+  "q": "cradle of humankind south africa cradle of humankind колыбель человечества юар"
+ },
+ {
+  "title": "Укхахламба-Дракенсберг",
+  "place": "Drakensberg",
+  "country": "ЮАР",
+  "href": "/ru/drakensberg/",
+  "q": "ukhahlamba-drakensberg drakensberg south africa ukhahlamba-drakensberg укхахламба-дракенсберг юар"
+ },
+ {
+  "title": "Водно-болотный парк Исимангалисо и Сент-Люсия",
+  "place": "St Lucia",
+  "country": "ЮАР",
+  "href": "/ru/isimangaliso-st-lucia/",
+  "q": "isimangaliso wetland park and st lucia south africa isimangaliso wetland park & st lucia водно-болотный парк исимангалисо и сент-люсия юар"
+ },
+ {
+  "title": "Мапунгубве",
+  "place": "Limpopo",
+  "country": "ЮАР",
+  "href": "/ru/mapungubwe/",
+  "q": "mapungubwe limpopo south africa mapungubwe мапунгубве юар"
+ },
+ {
+  "title": "Национальный парк Пиланесберг",
+  "place": "Pilanesberg",
+  "country": "ЮАР",
+  "href": "/ru/pilanesberg/",
+  "q": "pilanesberg national park south africa pilanesberg national park национальный парк пиланесберг юар"
+ },
+ {
+  "title": "Соуэто",
+  "place": "Soweto",
+  "country": "ЮАР",
+  "href": "/ru/soweto-hector-pieterson/",
+  "q": "soweto south africa soweto соуэто юар"
  }
 ];

@@ -2743,5 +2743,208 @@ window.EARWISE_ATTRACTIONS = [
   "country": "日本",
   "href": "/zh/nagasaki/",
   "q": "nagasaki nagasaki nagasaki west japan japan nagasaki nagasaki 日本"
+ },
+ {
+  "title": "巨石海滩与西蒙镇",
+  "place": "Simon's Town",
+  "country": "南非",
+  "href": "/zh/boulders-simons-town/",
+  "q": "boulders beach simon's town south africa boulders beach 巨石海滩与西蒙镇 南非"
+ },
+ {
+  "title": "开普角与好望角",
+  "place": "Cape Peninsula",
+  "country": "南非",
+  "href": "/zh/cape-point/",
+  "q": "cape point peninsula south africa cape point 开普角与好望角 南非"
+ },
+ {
+  "title": "开普敦市中心：公司花园、奴隶屋、市政厅",
+  "place": "Cape Town",
+  "country": "南非",
+  "href": "/zh/cape-town-centre/",
+  "q": "cape town centre south africa cape town centre 开普敦市中心：公司花园、奴隶屋、市政厅 南非"
+ },
+ {
+  "title": "豪特湾与查普曼峰公路",
+  "place": "Hout Bay",
+  "country": "南非",
+  "href": "/zh/chapmans-peak/",
+  "q": "hout bay and chapman's peak drive south africa hout bay & chapman's peak drive 豪特湾与查普曼峰公路 南非"
+ },
+ {
+  "title": "赫曼努斯观鲸海岸",
+  "place": "Hermanus",
+  "country": "南非",
+  "href": "/zh/hermanus/",
+  "q": "hermanus whale coast south africa hermanus whale coast 赫曼努斯观鲸海岸 南非"
+ },
+ {
+  "title": "狮子头山与信号山",
+  "place": "Cape Town",
+  "country": "南非",
+  "href": "/zh/lions-head-signal-hill/",
+  "q": "lion's head and signal hill cape town south africa lion's head & signal hill 狮子头山与信号山 南非"
+ },
+ {
+  "title": "桌山",
+  "place": "Cape Town",
+  "country": "南非",
+  "href": "/zh/table-mountain/",
+  "q": "table mountain cape town south africa table mountain 桌山 南非"
+ },
+ {
+  "title": "维多利亚和阿尔弗雷德港区",
+  "place": "Cape Town",
+  "country": "南非",
+  "href": "/zh/va-waterfront/",
+  "q": "vanda waterfront cape town south africa v&a waterfront 维多利亚和阿尔弗雷德港区 南非"
+ },
+ {
+  "title": "斯泰伦博斯与弗朗斯胡克",
+  "place": "Cape Winelands",
+  "country": "南非",
+  "href": "/zh/winelands/",
+  "q": "winelands cape south africa winelands 斯泰伦博斯与弗朗斯胡克 南非"
+ },
+ {
+  "title": "阿多大象国家公园",
+  "place": "Addo",
+  "country": "南非",
+  "href": "/zh/addo-elephant-park/",
+  "q": "addo elephant national park south africa addo elephant national park 阿多大象国家公园 南非"
+ },
+ {
+  "title": "奥茨胡恩与坎戈洞",
+  "place": "Oudtshoorn",
+  "country": "南非",
+  "href": "/zh/cango-caves-oudtshoorn/",
+  "q": "cango caves oudtshoorn south africa cango caves 奥茨胡恩与坎戈洞 南非"
+ },
+ {
+  "title": "奈斯纳海岬与潟湖",
+  "place": "Knysna",
+  "country": "南非",
+  "href": "/zh/knysna/",
+  "q": "knysna south africa knysna 奈斯纳海岬与潟湖 南非"
+ },
+ {
+  "title": "齐齐卡马",
+  "place": "Tsitsikamma",
+  "country": "南非",
+  "href": "/zh/tsitsikamma-storms-river/",
+  "q": "tsitsikamma south africa tsitsikamma 齐齐卡马 南非"
+ },
+ {
+  "title": "克鲁格中部",
+  "place": "Kruger National Park",
+  "country": "南非",
+  "href": "/zh/kruger-central/",
+  "q": "kruger central national park south africa kruger central 克鲁格中部 南非"
+ },
+ {
+  "title": "克鲁格北部",
+  "place": "Kruger National Park",
+  "country": "南非",
+  "href": "/zh/kruger-north/",
+  "q": "kruger north national park south africa kruger north 克鲁格北部 南非"
+ },
+ {
+  "title": "克鲁格南部",
+  "place": "Kruger National Park",
+  "country": "南非",
+  "href": "/zh/kruger-south/",
+  "q": "kruger south national park africa kruger south 克鲁格南部 南非"
+ },
+ {
+  "title": "克鲁格西南部：阿尔巴西尼遗址、比勒陀利乌斯科普",
+  "place": "Kruger National Park",
+  "country": "南非",
+  "href": "/zh/kruger-southwest/",
+  "q": "kruger south-west national park south africa kruger south-west 克鲁格西南部：阿尔巴西尼遗址、比勒陀利乌斯科普 南非"
+ },
+ {
+  "title": "布莱德河峡谷与三圆屋峰",
+  "place": "Panorama Route",
+  "country": "南非",
+  "href": "/zh/blyde-river-canyon/",
+  "q": "blyde river canyon panorama route south africa blyde river canyon 布莱德河峡谷与三圆屋峰 南非"
+ },
+ {
+  "title": "伯克幸运壶穴",
+  "place": "Panorama Route",
+  "country": "南非",
+  "href": "/zh/bourkes-luck-potholes/",
+  "q": "bourke's luck panorama route south africa bourke's luck 伯克幸运壶穴 南非"
+ },
+ {
+  "title": "上帝之窗与奇景台",
+  "place": "Panorama Route",
+  "country": "南非",
+  "href": "/zh/gods-window/",
+  "q": "god's window panorama route south africa god's window 上帝之窗与奇景台 南非"
+ },
+ {
+  "title": "格拉斯科普",
+  "place": "Graskop",
+  "country": "南非",
+  "href": "/zh/graskop-panorama-waterfalls/",
+  "q": "graskop and the waterfalls south africa graskop & the waterfalls 格拉斯科普 南非"
+ },
+ {
+  "title": "朝圣者之憩",
+  "place": "Pilgrim's Rest",
+  "country": "南非",
+  "href": "/zh/pilgrims-rest/",
+  "q": "pilgrim's rest south africa pilgrim's rest 朝圣者之憩 南非"
+ },
+ {
+  "title": "宪法山",
+  "place": "Johannesburg",
+  "country": "南非",
+  "href": "/zh/constitution-hill/",
+  "q": "constitution hill johannesburg south africa constitution hill 宪法山 南非"
+ },
+ {
+  "title": "人类摇篮",
+  "place": "Cradle of Humankind",
+  "country": "南非",
+  "href": "/zh/cradle-of-humankind/",
+  "q": "cradle of humankind south africa cradle of humankind 人类摇篮 南非"
+ },
+ {
+  "title": "乌卡兰巴-德拉肯斯堡",
+  "place": "Drakensberg",
+  "country": "南非",
+  "href": "/zh/drakensberg/",
+  "q": "ukhahlamba-drakensberg drakensberg south africa ukhahlamba-drakensberg 乌卡兰巴-德拉肯斯堡 南非"
+ },
+ {
+  "title": "伊西曼加利索湿地公园与圣卢西亚",
+  "place": "St Lucia",
+  "country": "南非",
+  "href": "/zh/isimangaliso-st-lucia/",
+  "q": "isimangaliso wetland park and st lucia south africa isimangaliso wetland park & st lucia 伊西曼加利索湿地公园与圣卢西亚 南非"
+ },
+ {
+  "title": "马蓬古布韦",
+  "place": "Limpopo",
+  "country": "南非",
+  "href": "/zh/mapungubwe/",
+  "q": "mapungubwe limpopo south africa mapungubwe 马蓬古布韦 南非"
+ },
+ {
+  "title": "皮兰斯堡国家公园",
+  "place": "Pilanesberg",
+  "country": "南非",
+  "href": "/zh/pilanesberg/",
+  "q": "pilanesberg national park south africa pilanesberg national park 皮兰斯堡国家公园 南非"
+ },
+ {
+  "title": "索韦托",
+  "place": "Soweto",
+  "country": "南非",
+  "href": "/zh/soweto-hector-pieterson/",
+  "q": "soweto south africa soweto 索韦托 南非"
  }
 ];

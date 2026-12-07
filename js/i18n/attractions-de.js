@@ -2743,5 +2743,208 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Japan",
   "href": "/de/nagasaki/",
   "q": "nagasaki nagasaki nagasaki west japan japan nagasaki nagasaki japan"
+ },
+ {
+  "title": "Boulders Beach und Simon’s Town",
+  "place": "Simon's Town",
+  "country": "Südafrika",
+  "href": "/de/boulders-simons-town/",
+  "q": "boulders beach simon's town south africa boulders beach boulders beach und simon’s town südafrika"
+ },
+ {
+  "title": "Cape Point und das Kap der Guten Hoffnung",
+  "place": "Cape Peninsula",
+  "country": "Südafrika",
+  "href": "/de/cape-point/",
+  "q": "cape point peninsula south africa cape point cape point und das kap der guten hoffnung südafrika"
+ },
+ {
+  "title": "Cape Town centre",
+  "place": "Cape Town",
+  "country": "Südafrika",
+  "href": "/de/cape-town-centre/",
+  "q": "cape town centre south africa cape town centre cape town centre südafrika"
+ },
+ {
+  "title": "Hout Bay und der Chapman’s Peak Drive",
+  "place": "Hout Bay",
+  "country": "Südafrika",
+  "href": "/de/chapmans-peak/",
+  "q": "hout bay and chapman's peak drive south africa hout bay & chapman's peak drive hout bay und der chapman’s peak drive südafrika"
+ },
+ {
+  "title": "Die Walküste von Hermanus",
+  "place": "Hermanus",
+  "country": "Südafrika",
+  "href": "/de/hermanus/",
+  "q": "hermanus whale coast south africa hermanus whale coast die walküste von hermanus südafrika"
+ },
+ {
+  "title": "Lion’s Head und Signal Hill",
+  "place": "Cape Town",
+  "country": "Südafrika",
+  "href": "/de/lions-head-signal-hill/",
+  "q": "lion's head and signal hill cape town south africa lion's head & signal hill lion’s head und signal hill südafrika"
+ },
+ {
+  "title": "Tafelberg",
+  "place": "Cape Town",
+  "country": "Südafrika",
+  "href": "/de/table-mountain/",
+  "q": "table mountain cape town south africa table mountain tafelberg südafrika"
+ },
+ {
+  "title": "Die V&A Waterfront",
+  "place": "Cape Town",
+  "country": "Südafrika",
+  "href": "/de/va-waterfront/",
+  "q": "vanda waterfront cape town south africa v&a waterfront die v&a waterfront südafrika"
+ },
+ {
+  "title": "Stellenbosch und Franschhoek",
+  "place": "Cape Winelands",
+  "country": "Südafrika",
+  "href": "/de/winelands/",
+  "q": "winelands cape south africa winelands stellenbosch und franschhoek südafrika"
+ },
+ {
+  "title": "Addo-Elefanten-Nationalpark",
+  "place": "Addo",
+  "country": "Südafrika",
+  "href": "/de/addo-elephant-park/",
+  "q": "addo elephant national park south africa addo elephant national park addo-elefanten-nationalpark südafrika"
+ },
+ {
+  "title": "Oudtshoorn und die Cango Caves",
+  "place": "Oudtshoorn",
+  "country": "Südafrika",
+  "href": "/de/cango-caves-oudtshoorn/",
+  "q": "cango caves oudtshoorn south africa cango caves oudtshoorn und die cango caves südafrika"
+ },
+ {
+  "title": "Knysna Heads und Lagune",
+  "place": "Knysna",
+  "country": "Südafrika",
+  "href": "/de/knysna/",
+  "q": "knysna south africa knysna knysna heads und lagune südafrika"
+ },
+ {
+  "title": "Tsitsikamma",
+  "place": "Tsitsikamma",
+  "country": "Südafrika",
+  "href": "/de/tsitsikamma-storms-river/",
+  "q": "tsitsikamma south africa tsitsikamma tsitsikamma südafrika"
+ },
+ {
+  "title": "Kruger Mitte",
+  "place": "Kruger National Park",
+  "country": "Südafrika",
+  "href": "/de/kruger-central/",
+  "q": "kruger central national park south africa kruger central kruger mitte südafrika"
+ },
+ {
+  "title": "Kruger Nord",
+  "place": "Kruger National Park",
+  "country": "Südafrika",
+  "href": "/de/kruger-north/",
+  "q": "kruger north national park south africa kruger north kruger nord südafrika"
+ },
+ {
+  "title": "Kruger Süd",
+  "place": "Kruger National Park",
+  "country": "Südafrika",
+  "href": "/de/kruger-south/",
+  "q": "kruger south national park africa kruger south kruger süd südafrika"
+ },
+ {
+  "title": "Kruger Südwest: Albasini-Ruinen, Pretoriuskop",
+  "place": "Kruger National Park",
+  "country": "Südafrika",
+  "href": "/de/kruger-southwest/",
+  "q": "kruger south-west national park south africa kruger south-west kruger südwest: albasini-ruinen, pretoriuskop südafrika"
+ },
+ {
+  "title": "Blyde River Canyon und die Three Rondavels",
+  "place": "Panorama Route",
+  "country": "Südafrika",
+  "href": "/de/blyde-river-canyon/",
+  "q": "blyde river canyon panorama route south africa blyde river canyon blyde river canyon und die three rondavels südafrika"
+ },
+ {
+  "title": "Bourke’s Luck Potholes",
+  "place": "Panorama Route",
+  "country": "Südafrika",
+  "href": "/de/bourkes-luck-potholes/",
+  "q": "bourke's luck panorama route south africa bourke's luck bourke’s luck potholes südafrika"
+ },
+ {
+  "title": "God’s Window und Wonder View",
+  "place": "Panorama Route",
+  "country": "Südafrika",
+  "href": "/de/gods-window/",
+  "q": "god's window panorama route south africa god's window god’s window und wonder view südafrika"
+ },
+ {
+  "title": "Graskop",
+  "place": "Graskop",
+  "country": "Südafrika",
+  "href": "/de/graskop-panorama-waterfalls/",
+  "q": "graskop and the waterfalls south africa graskop & the waterfalls graskop südafrika"
+ },
+ {
+  "title": "Pilgrim’s Rest",
+  "place": "Pilgrim's Rest",
+  "country": "Südafrika",
+  "href": "/de/pilgrims-rest/",
+  "q": "pilgrim's rest south africa pilgrim's rest pilgrim’s rest südafrika"
+ },
+ {
+  "title": "Constitution Hill",
+  "place": "Johannesburg",
+  "country": "Südafrika",
+  "href": "/de/constitution-hill/",
+  "q": "constitution hill johannesburg south africa constitution hill constitution hill südafrika"
+ },
+ {
+  "title": "Wiege der Menschheit",
+  "place": "Cradle of Humankind",
+  "country": "Südafrika",
+  "href": "/de/cradle-of-humankind/",
+  "q": "cradle of humankind south africa cradle of humankind wiege der menschheit südafrika"
+ },
+ {
+  "title": "uKhahlamba-Drakensberg",
+  "place": "Drakensberg",
+  "country": "Südafrika",
+  "href": "/de/drakensberg/",
+  "q": "ukhahlamba-drakensberg drakensberg south africa ukhahlamba-drakensberg ukhahlamba-drakensberg südafrika"
+ },
+ {
+  "title": "iSimangaliso-Feuchtgebietspark und St Lucia",
+  "place": "St Lucia",
+  "country": "Südafrika",
+  "href": "/de/isimangaliso-st-lucia/",
+  "q": "isimangaliso wetland park and st lucia south africa isimangaliso wetland park & st lucia isimangaliso-feuchtgebietspark und st lucia südafrika"
+ },
+ {
+  "title": "Mapungubwe",
+  "place": "Limpopo",
+  "country": "Südafrika",
+  "href": "/de/mapungubwe/",
+  "q": "mapungubwe limpopo south africa mapungubwe mapungubwe südafrika"
+ },
+ {
+  "title": "Pilanesberg-Nationalpark",
+  "place": "Pilanesberg",
+  "country": "Südafrika",
+  "href": "/de/pilanesberg/",
+  "q": "pilanesberg national park south africa pilanesberg national park pilanesberg-nationalpark südafrika"
+ },
+ {
+  "title": "Soweto",
+  "place": "Soweto",
+  "country": "Südafrika",
+  "href": "/de/soweto-hector-pieterson/",
+  "q": "soweto south africa soweto soweto südafrika"
  }
 ];

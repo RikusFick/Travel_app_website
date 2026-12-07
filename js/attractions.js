@@ -2743,5 +2743,208 @@ window.EARWISE_ATTRACTIONS = [
     "country": "Japan",
     "href": "/nagasaki/",
     "q": "nagasaki nagasaki nagasaki west japan japan"
+  },
+  {
+    "title": "Boulders Beach",
+    "place": "Simon's Town",
+    "country": "South Africa",
+    "href": "/boulders-simons-town/",
+    "q": "boulders beach simon's town south africa"
+  },
+  {
+    "title": "Cape Point",
+    "place": "Cape Peninsula",
+    "country": "South Africa",
+    "href": "/cape-point/",
+    "q": "cape point peninsula south africa"
+  },
+  {
+    "title": "Cape Town centre",
+    "place": "Cape Town",
+    "country": "South Africa",
+    "href": "/cape-town-centre/",
+    "q": "cape town centre south africa"
+  },
+  {
+    "title": "Hout Bay & Chapman's Peak Drive",
+    "place": "Hout Bay",
+    "country": "South Africa",
+    "href": "/chapmans-peak/",
+    "q": "hout bay and chapman's peak drive south africa"
+  },
+  {
+    "title": "Hermanus whale coast",
+    "place": "Hermanus",
+    "country": "South Africa",
+    "href": "/hermanus/",
+    "q": "hermanus whale coast south africa"
+  },
+  {
+    "title": "Lion's Head & Signal Hill",
+    "place": "Cape Town",
+    "country": "South Africa",
+    "href": "/lions-head-signal-hill/",
+    "q": "lion's head and signal hill cape town south africa"
+  },
+  {
+    "title": "Table Mountain",
+    "place": "Cape Town",
+    "country": "South Africa",
+    "href": "/table-mountain/",
+    "q": "table mountain cape town south africa"
+  },
+  {
+    "title": "V&A Waterfront",
+    "place": "Cape Town",
+    "country": "South Africa",
+    "href": "/va-waterfront/",
+    "q": "vanda waterfront cape town south africa"
+  },
+  {
+    "title": "Winelands",
+    "place": "Cape Winelands",
+    "country": "South Africa",
+    "href": "/winelands/",
+    "q": "winelands cape south africa"
+  },
+  {
+    "title": "Addo Elephant National Park",
+    "place": "Addo",
+    "country": "South Africa",
+    "href": "/addo-elephant-park/",
+    "q": "addo elephant national park south africa"
+  },
+  {
+    "title": "Cango Caves",
+    "place": "Oudtshoorn",
+    "country": "South Africa",
+    "href": "/cango-caves-oudtshoorn/",
+    "q": "cango caves oudtshoorn south africa"
+  },
+  {
+    "title": "Knysna",
+    "place": "Knysna",
+    "country": "South Africa",
+    "href": "/knysna/",
+    "q": "knysna south africa"
+  },
+  {
+    "title": "Tsitsikamma",
+    "place": "Tsitsikamma",
+    "country": "South Africa",
+    "href": "/tsitsikamma-storms-river/",
+    "q": "tsitsikamma south africa"
+  },
+  {
+    "title": "Kruger Central",
+    "place": "Kruger National Park",
+    "country": "South Africa",
+    "href": "/kruger-central/",
+    "q": "kruger central national park south africa"
+  },
+  {
+    "title": "Kruger North",
+    "place": "Kruger National Park",
+    "country": "South Africa",
+    "href": "/kruger-north/",
+    "q": "kruger north national park south africa"
+  },
+  {
+    "title": "Kruger South",
+    "place": "Kruger National Park",
+    "country": "South Africa",
+    "href": "/kruger-south/",
+    "q": "kruger south national park africa"
+  },
+  {
+    "title": "Kruger south-west",
+    "place": "Kruger National Park",
+    "country": "South Africa",
+    "href": "/kruger-southwest/",
+    "q": "kruger south-west national park south africa"
+  },
+  {
+    "title": "Blyde River Canyon",
+    "place": "Panorama Route",
+    "country": "South Africa",
+    "href": "/blyde-river-canyon/",
+    "q": "blyde river canyon panorama route south africa"
+  },
+  {
+    "title": "Bourke's Luck",
+    "place": "Panorama Route",
+    "country": "South Africa",
+    "href": "/bourkes-luck-potholes/",
+    "q": "bourke's luck panorama route south africa"
+  },
+  {
+    "title": "God's Window",
+    "place": "Panorama Route",
+    "country": "South Africa",
+    "href": "/gods-window/",
+    "q": "god's window panorama route south africa"
+  },
+  {
+    "title": "Graskop & the waterfalls",
+    "place": "Graskop",
+    "country": "South Africa",
+    "href": "/graskop-panorama-waterfalls/",
+    "q": "graskop and the waterfalls south africa"
+  },
+  {
+    "title": "Pilgrim's Rest",
+    "place": "Pilgrim's Rest",
+    "country": "South Africa",
+    "href": "/pilgrims-rest/",
+    "q": "pilgrim's rest south africa"
+  },
+  {
+    "title": "Constitution Hill",
+    "place": "Johannesburg",
+    "country": "South Africa",
+    "href": "/constitution-hill/",
+    "q": "constitution hill johannesburg south africa"
+  },
+  {
+    "title": "Cradle of Humankind",
+    "place": "Cradle of Humankind",
+    "country": "South Africa",
+    "href": "/cradle-of-humankind/",
+    "q": "cradle of humankind south africa"
+  },
+  {
+    "title": "uKhahlamba-Drakensberg",
+    "place": "Drakensberg",
+    "country": "South Africa",
+    "href": "/drakensberg/",
+    "q": "ukhahlamba-drakensberg drakensberg south africa"
+  },
+  {
+    "title": "iSimangaliso Wetland Park & St Lucia",
+    "place": "St Lucia",
+    "country": "South Africa",
+    "href": "/isimangaliso-st-lucia/",
+    "q": "isimangaliso wetland park and st lucia south africa"
+  },
+  {
+    "title": "Mapungubwe",
+    "place": "Limpopo",
+    "country": "South Africa",
+    "href": "/mapungubwe/",
+    "q": "mapungubwe limpopo south africa"
+  },
+  {
+    "title": "Pilanesberg National Park",
+    "place": "Pilanesberg",
+    "country": "South Africa",
+    "href": "/pilanesberg/",
+    "q": "pilanesberg national park south africa"
+  },
+  {
+    "title": "Soweto",
+    "place": "Soweto",
+    "country": "South Africa",
+    "href": "/soweto-hector-pieterson/",
+    "q": "soweto south africa"
   }
 ];

@@ -2743,5 +2743,208 @@ window.EARWISE_ATTRACTIONS = [
   "country": "日本",
   "href": "/ja/nagasaki/",
   "q": "nagasaki nagasaki nagasaki west japan japan nagasaki nagasaki 日本"
+ },
+ {
+  "title": "ボルダーズ・ビーチとサイモンズタウン",
+  "place": "Simon's Town",
+  "country": "南アフリカ",
+  "href": "/ja/boulders-simons-town/",
+  "q": "boulders beach simon's town south africa boulders beach ボルダーズ・ビーチとサイモンズタウン 南アフリカ"
+ },
+ {
+  "title": "ケープポイントと喜望峰",
+  "place": "Cape Peninsula",
+  "country": "南アフリカ",
+  "href": "/ja/cape-point/",
+  "q": "cape point peninsula south africa cape point ケープポイントと喜望峰 南アフリカ"
+ },
+ {
+  "title": "ケープタウン中心部 カンパニーズ・ガーデン、スレイブ・ロッジ、シティホール、城",
+  "place": "Cape Town",
+  "country": "南アフリカ",
+  "href": "/ja/cape-town-centre/",
+  "q": "cape town centre south africa cape town centre ケープタウン中心部 カンパニーズ・ガーデン、スレイブ・ロッジ、シティホール、城 南アフリカ"
+ },
+ {
+  "title": "ハウト湾とチャップマンズ・ピーク・ドライブ",
+  "place": "Hout Bay",
+  "country": "南アフリカ",
+  "href": "/ja/chapmans-peak/",
+  "q": "hout bay and chapman's peak drive south africa hout bay & chapman's peak drive ハウト湾とチャップマンズ・ピーク・ドライブ 南アフリカ"
+ },
+ {
+  "title": "ハーマナスのクジラ海岸",
+  "place": "Hermanus",
+  "country": "南アフリカ",
+  "href": "/ja/hermanus/",
+  "q": "hermanus whale coast south africa hermanus whale coast ハーマナスのクジラ海岸 南アフリカ"
+ },
+ {
+  "title": "ライオンズ・ヘッドとシグナル・ヒル",
+  "place": "Cape Town",
+  "country": "南アフリカ",
+  "href": "/ja/lions-head-signal-hill/",
+  "q": "lion's head and signal hill cape town south africa lion's head & signal hill ライオンズ・ヘッドとシグナル・ヒル 南アフリカ"
+ },
+ {
+  "title": "テーブルマウンテン",
+  "place": "Cape Town",
+  "country": "南アフリカ",
+  "href": "/ja/table-mountain/",
+  "q": "table mountain cape town south africa table mountain テーブルマウンテン 南アフリカ"
+ },
+ {
+  "title": "ヴィクトリア&アルフレッド・ウォーターフロント",
+  "place": "Cape Town",
+  "country": "南アフリカ",
+  "href": "/ja/va-waterfront/",
+  "q": "vanda waterfront cape town south africa v&a waterfront ヴィクトリア&アルフレッド・ウォーターフロント 南アフリカ"
+ },
+ {
+  "title": "ステレンボッシュとフランシュフック",
+  "place": "Cape Winelands",
+  "country": "南アフリカ",
+  "href": "/ja/winelands/",
+  "q": "winelands cape south africa winelands ステレンボッシュとフランシュフック 南アフリカ"
+ },
+ {
+  "title": "アド・エレファント国立公園",
+  "place": "Addo",
+  "country": "南アフリカ",
+  "href": "/ja/addo-elephant-park/",
+  "q": "addo elephant national park south africa addo elephant national park アド・エレファント国立公園 南アフリカ"
+ },
+ {
+  "title": "アウツフールンとカンゴー洞窟",
+  "place": "Oudtshoorn",
+  "country": "南アフリカ",
+  "href": "/ja/cango-caves-oudtshoorn/",
+  "q": "cango caves oudtshoorn south africa cango caves アウツフールンとカンゴー洞窟 南アフリカ"
+ },
+ {
+  "title": "ナイズナ・ヘッズとラグーン",
+  "place": "Knysna",
+  "country": "南アフリカ",
+  "href": "/ja/knysna/",
+  "q": "knysna south africa knysna ナイズナ・ヘッズとラグーン 南アフリカ"
+ },
+ {
+  "title": "ツィツィカマ",
+  "place": "Tsitsikamma",
+  "country": "南アフリカ",
+  "href": "/ja/tsitsikamma-storms-river/",
+  "q": "tsitsikamma south africa tsitsikamma ツィツィカマ 南アフリカ"
+ },
+ {
+  "title": "クルーガー中部、オーペン、サタラ、ンワネツィ、オリファンツ、レタバ",
+  "place": "Kruger National Park",
+  "country": "南アフリカ",
+  "href": "/ja/kruger-central/",
+  "q": "kruger central national park south africa kruger central クルーガー中部、オーペン、サタラ、ンワネツィ、オリファンツ、レタバ 南アフリカ"
+ },
+ {
+  "title": "クルーガー北部、シングウェジ、プンダ・マリア、パフーリ、トゥラメラ",
+  "place": "Kruger National Park",
+  "country": "南アフリカ",
+  "href": "/ja/kruger-north/",
+  "q": "kruger north national park south africa kruger north クルーガー北部、シングウェジ、プンダ・マリア、パフーリ、トゥラメラ 南アフリカ"
+ },
+ {
+  "title": "クルーガー南部、スククーザ、サビ川、ロウワー・サビ",
+  "place": "Kruger National Park",
+  "country": "南アフリカ",
+  "href": "/ja/kruger-south/",
+  "q": "kruger south national park africa kruger south クルーガー南部、スククーザ、サビ川、ロウワー・サビ 南アフリカ"
+ },
+ {
+  "title": "クルーガー南西部、アルバジーニ遺跡、プレトリウスコップ、フォールトレッカー・ロード",
+  "place": "Kruger National Park",
+  "country": "南アフリカ",
+  "href": "/ja/kruger-southwest/",
+  "q": "kruger south-west national park south africa kruger south-west クルーガー南西部、アルバジーニ遺跡、プレトリウスコップ、フォールトレッカー・ロード 南アフリカ"
+ },
+ {
+  "title": "ブライデ川渓谷とスリー・ロンダベル",
+  "place": "Panorama Route",
+  "country": "南アフリカ",
+  "href": "/ja/blyde-river-canyon/",
+  "q": "blyde river canyon panorama route south africa blyde river canyon ブライデ川渓谷とスリー・ロンダベル 南アフリカ"
+ },
+ {
+  "title": "バークス・ラック・ポットホールズ",
+  "place": "Panorama Route",
+  "country": "南アフリカ",
+  "href": "/ja/bourkes-luck-potholes/",
+  "q": "bourke's luck panorama route south africa bourke's luck バークス・ラック・ポットホールズ 南アフリカ"
+ },
+ {
+  "title": "ゴッズ・ウィンドウとワンダー・ビュー",
+  "place": "Panorama Route",
+  "country": "南アフリカ",
+  "href": "/ja/gods-window/",
+  "q": "god's window panorama route south africa god's window ゴッズ・ウィンドウとワンダー・ビュー 南アフリカ"
+ },
+ {
+  "title": "グラスコップ、ピナクル",
+  "place": "Graskop",
+  "country": "南アフリカ",
+  "href": "/ja/graskop-panorama-waterfalls/",
+  "q": "graskop and the waterfalls south africa graskop & the waterfalls グラスコップ、ピナクル 南アフリカ"
+ },
+ {
+  "title": "ピルグリムズ・レスト",
+  "place": "Pilgrim's Rest",
+  "country": "南アフリカ",
+  "href": "/ja/pilgrims-rest/",
+  "q": "pilgrim's rest south africa pilgrim's rest ピルグリムズ・レスト 南アフリカ"
+ },
+ {
+  "title": "コンスティテューション・ヒル",
+  "place": "Johannesburg",
+  "country": "南アフリカ",
+  "href": "/ja/constitution-hill/",
+  "q": "constitution hill johannesburg south africa constitution hill コンスティテューション・ヒル 南アフリカ"
+ },
+ {
+  "title": "人類のゆりかご",
+  "place": "Cradle of Humankind",
+  "country": "南アフリカ",
+  "href": "/ja/cradle-of-humankind/",
+  "q": "cradle of humankind south africa cradle of humankind 人類のゆりかご 南アフリカ"
+ },
+ {
+  "title": "ウカシュランバ・ドラケンスバーグ",
+  "place": "Drakensberg",
+  "country": "南アフリカ",
+  "href": "/ja/drakensberg/",
+  "q": "ukhahlamba-drakensberg drakensberg south africa ukhahlamba-drakensberg ウカシュランバ・ドラケンスバーグ 南アフリカ"
+ },
+ {
+  "title": "イシマンガリソ湿地公園とセント・ルシア",
+  "place": "St Lucia",
+  "country": "南アフリカ",
+  "href": "/ja/isimangaliso-st-lucia/",
+  "q": "isimangaliso wetland park and st lucia south africa isimangaliso wetland park & st lucia イシマンガリソ湿地公園とセント・ルシア 南アフリカ"
+ },
+ {
+  "title": "マプングブエ",
+  "place": "Limpopo",
+  "country": "南アフリカ",
+  "href": "/ja/mapungubwe/",
+  "q": "mapungubwe limpopo south africa mapungubwe マプングブエ 南アフリカ"
+ },
+ {
+  "title": "ピランスバーグ国立公園",
+  "place": "Pilanesberg",
+  "country": "南アフリカ",
+  "href": "/ja/pilanesberg/",
+  "q": "pilanesberg national park south africa pilanesberg national park ピランスバーグ国立公園 南アフリカ"
+ },
+ {
+  "title": "ソウェト",
+  "place": "Soweto",
+  "country": "南アフリカ",
+  "href": "/ja/soweto-hector-pieterson/",
+  "q": "soweto south africa soweto ソウェト 南アフリカ"
  }
 ];

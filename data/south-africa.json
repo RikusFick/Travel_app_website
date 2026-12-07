@@ -1,0 +1,466 @@
+[
+  {
+    "id": "boulders-simons-town",
+    "title": "Boulders Beach",
+    "place": "Simon's Town",
+    "region": "cape-town",
+    "stops": 6,
+    "minutes": 9,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "cape-point",
+    "title": "Cape Point",
+    "place": "Cape Peninsula",
+    "region": "cape-town",
+    "stops": 6,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "cape-town-centre",
+    "title": "Cape Town centre",
+    "place": "Cape Town",
+    "region": "cape-town",
+    "stops": 10,
+    "minutes": 13,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "chapmans-peak",
+    "title": "Hout Bay & Chapman's Peak Drive",
+    "place": "Hout Bay",
+    "region": "cape-town",
+    "stops": 8,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "hermanus",
+    "title": "Hermanus whale coast",
+    "place": "Hermanus",
+    "region": "cape-town",
+    "stops": 5,
+    "minutes": 9,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "lions-head-signal-hill",
+    "title": "Lion's Head & Signal Hill",
+    "place": "Cape Town",
+    "region": "cape-town",
+    "stops": 4,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "table-mountain",
+    "title": "Table Mountain",
+    "place": "Cape Town",
+    "region": "cape-town",
+    "stops": 8,
+    "minutes": 12,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "va-waterfront",
+    "title": "V&A Waterfront",
+    "place": "Cape Town",
+    "region": "cape-town",
+    "stops": 5,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "winelands",
+    "title": "Winelands",
+    "place": "Cape Winelands",
+    "region": "cape-town",
+    "stops": 6,
+    "minutes": 11,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "addo-elephant-park",
+    "title": "Addo Elephant National Park",
+    "place": "Addo",
+    "region": "garden-route",
+    "stops": 5,
+    "minutes": 9,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "cango-caves-oudtshoorn",
+    "title": "Cango Caves",
+    "place": "Oudtshoorn",
+    "region": "garden-route",
+    "stops": 6,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "knysna",
+    "title": "Knysna",
+    "place": "Knysna",
+    "region": "garden-route",
+    "stops": 5,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "tsitsikamma-storms-river",
+    "title": "Tsitsikamma",
+    "place": "Tsitsikamma",
+    "region": "garden-route",
+    "stops": 5,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "kruger-central",
+    "title": "Kruger Central",
+    "place": "Kruger National Park",
+    "region": "kruger",
+    "stops": 8,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "kruger-north",
+    "title": "Kruger North",
+    "place": "Kruger National Park",
+    "region": "kruger",
+    "stops": 8,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "kruger-south",
+    "title": "Kruger South",
+    "place": "Kruger National Park",
+    "region": "kruger",
+    "stops": 9,
+    "minutes": 11,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "kruger-southwest",
+    "title": "Kruger south-west",
+    "place": "Kruger National Park",
+    "region": "kruger",
+    "stops": 6,
+    "minutes": 12,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "blyde-river-canyon",
+    "title": "Blyde River Canyon",
+    "place": "Panorama Route",
+    "region": "panorama",
+    "stops": 5,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "bourkes-luck-potholes",
+    "title": "Bourke's Luck",
+    "place": "Panorama Route",
+    "region": "panorama",
+    "stops": 5,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "gods-window",
+    "title": "God's Window",
+    "place": "Panorama Route",
+    "region": "panorama",
+    "stops": 5,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "graskop-panorama-waterfalls",
+    "title": "Graskop & the waterfalls",
+    "place": "Graskop",
+    "region": "panorama",
+    "stops": 6,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "pilgrims-rest",
+    "title": "Pilgrim's Rest",
+    "place": "Pilgrim's Rest",
+    "region": "panorama",
+    "stops": 7,
+    "minutes": 10,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  },
+  {
+    "id": "constitution-hill",
+    "title": "Constitution Hill",
+    "place": "Johannesburg",
+    "region": "inland",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "cradle-of-humankind",
+    "title": "Cradle of Humankind",
+    "place": "Cradle of Humankind",
+    "region": "inland",
+    "stops": 6,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "drakensberg",
+    "title": "uKhahlamba-Drakensberg",
+    "place": "Drakensberg",
+    "region": "inland",
+    "stops": 4,
+    "minutes": 9,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "isimangaliso-st-lucia",
+    "title": "iSimangaliso Wetland Park & St Lucia",
+    "place": "St Lucia",
+    "region": "inland",
+    "stops": 4,
+    "minutes": 8,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "mapungubwe",
+    "title": "Mapungubwe",
+    "place": "Limpopo",
+    "region": "inland",
+    "stops": 5,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "pilanesberg",
+    "title": "Pilanesberg National Park",
+    "place": "Pilanesberg",
+    "region": "inland",
+    "stops": 4,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "soweto-hector-pieterson",
+    "title": "Soweto",
+    "place": "Soweto",
+    "region": "inland",
+    "stops": 5,
+    "minutes": 8,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  }
+]

@@ -62,6 +62,16 @@
       "free": false
     },
     {
+      "id": "addo-elephant-park",
+      "title": "Addo Elephant National Park",
+      "country": "south-africa",
+      "place": "Addo",
+      "stops": 5,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "aigues-mortes",
       "title": "Aigues-Mortes",
       "country": "france",
@@ -522,6 +532,16 @@
       "free": false
     },
     {
+      "id": "blyde-river-canyon",
+      "title": "Blyde River Canyon",
+      "country": "south-africa",
+      "place": "Panorama Route",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "bodrum-castle",
       "title": "Bodrum Castle",
       "country": "turkey",
@@ -558,6 +578,26 @@
       "place": "Istanbul",
       "stops": 12,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "boulders-simons-town",
+      "title": "Boulders Beach",
+      "country": "south-africa",
+      "place": "Simon's Town",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "bourkes-luck-potholes",
+      "title": "Bourke's Luck",
+      "country": "south-africa",
+      "place": "Panorama Route",
+      "stops": 5,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -628,6 +668,36 @@
       "place": "Barcelona",
       "stops": 5,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "cango-caves-oudtshoorn",
+      "title": "Cango Caves",
+      "country": "south-africa",
+      "place": "Oudtshoorn",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "cape-point",
+      "title": "Cape Point",
+      "country": "south-africa",
+      "place": "Cape Peninsula",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "cape-town-centre",
+      "title": "Cape Town centre",
+      "country": "south-africa",
+      "place": "Cape Town",
+      "stops": 10,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -758,6 +828,16 @@
       "place": "Chantilly",
       "stops": 9,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "chapmans-peak",
+      "title": "Hout Bay & Chapman's Peak Drive",
+      "country": "south-africa",
+      "place": "Hout Bay",
+      "stops": 8,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -922,6 +1002,16 @@
       "free": false
     },
     {
+      "id": "constitution-hill",
+      "title": "Constitution Hill",
+      "country": "south-africa",
+      "place": "Johannesburg",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "coptic-cairo",
       "title": "Coptic Cairo",
       "country": "egypt",
@@ -970,6 +1060,16 @@
       "price": 0.0,
       "currency": "EUR",
       "free": true
+    },
+    {
+      "id": "cradle-of-humankind",
+      "title": "Cradle of Humankind",
+      "country": "south-africa",
+      "place": "Cradle of Humankind",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
     },
     {
       "id": "cuenca",
@@ -1140,6 +1240,16 @@
       "price": 0.0,
       "currency": "EUR",
       "free": true
+    },
+    {
+      "id": "drakensberg",
+      "title": "uKhahlamba-Drakensberg",
+      "country": "south-africa",
+      "place": "Drakensberg",
+      "stops": 4,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
     },
     {
       "id": "dubai-desert-conservation-reserve",
@@ -1452,6 +1562,16 @@
       "free": false
     },
     {
+      "id": "gods-window",
+      "title": "God's Window",
+      "country": "south-africa",
+      "place": "Panorama Route",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "goreme-open-air-museum",
       "title": "Göreme",
       "country": "turkey",
@@ -1498,6 +1618,16 @@
       "place": "Venice",
       "stops": 16,
       "price": 3.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "graskop-panorama-waterfalls",
+      "title": "Graskop & the waterfalls",
+      "country": "south-africa",
+      "place": "Graskop",
+      "stops": 6,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -1652,6 +1782,16 @@
       "free": false
     },
     {
+      "id": "hermanus",
+      "title": "Hermanus whale coast",
+      "country": "south-africa",
+      "place": "Hermanus",
+      "stops": 5,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "hili",
       "title": "Hili",
       "country": "uae",
@@ -1717,6 +1857,16 @@
       "country": "france",
       "place": "Paris",
       "stops": 10,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "isimangaliso-st-lucia",
+      "title": "iSimangaliso Wetland Park & St Lucia",
+      "country": "south-africa",
+      "place": "St Lucia",
+      "stops": 4,
       "price": 2.99,
       "currency": "EUR",
       "free": false
@@ -1852,6 +2002,16 @@
       "free": false
     },
     {
+      "id": "knysna",
+      "title": "Knysna",
+      "country": "south-africa",
+      "place": "Knysna",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "komombo",
       "title": "Temple of Kom Ombo",
       "country": "egypt",
@@ -1877,6 +2037,46 @@
       "country": "morocco",
       "place": "Marrakech",
       "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "kruger-central",
+      "title": "Kruger Central",
+      "country": "south-africa",
+      "place": "Kruger National Park",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "kruger-north",
+      "title": "Kruger North",
+      "country": "south-africa",
+      "place": "Kruger National Park",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "kruger-south",
+      "title": "Kruger South",
+      "country": "south-africa",
+      "place": "Kruger National Park",
+      "stops": 9,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "kruger-southwest",
+      "title": "Kruger south-west",
+      "country": "south-africa",
+      "place": "Kruger National Park",
+      "stops": 6,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -1957,6 +2157,16 @@
       "country": "greece",
       "place": "Lindos",
       "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "lions-head-signal-hill",
+      "title": "Lion's Head & Signal Hill",
+      "country": "south-africa",
+      "place": "Cape Town",
+      "stops": 4,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -2088,6 +2298,16 @@
       "place": "Málaga",
       "stops": 8,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "mapungubwe",
+      "title": "Mapungubwe",
+      "country": "south-africa",
+      "place": "Limpopo",
+      "stops": 5,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -2732,6 +2952,26 @@
       "free": false
     },
     {
+      "id": "pilanesberg",
+      "title": "Pilanesberg National Park",
+      "country": "south-africa",
+      "place": "Pilanesberg",
+      "stops": 4,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "pilgrims-rest",
+      "title": "Pilgrim's Rest",
+      "country": "south-africa",
+      "place": "Pilgrim's Rest",
+      "stops": 7,
+      "price": 0,
+      "currency": "EUR",
+      "free": true
+    },
+    {
       "id": "pisa-piazza-dei-miracoli",
       "title": "Pisa",
       "country": "italy",
@@ -3212,6 +3452,16 @@
       "free": false
     },
     {
+      "id": "soweto-hector-pieterson",
+      "title": "Soweto",
+      "country": "south-africa",
+      "place": "Soweto",
+      "stops": 5,
+      "price": 0,
+      "currency": "EUR",
+      "free": true
+    },
+    {
       "id": "sphinx-valley-temples",
       "title": "Great Sphinx and Valley Temples, Giza",
       "country": "egypt",
@@ -3288,6 +3538,16 @@
       "place": "Maçka",
       "stops": 5,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "table-mountain",
+      "title": "Table Mountain",
+      "country": "south-africa",
+      "place": "Cape Town",
+      "stops": 8,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -3392,6 +3652,16 @@
       "free": false
     },
     {
+      "id": "tsitsikamma-storms-river",
+      "title": "Tsitsikamma",
+      "country": "south-africa",
+      "place": "Tsitsikamma",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "udayas",
       "title": "Kasbah of the Udayas",
       "country": "morocco",
@@ -3417,6 +3687,16 @@
       "country": "egypt",
       "place": "Aswan",
       "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "va-waterfront",
+      "title": "V&A Waterfront",
+      "country": "south-africa",
+      "place": "Cape Town",
+      "stops": 5,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -3568,6 +3848,16 @@
       "place": "Farafra",
       "stops": 7,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "winelands",
+      "title": "Winelands",
+      "country": "south-africa",
+      "place": "Cape Winelands",
+      "stops": 6,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },

@@ -2743,5 +2743,208 @@ window.EARWISE_ATTRACTIONS = [
   "country": "जापान",
   "href": "/hi/nagasaki/",
   "q": "nagasaki nagasaki nagasaki west japan japan nagasaki nagasaki जापान"
+ },
+ {
+  "title": "बोल्डर्स बीच और साइमन्स टाउन",
+  "place": "Simon's Town",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/boulders-simons-town/",
+  "q": "boulders beach simon's town south africa boulders beach बोल्डर्स बीच और साइमन्स टाउन दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "केप पॉइंट और केप ऑफ़ गुड होप",
+  "place": "Cape Peninsula",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/cape-point/",
+  "q": "cape point peninsula south africa cape point केप पॉइंट और केप ऑफ़ गुड होप दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "Cape Town centre",
+  "place": "Cape Town",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/cape-town-centre/",
+  "q": "cape town centre south africa cape town centre cape town centre दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "हाउट बे और चैपमैन्स पीक ड्राइव",
+  "place": "Hout Bay",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/chapmans-peak/",
+  "q": "hout bay and chapman's peak drive south africa hout bay & chapman's peak drive हाउट बे और चैपमैन्स पीक ड्राइव दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "हर्मनस का व्हेल तट",
+  "place": "Hermanus",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/hermanus/",
+  "q": "hermanus whale coast south africa hermanus whale coast हर्मनस का व्हेल तट दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "लायंस हेड और सिग्नल हिल",
+  "place": "Cape Town",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/lions-head-signal-hill/",
+  "q": "lion's head and signal hill cape town south africa lion's head & signal hill लायंस हेड और सिग्नल हिल दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "टेबल माउंटेन",
+  "place": "Cape Town",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/table-mountain/",
+  "q": "table mountain cape town south africa table mountain टेबल माउंटेन दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "वी एंड ए वॉटरफ़्रंट",
+  "place": "Cape Town",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/va-waterfront/",
+  "q": "vanda waterfront cape town south africa v&a waterfront वी एंड ए वॉटरफ़्रंट दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "स्टेलनबॉश और फ्रांसहुक",
+  "place": "Cape Winelands",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/winelands/",
+  "q": "winelands cape south africa winelands स्टेलनबॉश और फ्रांसहुक दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "आडो एलिफ़ेंट नेशनल पार्क",
+  "place": "Addo",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/addo-elephant-park/",
+  "q": "addo elephant national park south africa addo elephant national park आडो एलिफ़ेंट नेशनल पार्क दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "आउट्सहॉर्न और कांगो गुफाएँ",
+  "place": "Oudtshoorn",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/cango-caves-oudtshoorn/",
+  "q": "cango caves oudtshoorn south africa cango caves आउट्सहॉर्न और कांगो गुफाएँ दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "नाइस्ना हेड्स और लैगून",
+  "place": "Knysna",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/knysna/",
+  "q": "knysna south africa knysna नाइस्ना हेड्स और लैगून दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "त्सित्सिकामा",
+  "place": "Tsitsikamma",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/tsitsikamma-storms-river/",
+  "q": "tsitsikamma south africa tsitsikamma त्सित्सिकामा दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "मध्य क्रूगर",
+  "place": "Kruger National Park",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/kruger-central/",
+  "q": "kruger central national park south africa kruger central मध्य क्रूगर दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "उत्तरी क्रूगर",
+  "place": "Kruger National Park",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/kruger-north/",
+  "q": "kruger north national park south africa kruger north उत्तरी क्रूगर दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "दक्षिणी क्रूगर",
+  "place": "Kruger National Park",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/kruger-south/",
+  "q": "kruger south national park africa kruger south दक्षिणी क्रूगर दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "Kruger south-west",
+  "place": "Kruger National Park",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/kruger-southwest/",
+  "q": "kruger south-west national park south africa kruger south-west kruger south-west दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "ब्लाइड नदी घाटी और थ्री रोंडावेल्स",
+  "place": "Panorama Route",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/blyde-river-canyon/",
+  "q": "blyde river canyon panorama route south africa blyde river canyon ब्लाइड नदी घाटी और थ्री रोंडावेल्स दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "बर्क्स लक पॉटहोल्स",
+  "place": "Panorama Route",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/bourkes-luck-potholes/",
+  "q": "bourke's luck panorama route south africa bourke's luck बर्क्स लक पॉटहोल्स दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "गॉड्स विंडो और वंडर व्यू",
+  "place": "Panorama Route",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/gods-window/",
+  "q": "god's window panorama route south africa god's window गॉड्स विंडो और वंडर व्यू दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "ग्रासकॉप",
+  "place": "Graskop",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/graskop-panorama-waterfalls/",
+  "q": "graskop and the waterfalls south africa graskop & the waterfalls ग्रासकॉप दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "पिलग्रिम्स रेस्ट",
+  "place": "Pilgrim's Rest",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/pilgrims-rest/",
+  "q": "pilgrim's rest south africa pilgrim's rest पिलग्रिम्स रेस्ट दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "कॉन्स्टिट्यूशन हिल",
+  "place": "Johannesburg",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/constitution-hill/",
+  "q": "constitution hill johannesburg south africa constitution hill कॉन्स्टिट्यूशन हिल दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "मानवता का पालना",
+  "place": "Cradle of Humankind",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/cradle-of-humankind/",
+  "q": "cradle of humankind south africa cradle of humankind मानवता का पालना दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "उखाहलाम्बा-ड्रेकेन्सबर्ग",
+  "place": "Drakensberg",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/drakensberg/",
+  "q": "ukhahlamba-drakensberg drakensberg south africa ukhahlamba-drakensberg उखाहलाम्बा-ड्रेकेन्सबर्ग दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "इसिमंगालिसो वेटलैंड पार्क और सेंट लूसिया",
+  "place": "St Lucia",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/isimangaliso-st-lucia/",
+  "q": "isimangaliso wetland park and st lucia south africa isimangaliso wetland park & st lucia इसिमंगालिसो वेटलैंड पार्क और सेंट लूसिया दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "मापुंगुब्वे",
+  "place": "Limpopo",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/mapungubwe/",
+  "q": "mapungubwe limpopo south africa mapungubwe मापुंगुब्वे दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "पिलानेसबर्ग राष्ट्रीय उद्यान",
+  "place": "Pilanesberg",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/pilanesberg/",
+  "q": "pilanesberg national park south africa pilanesberg national park पिलानेसबर्ग राष्ट्रीय उद्यान दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "सोवेटो",
+  "place": "Soweto",
+  "country": "दक्षिण अफ़्रीका",
+  "href": "/hi/soweto-hector-pieterson/",
+  "q": "soweto south africa soweto सोवेटो दक्षिण अफ़्रीका"
  }
 ];

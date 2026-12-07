@@ -2743,5 +2743,208 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Giappone",
   "href": "/it/nagasaki/",
   "q": "nagasaki nagasaki nagasaki west japan japan nagasaki nagasaki giappone"
+ },
+ {
+  "title": "Boulders Beach e Simon’s Town",
+  "place": "Simon's Town",
+  "country": "Sudafrica",
+  "href": "/it/boulders-simons-town/",
+  "q": "boulders beach simon's town south africa boulders beach boulders beach e simon’s town sudafrica"
+ },
+ {
+  "title": "Cape Point e il Capo di Buona Speranza",
+  "place": "Cape Peninsula",
+  "country": "Sudafrica",
+  "href": "/it/cape-point/",
+  "q": "cape point peninsula south africa cape point cape point e il capo di buona speranza sudafrica"
+ },
+ {
+  "title": "Cape Town centre",
+  "place": "Cape Town",
+  "country": "Sudafrica",
+  "href": "/it/cape-town-centre/",
+  "q": "cape town centre south africa cape town centre cape town centre sudafrica"
+ },
+ {
+  "title": "Hout Bay e la Chapman’s Peak Drive",
+  "place": "Hout Bay",
+  "country": "Sudafrica",
+  "href": "/it/chapmans-peak/",
+  "q": "hout bay and chapman's peak drive south africa hout bay & chapman's peak drive hout bay e la chapman’s peak drive sudafrica"
+ },
+ {
+  "title": "La costa delle balene di Hermanus",
+  "place": "Hermanus",
+  "country": "Sudafrica",
+  "href": "/it/hermanus/",
+  "q": "hermanus whale coast south africa hermanus whale coast la costa delle balene di hermanus sudafrica"
+ },
+ {
+  "title": "Lion’s Head e Signal Hill",
+  "place": "Cape Town",
+  "country": "Sudafrica",
+  "href": "/it/lions-head-signal-hill/",
+  "q": "lion's head and signal hill cape town south africa lion's head & signal hill lion’s head e signal hill sudafrica"
+ },
+ {
+  "title": "La Table Mountain",
+  "place": "Cape Town",
+  "country": "Sudafrica",
+  "href": "/it/table-mountain/",
+  "q": "table mountain cape town south africa table mountain la table mountain sudafrica"
+ },
+ {
+  "title": "Il V&A Waterfront",
+  "place": "Cape Town",
+  "country": "Sudafrica",
+  "href": "/it/va-waterfront/",
+  "q": "vanda waterfront cape town south africa v&a waterfront il v&a waterfront sudafrica"
+ },
+ {
+  "title": "Stellenbosch e Franschhoek",
+  "place": "Cape Winelands",
+  "country": "Sudafrica",
+  "href": "/it/winelands/",
+  "q": "winelands cape south africa winelands stellenbosch e franschhoek sudafrica"
+ },
+ {
+  "title": "Parco nazionale degli elefanti di Addo",
+  "place": "Addo",
+  "country": "Sudafrica",
+  "href": "/it/addo-elephant-park/",
+  "q": "addo elephant national park south africa addo elephant national park parco nazionale degli elefanti di addo sudafrica"
+ },
+ {
+  "title": "Oudtshoorn e le grotte di Cango",
+  "place": "Oudtshoorn",
+  "country": "Sudafrica",
+  "href": "/it/cango-caves-oudtshoorn/",
+  "q": "cango caves oudtshoorn south africa cango caves oudtshoorn e le grotte di cango sudafrica"
+ },
+ {
+  "title": "Knysna Heads e la laguna",
+  "place": "Knysna",
+  "country": "Sudafrica",
+  "href": "/it/knysna/",
+  "q": "knysna south africa knysna knysna heads e la laguna sudafrica"
+ },
+ {
+  "title": "Tsitsikamma",
+  "place": "Tsitsikamma",
+  "country": "Sudafrica",
+  "href": "/it/tsitsikamma-storms-river/",
+  "q": "tsitsikamma south africa tsitsikamma tsitsikamma sudafrica"
+ },
+ {
+  "title": "Kruger centrale",
+  "place": "Kruger National Park",
+  "country": "Sudafrica",
+  "href": "/it/kruger-central/",
+  "q": "kruger central national park south africa kruger central kruger centrale sudafrica"
+ },
+ {
+  "title": "Kruger nord",
+  "place": "Kruger National Park",
+  "country": "Sudafrica",
+  "href": "/it/kruger-north/",
+  "q": "kruger north national park south africa kruger north kruger nord sudafrica"
+ },
+ {
+  "title": "Kruger Sud",
+  "place": "Kruger National Park",
+  "country": "Sudafrica",
+  "href": "/it/kruger-south/",
+  "q": "kruger south national park africa kruger south kruger sud sudafrica"
+ },
+ {
+  "title": "Kruger south-west",
+  "place": "Kruger National Park",
+  "country": "Sudafrica",
+  "href": "/it/kruger-southwest/",
+  "q": "kruger south-west national park south africa kruger south-west kruger south-west sudafrica"
+ },
+ {
+  "title": "Il canyon del fiume Blyde e i Three Rondavels",
+  "place": "Panorama Route",
+  "country": "Sudafrica",
+  "href": "/it/blyde-river-canyon/",
+  "q": "blyde river canyon panorama route south africa blyde river canyon il canyon del fiume blyde e i three rondavels sudafrica"
+ },
+ {
+  "title": "Bourke’s Luck Potholes",
+  "place": "Panorama Route",
+  "country": "Sudafrica",
+  "href": "/it/bourkes-luck-potholes/",
+  "q": "bourke's luck panorama route south africa bourke's luck bourke’s luck potholes sudafrica"
+ },
+ {
+  "title": "God’s Window e Wonder View",
+  "place": "Panorama Route",
+  "country": "Sudafrica",
+  "href": "/it/gods-window/",
+  "q": "god's window panorama route south africa god's window god’s window e wonder view sudafrica"
+ },
+ {
+  "title": "Graskop",
+  "place": "Graskop",
+  "country": "Sudafrica",
+  "href": "/it/graskop-panorama-waterfalls/",
+  "q": "graskop and the waterfalls south africa graskop & the waterfalls graskop sudafrica"
+ },
+ {
+  "title": "Pilgrim’s Rest",
+  "place": "Pilgrim's Rest",
+  "country": "Sudafrica",
+  "href": "/it/pilgrims-rest/",
+  "q": "pilgrim's rest south africa pilgrim's rest pilgrim’s rest sudafrica"
+ },
+ {
+  "title": "Constitution Hill",
+  "place": "Johannesburg",
+  "country": "Sudafrica",
+  "href": "/it/constitution-hill/",
+  "q": "constitution hill johannesburg south africa constitution hill constitution hill sudafrica"
+ },
+ {
+  "title": "Culla dell’Umanità",
+  "place": "Cradle of Humankind",
+  "country": "Sudafrica",
+  "href": "/it/cradle-of-humankind/",
+  "q": "cradle of humankind south africa cradle of humankind culla dell’umanità sudafrica"
+ },
+ {
+  "title": "uKhahlamba-Drakensberg",
+  "place": "Drakensberg",
+  "country": "Sudafrica",
+  "href": "/it/drakensberg/",
+  "q": "ukhahlamba-drakensberg drakensberg south africa ukhahlamba-drakensberg ukhahlamba-drakensberg sudafrica"
+ },
+ {
+  "title": "Parco della zona umida di iSimangaliso e St Lucia",
+  "place": "St Lucia",
+  "country": "Sudafrica",
+  "href": "/it/isimangaliso-st-lucia/",
+  "q": "isimangaliso wetland park and st lucia south africa isimangaliso wetland park & st lucia parco della zona umida di isimangaliso e st lucia sudafrica"
+ },
+ {
+  "title": "Mapungubwe",
+  "place": "Limpopo",
+  "country": "Sudafrica",
+  "href": "/it/mapungubwe/",
+  "q": "mapungubwe limpopo south africa mapungubwe mapungubwe sudafrica"
+ },
+ {
+  "title": "Parco nazionale di Pilanesberg",
+  "place": "Pilanesberg",
+  "country": "Sudafrica",
+  "href": "/it/pilanesberg/",
+  "q": "pilanesberg national park south africa pilanesberg national park parco nazionale di pilanesberg sudafrica"
+ },
+ {
+  "title": "Soweto",
+  "place": "Soweto",
+  "country": "Sudafrica",
+  "href": "/it/soweto-hector-pieterson/",
+  "q": "soweto south africa soweto soweto sudafrica"
  }
 ];
