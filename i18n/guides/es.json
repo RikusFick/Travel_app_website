@@ -349,6 +349,38 @@
   "tagline": "Korai, cariátides y el friso del Partenón al pie de la roca",
   "title": "Museo de la Acrópolis"
  },
+ "addo-elephant-park": {
+  "stops": {
+   "1": {
+    "line": "Frente a ti está el corazón de un parque que empezó casi sin nada.",
+    "paragraphs": [
+     "Frente a ti está el corazón de un parque que empezó casi sin nada. Hace un siglo, este monte albergaba la mayor manada de elefantes que quedaba en Sudáfrica, unos ciento treinta animales. A medida que las granjas se extendían a lo largo del río Sundays, granjeros y elefantes se disputaban el agua y los cultivos.",
+     "En 1919, el gobierno provincial contrató a un veterano de guerra y cazador de caza mayor, el mayor Philip Pretorius, para abatirlos. Para agosto de 1920 había matado a bastante más de cien, y solo quedaban dieciséis. Con la mayoría de las pieles, el propio Pretorius hizo látigos. Luego la opinión cambió, y en 1931 se declaró aquí un parque nacional para los once elefantes que quedaban.",
+     "El primer guardián, Harold Trollope, llegó del parque Kruger en agosto de 1931. Con fuegos y disparos, empujó a la manada hacia el nuevo parque en unos dos meses. Mantenerlos dentro fue más difícil. Desde 1933 probó con el soborno, dejando naranjas, calabazas, heno y alfalfa para la manada. Como los elefantes aparecían a horas fijas, se pudo dejar entrar a los primeros visitantes para observarlos.",
+     "La solución duradera llegó de un guardián posterior, Graham Armstrong. Construyó una cerca con viejos rieles de tranvía, pesados postes de eucalipto y cables de ascensor. Las ciudades de Port Elizabeth y Johannesburgo donaron los rieles, y una empresa de ascensores donó kilómetros de cable viejo. Cada riel medía cuatro metros y pesaba trescientos sesenta kilos, y hacían falta ocho hombres para bajar uno a su hoyo. Los rieles estaban a diez metros unos de otros, con postes a un metro entre ellos y cinco cables tendidos a lo largo de la línea. Para septiembre de 1954, unos dieciocho kilómetros de cerca cerraban dos mil doscientas setenta hectáreas. Dentro había unos veinte elefantes, por fin a salvo. Se dice que fue la primera cerca de África que los elefantes no podían romper."
+    ],
+    "title": "Once elefantes"
+   },
+   "2": {
+    "line": "Cuando una manada de cría baja aquí al agua, fíjate en las hembras: la mayoría no tiene colmillos.",
+    "title": "Madres sin colmillos"
+   },
+   "3": {
+    "line": "Esta charca lleva el nombre del legendario macho del parque, Hapoor.",
+    "title": "Hapoor"
+   },
+   "4": {
+    "line": "A tu alrededor hay matorral, una maraña densa y siempre verde que en otro tiempo protegió de los cazadores a los últimos elefantes de esta región.",
+    "title": "Matorral y escarabajos"
+   },
+   "5": {
+    "line": "Esta represa lleva el nombre de una tortuga.",
+    "title": "El resto del reparto"
+   }
+  },
+  "tagline": "Once supervivientes, madres sin colmillos, un escarabajo con preferencia de paso",
+  "title": "Parque Nacional de Elefantes de Addo"
+ },
  "aigues-mortes": {
   "stops": {
    "1": {
@@ -2494,6 +2526,37 @@
   "tagline": "La mezquita de azulejos azules del sultán Ahmed, junto al Hipódromo",
   "title": "Mezquita Azul y el Hipódromo"
  },
+ "blyde-river-canyon": {
+  "stops": {
+   "1": {
+    "line": "Al otro lado del cañón se alzan tres grandes picos redondeados, con laderas de roca empinadas y coronas de hierba y monte.",
+    "paragraphs": [
+     "Al otro lado del cañón se alzan tres grandes picos redondeados, con laderas de roca empinadas y coronas de hierba y monte. Son los Three Rondavels. Un rondavel es una casa africana redonda, un techo cónico sobre un muro circular. Los constructores suelen usar piedra para el muro. Una cuerda de hierba ata la paja a los palos del techo. El nombre tiene origen afrikáans, de rondawel. Hay quien llama también a los picos las Tres Hermanas.",
+     "Muy abajo, el río serpentea por el fondo de la garganta, a unos ochocientos metros de profundidad. Las fuentes dan para su longitud entre unos veinte y veintiséis kilómetros. Mucha gente lo sitúa tercero en tamaño en el mundo, detrás del Gran Cañón en América y del cañón del río Fish en Namibia. Comparar cañones entre sí es complicado, así que toma esa clasificación con cautela. Lo que lo distingue es su color. En lugar de piedra desnuda, árboles y monte subtropical cubren la mayor parte de sus laderas. En esta región llueve mucho, y eso lo mantiene verde.",
+     "Los acantilados esconden algunos animales muy raros. Un pequeño lagarto, el geco plano del río Blyde, solo se conoce hasta ahora en la pared rocosa de uno de estos tres picos. Se halló en 1991 y se describió formalmente en 2014. En las mesetas altas viven reduncas de montaña, babuinos y damanes roqueros. Arriba, en el pastizal, hay una colonia de cría de ibis calvos. Más arriba aún, los pájaros azucareros visitan las flores."
+    ],
+    "title": "Los Three Rondavels"
+   },
+   "2": {
+    "line": "Los nombres del río guardan dos historias.",
+    "title": "Nombres en el escarpe"
+   },
+   "3": {
+    "line": "Mira bien las cimas de los rondavels.",
+    "title": "Cómo se tallaron las torres"
+   },
+   "4": {
+    "line": "Frente a ti, el cañón se abre hacia el Lowveld.",
+    "title": "Lowveld View y la presa"
+   },
+   "5": {
+    "line": "Al este se alza Mariepskop, el punto más alto de la zona del cañón del río Blyde.",
+    "title": "Mariepskop: el grande"
+   }
+  },
+  "tagline": "Los Three Rondavels y un inmenso cañón verde",
+  "title": "El cañón del río Blyde y los Three Rondavels"
+ },
  "bodrum-castle": {
   "stops": {
    "1": {
@@ -2640,6 +2703,71 @@
   },
   "tagline": "Palacios, fortalezas y mansiones en el estrecho entre dos continentes",
   "title": "Crucero por el Bósforo"
+ },
+ "boulders-simons-town": {
+  "stops": {
+   "1": {
+    "line": "Frente a ti está el puerto de Simon’s Town, encajado entre montañas empinadas y el agua tranquila de False Bay.",
+    "paragraphs": [
+     "Frente a ti está el puerto de Simon’s Town, encajado entre montañas empinadas y el agua tranquila de False Bay. Simon van der Stel, que gobernó el Cabo neerlandés en sus primeros años, dio nombre a la ciudad. Aquí se reparan barcos desde 1743, cuando la Compañía Neerlandesa de las Indias Orientales instaló un pequeño astillero. Dos de sus almacenes de piedra de la década de 1740 siguen en pie junto al mar. Los británicos tomaron el Cabo en 1795, y durante más de doscientos años esta ha sido una ciudad naval, primero de la Marina Real británica y hoy de la marina sudafricana. La base pasó a Sudáfrica en 1957, con el Acuerdo de Simonstown.",
+     "El gran proyecto de obras llegó a comienzos del siglo veinte. En julio de 1900, el contrato para un nuevo astillero fue para la empresa de Sir John Jackson. El plan era un puerto de once hectáreas, tras un rompeolas de novecientos catorce metros de largo. En su centro había un dique seco de doscientos cuarenta metros de largo y veintinueve de ancho, con una gran fábrica de vapor al lado. Los constructores usaron cemento Portland traído de Inglaterra y bloques de granito de Noruega. La primera piedra se colocó en noviembre de 1906, y el duque de Connaught inauguró el dique el tres de noviembre de 1910. Su nombre, Selborne Dock, honra al conde de Selborne, entonces alto comisionado británico.",
+     "El astillero siguió creciendo. En 1975 se ganó mucho más terreno a la bahía, y unos muros de puerto más largos crearon una segunda dársena cerrada. El pequeño puerto frente a la ciudad tiene su propio rompeolas, hecho con miles de enormes bloques de arenisca cortados en la ladera de arriba."
+    ],
+    "title": "Una ciudad de marineros"
+   },
+   "2": {
+    "line": "El gran danés de bronce que tienes al lado es Just Nuisance, el único perro que la Marina Real británica alistó formalmente.",
+    "title": "El marinero Just Nuisance"
+   },
+   "3": {
+    "line": "Frente a ti, dentro de la base naval, se alza una torre de piedra baja y redonda de los primeros meses del dominio británico en el Cabo.",
+    "title": "Guardianes de la bahía"
+   },
+   "4": {
+    "line": "A tu lado está el Simon’s Town Heritage Museum, en una casa familiar que antes se llamaba Villa Zain.",
+    "title": "Amlay House y el Heritage Museum"
+   },
+   "5": {
+    "line": "Debajo de ti, entre las rocas, está la colonia de pingüinos.",
+    "title": "Los pingüinos de Boulders"
+   },
+   "6": {
+    "line": "Los pingüinos africanos están en serios apuros.",
+    "title": "Un ave en apuros"
+   }
+  },
+  "tagline": "Pingüinos, una ciudad naval y un perro famoso",
+  "title": "Boulders Beach y Simon’s Town"
+ },
+ "bourkes-luck-potholes": {
+  "stops": {
+   "1": {
+    "line": "Frente a ti, las pasarelas bajan hasta Bourke’s Luck Potholes, en la cabecera del cañón del río Blyde.",
+    "paragraphs": [
+     "Frente a ti, las pasarelas bajan hasta Bourke’s Luck Potholes, en la cabecera del cañón del río Blyde. El nombre honra a Tom Bourke, un minero que marcó una concesión cerca de aquí. Un registro da su nombre completo como Bernard Thomas Bourke. Buscó oro en este río a finales de la década de 1880. Su concesión nunca le dio ni una sola onza. Sin embargo, según cuenta la historia, estaba seguro de que en la zona se harían grandes hallazgos de oro, y tenía razón. Así que la suerte del nombre nunca fue realmente suya.",
+     "El oro había atraído mineros a esta escarpa desde 1873. La fiebre se centró en Pilgrim’s Rest, el segundo yacimiento aurífero del Transvaal. Empezó cuando un buscador llamado Alec Patterson bateó en un arroyo que se conocería como Pilgrim’s Creek. Había dejado las excavaciones cercanas de MacMac porque estaban demasiado llenas. Intentó mantener el hallazgo en secreto. Luego otro minero, William Trafford, registró su propia concesión en la oficina del comisionado del oro en MacMac, y el secreto salió a la luz. La zona se declaró yacimiento aurífero en septiembre de 1873. A principios de 1874, se calcula que unas mil quinientas personas trabajaban en unas cuatro mil concesiones. La mayoría buscaba oro aluvial, desprendido de la roca por la erosión y acumulado en la grava de los arroyos. Su herramienta principal era una batea sencilla. El minero echaba grava, añadía agua y la sacudía con fuerza. El oro es muy denso, así que se hundía hasta el fondo, mientras la arena más ligera se iba con el agua. Las cunas y los canales de lavado usaban la misma idea a mayor escala, y la gravedad hacía la selección. En la década de 1880, el oro de los arroyos alrededor de Pilgrim’s Rest empezó a agotarse. Muchos mineros se fueron a los nuevos hallazgos de Barberton, y compañías con más dinero se volcaron en el mineral más profundo. A mediados de la década de 1890, pequeñas compañías de allí se fusionaron en Transvaal Gold Mining Estates."
+    ],
+    "title": "La mala suerte de un buscador"
+   },
+   "2": {
+    "line": "Debajo de ti se unen dos ríos.",
+    "title": "Donde se unen dos ríos"
+   },
+   "3": {
+    "line": "Justo debajo de ti están las marmitas, pozos redondos hundidos en la roca maciza.",
+    "title": "Cómo se forma una marmita"
+   },
+   "4": {
+    "line": "Debajo de ti, el Treur y el Blyde se juntan.",
+    "title": "El río del luto y el río de la alegría"
+   },
+   "5": {
+    "line": "A tu alrededor está el centro de visitantes, la sede de la reserva natural que protege el cañón.",
+    "title": "La reserva y su tierra"
+   }
+  },
+  "tagline": "Marmitas talladas donde se unen dos ríos",
+  "title": "Bourke’s Luck Potholes"
  },
  "braga-old-town": {
   "stops": {
@@ -2894,6 +3022,124 @@
   },
   "tagline": "La historia del Barça, de Les Corts a un gigante renovado",
   "title": "Museo del FC Barcelona y Camp Nou"
+ },
+ "cango-caves-oudtshoorn": {
+  "stops": {
+   "1": {
+    "line": "Frente a ti está la boca de las cuevas Cango, donde empiezan a alzarse las montañas Swartberg.",
+    "paragraphs": [
+     "Frente a ti está la boca de las cuevas Cango, donde empiezan a alzarse las montañas Swartberg. Aquí una estrecha franja de caliza corre de este a oeste al pie de las montañas, y las cuevas están excavadas en ella. La gente usaba esta entrada mucho antes de que llegara ningún granjero. Las pinturas y las herramientas de piedra muestran que se usó durante la Edad de Piedra Media y la Tardía. En tiempos posteriores, los san se refugiaban en la boca de la cueva, pero nunca entraban muy adentro. Las pinturas de la entrada se han dañado desde entonces.",
+     "No se sabe con certeza quién encontró la cueva para los colonos, ni cuándo. Una historia popular dice que un pastor, Klaas Windvogel, encontró la entrada en 1780 mientras buscaba ganado perdido. Sigue diciendo que en julio de 1780 entró con un granjero, Jacobus van Zyl, y un maestro, Barend Oppel. Un historiador de la cueva considera más probable otra versión: que van Zyl era un constructor de caminos que dio con ella mientras buscaba piedra para carreteras, entre 1776 y 1805. Todos los relatos coinciden en que van Zyl fue el primero en ser bajado a la gran cámara de abajo.",
+     "El gobierno se interesó en 1820. El magistrado de George recibió órdenes de visitar la cueva y redactar normas para protegerla. Se cree que aquella medida de 1820 fue el primer intento en el mundo de proteger una cueva por ley. No detuvo los daños. En el siglo diecinueve, incluso un magistrado, un maestro de escuela y médicos de la zona escribieron sus nombres en las paredes."
+    ],
+    "title": "La boca de la cueva"
+   },
+   "2": {
+    "line": "Dentro de estas colinas están las grandes salas de la cueva.",
+    "title": "Salas de piedra"
+   },
+   "3": {
+    "line": "Más allá de las salas que puedes visitar, la cueva sigue en la oscuridad.",
+    "title": "Más adentro en la oscuridad"
+   },
+   "4": {
+    "line": "A tu alrededor, en los campos junto a esta carretera, hay avestruces, las aves que hicieron rica a Oudtshoorn.",
+    "title": "El ave en sí"
+   },
+   "5": {
+    "line": "Frente a ti está el CP Nel Museum, y dentro, su Sala del Avestruz está dedicada al comercio de plumas.",
+    "title": "Plumas que valían una fortuna"
+   },
+   "6": {
+    "line": "A tu alrededor están algunos de los palacios de las plumas de Oudtshoorn.",
+    "title": "Los palacios de las plumas"
+   }
+  },
+  "tagline": "Salas de caliza y el auge de las plumas de avestruz",
+  "title": "Oudtshoorn y las cuevas Cango"
+ },
+ "cape-point": {
+  "stops": {
+   "1": {
+    "line": "Frente a ti está el extremo de la península del Cabo, un dedo de tierra rocoso entre el Atlántico y False Bay.",
+    "paragraphs": [
+     "Frente a ti está el extremo de la península del Cabo, un dedo de tierra rocoso entre el Atlántico y False Bay. Los arbustos bajos y resistentes junto a la carretera son fynbos, el matorral de hojas finas del Cabo. El tipo principal aquí solo crece en esta península, y está amenazado. Los bontebok y los elands se ven con facilidad, y la reserva también tiene avestruces. Aquí viven además babuinos chacma, en un refugio lejos de los pueblos, donde muchos han muerto tras asaltar casas en busca de comida.",
+     "La gente vive en esta punta de África desde hace muchísimo tiempo. Los arqueólogos han excavado en un abrigo rocoso del noroeste de la reserva y en un acantilado sobre la costa este, y han encontrado herramientas de piedra, conchas y trozos de cerámica. Los primeros habitantes de la costa dejaron grandes montones de conchas, llamados concheros. Miles de años después, esas conchas se convirtieron en el negocio principal de las granjas de aquí. El suelo era demasiado pobre para cultivos, y el ganado se criaba mal en el fynbos. Pero las conchas quemadas durante unos siete días dan cal, que se usaba para encalar y para el mortero. Cuando los británicos convirtieron Simon’s Town en su principal dique naval en 1806, la cal tenía demanda. La granja más grande, Buffelsfontein, abarcaba cerca de la mitad de la reserva actual, medida como media hora a pie en cada dirección desde el manantial cercano al centro de visitantes. A finales de la década de 1930, la tierra se reservó para la conservación, como Reserva Natural de Cape Point, y hoy forma parte del Parque Nacional de la Montaña de la Mesa."
+    ],
+    "title": "El final de la península"
+   },
+   "2": {
+    "line": "Frente a ti, junto al cartel, está el cabo de Buena Esperanza.",
+    "title": "No es la punta sur"
+   },
+   "3": {
+    "line": "Frente a ti, las olas rompen en las rocas del cabo.",
+    "title": "El cabo de las Tormentas"
+   },
+   "4": {
+    "line": "Sobre ti está el pico de Cape Point, con un faro en lo alto.",
+    "title": "Dos faros"
+   },
+   "5": {
+    "line": "A tu lado está el primer faro de Cape Point, ya retirado.",
+    "title": "El viejo faro"
+   },
+   "6": {
+    "line": "Ante ti está el mar donde, según dicen, navega el Holandés Errante.",
+    "title": "El Holandés Errante"
+   }
+  },
+  "tagline": "Faros y leyendas en el extremo de la península",
+  "title": "Cape Point y el cabo de Buena Esperanza"
+ },
+ "cape-town-centre": {
+  "stops": {
+   "1": {
+    "line": "A tu alrededor está el Company’s Garden, el jardín más antiguo de Sudáfrica.",
+    "paragraphs": [
+     "A tu alrededor está el Company’s Garden, el jardín más antiguo de Sudáfrica. Se trazó en 1652 para cultivar alimentos para la Compañía Neerlandesa de las Indias Orientales, conocida como la VOC. La Compañía había enviado a Jan van Riebeeck a montar una estación de abastecimiento, y sus barcos llegaron a la bahía de la Mesa en abril de ese año. Los barcos de la Compañía, que navegaban entre Europa y Asia, necesitaban comida fresca, y este jardín debía proporcionársela. El jardinero, Hendrik Boom, preparó la primera tierra para la siembra a finales de abril. La primera parcela estaba un poco más cerca del mar. Van Riebeeck pronto la trasladó a un suelo mejor, al abrigo del viento. Su límite norte era Wale Street, y aquí ha seguido desde entonces.",
+     "Cerca del centro hay un peral. Se dice que es el peral plantado más antiguo del país. Se cree que se remonta a alrededor de 1652. Busca también un reloj de sol fechado en 1781, y un pozo de 1842 cuya bomba de mano quedó incrustada en el tronco de un roble. A una campana de aquí se la suele llamar la «campana de los esclavos», pero en realidad era una vieja campana de alarma de incendios del primer ayuntamiento de Greenmarket Square. La rosaleda se trazó en 1929. Con el tiempo la ciudad creció alrededor, y los huertos dieron paso a un parque público."
+    ],
+    "title": "Un jardín para los barcos"
+   },
+   "10": {
+    "line": "Frente a ti está la mezquita Auwal, la primera mezquita de Sudáfrica, fundada en 1794.",
+    "title": "La primera mezquita"
+   },
+   "2": {
+    "line": "A tu lado, tras la verja, está el Parlamento, en un terreno que antes formaba parte del Company’s Garden.",
+    "title": "El Parlamento"
+   },
+   "3": {
+    "line": "Frente a ti está la catedral de St George, sede del arzobispo anglicano de Ciudad del Cabo.",
+    "title": "La catedral del pueblo"
+   },
+   "4": {
+    "line": "Frente a ti está la Slave Lodge, construida por la Compañía Neerlandesa de las Indias Orientales en 1679.",
+    "title": "La Slave Lodge"
+   },
+   "5": {
+    "line": "Frente a ti está la Groote Kerk, en neerlandés «Gran Iglesia».",
+    "title": "La Gran Iglesia"
+   },
+   "6": {
+    "line": "Frente a ti, en Greenmarket Square, está la Old Town House, construida en el estilo rococó del Cabo.",
+    "title": "La casa de guardia de la plaza"
+   },
+   "7": {
+    "line": "Frente a ti está el ayuntamiento, la City Hall, mirando al Grand Parade.",
+    "title": "El balcón del Grand Parade"
+   },
+   "8": {
+    "line": "Frente a ti hay una fortaleza de piedra de cinco lados, el Castillo de Buena Esperanza.",
+    "title": "El Castillo de Buena Esperanza"
+   },
+   "9": {
+    "line": "A tu alrededor está el Bo-Kaap, en afrikáans «por encima del Cabo», en las laderas de Signal Hill.",
+    "title": "El Bo-Kaap"
+   }
+  },
+  "tagline": "Jardín, castillo y Bo-Kaap: la historia de Ciudad del Cabo"
  },
  "cappadocia-valleys-uchisar": {
   "stops": {
@@ -3398,6 +3644,48 @@
    }
   },
   "tagline": "Castillo principesco, gran pinacoteca y caballerizas reales"
+ },
+ "chapmans-peak": {
+  "stops": {
+   "1": {
+    "line": "Frente a ti está el puerto de Hout Bay, y pocos puertos pesqueros del Cabo Occidental tienen más actividad.",
+    "paragraphs": [
+     "Frente a ti está el puerto de Hout Bay, y pocos puertos pesqueros del Cabo Occidental tienen más actividad. Los barcos de aquí desembarcan atún y snoek, y también crayfish, la langosta de roca del Cabo. La pesca como medio de vida se remonta a hacia 1867. Fue entonces cuando Jacob Trautmann, llegado de Alemania, empezó a cultivar y a pescar en el valle. Desde 1880, aquí se salaba y se secaba snoek para venderlo a Mauricio, en cobertizos levantados por Crisp Arnold. Más tarde, los hermanos Trautmann crearon un valioso comercio de colas de langosta congeladas.",
+     "A principios del siglo veinte, un francés, Lucien Plessis, convirtió el casco de un viejo velero, el R. Morrow, en un muelle y una conservera de langosta. Las latas de langosta de Hout Bay iban a Francia, Gran Bretaña, Estados Unidos y Australia. El treinta y uno de julio de 1914, una fuga de gas acetileno estalló y destrozó la fábrica, y murieron siete hombres, entre ellos Plessis. Lo que queda del barco yace hoy bajo terrenos ganados al mar en los años cincuenta. Los muros del puerto llegaron después, el rompeolas sur en 1937 y el rompeolas norte en 1968."
+    ],
+    "title": "Un puerto que trabaja"
+   },
+   "2": {
+    "line": "Frente a ti está la isla Duiker, también llamada isla de las Focas, una pequeña roca pelada frente a la boca de Hout Bay.",
+    "title": "La isla Duiker"
+   },
+   "3": {
+    "line": "Al otro lado del agua se alza el Sentinel, un pico con un acantilado vertical que marca el lado oeste de la boca de la bahía.",
+    "title": "Los mejores bosques"
+   },
+   "4": {
+    "line": "Frente a ti, encaramado en una roca junto al agua, un leopardo de bronce contempla la bahía.",
+    "title": "El leopardo de bronce"
+   },
+   "5": {
+    "line": "Frente a ti está el Fuerte Este, una batería de cañones antiguos en las laderas de Chapman’s Peak, sobre la boca de Hout Bay.",
+    "title": "El Fuerte Este"
+   },
+   "6": {
+    "line": "Bajo tus pies corre la propia carretera, una cornisa tallada en una ladera que cae casi a plomo sobre el Atlántico.",
+    "title": "Una carretera tallada en el acantilado"
+   },
+   "7": {
+    "line": "Junto a la carretera está la pared rocosa de Chapman’s Peak, con dos rocas muy distintas, una encima de la otra.",
+    "title": "Donde se juntan las rocas"
+   },
+   "8": {
+    "line": "A tus pies se abre una larga playa blanca, Noordhoek, unos seis kilómetros de arena fina.",
+    "title": "Noordhoek"
+   }
+  },
+  "tagline": "Un puerto pesquero, una isla de focas y una carretera en el acantilado",
+  "title": "Hout Bay y Chapman’s Peak Drive"
  },
  "chartres": {
   "stops": {
@@ -3927,6 +4215,45 @@
   },
   "tagline": "Palacio real medieval convertido en la prisión de la Revolución"
  },
+ "constitution-hill": {
+  "stops": {
+   "1": {
+    "line": "Bajo tus pies están las murallas del Old Fort, en una loma sobre el centro de Johannesburgo.",
+    "paragraphs": [
+     "Bajo tus pies están las murallas del Old Fort, en una loma sobre el centro de Johannesburgo. Desde las calles de alrededor, el fuerte parece solo un montículo de hierba con una única entrada en ángulo. La colina se llamó en su día Hospital Hill.",
+     "Esta loma forma parte del Witwatersrand, que hace de divisoria continental de aguas. La lluvia que cae al norte va hacia el océano Índico, por los ríos Crocodile y Limpopo. La que cae al sur corre por los ríos Vaal y Orange, y termina en el Atlántico.",
+     "A principios de la década de 1890, el gobierno de la República Sudafricana construyó una cárcel en esta loma. Johannesburgo, fundada en 1886, tenía entonces solo unos pocos años. En 1896 llegó la incursión de Jameson, un intento de derrocar al gobierno de la República. En respuesta, el doce de noviembre de 1896, la República decidió convertir la cárcel en el primer fuerte militar de la ciudad.",
+     "El diseño se atribuye a Sytze Wierda, un arquitecto del Estado nacido en los Países Bajos, que trabajó con un comité gubernamental de obras. La construcción duró tres años, de 1896 a 1899."
+    ],
+    "title": "El Old Fort"
+   },
+   "2": {
+    "line": "Desde lo alto de su colina, el fuerte debía dominar la ciudad, no solo defenderla.",
+    "title": "Dentro de la colina"
+   },
+   "3": {
+    "line": "Frente a ti está Number Four, una de las antiguas secciones de la prisión de esta colina.",
+    "title": "Number Four"
+   },
+   "4": {
+    "line": "Frente a ti está la cárcel de mujeres, de ladrillo rojo.",
+    "title": "La cárcel de mujeres"
+   },
+   "5": {
+    "line": "Delante de ti está el Tribunal Constitucional, que ocupa la cúspide de los tribunales de Sudáfrica.",
+    "title": "Un tribunal sobre una prisión"
+   },
+   "6": {
+    "line": "El vestíbulo es una sala amplia y luminosa, atravesada por columnas inclinadas.",
+    "title": "Justicia bajo un árbol"
+   },
+   "7": {
+    "line": "En este tribunal, el arte y la arquitectura no se pueden separar.",
+    "title": "El arte y la Constitución"
+   }
+  },
+  "tagline": "Un fuerte, una prisión y el tribunal más alto de Sudáfrica"
+ },
  "coptic-cairo": {
   "stops": {
    "1": {
@@ -4165,6 +4492,40 @@
   },
   "tagline": "Paseo marítimo, oficios antiguos y un palacio de cúpulas",
   "title": "Corniche"
+ },
+ "cradle-of-humankind": {
+  "stops": {
+   "1": {
+    "line": "A tu alrededor están las cuevas de Sterkfontein, en las colinas de hierba a unos cuarenta kilómetros al noroeste de Johannesburgo.",
+    "paragraphs": [
+     "A tu alrededor están las cuevas de Sterkfontein, en las colinas de hierba a unos cuarenta kilómetros al noroeste de Johannesburgo. El nombre significa manantial fuerte en afrikáans. Estas cuevas están en un paisaje de crestas de dolomita, afloramientos rocosos y pastizales. Aquí los fósiles suelen quedar atrapados en brecha, una mezcla dura de caliza y sedimento de cueva. Toda esta zona se conoce como la Cuna de la Humanidad. La UNESCO la declaró Patrimonio de la Humanidad en 1999. Abarca unas cuarenta y siete mil hectáreas. Dentro hay más de una docena de grandes yacimientos de fósiles, y solo algunos reciben visitas.",
+     "Aquí las excavaciones empezaron con mineros. En 1896 un hombre llamado Guglielmo Martinaglia abrió por primera vez estas cuevas con explosivos. Buscaba la cal pura de las estalactitas, las estalagmitas y las coladas, que necesitaban las industrias de Johannesburgo. La minería de cal se extendió por la zona en las décadas de 1920 y 1930. Los fósiles salían con los escombros y acababan en las escombreras. Cualquiera podía entrar y recogerlos. En 1966 Phillip Tobias inició aquí una excavación que nunca se ha detenido. Se la describe como la excavación de fósiles en marcha sin interrupción más larga del mundo. Las cuevas han dado restos de unos quinientos parientes tempranos de los humanos."
+    ],
+    "title": "Un valle de antepasados"
+   },
+   "2": {
+    "line": "A tu alrededor están las cuevas donde se encontró a Mrs Ples.",
+    "title": "Mrs Ples"
+   },
+   "3": {
+    "line": "Bajo tus pies, en lo hondo de estas cuevas, yacía el hallazgo más completo de Sterkfontein, y su historia empezó en una caja.",
+    "title": "Little Foot"
+   },
+   "4": {
+    "line": "Delante de ti está Maropeng, un edificio escondido bajo un montículo de hierba.",
+    "title": "Maropeng, volver al lugar de origen"
+   },
+   "5": {
+    "line": "A tu alrededor están las colinas de la Cuna, y a un kilómetro más o menos de Sterkfontein hay una cueva llamada Swartkrans.",
+    "title": "El fuego de Swartkrans"
+   },
+   "6": {
+    "line": "A tu alrededor hay un valle que no deja de sorprender a los científicos.",
+    "title": "Una especie nueva en la oscuridad"
+   }
+  },
+  "tagline": "Mrs Ples, Little Foot y el fuego antiguo de Swartkrans",
+  "title": "Cuna de la Humanidad"
  },
  "cuenca": {
   "stops": {
@@ -4973,6 +5334,31 @@
   },
   "tagline": "El valle de viñedos donde nace el oporto",
   "title": "Valle del Duero"
+ },
+ "drakensberg": {
+  "stops": {
+   "1": {
+    "line": "Delante de ti está el Anfiteatro, una gran pared curva en el norte del Drakensberg.",
+    "paragraphs": [
+     "Delante de ti está el Anfiteatro, una gran pared curva en el norte del Drakensberg. Se extiende a lo largo de más de cinco kilómetros. Según una comparación, su cara de roca tiene unas tres veces la superficie de todos los acantilados de El Capitan, en Yosemite, juntos. El borde es el límite de una meseta de basalto, a una media de unos tres mil cincuenta metros sobre el nivel del mar. La mayor parte de esas tierras altas está en Lesoto.",
+     "La fina línea blanca que cae por la pared son las cataratas Tugela. El agua se lanza en cinco saltos separados. Su total oficial es de novecientos cuarenta y ocho metros. Un equipo checo volvió a medir las cataratas en 2016 y obtuvo novecientos ochenta y tres metros. Según algunas mediciones es la cascada más alta de la Tierra, aunque el Salto Ángel, en Venezuela, es el otro aspirante. Las cataratas son estacionales. Tugela es la forma inglesa del nombre zulú, Thukela. Se suele decir que significa repentino. El río nace en la meseta detrás de la pared, en el Mont-aux-Sources. Unos misioneros franceses que llegaron aquí en 1836 lo llamaron la montaña de las fuentes, porque allí nacen grandes ríos. El río Orange también nace allá arriba. Así que la lluvia que cae en esta meseta puede acabar en dos océanos. El Tugela corre hacia el este unos quinientos sesenta kilómetros hasta el océano Índico. Es el río más grande de KwaZulu-Natal. El Orange corre hacia el oeste, hasta el Atlántico. Los excursionistas pueden llegar a la cima desde el aparcamiento de Sentinel, al otro lado de la pared. El último acantilado se sube por escaleras de cadena. Pese a su nombre, Royal Natal es un parque provincial, no uno de los parques nacionales."
+    ],
+    "title": "El Anfiteatro"
+   },
+   "2": {
+    "line": "Delante de ti hay una hilera de picos y agujas que sobresale en ángulo recto de la pared principal del Drakensberg.",
+    "title": "Una barrera de lanzas"
+   },
+   "3": {
+    "line": "Delante de ti está Giant’s Castle, un pico macizo de tres mil trescientos quince metros.",
+    "title": "Basalto y arenisca"
+   },
+   "4": {
+    "line": "Sobre ti, a lo largo de estos acantilados, está el territorio del quebrantahuesos.",
+    "title": "El quebrantahuesos"
+   }
+  },
+  "tagline": "Una pared de basalto de 5 km, una cascada de 948 m y el quebrantahuesos"
  },
  "dubai-desert-conservation-reserve": {
   "stops": {
@@ -6445,6 +6831,38 @@
   },
   "tagline": "Círculos de la Edad de Piedra con pilares en T tallados con animales"
  },
+ "gods-window": {
+  "stops": {
+   "1": {
+    "line": "Delante de ti, más allá de la barandilla, el terreno se desploma hacia el Lowveld.",
+    "paragraphs": [
+     "Delante de ti, más allá de la barandilla, el terreno se desploma hacia el Lowveld. Has llegado a God’s Window, un famoso mirador en lo alto del escarpe del Drakensberg. El escarpe es el gran escalón entre la alta meseta interior del sur de África y las tierras más bajas que bajan hacia el mar. Aquí este tramo del borde se llama Drakensberg. Pero no es la misma montaña que el Drakensberg de KwaZulu-Natal, donde la lava cubre los picos. Esta roca es mucho más antigua. Las fuentes dan para la caída que tienes debajo cifras que van de setecientos a más de novecientos metros.",
+     "El nombre viene de la vista. Su mezcla de acantilados, bosque y llanura abierta tiene un aire de paraíso terrenal, y ese aire le dio nombre al lugar. Cuando el aire está limpio, la vista puede recorrer el Parque Nacional Kruger hasta los montes Lebombo, a lo largo de la frontera con Mozambique. Esos montes son una cadena larga y estrecha, de unos ochocientos kilómetros de punta a punta. Se dice que, con un tiempo raro y muy despejado, también se ve parte del océano Índico. El mirador aparece además en la película de 1980 «Los dioses deben estar locos». Cerca del final, un viajero ve aquí nubes bajas y cree que es el fin del mundo.",
+     "Este mirador no es la primera ventana. Según un relato, la original era una roca con una abertura cuadrada, situada más lejos del borde. Las canteras y las plantaciones de árboles estorbaban, así que el gobierno trasladó el lugar al borde del acantilado.",
+     "A menudo las nubes tapan toda la vista. El aire cálido y húmedo del Lowveld sube empujado por la pared del acantilado. Al subir se enfría, y la humedad se convierte en niebla. Los días de niebla abundan sobre todo en los meses de verano, más o menos de noviembre a marzo. Los meses secos de invierno suelen dar las vistas más claras, y las mañanas suelen ser lo mejor. Aun así, incluso en invierno el borde puede nublarse, y la vista puede aparecer y desaparecer en pocos minutos."
+    ],
+    "title": "Al borde"
+   },
+   "2": {
+    "line": "Los acantilados a ambos lados son de cuarcita.",
+    "title": "Una pared de cuarcita"
+   },
+   "3": {
+    "line": "Mira hacia abajo, a las laderas y barrancos bajo los acantilados.",
+    "title": "Bosque, madera y caminos de carretas"
+   },
+   "4": {
+    "line": "A tu alrededor está la pequeña mancha de bosque de niebla que los visitantes llaman la selva.",
+    "title": "El sendero de la selva"
+   },
+   "5": {
+    "line": "Delante de ti está Wonder View, un mirador de carretera a unos dos kilómetros al norte de God’s Window.",
+    "title": "Wonder View"
+   }
+  },
+  "tagline": "Vistas desde lo alto del acantilado sobre el Lowveld",
+  "title": "God’s Window y Wonder View"
+ },
  "goreme-open-air-museum": {
   "stops": {
    "1": {
@@ -6742,6 +7160,40 @@
   },
   "tagline": "La calle principal de Venecia en vaporetto, palacio a palacio, de la estación a San Marcos",
   "title": "El Gran Canal en vaporetto"
+ },
+ "graskop-panorama-waterfalls": {
+  "stops": {
+   "1": {
+    "line": "A tu alrededor está Graskop, un pequeño pueblo de la Panorama Route.",
+    "paragraphs": [
+     "A tu alrededor está Graskop, un pequeño pueblo de la Panorama Route. Su nombre significa colina de hierba en afrikáans. Justo pasado el pueblo, el terreno cae unos setecientos metros hasta el Lowveld. Durante muchísimo tiempo la gente viajó entre las tierras altas y el Lowveld por senderos que bajaban esta ladera. Uno de esos senderos se convirtió en el paso de Kowyn. Lleva el nombre de Kobêng, un jefe pulana cuya granja estaba a media bajada. El arte rupestre y otros sitios antiguos alrededor de Graskop muestran una presencia humana aquí desde hace miles de años. En un sitio a unos cuarenta kilómetros, se han datado cazadores recolectores de hace unos veintisiete mil años.",
+     "En la década de 1870, la granja Graskop pertenecía a Abel Erasmus, un funcionario de la República del Transvaal. Después de que se encontrara oro en Mac-Mac, el gobierno de la república compró la granja, y aquí creció un campamento minero. Pilgrim’s Rest siguió siendo el yacimiento más rico, y en Graskop se excavó poco. En la década de 1880, el transportista Percy FitzPatrick tenía un campamento cerca de aquí, en un lugar llamado Paradise Camp. La primera tienda abrió en 1902. A principios de la década de 1910 se tendió una línea de tren desde Nelspruit para traer mercancías a Pilgrim’s Rest. Graskop fue declarado municipio en septiembre de 1914. La madera y los visitantes pasaron a ser su sustento. Cerca del pueblo, el río Mac-Mac pasa bajo un puente natural de roca. Los voortrekkers y, más tarde, los transportistas lo usaron para cruzar sus carretas."
+    ],
+    "title": "Graskop, la colina de hierba"
+   },
+   "2": {
+    "line": "Delante de ti está el Pinnacle, una sola columna de cuarcita de unos treinta metros de alto.",
+    "title": "El Pinnacle"
+   },
+   "3": {
+    "line": "Al otro lado de la garganta están las cataratas Lisbon, la cascada más alta de la provincia de Mpumalanga.",
+    "title": "Las cataratas Lisbon"
+   },
+   "4": {
+    "line": "Debajo de ti están las cataratas Berlin, un arroyo estrecho que cae desde el centro de un acantilado vertical a una poza redonda.",
+    "title": "Las cataratas Berlin"
+   },
+   "5": {
+    "line": "Debajo de ti, las cataratas Mac-Mac caen unos sesenta y cinco metros en una garganta, en dos chorros uno junto al otro.",
+    "title": "Las cataratas Mac-Mac"
+   },
+   "6": {
+    "line": "A tu alrededor está la tierra de la primera fiebre del oro de Sudáfrica.",
+    "title": "La primera fiebre del oro de Sudáfrica"
+   }
+  },
+  "tagline": "El Pinnacle, cascadas de la fiebre del oro y un Mac-Mac dinamitado",
+  "title": "Graskop"
  },
  "great-pyramid-khufu": {
   "stops": {
@@ -7404,6 +7856,38 @@
   "tagline": "Una ciudad costera romana sellada por el Vesubio, con muebles de madera y pisos altos aún en pie",
   "title": "Herculano"
  },
+ "hermanus": {
+  "stops": {
+   "1": {
+    "line": "Debajo de ti está el Old Harbour, una pequeña cala rocosa donde tuvo su base la pesca del pueblo durante más de cien años.",
+    "paragraphs": [
+     "Debajo de ti está el Old Harbour, una pequeña cala rocosa donde tuvo su base la pesca del pueblo durante más de cien años. En la década de 1850 llegaron aquí familias de pescadores desde Herries Bay, cerca de Hawston, y se quedaron. La cala dio refugio a barcas de pesca desde 1857.",
+     "Nunca fue un puerto fácil. Las barcas que volvían de la bahía a menudo tenían que esperar fuera, con viento fuerte y mar agitado, antes de alcanzar el abrigo de la cala. Entrar con una barca entre las olas exigía destreza y sangre fría. Durante más de un siglo, vecinos y visitantes se reunían en las rocas para mirar. Una vez en tierra, la pesca se limpiaba y se vendía aquí mismo. Luego hacían falta de ocho a dieciséis hombres para subir una barca por la pendiente y guardarla o repararla.",
+     "Busca lo que queda del puerto de trabajo. Todavía puedes distinguir la rampa de piedra por la que se subían las barcas, el viejo muro junto al agua, los tanques de salazón y los bastidores para secar bokkoms. Los bokkoms son pescaditos salados y secados al viento, una especialidad del Cabo Occidental. Viejas barcas de pesca de madera descansan en las laderas.",
+     "Los pescadores usaron esta cala hasta la década de 1950, cuando el New Harbour, al oeste, tomó el relevo. La cala se declaró monumento nacional en 1970. Dos años después se convirtió en museo, y hoy es un sitio de patrimonio provincial. El museo la describe como uno de los pocos puertos pesqueros del mundo que se conservan intactos."
+    ],
+    "title": "El Old Harbour"
+   },
+   "2": {
+    "line": "Delante de ti está la bahía de Walker.",
+    "title": "Gearing’s Point"
+   },
+   "3": {
+    "line": "Sievers Point es más tranquilo que el puerto, y aquí hay paneles que explican lo que estás viendo.",
+    "title": "La ballena franca"
+   },
+   "4": {
+    "line": "Este es el antiguo centro del pueblo, y en temporada de ballenas tiene un personaje insólito, el pregonero de las ballenas.",
+    "title": "El pregonero de las ballenas"
+   },
+   "5": {
+    "line": "Detrás del pueblo se alzan las montañas, y cerca de la orilla hubo una vez un manantial de agua dulce.",
+    "title": "Un maestro y un manantial"
+   }
+  },
+  "tagline": "Ballenas desde los acantilados, un cuerno de kelp y un viejo puerto",
+  "title": "La costa de las ballenas de Hermanus"
+ },
  "hili": {
   "stops": {
    "1": {
@@ -7644,6 +8128,34 @@
   },
   "tagline": "El hogar de soldados de Luis XIV, la cúpula dorada y la tumba de Napoleón",
   "title": "Les Invalides y Musée de l'Armée"
+ },
+ "isimangaliso-st-lucia": {
+  "stops": {
+   "1": {
+    "line": "Frente a ti está la desembocadura del lago St Lucia.",
+    "paragraphs": [
+     "Frente a ti está la desembocadura del lago St Lucia. No hay en África un sistema de estuario más grande. Aquí el agua del río y el agua del mar se encuentran y se mezclan. El equilibrio entre ellas cambia sin cesar, con las crecidas, las sequías y la apertura y el cierre de esta desembocadura.",
+     "Para ser un paisaje, el lago es joven. En la última glaciación, el mar estaba unos ciento veinticinco metros más bajo que hoy. Los ríos excavaron valles profundos en la llanura costera que quedaba al descubierto. Cuando el hielo se derritió, el mar subió e inundó esos valles. Luego las salidas al mar se cerraron tras una muralla de dunas, y el agua quedó atrapada. Así una hilera de valles inundados se convirtió en un solo lago largo y poco profundo.",
+     "Esta mezcla de aguas es parte de lo que hace al parque tan rico en vida. Aquí se han registrado más de quinientas especies de aves. El nombre del parque, iSimangaliso, es una palabra isiZulu que significa milagro, o algo maravilloso. Hasta 2007 se llamaba Greater St Lucia Wetland Park. El nuevo nombre llegó tras dos años de consultas. Una de las razones fue el tamaño, porque el parque había crecido mucho más que el pequeño pueblo de St Lucia.",
+     "El parque se extiende unos doscientos veinte kilómetros costa arriba, hasta Mozambique. También fue uno de los primeros lugares de África en ser protegidos. Partes del lago se convirtieron en reserva de caza en la década de 1890. El nombre europeo es aún más antiguo. El día de Santa Lucía, el trece de diciembre de 1575, el navegante portugués Manuel de Mesquita Perestrelo dio el nombre de Santa Lucía a esta costa. Algunas fuentes dicen que primero se lo dio a la desembocadura de un río más al sur, y que el nombre acabó quedándose aquí."
+    ],
+    "title": "Donde el lago se encuentra con el mar"
+   },
+   "2": {
+    "line": "Frente a ti está el canal del estuario, hogar de dos de los animales más poderosos de África.",
+    "title": "Hipopótamos y cocodrilos"
+   },
+   "3": {
+    "line": "Detrás de ti se alzan las dunas de los Eastern Shores.",
+    "title": "Las dunas boscosas"
+   },
+   "4": {
+    "line": "Frente a ti está el lago St Lucia, que se extiende hacia el oeste.",
+    "title": "Catalina Bay"
+   }
+  },
+  "tagline": "El mayor estuario de África, hipopótamos y altas dunas cubiertas de bosque",
+  "title": "Parque del Humedal iSimangaliso y St Lucia"
  },
  "islamic-cairo-muizz-north": {
   "stops": {
@@ -8250,6 +8762,36 @@
   "tagline": "El primer gran palacio de Europa y la leyenda del Laberinto",
   "title": "Cnosos"
  },
+ "knysna": {
+  "stops": {
+   "1": {
+    "line": "Frente a ti, dos promontorios rocosos se miran a través de un paso estrecho.",
+    "paragraphs": [
+     "Frente a ti, dos promontorios rocosos se miran a través de un paso estrecho. Son los Knysna Heads, y el paso entre ellos es la única salida de la laguna al mar. La abertura mide unos doscientos treinta metros de ancho. Los acantilados son de una cuarcita dura, la misma roca que a menudo se llama arenisca de Table Mountain. En el Eastern Head, esa roca está rota por zonas trituradas y grietas que van todas de noroeste a sureste. Se formaron cuando el antiguo supercontinente de Gondwana se partió. Los ríos buscan la roca débil, y el río Knysna encontró esta. A lo largo de decenas de millones de años, la costa se elevó unos quinientos metros. Todo ese tiempo, el río siguió cortando hacia abajo a través de la roca rota, tan rápido como subía la tierra, y talló esta puerta.",
+     "Detrás de ti está el estuario, a menudo llamado laguna de Knysna. Su río principal recorre solo unos sesenta y cuatro kilómetros desde las montañas Outeniqua hasta el mar. El estuario abarca más de dieciséis kilómetros cuadrados de agua, canales y bancos de arena. La marea llega unos diecisiete kilómetros río arriba. En un estudio quedó primero entre todos los estuarios de Sudáfrica por su importancia general para la conservación. La gente vive por aquí desde hace muchísimo tiempo. Las herramientas de piedra muestran que la zona estaba habitada hace mucho más de trescientos mil años. Mucho después, esta fue la tierra de un pueblo khoekhoe llamado houtunqua, u outeniqua. Se dice que su nombre significa la gente que lleva miel. Sigue vivo en las montañas detrás del pueblo. Los concheros de la playa de Knoetzie, justo al este de aquí, muestran que vivían en parte del mar."
+    ],
+    "title": "Dos promontorios"
+   },
+   "2": {
+    "line": "Debajo de ti está el canal entre los Heads.",
+    "title": "Cruzar la barra"
+   },
+   "3": {
+    "line": "Frente a ti está el estuario de Knysna, y detrás del pueblo se alzan los bosques de Knysna.",
+    "title": "Los bosques y George Rex"
+   },
+   "4": {
+    "line": "Frente a ti, en la laguna, está Thesen Island, la isla más grande del estuario.",
+    "title": "Thesen’s Island y el puerto"
+   },
+   "5": {
+    "line": "Tierra adentro desde aquí están los bosques de Knysna, durante mucho tiempo hogar de los elefantes más australes de África.",
+    "title": "Elefantes en el bosque"
+   }
+  },
+  "tagline": "Los Heads, la laguna y los elefantes del bosque",
+  "title": "Knysna Heads y la laguna"
+ },
  "komombo": {
   "stops": {
    "1": {
@@ -8363,6 +8905,169 @@
   },
   "tagline": "El alminar almohade y la plaza que nunca duerme",
   "title": "Mezquita Kutubia y Yamaa el Fna"
+ },
+ "kruger-central": {
+  "stops": {
+   "1": {
+    "line": "Frente a ti está la puerta Orpen, en el borde occidental del Parque Nacional Kruger.",
+    "paragraphs": [
+     "Frente a ti está la puerta Orpen, en el borde occidental del Parque Nacional Kruger. La puerta y el campamento de al lado llevan el nombre de Eileen Orpen, que regaló tierras al parque. Venía de la familia Barry, ricos comerciantes con sede en Swellendam. Su marido, James Orpen, era agrimensor. Midió el límite occidental del parque sin cobrar, y desde 1939 formó parte durante catorce años de la junta de Parques Nacionales.",
+     "Eileen se propuso acabar con la caza en el borde del parque. Entre 1935 y 1944 compró siete granjas junto al parque, unas veinticuatro mil quinientas hectáreas, y las regaló todas al parque. En 1954 la entrada se trasladó diez kilómetros al oeste de la vieja puerta Rabelais, y la nueva puerta y el campamento recibieron el nombre de los Orpen. James murió ese mismo año, en mayo, solo cuatro días después que su esposa. El terreno que tienes delante es abierto, con árboles dispersos y amplias llanuras. Aquí viven los tres grandes felinos, y también perros salvajes."
+    ],
+    "title": "Orpen, un regalo de tierra"
+   },
+   "2": {
+    "line": "A tu alrededor se extienden las llanuras de Satara, con acacias de nudo y marulas repartidas por el pastizal.",
+    "title": "Satara, las llanuras"
+   },
+   "3": {
+    "line": "Frente a ti, al este, se alzan las crestas bajas de los montes Lebombo, y más allá está Mozambique.",
+    "title": "N’wanetsi y los montes Lebombo"
+   },
+   "4": {
+    "line": "Debajo de ti está el río Olifants.",
+    "title": "El Olifants, el río de los elefantes"
+   },
+   "5": {
+    "line": "Junto al campamento está la amplia curva del río Letaba.",
+    "title": "Letaba, el río de arena"
+   },
+   "6": {
+    "line": "A tu alrededor está el Elephant Hall, y su exposición principal son los Siete Magníficos.",
+    "title": "Los siete magníficos"
+   },
+   "7": {
+    "line": "Frente a ti está Masorini, una aldea reconstruida en una ladera a unos doce kilómetros de la puerta Phalaborwa.",
+    "title": "Masorini, la aldea en la colina"
+   },
+   "8": {
+    "line": "Frente a ti están los hornos, la razón de ser de esta aldea.",
+    "title": "Los herreros del hierro"
+   }
+  },
+  "tagline": "Llanuras, elefantes y una colina de la Edad del Hierro",
+  "title": "Kruger central"
+ },
+ "kruger-north": {
+  "stops": {
+   "1": {
+    "line": "Frente a ti está el campamento de Shingwedzi, en la orilla sur del río Shingwedzi, que le da nombre.",
+    "paragraphs": [
+     "Frente a ti está el campamento de Shingwedzi, en la orilla sur del río Shingwedzi, que le da nombre. Es un campamento de descanso y un puesto de guardas en el norte del parque. El río solo corre en verano. En invierno se reduce a una hilera de pozas. A finales del siglo diecinueve, este rincón remoto era guarida de cazadores furtivos, taladores ilegales y buscadores de minerales. También venían hombres a reclutar trabajadores ilegalmente al otro lado de la frontera. En mayo de 1903, el gobierno declaró aquí una reserva, llamada Singwitsi por este río.",
+     "Abarcaba más de cinco mil kilómetros cuadrados. Ese otoño, el guarda mayor, Stevenson-Hamilton, subió a caballo en una gira de inspección y encontró muy poca fauna. Durante un tiempo tuvo aquí un solo guarda, un escocés de barba roja llamado Fraser. En 1926, una ley del parlamento unió Singwitsi, la reserva de Sabi al sur y varias granjas para crear el Parque Nacional Kruger. Para 1932, un camino de tierra unía Letaba, Shingwedzi y Punda Maria, pero los visitantes solo podían usarlo en invierno. En febrero de 2000, un ciclón llamado Leon-Eline llevó este río a niveles récord."
+    ],
+    "title": "Shingwedzi, el norte salvaje"
+   },
+   "2": {
+    "line": "Frente a ti está el campamento de Punda Maria, en el extremo norte del parque, a ocho kilómetros de su puerta.",
+    "title": "Punda Maria, un error afortunado"
+   },
+   "3": {
+    "line": "A tu alrededor está el sandveld, a menudo llamado el jardín botánico del parque.",
+    "title": "El jardín botánico del parque"
+   },
+   "4": {
+    "line": "Bajo el puente corre el río Luvuvhu, en el extremo norte del parque.",
+    "title": "Pafuri, la tierra makuleke"
+   },
+   "5": {
+    "line": "Sobre el río Luvuvhu está la cima de Thulamela, con sus muros de piedra.",
+    "title": "Thulamela, el reino en la colina"
+   },
+   "6": {
+    "line": "A tu alrededor está la zona de Pafuri, y Thulamela muestra hasta dónde llegaba el comercio desde aquí.",
+    "title": "Oro y cuentas"
+   },
+   "7": {
+    "line": "A tu alrededor está el bosque de Pafuri, a lo largo del río Luvuvhu.",
+    "title": "Área de pícnic de Pafuri, un bosque tropical"
+   },
+   "8": {
+    "line": "Frente a ti está Crooks’ Corner, donde el Luvuvhu desemboca en el Limpopo.",
+    "title": "Crooks’ Corner"
+   }
+  },
+  "tagline": "Baobabs, el oro de Thulamela y el rincón de tres países",
+  "title": "Kruger norte"
+ },
+ "kruger-south": {
+  "stops": {
+   "1": {
+    "line": "Delante de ti está la puerta Paul Kruger, una de las entradas al Parque Nacional Kruger.",
+    "paragraphs": [
+     "Delante de ti está la puerta Paul Kruger, una de las entradas al Parque Nacional Kruger. Su superficie se acerca a los veinte mil kilómetros cuadrados, y pocos parques nacionales del mundo son más grandes. Cuatro ríos que corren hacia el este, hasta el mar, marcan sus límites naturales al norte y al sur, el Limpopo y el Luvuvhu, y aquí en el sur, el Sabie y el Crocodile. La puerta lleva el nombre de Paul Kruger, que dirigió la República Sudafricana, el antiguo Transvaal, de 1883 a 1902.",
+     "Dos miembros de su parlamento, el Volksraad, le propusieron la idea. El veintiséis de marzo de 1898 proclamó una reserva de caza entre los ríos Sabie y Crocodile. Su objetivo era frenar la caza y proteger a los animales que quedaban. Cuatro años antes ya había apartado una reserva más pequeña en Pongola, cerca de la frontera suazi. La guerra con Gran Bretaña pronto dejó la reserva en suspenso, y quedó casi olvidada hasta que la nueva administración británica la proclamó de nuevo. En 1926 una ley del parlamento la convirtió en el Parque Nacional Kruger, el primer parque nacional de Sudáfrica."
+    ],
+    "title": "Puerta Paul Kruger"
+   },
+   "2": {
+    "line": "Delante de ti está Skukuza, la sede del parque y su mayor campamento de descanso.",
+    "title": "Skukuza, el primer guarda"
+   },
+   "3": {
+    "line": "Delante de ti, cerca del campamento, está el río Sabie, que antes cruzaba el viejo ferrocarril de Selati.",
+    "title": "Trenes de vacaciones en la línea de Selati"
+   },
+   "4": {
+    "line": "A tu alrededor está la Biblioteca y Museo Conmemorativo Stevenson-Hamilton, construida en 1961.",
+    "title": "El guardabosques y el león"
+   },
+   "5": {
+    "line": "Junto a la carretera está la colina de Shirimantanga, a unos doce kilómetros al sur de Skukuza.",
+    "title": "Shirimantanga, el descanso del guarda"
+   },
+   "6": {
+    "line": "Junto a la carretera, tras una franja de árboles, está el río Sabie.",
+    "title": "La carretera del río Sabie"
+   },
+   "7": {
+    "line": "Delante de ti está el campamento de Lower Sabie, en la orilla sur del Sabie, en el sureste del parque.",
+    "title": "Lower Sabie y Sunset Dam"
+   },
+   "8": {
+    "line": "Junto a la carretera está la zona de Gomondwane, en el camino entre Lower Sabie y Crocodile Bridge.",
+    "title": "Gomondwane, la primera carretera"
+   },
+   "9": {
+    "line": "Delante de ti está el río Crocodile, el límite sur del parque.",
+    "title": "Crocodile Bridge"
+   }
+  },
+  "tagline": "Guardas, ríos y las primeras carreteras de Kruger",
+  "title": "Kruger Sur"
+ },
+ "kruger-southwest": {
+  "stops": {
+   "1": {
+    "line": "Delante de ti están los muros bajos de piedra de las ruinas de Albasini, los restos de un puesto comercial del siglo diecinueve.",
+    "paragraphs": [
+     "Delante de ti están los muros bajos de piedra de las ruinas de Albasini, los restos de un puesto comercial del siglo diecinueve. Están junto a la puerta Phabeni, a unos diez kilómetros de Hazyview. El parque abrió esta puerta en 2002, en parte para dar a los visitantes acceso al lugar. Mucho antes de que existiera el parque, viejas rutas comerciales cruzaban esta tierra. Muchas empezaban o terminaban en Lourenço Marques, el puerto que hoy es Maputo, en Mozambique. João Albasini nació en Lisboa en 1813. Llegó a la costa de África oriental siendo joven, a los diecisiete según una fuente y a los dieciocho según otra. Su padre era comerciante de marfil y le dejó mercancías para empezar. Desde la costa, el joven tejió una red de rutas comerciales que llegaba tierra adentro hasta el Lowveld. A mediados de los años cuarenta de ese siglo, este lugar era una de sus estaciones comerciales. Estaba en dos de las viejas rutas a la vez.",
+     "La malaria y la mosca tsetsé hacían mortal la tierra baja. Por eso comerciaba en invierno, cuando el riesgo era menor. Cada año sus cargas de ropa, cuentas, cuchillos y espejos iban tierra adentro. Volvían convertidas en marfil antes de que llegara el peligroso verano. En la costa, el marfil iba a los barcos de paso, a cambio de munición, mercancías y comida. Arriba, en la escarpa, los colonos bóeres acababan de fundar el pueblo de Ohrigstad. Albasini subía sus mercancías desde la costa, a través de la tierra de la mosca, hasta este puesto. Los colonos bajaban a caballo por la escarpa para recogerlas. Fue el primer comerciante portugués que trató con ellos. El puesto era famoso por su buen pan blanco, hecho con grano cultivado aquí mismo. Muchos lo consideran el primer hogar de un europeo en el Lowveld. Albasini se quedó solo unos dos años, atraído por los pueblos que crecían en la escarpa. En 1847 ya tenía una granja cerca de Ohrigstad, con una tienda propia. Desde 1858 fue vicecónsul de Portugal en la república bóer. También estableció un correo mensual entre la república y la costa."
+    ],
+    "title": "El puesto del comerciante"
+   },
+   "2": {
+    "line": "A tu alrededor está Pretoriuskop, el campamento de descanso más antiguo de Kruger.",
+    "title": "Pretoriuskop, el campamento más antiguo"
+   },
+   "3": {
+    "line": "Alrededor del campamento se alzan lisos domos de granito.",
+    "title": "Domos de granito y hierba agria"
+   },
+   "4": {
+    "line": "Delante de ti está la H2-2, conocida como la Voortrekker Road, que va hacia el sureste desde Pretoriuskop.",
+    "title": "La Voortrekker Road"
+   },
+   "5": {
+    "line": "Junto a la carretera se alza Ship Mountain, de seiscientos sesenta y dos metros de altura.",
+    "title": "Ship Mountain"
+   },
+   "6": {
+    "line": "A tu alrededor está el área de pícnic de Afsaal, en la antigua ruta de carretas de Pretoriuskop hacia Malelane.",
+    "title": "Jock of the Bushveld"
+   }
+  },
+  "tagline": "El campamento más antiguo de Kruger, granito ancestral y el camino de carretas de Jock"
  },
  "kv17": {
   "stops": {
@@ -8707,6 +9412,32 @@
   },
   "tagline": "El santuario de Atenea y el castillo de los caballeros sobre la bahía",
   "title": "Acrópolis de Lindos"
+ },
+ "lions-head-signal-hill": {
+  "stops": {
+   "1": {
+    "line": "Delante de ti se alza el pico afilado y rocoso de Lion’s Head, de seiscientos sesenta y nueve metros de altura.",
+    "paragraphs": [
+     "Delante de ti se alza el pico afilado y rocoso de Lion’s Head, de seiscientos sesenta y nueve metros de altura. Desde el pico, una cresta larga y más baja corre hacia el norte, hacia el mar, Signal Hill. Vistos juntos desde la ciudad, parecen un león tumbado, o una esfinge. Los colonos neerlandeses llamaron al pico Leeuwen Kop, la Cabeza del León, y a la cresta Leeuwen Staart, la Cola del León. La cresta también se llama Lion’s Rump, la grupa del león. Los marineros ingleses tenían su propio nombre para el pico, el Pan de Azúcar.",
+     "Estas laderas tuvieron una vez su propia fiebre del oro. En septiembre de 1886, una carta a un periódico de Ciudad del Cabo hablaba de un hombre que trabajaba una concesión bajo Lion’s Head y había encontrado oro. Un consorcio de buscadores ya excavaba en una granja de estas laderas bajas. Abrieron un pozo y sacaron cuarzo duro, salpicado de puntitos que esperaban que fueran oro. Un torno subía la roca, y el pozo bajó casi treinta metros. La primera muestra pequeña enviada a Londres mostró un poco de oro y algo más de plata. Pero un periódico advirtió que una prueba tan pequeña solo demostraba que los metales estaban ahí, no que fueran rentables. Para convencer a los escépticos, un comisionado del gobierno vino a ver cómo se volaba la roca. Selló los sacos con su sello oficial, y se enviaron a Europa para analizarlos. Los resultados fueron una amarga decepción. Un informe de la época decía que la roca no tenía ni rastro de nada parecido al oro. El consorcio se disolvió en 1891. El pozo abierto siguió allí sesenta años. Solo se rellenó en 1951, después de que un bombero casi se cayera dentro. Lo único que queda es una hondonada poco profunda en el suelo y unas cuantas terrazas viejas."
+    ],
+    "title": "Un león tumbado"
+   },
+   "2": {
+    "line": "Sobre ti, Lion’s Head está hecho por capas.",
+    "title": "Granito y arenisca"
+   },
+   "3": {
+    "line": "Debajo de ti están la ciudad, el puerto y la bahía de la Mesa.",
+    "title": "Señales a la bahía"
+   },
+   "4": {
+    "line": "Aquí, en la Lion Battery, están los dos cañones del Noon Gun.",
+    "title": "El Noon Gun"
+   }
+  },
+  "tagline": "Un león agazapado, una fiebre del oro fallida y el Noon Gun",
+  "title": "Lion’s Head y Signal Hill"
  },
  "little-petra": {
   "stops": {
@@ -9369,6 +10100,36 @@
   },
   "tagline": "Una fortaleza andalusí sobre el teatro romano de Málaga",
   "title": "Alcazaba y Gibralfaro de Málaga"
+ },
+ "mapungubwe": {
+  "stops": {
+   "1": {
+    "line": "A tu alrededor está Mapungubwe, una tierra caliente y seca de colinas de arenisca, baobabs y matorral espinoso cerca del río Limpopo.",
+    "paragraphs": [
+     "A tu alrededor está Mapungubwe, una tierra caliente y seca de colinas de arenisca, baobabs y matorral espinoso cerca del río Limpopo. Hace unos ochocientos años, este valle era el centro de un reino. En palabras de la UNESCO, ningún reino del subcontinente llegó a ser más grande, hasta que su gente se marchó en el siglo catorce. Creció donde se juntan dos ríos, el Limpopo y el Shashe. Aquí se cruzaban rutas de norte a sur y de este a oeste, y eso permitió al reino controlar el comercio. El oro y el marfil salían hacia la costa de África oriental, y de allí cruzaban el océano Índico. Volvían cuentas de vidrio, telas y cerámica vidriada.",
+     "El nombre suele traducirse como el lugar, o la colina, de los chacales. En venda, la palabra para chacal es phunguwe. Todo el paisaje, con tres capitales y las tierras que las rodean, es Patrimonio Mundial desde 2003. El parque nacional que lo rodea se proclamó en 1998. Abrió con el nombre de Mapungubwe en septiembre de 2004.",
+     "El edificio que tienes al lado se diseñó para fundirse con estas rocas. Sus techos curvos son bóvedas finas hechas de baldosas, un método de construcción de unos seiscientos años. Las baldosas no son ladrillos cocidos. Se prensaron con tierra local, mezclada con un poco de cemento, cerca de la obra. Capas finas de baldosas se colocaron en curva, así que las bóvedas casi no necesitaron cimbras de madera ni acero. Después se colocó encima piedra local, que carga las bóvedas y las mantiene estables. Gente de la zona que estaba sin trabajo aprendió a fabricar las baldosas y a construir las bóvedas. Según una fuente, en un año se hicieron unas trescientas mil baldosas. Tres mojones huecos de piedra enmarcan el edificio, como los montones de piedras que antes marcaban rutas por el sur de África. En 2009 fue elegido Edificio Mundial del Año."
+    ],
+    "title": "Un reino en la encrucijada"
+   },
+   "2": {
+    "line": "Delante de ti está la colina Bambandyanalo.",
+    "title": "K2, la primera capital"
+   },
+   "3": {
+    "line": "Delante de ti está la colina de Mapungubwe, una colina de arenisca de cima plana y laderas empinadas.",
+    "title": "La colina de Mapungubwe"
+   },
+   "4": {
+    "line": "La cima no se dejó tal como la hizo la naturaleza.",
+    "title": "Construir en la colina"
+   },
+   "5": {
+    "line": "Debajo de ti se juntan dos ríos.",
+    "title": "La confluencia"
+   }
+  },
+  "tagline": "Un reino temprano, un rinoceronte de oro y la confluencia del Limpopo"
  },
  "marrakech-souks": {
   "stops": {
@@ -12215,6 +12976,94 @@
   },
   "tagline": "La reconstrucción de cuento de un castillo medieval por Viollet-le-Duc"
  },
+ "pilanesberg": {
+  "stops": {
+   "1": {
+    "line": "A tu alrededor se alzan por todos lados anillos de colinas, uno dentro de otro.",
+    "paragraphs": [
+     "A tu alrededor se alzan por todos lados anillos de colinas, uno dentro de otro. Estás dentro de la raíz desgastada de un volcán que se extinguió hace más de mil millones de años. Desde arriba, el parque es un círculo irregular de entre veintitrés y veintiocho kilómetros de diámetro. Sus colinas se elevan de trescientos a seiscientos metros sobre el llano bushveld. Los picos más altos, en el norte, llegan a casi mil setecientos metros sobre el nivel del mar. El parque abarca unos quinientos setenta kilómetros cuadrados. Dieciséis arroyos principales bajan de las colinas, saliendo del centro como radios de una rueda. Las rocas variadas dan un terreno muy diverso, desde pastizales abiertos hasta laderas empinadas, afloramientos rocosos y gargantas boscosas. Es uno de los mayores complejos volcánicos de este tipo del mundo, conocido por sus rocas y minerales poco comunes. Las rocas principales son sienitas, entre ellas un tipo claro llamado foyaíta.",
+     "Cómo se formaron los anillos aún se debate. La imagen clásica es la de un volcán altísimo cuyo suelo se agrietó en anillos, mientras el magma se colaba en las grietas. Según un relato, el viejo volcán, en su apogeo, medía unos siete mil metros. Después la erosión desgastó la montaña y dejó en pie las franjas más duras como crestas. Desde esa óptica, ves un corte de las cañerías bajo el volcán, no un cráter. Un geólogo de la Universidad Wits sostiene que las franjas son demasiado anchas para ser grietas anulares. Él ve un cuerpo poco profundo con forma de platillo, rellenado una y otra vez desde abajo. Cada colina tiene su propio nombre. Lenong debe su nombre a las águilas, y Thaba ya Ditshwene por los babuinos. El edificio que tienes al lado era el juzgado del distrito, construido en 1936. Las colinas llevan el nombre de Pilane, un jefe del pueblo kgatla en el siglo diecinueve."
+    ],
+    "title": "Dentro de un viejo volcán"
+   },
+   "2": {
+    "line": "Delante de ti está la presa de Mankwe, la mayor masa de agua que permanece en el parque todo el año.",
+    "title": "La presa de Mankwe"
+   },
+   "3": {
+    "line": "Delante de ti hay un monte que parece intacto, pero casi todo fue antes tierra de cultivo.",
+    "title": "Operación Génesis"
+   },
+   "4": {
+    "line": "Delante de ti está la presa de Tilodi, en un valle habitado mucho antes que las granjas y el parque.",
+    "title": "Antiguos kraales"
+   }
+  },
+  "tagline": "Los anillos de un antiguo volcán y el regreso de los Cinco Grandes",
+  "title": "Parque Nacional de Pilanesberg"
+ },
+ "pilgrims-rest": {
+  "stops": {
+   "1": {
+    "line": "Delante de ti está la calle principal de Pilgrim’s Rest, con sus tejados de chapa, sus porches de madera y sus viejas fachadas de tiendas.",
+    "paragraphs": [
+     "Delante de ti está la calle principal de Pilgrim’s Rest, con sus tejados de chapa, sus porches de madera y sus viejas fachadas de tiendas. Todo el pueblo goza de protección patrimonial de la provincia. Empezó como una carrera por el oro en un arroyo fangoso.",
+     "La primera fiebre del oro de Sudáfrica estalló en 1873, unos kilómetros al este, en Mac Mac. Había aparecido oro rentable cerca de una cascada en la granja Geelhoutboom, junto a Sabie. El presidente Burgers, del Transvaal, vino a ver las excavaciones. Llamó al campamento Mac Mac, según un relato, por los muchos escoceses que tenían concesiones allí. El campamento pronto se llenó. Un buscador, Alec Patterson, se fue a buscar a otra parte. Empujó todo lo que tenía por estas colinas en una carretilla, así que la gente lo llamó Wheelbarrow Patterson. En el pequeño arroyo de este valle, que baja hasta el río Blyde, encontró oro abundante. Intentó guardárselo para él. Luego otro buscador, William Trafford, dio con oro en el mismo arroyo. Trafford corrió a la oficina del comisario del oro en Mac Mac para registrar su hallazgo, y la noticia se extendió.",
+     "El veintidós de septiembre de 1873 el valle fue declarado campo aurífero. A finales de ese año, unos mil quinientos buscadores trabajaban unas cuatro mil concesiones. La tradición dice que Trafford le puso nombre al lugar. Tras meses recorriendo las montañas sin nada que mostrar, su peregrinaje había terminado, y el peregrino había llegado a su descanso. Los buscadores llamaron a sus tramos de arroyo Starvation Gully, Poverty Creek, Breakneck Gully y Golden Point. El servicio de museos calcula que en los primeros siete años salió oro por valor de dos millones de rands. Nunca tuvo la escala de California o de Australia, pero durante un tiempo tuvo a Sudáfrica en vilo."
+    ],
+    "title": "Oro en el arroyo"
+   },
+   "2": {
+    "line": "Delante de ti está el Royal Hotel, entre los edificios de madera y hierro del viejo campamento.",
+    "paragraphs": [
+     "Delante de ti está el Royal Hotel, entre los edificios de madera y hierro del viejo campamento. En los primeros años aquí no había calle, solo tiendas de campaña a lo largo del arroyo. Los buscadores sacaban grava del lecho del arroyo y de sus orillas. La lavaban en canaletas y cunas oscilantes. Las normas de un campo aurífero prohibían trabajar de noche y en el sabbat. El campamento tenía tres partes, el campamento alto, el medio y el bajo, y este era su centro social y comercial.",
+     "Hacia 1896 casi todas las tiendas habían dejado paso a edificios de verdad. Se construían con madera y chapa ondulada, el estilo que ves a lo largo de esta calle. Todo tenía que venir de lejos. El camino desde la bahía de Delagoa era solo una pista, y las carretas de bueyes subían a duras penas por la tierra de fiebres del Lowveld. Por ahí llegaba el equipo de minería, y los lingotes de oro salían en diligencia hacia Lydenburg y Pretoria. Una casa museo de esta calle muestra cómo se amueblaba un hogar así a finales de la época victoriana, de 1880 a 1900. En su sala hay dos sillas sin brazos, hechas para mujeres con amplias faldas victorianas. Esas casas no tenían cañerías dentro, y las pocas que tenían electricidad la usaban solo para lámparas."
+    ],
+    "title": "De las tiendas a la chapa"
+   },
+   "3": {
+    "line": "A tu alrededor hay un pueblo que pronto pasó de los buscadores a una compañía.",
+    "paragraphs": [
+     "A tu alrededor hay un pueblo que pronto pasó de los buscadores a una compañía. El bateo solo dura mientras queda oro suelto en la grava. Hacia 1877 el oro fácil se estaba acabando, y muchos buscadores se marcharon. El oro que quedaba estaba encerrado en la roca, y sacarlo exigía máquinas y química que ningún buscador por sí solo podía pagar. Tras la guerra de 1880 y 1881, el gobierno restaurado del Transvaal otorgó concesiones para recaudar dinero y crear industrias. En 1881 un financiero londinense, David Benjamin, obtuvo aquí los derechos mineros. Ofreció mil libras al año, y pagó a los buscadores que quedaban por sus concesiones. A mediados de la década de 1890 las compañías mineras se fusionaron en una sola, Transvaal Gold Mining Estates. Cotizaba en la Bolsa de Londres.",
+     "El momento era malo, porque una plaga del ganado, la peste bovina, estaba matando a los bueyes que tiraban de cada carga. La respuesta de la compañía fue la electricidad. Su ingeniero propuso un tranvía eléctrico para llevar el mineral partido desde las explotaciones hasta una nueva planta central de tratamiento. La planta, donde se trituraba el mineral, se construyó en 1897. El tranvía iba por vías estrechas, primero a lo largo de unos trece kilómetros y después de unos veinte. Costaba menos por tonelada que las carretas de bueyes, y funcionaba casi con cualquier tiempo. Postes de hierro fundido junto a la carretera, bajo Robber’s Pass, sostenían antes su línea eléctrica aérea. La energía venía de pequeñas centrales hidroeléctricas, y desde 1911 de la central de Belvedere, en el río Blyde. Pilgrim’s Rest fue la segunda ciudad del sur de África con alumbrado público eléctrico, después de Kimberley."
+    ],
+    "title": "La compañía toma el control"
+   },
+   "4": {
+    "line": "A tu alrededor está el viejo cementerio, en una ladera empinada e incómoda.",
+    "paragraphs": [
+     "A tu alrededor está el viejo cementerio, en una ladera empinada e incómoda. Según el museo, nadie planeó un cementerio aquí. La leyenda cuenta que un hombre de las excavaciones fue condenado por robar en las tiendas y desterrado. Unos días después lo vieron en esta colina. Lo mataron a tiros y lo enterraron en ese mismo lugar. Pronto murieron otras dos personas y las sepultaron cerca, y así empezó el cementerio.",
+     "Todas las tumbas miran hacia el mismo lado menos una. La Tumba del Ladrón está atravesada respecto a sus vecinas, de espaldas al amanecer. Lleva una cruz y las palabras Robbers Grave. El museo dice que se colocó de norte a sur para marcarlo como ladrón para siempre. Otras versiones dicen que robó una carretilla, o que fue linchado. La versión más completa habla de dos amigos que volvían borrachos de una fiesta. Uno sospechó que el otro le había quitado la bolsa de oro, y lo mató de un tiro. Ya sobrio, encontró la bolsa en su propia tienda. Nadie sabe qué historia es la verdadera."
+    ],
+    "title": "La Tumba del Ladrón"
+   },
+   "5": {
+    "line": "A tu alrededor está el pueblo donde los buscadores tenían su propio periódico.",
+    "paragraphs": [
+     "A tu alrededor está el pueblo donde los buscadores tenían su propio periódico. El primer periódico impreso en los campos auríferos fue el Gold News, en enero de 1874. Pronto pasó a llamarse Gold Fields Mercury, con W. J. Phelan como director. Nadie sabe en qué edificio se imprimía. En 1875, según el museo, Phelan criticó al gobierno del presidente Burgers y apoyó a los buscadores. En 1876 fue más lejos, con un editorial contra el doctor John Scoble, el comisario del oro. Scoble lo llevó a juicio. A Phelan le impusieron una multa de veintisiete libras y diez chelines y dos semanas de cárcel. Los buscadores celebraron enseguida una reunión, marcharon a la cárcel y lo soltaron. Lo hicieron desafiando abiertamente al comisario y a su policía. El museo lo resume en una frase. La libertad de expresión y de prensa había ganado."
+    ],
+    "title": "Un periódico y una fuga de la cárcel"
+   },
+   "6": {
+    "line": "A tu alrededor hay un pueblo al que también llegó la guerra sudafricana.",
+    "paragraphs": [
+     "A tu alrededor hay un pueblo al que también llegó la guerra sudafricana. Al final de la guerra, a los comandos bóeres les faltaba dinero con urgencia para comprar provisiones. Aquí, en el taller de la mina, acuñaron sus propias libras de oro. El general Muller pidió la aprobación del presidente en funciones, Schalk Burger, y del gobierno bóer en campaña. En marzo de 1902 se instaló una ceca de campaña, a cargo de un oficial de veinticuatro años, Andries Pienaar.",
+     "Para acuñar hacían falta cuatro máquinas. Un torno daba forma a los cuños, unos rodillos aplanaban el oro, un punzón cortaba los discos y una prensa los estampaba. La mina las tenía, pero el torno eléctrico había que moverlo a mano. Para hacer los cuños se extendía cera de abeja sobre el acero, y el diseñador dibujaba en ella en escritura especular. Se echaba ácido gota a gota para grabar el dibujo en el metal. Un cuño decía Een Pond, una libra, y el otro ZAR 1902. Las monedas se conocieron como Veldpond, la libra de campaña. Las estimaciones de cuántas se hicieron van de unas quinientas treinta a unas seiscientas cincuenta. Cada una era un poco distinta, por lo tosco de la acuñación, y están entre las monedas más raras de Sudáfrica."
+    ],
+    "title": "La guerra y la libra de campaña"
+   },
+   "7": {
+    "line": "Delante de ti está, una vez más, la calle principal.",
+    "paragraphs": [
+     "Delante de ti está, una vez más, la calle principal. El pueblo subió y cayó con las minas. De 1930 a 1950 sacaron de media unas trescientas mil toneladas de mineral al año. En la década de 1950 eso bajó a unas cincuenta mil. En los buenos tiempos llegó a haber aquí dieciséis almacenes generales. Los tiempos duros llegaron con mineral pobre, terreno inestable, falta de trabajadores e inundaciones. La minería terminó aquí a principios de la década de 1970.",
+     "Los viejos edificios apenas habían cambiado, así que se conservó todo el pueblo en vez de derribarlo. En 1986 llegó la protección patrimonial de la provincia. Un almacén general de la calle está montado como era una tienda así entre 1930 y 1950. El Central Garage lo levantó Paul Ahlers en 1924. Unos kilómetros al norte está Alanglade, construida en 1915 como casa del director general de la mina. Los directores vivieron allí hasta 1972, cuando se suspendió la minería. Junto al arroyo, un museo de las excavaciones marca el lugar donde buscadores de todo el mundo venían a jalonar sus concesiones."
+    ],
+    "title": "Un pueblo conservado entero"
+   }
+  },
+  "tagline": "Oro en el arroyo, un pueblo de chapa y la Tumba del Ladrón",
+  "title": "Pilgrim’s Rest"
+ },
  "pisa-piazza-dei-miracoli": {
   "stops": {
    "1": {
@@ -14148,6 +14997,54 @@
   "tagline": "El templo de Poseidón en el acantilado, en la punta del Ática",
   "title": "Templo de Poseidón, Sunión"
  },
+ "soweto-hector-pieterson": {
+  "stops": {
+   "1": {
+    "line": "Estás en el extremo oeste de la calle Vilakazi, en Orlando West, Soweto.",
+    "paragraphs": [
+     "Estás en el extremo oeste de la calle Vilakazi, en Orlando West, Soweto. El nombre Soweto es una forma abreviada de South Western Townships, los municipios del suroeste. El ayuntamiento convocó un concurso para dar un solo nombre a los municipios al suroeste de Johannesburgo. Soweto se usó por primera vez en 1963. Después de 1976, el nombre se conoció en todo el mundo. Soweto creció hasta ser la mayor ciudad negra de Sudáfrica. En 2002 pasó a formar parte de la ciudad de Johannesburgo.",
+     "Orlando, el barrio que te rodea, fue una de las primeras partes de lo que llegó a ser Soweto. Sus primeras casas se levantaron a principios de la década de 1930, en parte de una granja llamada Klipspruit. Recibió el nombre de Edwin Orlando Leake, un concejal de Johannesburgo que había sido alcalde. Durante décadas, a los residentes negros de aquí se les trató como trabajadores temporales de la ciudad. Bajo esa política, no podían ser dueños de sus casas en Soweto. Muchas familias mejoraron y ampliaron después sus pequeñas casas.",
+     "La calle lleva el nombre de Benedict Wallet Vilakazi, poeta, novelista y erudito zulú que vivió aquí. Nació en 1906 en la misión de Groutville, cerca de KwaDukuza, en la actual KwaZulu-Natal. Su colección de poemas en zulú fue la primera que se imprimió. Sus poemas llevaron la rima y el metro al verso zulú, junto a la tradición más antigua de la poesía de alabanza. Trabajando en la Universidad Wits, fue coautor de un diccionario de zulú e inglés. En 1946 recibió un doctorado. Ningún sudafricano negro lo había obtenido antes. También fue el primer profesor negro del país que dio clase a estudiantes universitarios blancos, allí en Wits. Murió en Johannesburgo en 1947, a los cuarenta y un años."
+    ],
+    "title": "Una calle con historia"
+   },
+   "2": {
+    "line": "En 1976, este barrio fue el centro de una protesta estudiantil por la lengua de enseñanza.",
+    "paragraphs": [
+     "En 1976, este barrio fue el centro de una protesta estudiantil por la lengua de enseñanza. Las escuelas para alumnos negros se regían entonces por la Ley de Educación Bantú de 1953, que separaba la educación por razas. Antes de esa ley, nueve de cada diez escuelas negras de Sudáfrica eran escuelas de misión subvencionadas. Casi todas esas escuelas misioneras cerraron. Un decreto de 1974 impuso el afrikáans junto al inglés como lengua de enseñanza en las escuelas negras. Así, materias como matemáticas y estudios sociales se darían en afrikáans.",
+     "El treinta de abril de 1976, los alumnos de la Orlando West Junior School fueron a la huelga. El trece de junio, los estudiantes formaron un Comité de Acción. Luego fue el Consejo de Representantes Estudiantiles de Soweto, y planeó una marcha pacífica para el dieciséis de junio. Los maestros de Soweto también apoyaron la marcha, cuando el comité insistió en la disciplina y la acción pacífica."
+    ],
+    "title": "La orden del afrikáans"
+   },
+   "3": {
+    "line": "Delante de ti está el Monumento a Hector Pieterson.",
+    "paragraphs": [
+     "Delante de ti está el Monumento a Hector Pieterson. Recuerda la protesta estudiantil del dieciséis de junio de 1976. Esa mañana, columnas de estudiantes salieron de sus escuelas rumbo a un mitin en el estadio de Orlando. Las estimaciones de cuántos eran van de unos tres mil a más de veinte mil. La policía usó gas lacrimógeno y después munición real, y murieron estudiantes. Hector Pieterson, de doce años, es el más conocido. Una foto de prensa lo mostró mientras se lo llevaban en brazos, y periódicos de todo el mundo la publicaron. Su apellido se escribe mal a menudo, e incluso aparece como Pietersen en su lápida. Su familia dice que la forma correcta es Pieterson.",
+     "El museo junto al monumento abrió el dieciséis de junio de 2002. Fue uno de los primeros museos de Soweto. Lo pagaron el gobierno nacional y el ayuntamiento de Johannesburgo. Los arquitectos fueron Mashabane Rose Associates. La gente del lugar pidió un edificio acorde con las casitas de ladrillo rojo de alrededor. Por eso está hecho del mismo ladrillo rojo visto. Un autor que escribía para la ciudad comparó el vestíbulo con una catedral. Tiene un techo de doble altura, ventanas altas y estrechas, suelos de madera desnuda y altos muros de ladrillo. Desde allí, unas rampas suben a los visitantes por una serie de espacios enlazados. Al final de cada rampa, una ventana enmarca un lugar de aquel día. Entre los sitios que puedes distinguir están el estadio de Orlando y la comisaría del barrio. En su corazón hay un patio tranquilo donde están grabados los nombres de los muertos. Todo el lugar es Sitio de Patrimonio Nacional. El museo se diseñó para guardar testimonios orales, fotografías, películas y documentos sobre 1976.",
+     "Cada año, el dieciséis de junio es el Día de la Juventud, festivo nacional en Sudáfrica. Antes se llamaba Día de Soweto."
+    ],
+    "title": "El dieciséis de junio"
+   },
+   "4": {
+    "line": "Delante de ti está el número 8115 de la calle Vilakazi, donde Nelson Mandela vivió de 1946 a 1962.",
+    "paragraphs": [
+     "Delante de ti está el número 8115 de la calle Vilakazi, donde Nelson Mandela vivió de 1946 a 1962. Su primera esposa, la enfermera Evelyn Mase, compartió la casa con él en esos primeros años. Es una casa de ladrillo rojo de una sola planta construida en 1945. A las casas como esta la gente las llama cajas de cerillas. Casi todo Soweto se construyó con casitas de cuatro habitaciones, viviendas baratas para trabajadores negros.",
+     "Después de 1948, un instituto nacional de investigación de la construcción trazó planos de casas estándar para los nuevos municipios. El más conocido fue el NE 51/6. NE significaba Non-European, no europeo, y cincuenta y uno, 1951. Muchas de las ideas vinieron de Douglas Calderwood, un joven arquitecto del instituto. Las casas en sí probablemente las dibujó otro joven arquitecto de allí, Barrie Biermann. Más tarde se hizo conocido por sus estudios sobre los edificios holandeses del Cabo, y el plano recuerda la vieja casa de campo del Cabo. Tenía dos dormitorios, una sala y una cocina bajo un sencillo tejado a dos aguas. El retrete estaba fuera, al fondo de la parcela. Los muros eran bloques finos sobre una zapata de hormigón poco profunda, bajo planchas de chapa ondulada. Una versión más grande, la NE 51/9, añadía un baño interior. Otra, la NE 51/7, unía dos de las casas estándar en un par adosado.",
+     "Los muros del número 8115 aún muestran agujeros de bala, y la fachada tiene marcas de quemaduras de ataques con cócteles molotov. Cuando Mandela fue liberado en 1990, volvió aquí. Funcionarios del gobierno le habían instado a vivir en un lugar más seguro. En un mitin en Soweto celebrado en su honor, empezó diciendo que por fin estaba en casa. Volvió a mudarse a los once días. Más tarde lo llamó el punto central de su mundo. En 1997 la cedió al Soweto Heritage Trust para que pudiera convertirse en museo. En 1999 fue declarada Sitio de Patrimonio Nacional. Se restauró entre 2008 y 2009. Su apertura como museo en 1997 ayudó a convertir Soweto en uno de los lugares más visitados del país."
+    ],
+    "title": "Número 8115"
+   },
+   "5": {
+    "line": "Delante de ti está la casa del arzobispo Desmond Tutu y de su esposa, Leah.",
+    "paragraphs": [
+     "Delante de ti está la casa del arzobispo Desmond Tutu y de su esposa, Leah. Es una vivienda privada, no un museo, y la señala una placa azul de patrimonio. Los Tutu se mudaron aquí en 1975, el año en que él fue nombrado deán de la catedral de Santa María de Johannesburgo. Ningún hombre negro había ocupado ese cargo antes que él. Podría haber vivido en la casa del deán en un barrio blanco, pero eligió Orlando West. Cuando llegaron, en Soweto vivían más de un millón de personas. Había más o menos un teléfono público por cada veintiséis mil residentes. Se marchó para servir como obispo de Lesoto. Más tarde la familia volvió a esta misma casa. En 1981 también fue rector de la iglesia de San Agustín, aquí en Orlando West. Desde 1986 dirigió la Iglesia anglicana del sur de África como arzobispo de Ciudad del Cabo. Ningún africano negro había ocupado ese puesto antes que él. En 1990 el arquitecto Jo Noero amplió la casa.",
+     "Mientras esta era su casa, Tutu ganó el Premio Nobel de la Paz, en 1984. El comité Nobel destacó su papel al unir a la gente tras una lucha pacífica para acabar con el apartheid. Después presidió la Comisión de la Verdad y la Reconciliación. Mandela recibió el Premio Nobel de la Paz en 1993, compartido con el presidente F. W. de Klerk. Así que esta calle tan corta fue el hogar de dos ganadores del Premio Nobel de la Paz."
+    ],
+    "title": "Dos premios Nobel"
+   }
+  },
+  "tagline": "La calle Vilakazi, el 16 de junio de 1976 y dos premios Nobel"
+ },
  "sphinx-valley-temples": {
   "stops": {
    "1": {
@@ -14451,6 +15348,48 @@
   },
   "tagline": "Monasterio ortodoxo griego construido en un acantilado",
   "title": "Monasterio de Sümela"
+ },
+ "table-mountain": {
+  "stops": {
+   "1": {
+    "line": "Sobre ti está la Montaña de la Mesa, el emblema de cima plana que domina la ciudad de Ciudad del Cabo.",
+    "paragraphs": [
+     "Sobre ti está la Montaña de la Mesa, el emblema de cima plana que domina la ciudad de Ciudad del Cabo. Su cumbre llana mide unos tres kilómetros de un lado a otro, con acantilados escarpados por todas partes. A la izquierda, mirándola de frente, se alza el Devil’s Peak, y a la derecha está Lion’s Head. Junto con Signal Hill, rodean el centro de la ciudad y el puerto como las gradas de un anfiteatro.",
+     "Un nombre antiguo de la montaña es Hoerikwaggo. Suele traducirse como montaña en el mar. Para los barcos, la montaña era una señal. Los marineros la usaban para saber dónde estaban en aguas que no conocían. También significaba seguridad, descanso y un lugar donde abastecerse. La gente conocía esta montaña mucho antes de que llegara ningún barco. Los arqueólogos sitúan su presencia aquí unos treinta mil años atrás, en la Edad de Piedra. En 1503 el navegante portugués António de Saldanha hizo la primera subida registrada. La llamó Taboa do Cabo, la Mesa del Cabo. El nombre ha quedado desde entonces en todos los idiomas, del afrikáans Tafelberg al inglés Table Mountain."
+    ],
+    "title": "La montaña en el mar"
+   },
+   "2": {
+    "line": "Sobre ti, los cables suben por el acantilado hasta la estación superior, a mil sesenta y siete metros.",
+    "title": "Un teleférico hasta arriba"
+   },
+   "3": {
+    "line": "Debajo de ti están la ciudad y la bahía de la Mesa, vistas desde el extremo oeste de la meseta.",
+    "title": "En lo alto de la mesa"
+   },
+   "4": {
+    "line": "Delante de ti, al suroeste, una muralla de acantilados recorre la costa atlántica.",
+    "title": "Una cadena de montañas"
+   },
+   "5": {
+    "line": "Bajo tus pies está la roca que forma la cima de la montaña, una arenisca muy dura llena de cuarzo.",
+    "title": "Por qué la cima es plana"
+   },
+   "6": {
+    "line": "A tu alrededor, muchos días, una nube blanca se posa en la cumbre y se derrama por el borde.",
+    "title": "El mantel"
+   },
+   "7": {
+    "line": "A tu alrededor están los arbustos bajos y resistentes del fynbos, del afrikáans para arbusto fino.",
+    "title": "El jardín más rico de la Tierra"
+   },
+   "8": {
+    "line": "Debajo de ti está la gran hendidura en el frente de la montaña, la garganta de Platteklip, que significa garganta de piedra plana.",
+    "title": "La garganta de Platteklip"
+   }
+  },
+  "tagline": "Teleférico, cima plana y la nube del mantel",
+  "title": "La Montaña de la Mesa"
  },
  "taormina": {
   "stops": {
@@ -14957,6 +15896,35 @@
   "tagline": "La legendaria ciudad de la Ilíada de Homero y sus murallas",
   "title": "Troya"
  },
+ "tsitsikamma-storms-river": {
+  "stops": {
+   "1": {
+    "line": "A tu alrededor está Tsitsikamma, una costa de acantilados escarpados, roca áspera y espeso bosque nativo que baja hasta el mar.",
+    "paragraphs": [
+     "A tu alrededor está Tsitsikamma, una costa de acantilados escarpados, roca áspera y espeso bosque nativo que baja hasta el mar. El nombre viene de la lengua khoekhoe. Suele traducirse como el lugar de mucha agua, aunque también se proponen otros significados. La costa protegida se extiende unos ochenta kilómetros, con Nature’s Valley en su extremo oeste. Detrás se alzan las montañas, con fynbos en los valles altos y bosque alto en las hondas gargantas de los ríos. En 2009 se unió al parque de Wilderness y a otras tierras para formar el Parque Nacional Garden Route. Esta parte de la costa es poco común en África, porque aquí puede llover en cualquier mes del año.",
+     "El mar que tienes delante también está protegido. En 1962, una conferencia mundial sobre parques nacionales pidió a los gobiernos que crearan reservas en el mar. Sudáfrica respondió con Tsitsikamma. Su declaración en 1964 la convirtió en el primer parque marino de toda África. La reserva recorre unos sesenta kilómetros de costa y se adentra más de cinco kilómetros en el mar. En 1983, el límite marino frente a parte de la costa se amplió hasta tres millas náuticas. Casi toda la reserva está cerrada a la pesca. Los altos acantilados y el mar bravo siempre habían alejado a la mayoría de los pescadores, y esa fue una de las razones de la elección. Peces de línea muy pescados en otros sitios, como el steenbras rojo, el roman y el dageraad, pueden criar aquí en paz. Para los científicos, eso la convierte en una vara de medir de cómo es una costa sana. Ballenas jorobadas y ballenas francas australes pasan frente a esta costa, y grupos de delfines suelen surfear las olas. Aves marinas como los cormoranes del Cabo, los charranes y los ostreros recorren las rocas y las olas. El bosque y el estuario son el hogar de dos aves especiales, el turaco de Knysna y el avesol africano."
+    ],
+    "title": "Donde el bosque se encuentra con el mar"
+   },
+   "2": {
+    "line": "Junto al sendero está la cueva Strandloper, uno de los abrigos rocosos del camino hacia la desembocadura.",
+    "title": "La cueva Strandloper"
+   },
+   "3": {
+    "line": "Delante de ti está el puente colgante principal, tendido sobre la desembocadura del Storms River.",
+    "title": "El puente colgante"
+   },
+   "4": {
+    "line": "A tu alrededor hay bosque nativo, parte de una franja continua de unos seiscientos kilómetros cuadrados dentro del parque.",
+    "title": "El bosque de los leñadores"
+   },
+   "5": {
+    "line": "Desde aquí, hacia el oeste por la costa, sale el Otter Trail.",
+    "title": "El inicio del Otter Trail"
+   }
+  },
+  "tagline": "Bosque, mar y el puente del Storms River"
+ },
  "udayas": {
   "stops": {
    "1": {
@@ -15136,6 +16104,36 @@
   },
   "tagline": "El obelisco más grande jamás empezado, y abandonado",
   "title": "El obelisco inacabado y las canteras de granito de Asuán"
+ },
+ "va-waterfront": {
+  "stops": {
+   "1": {
+    "line": "Delante de ti está la pequeña torre roja del reloj, al borde del Alfred Basin.",
+    "paragraphs": [
+     "Delante de ti está la pequeña torre roja del reloj, al borde del Alfred Basin. Se levantó en 1882 como oficina del capitán del puerto, que dirigía el tráfico de barcos. El estilo es gótico victoriano, con ventanas apuntadas. El reloj llegó en barco desde Edimburgo. Abajo, a nivel de la calle, había un instrumento para leer la marea. Indicaba al personal del puerto el nivel del agua para los barcos que entraban o salían. Arriba, en el segundo piso, hay una sala llena de espejos. Los espejos permitían al capitán abarcar todo el puerto en actividad desde un solo punto. El rojo de las paredes no es una suposición. Se igualó con cuidado a escamas de la primera pintura. En un momento la torre empezó a inclinarse, unos cincuenta milímetros, antes de que se detuviera el movimiento. Fue declarada monumento nacional en agosto de 1978.",
+     "El puerto que la rodea es antiguo. Jan van Riebeeck llegó en 1652, y dos años después levantó aquí un modesto embarcadero de madera. Sirvió como estación de abastecimiento para los barcos de la Compañía Neerlandesa de las Indias Orientales. Esos barcos cargaban aquí agua dulce y comida, en el largo viaje a Java y Batavia."
+    ],
+    "title": "La torre roja del reloj"
+   },
+   "2": {
+    "line": "Al otro lado del agua está el dique seco Robinson, parte de la sección más antigua de este puerto.",
+    "title": "El puerto que construyeron las tormentas"
+   },
+   "3": {
+    "line": "Delante de ti hay un largo edificio de piedra que nació como la prisión del Breakwater.",
+    "title": "La prisión del Breakwater"
+   },
+   "4": {
+    "line": "Delante de ti hay cuatro figuras de bronce, un poco más altas que el tamaño natural.",
+    "title": "Nobel Square"
+   },
+   "5": {
+    "line": "Delante de ti se alza el viejo silo de grano, cincuenta y siete metros de hormigón.",
+    "title": "El silo de grano"
+   }
+  },
+  "tagline": "Torre del reloj, puerto de presidiarios, Nobel Square, silo de grano",
+  "title": "El V&A Waterfront"
  },
  "valencia-old-town": {
   "stops": {
@@ -15857,6 +16855,40 @@
   },
   "tagline": "Gigantes de tiza tallados en un mar desaparecido",
   "title": "Parque Nacional del Desierto Blanco, Farafra"
+ },
+ "winelands": {
+  "stops": {
+   "1": {
+    "line": "A tu alrededor está el Braak, el antiguo prado comunal en el corazón de Stellenbosch.",
+    "paragraphs": [
+     "A tu alrededor está el Braak, el antiguo prado comunal en el corazón de Stellenbosch. Este terreno abierto es más o menos tan grande como dos campos de rugby. Simon van der Stel, que gobernaba el Cabo, fundó la ciudad en 1679. El nombre lo honra y significa el bosque de Van der Stel. También mandó plantar muchos robles a lo largo de sus calles y alrededor de sus granjas. Por todos esos robles, la llaman Eikestad, la Ciudad de los Robles. Entre las ciudades de Sudáfrica, solo una es más antigua.",
+     "La ciudad está junto al Eerste River, el Primer Río. Recibió ese nombre por ser el primer río de agua dulce que él encontró al explorar más allá de las Cape Flats. Los colonos neerlandeses sabían manejar el agua. Cavaron acequias para llevar el agua del río por las calles hasta un molino. Un incendio en 1710 destruyó la mayor parte de la ciudad, incluida la primera iglesia. Solo quedaron en pie dos o tres casas. La nueva iglesia, terminada en 1723, se levantó en lo que entonces era el borde de la ciudad, para que un fuego no pudiera llevársela otra vez. Ampliada varias veces desde entonces, se la conoce como la Moederkerk, la Iglesia Madre. La iglesia de St Mary’s mira al prado desde el norte, un edificio de estilo holandés del Cabo de 1852."
+    ],
+    "title": "La ciudad de los robles"
+   },
+   "2": {
+    "line": "Delante de ti, detrás de su propio muro alto, está el Kruithuis, la casa de la pólvora.",
+    "title": "La casa de la pólvora"
+   },
+   "3": {
+    "line": "Delante de ti está la Iglesia de la Misión Renana, con techo de paja.",
+    "title": "Una iglesia en el Braak"
+   },
+   "4": {
+    "line": "Estás en la carretera de Helshoogte, la R310, que une Stellenbosch con Franschhoek.",
+    "title": "El primer vino"
+   },
+   "5": {
+    "line": "Delante de ti, al final de la calle principal, está el Monumento a los Hugonotes, y a tu alrededor está Franschhoek.",
+    "title": "El rincón francés"
+   },
+   "6": {
+    "line": "Delante de ti está el Monumento a los Hugonotes.",
+    "title": "El Monumento a los Hugonotes"
+   }
+  },
+  "tagline": "Calles con robles, los primeros vinos y los hugonotes",
+  "title": "Stellenbosch y Franschhoek"
  },
  "xanthos": {
   "stops": {

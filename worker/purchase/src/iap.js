@@ -146,13 +146,16 @@ async function signJwt(header, payload, keyDer, alg) {
   const sig = await crypto.subtle.sign(alg === "ES256" ? { name: "ECDSA", hash: "SHA-256" } : "RSASSA-PKCS1-v1_5", key, enc.encode(input));
   return input + "." + bytesToB64url(new Uint8Array(sig));
 }
-async function appleLookup(env, transactionId, fetcher) {
+async function appleLookup(env, transactionId, fetcher, environment) {
   const now = Math.floor(Date.now() / 1000);
   const token = await signJwt({ alg: "ES256", kid: env.APPLE_IAP_KEY_ID, typ: "JWT" },
     { iss: env.APPLE_ISSUER_ID, iat: now, exp: now + 600, aud: "appstoreconnect-v1", bid: env.IOS_BUNDLE_ID }, pemToDer(env.APPLE_IAP_KEY_P8), "ES256");
-  for (const host of ["https://api.storekit.itunes.apple.com", "https://api.storekit-sandbox.itunes.apple.com"]) {
+  const prod = "https://api.storekit.itunes.apple.com", sandbox = "https://api.storekit-sandbox.itunes.apple.com";
+  // Sandbox / TestFlight purchases are asked about on the sandbox host first. The production host answers 401
+  // (not 404) for them, so 401 and 404 both mean "try the other host".
+  for (const host of environment === "Sandbox" ? [sandbox, prod] : [prod, sandbox]) {
     const res = await fetcher(host + "/inApps/v1/transactions/" + encodeURIComponent(transactionId), { headers: { Authorization: "Bearer " + token } });
-    if (res.status === 404) continue;
+    if (res.status === 404 || res.status === 401) continue;
     if (!res.ok) throw new Error("apple lookup " + res.status);
     return (await res.json()).signedTransactionInfo;
   }
@@ -162,7 +165,7 @@ async function appleLookup(env, transactionId, fetcher) {
 export async function checkApple(env, proof, productId, fetcher = fetch, opts = {}) {
   let tx = await verifyAppleJws(proof, opts);
   if (env.APPLE_IAP_KEY_P8 && env.APPLE_IAP_KEY_ID && env.APPLE_ISSUER_ID) {
-    tx = await verifyAppleJws(await appleLookup(env, tx.transactionId, fetcher), opts);
+    tx = await verifyAppleJws(await appleLookup(env, tx.transactionId, fetcher, tx.environment), opts);
   }
   if (tx.bundleId !== env.IOS_BUNDLE_ID) throw new Error("wrong app");
   if (tx.productId !== productId) throw new Error("wrong product");
