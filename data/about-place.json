@@ -1,0 +1,510 @@
+{
+ "_about": "Free \"About this place\" text for short guide pages. Built by tools/i18n/about_place.py from the owner-approved English script (hash in source.script_hash, sha1 of script + pins as in guide_gate) and, per language, from the approved translated script for the same paragraphs. Whole narration paragraphs from one paid stop, 80-150 words; no new facts. A language without approved text shows no section.",
+ "arashiyama": {
+  "source": {
+   "script_hash": "a8bed33f84f9",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "2.3",
+    "2.4",
+    "2.5"
+   ]
+  },
+  "en": "In 1339 the shogun Ashikaga Takauji founded Tenryū-ji. It was to honour the memory of Emperor Go-Daigo, who had died that year. Takauji asked the Zen master Musō Soseki to be its first abbot. Kyoto City says the temple first took the name of the era. Then Takauji's younger brother, Tadayoshi, dreamed of a golden dragon. So it became the Temple of the Heavenly Dragon. Money ran short. Musō and Tadayoshi sent trading ships to China to raise funds. The plan worked, and the temple was dedicated in 1345. It was ranked first among Kyoto's great Zen temples."
+ },
+ "bom-jesus": {
+  "source": {
+   "script_hash": "33f99296adc6",
+   "approved": "2026-10-28",
+   "paragraphs": [
+    "3.1",
+    "3.2"
+   ]
+  },
+  "en": "The Stairway of the Five Senses zigzags up the hill, with a fountain on each landing: sight, hearing, smell, taste and touch. It is the most famous part of the sanctuary, and UNESCO calls it the most emblematic Baroque work on the hill. It opens with the Fountain of the Five Wounds, the wounds of Christ, and then come the five fountains of the senses. Each carries a figure in relief pouring water from the organ of its sense: from the eyes for sight, from the ears for hearing, from the nose for smell, from the mouth for taste, while for touch the figure holds a jug in both hands.",
+  "de": "Die Treppe der fünf Sinne zieht sich im Zickzack den Hügel hinauf, mit einem Brunnen auf jedem Absatz: Sehen, Hören, Riechen, Schmecken und Tasten. Sie ist der berühmteste Teil des Heiligtums, und die UNESCO nennt sie das emblematischste barocke Werk auf dem Hügel. Sie öffnet sich mit dem Brunnen der fünf Wunden, den Wunden Christi, und dann folgen die fünf Brunnen der Sinne. Jeder trägt eine Reliefgestalt, die Wasser aus dem Organ ihres Sinns gießt: aus den Augen fürs Sehen, aus den Ohren fürs Hören, aus der Nase fürs Riechen, aus dem Mund fürs Schmecken, und fürs Tasten hält die Figur einen Krug in beiden Händen.",
+  "es": "La escalera de los Cinco Sentidos zigzaguea por la colina, con una fuente en cada descansillo: la vista, el oído, el olfato, el gusto y el tacto. Es la parte más famosa del santuario, y la UNESCO la llama la obra barroca más emblemática de la colina. Se abre con la Fuente de las Cinco Llagas, las llagas de Cristo, y luego vienen las cinco fuentes de los sentidos. Cada una lleva una figura en relieve que vierte agua por el órgano de su sentido: por los ojos para la vista, por las orejas para el oído, por la nariz para el olfato, por la boca para el gusto, y para el tacto la figura sostiene un jarro con ambas manos.",
+  "fr": "L'escalier des cinq sens monte en zigzag sur la colline, avec une fontaine à chaque palier : la vue, l'ouïe, l'odorat, le goût et le toucher. C'est la partie la plus célèbre du sanctuaire, et l'UNESCO l'appelle l'œuvre baroque la plus emblématique de la colline. Il s'ouvre par la fontaine des Cinq Plaies, les plaies du Christ, puis viennent les cinq fontaines des sens. Chacune porte une figure en relief qui verse de l'eau par l'organe de son sens : par les yeux pour la vue, par les oreilles pour l'ouïe, par le nez pour l'odorat, par la bouche pour le goût, tandis que pour le toucher la figure tient une cruche à deux mains.",
+  "it": "La scalinata dei Cinque Sensi serpeggia sul colle, con una fontana a ogni pianerottolo: vista, udito, olfatto, gusto e tatto. È la parte più famosa del santuario, e l'UNESCO la chiama l'opera barocca più emblematica del colle. Si apre con la Fontana delle Cinque Piaghe, le piaghe di Cristo, e poi vengono le cinque fontane dei sensi. Ognuna porta una figura a rilievo che versa acqua dall'organo del suo senso: dagli occhi per la vista, dalle orecchie per l'udito, dal naso per l'olfatto, dalla bocca per il gusto, mentre per il tatto la figura tiene una brocca con entrambe le mani.",
+  "pt": "A Escadaria dos Cinco Sentidos sobe a colina em ziguezague, com uma fonte em cada patamar: a vista, a audição, o olfato, o gosto e o tato. É a parte mais famosa do santuário, e a UNESCO chama-lhe a obra barroca mais emblemática da colina. Abre com a Fonte das Cinco Chagas, as chagas de Cristo, e depois vêm as cinco fontes dos sentidos. Cada uma leva uma figura em relevo a deitar água pelo órgão do seu sentido: pelos olhos para a vista, pelas orelhas para a audição, pelo nariz para o olfato, pela boca para o gosto, e para o tato a figura segura um cântaro com as duas mãos.",
+  "ru": "Лестница пяти чувств зигзагом поднимается по холму; на каждой площадке фонтан: зрение, слух, обоняние, вкус и осязание. Это самая знаменитая часть святилища; ЮНЕСКО называет её самым характерным барочным произведением на холме. Она открывается Фонтаном пяти ран — ран Христа, затем идут пять фонтанов чувств. На каждом — рельефная фигура, льющая воду из органа своего чувства: из глаз для зрения, из ушей для слуха, из носа для обоняния, изо рта для вкуса; для осязания фигура держит кувшин обеими руками.",
+  "ja": "五感の階段はジグザグに丘を登り、各踊り場に噴水があります。視覚、聴覚、嗅覚、味覚、触覚です。聖域で最も有名な部分で、ユネスコは丘で最も象徴的なバロック作品と呼んでいます。キリストの5つの傷の噴水で始まり、続いて五感の5つの噴水です。それぞれ、その感覚の器官から水を注ぐ浮き彫りの人物がついています。目から視覚、耳から聴覚、鼻から嗅覚、口から味覚、触覚では両手で水瓶を持っています。",
+  "hi": "पाँच इंद्रियों की सीढ़ियाँ ज़िगज़ैग पहाड़ी पर चढ़ती हैं, हर लैंडिंग पर एक फव्वारा: दृष्टि, श्रवण, गंध, स्वाद और स्पर्श। यह अभयारण्य का सबसे प्रसिद्ध भाग है, और यूनेस्को इसे पहाड़ी पर सबसे प्रतीकात्मक बारोक कृति कहता है। यह पाँच घावों के फव्वारे — मसीह के घाव — से खुलता है, फिर पाँच इंद्रियों के फव्वारे आते हैं। हर एक पर उभार में एक आकृति अपने अंग से पानी डालती है: आँखों से दृष्टि, कानों से श्रवण, नाक से गंध, मुँह से स्वाद; स्पर्श के लिए आकृति दोनों हाथों से घड़ा पकड़े है।",
+  "zh": "五感台阶呈之字形上山，每个平台有一座喷泉：视、听、嗅、味、触。这是圣所最著名的部分，联合国教科文组织称之为山上最具代表性的巴洛克作品。以五伤喷泉——基督的五伤——开端，继而是五座感官喷泉。每座有一浮雕人物，从相应感官器官泻水：眼为视、耳为听、鼻为嗅、口为味；触觉则双手持壶。"
+ },
+ "braga-old-town": {
+  "source": {
+   "script_hash": "00051018ea1a",
+   "approved": "2026-10-28",
+   "paragraphs": [
+    "4.3"
+   ]
+  },
+  "en": "The Chapel of Glory was built between 1326 and 1348 as the burial place of Archbishop Gonçalo Pereira. His tomb, by Master Pero of Coimbra and Telo Garcia of Lisbon, is counted a remarkable piece of Portuguese medieval tomb sculpture. It is made of Ançã stone, and the chest rests on stone lions, the archbishop lies on top at full size, and its sides are carved with the twelve apostles on one side and a group of twelve clergy on the other. The walls are decorated with geometric patterns that recall Moorish art.",
+  "de": "Die Kapelle der Herrlichkeit wurde zwischen 1326 und 1348 als Grabstätte von Erzbischof Gonçalo Pereira errichtet. Sein Grab, von Meister Pero aus Coimbra und Telo Garcia aus Lissabon, gilt als bemerkenswertes Stück portugiesischer mittelalterlicher Grabskulptur. Es ist aus Ançã-Stein gefertigt, die Truhe ruht auf steinernen Löwen, der Erzbischof liegt in voller Größe obenauf, und an den Seiten sind die zwölf Apostel auf der einen und eine Gruppe von zwölf Geistlichen auf der anderen geschnitzt. Die Wände sind mit geometrischen Mustern verziert, die an maurische Kunst erinnern.",
+  "es": "La capilla de la Gloria se construyó entre 1326 y 1348 como lugar de sepultura del arzobispo Gonçalo Pereira. Su tumba, de maestro Pero de Coímbra y Telo Garcia de Lisboa, se cuenta como una pieza notable de la escultura funeraria medieval portuguesa. Está hecha de piedra de Ançã, el arca reposa sobre leones de piedra, el arzobispo yace encima a tamaño natural, y sus lados están tallados con los doce apóstoles a un lado y un grupo de doce clérigos al otro. Las paredes están decoradas con motivos geométricos que recuerdan el arte morisco.",
+  "fr": "La chapelle de la Gloire fut construite entre 1326 et 1348 comme lieu de sépulture de l'archevêque Gonçalo Pereira. Son tombeau, par maître Pero de Coimbra et Telo Garcia de Lisbonne, est considéré comme une pièce remarquable de la sculpture funéraire médiévale portugaise. Il est en pierre d'Ançã, le coffre repose sur des lions de pierre, l'archevêque gît au sommet en grandeur nature, et ses côtés sont sculptés des douze apôtres d'un côté et d'un groupe de douze clercs de l'autre. Les murs sont décorés de motifs géométriques qui rappellent l'art mauresque.",
+  "it": "La cappella della Gloria fu costruita tra il 1326 e il 1348 come luogo di sepoltura dell'arcivescovo Gonçalo Pereira. La sua tomba, di maestro Pero di Coimbra e Telo Garcia di Lisbona, è considerata un pezzo notevole della scultura funeraria medievale portoghese. È fatta di pietra di Ançã, il cassone poggia su leoni di pietra, l'arcivescovo giace sopra a grandezza naturale, e i suoi lati sono scolpiti con i dodici apostoli da una parte e un gruppo di dodici chierici dall'altra. Le pareti sono decorate con motivi geometrici che richiamano l'arte moresca.",
+  "pt": "A Capela da Glória foi construída entre 1326 e 1348 como local de sepultura do arcebispo Gonçalo Pereira. O seu túmulo, de mestre Pero de Coimbra e Telo Garcia de Lisboa, conta-se como uma peça notável da escultura funerária medieval portuguesa. É feito de pedra de Ançã, a arca assenta sobre leões de pedra, o arcebispo jaz em cima em tamanho natural, e os lados estão esculpidos com os doze apóstolos de um lado e um grupo de doze clérigos do outro. As paredes estão decoradas com padrões geométricos que recordam a arte mourisca.",
+  "ru": "Капеллу Славы построили между 1326 и 1348 годами как место погребения архиепископа Гонсалу Перейры. Его гробница работы мастера Перу из Коимбры и Телу Гарсии из Лиссабона считается замечательным образцом португальской средневековой надгробной скульптуры. Она из камня Анса, ларец покоится на каменных львах, архиепископ лежит сверху в полный рост, а по бокам вырезаны двенадцать апостолов с одной стороны и группа из двенадцати клириков с другой. Стены украшены геометрическими узорами, напоминающими мавританское искусство.",
+  "ja": "栄光の礼拝堂は1326から1348年に、大司教ゴンサロ・ペレイラの墓所として建てられました。コインブラのペロ親方とリスボンのテロ・ガルシアによるその墓は、ポルトガル中世墓彫刻の傑作とされます。アンサー石製で、棺は石の獅子の上に載り、大司教が等身大で上に横たわり、側面には一方に十二使徒、他方に12人の聖職者が彫られています。壁はムーア芸術を思わせる幾何模様で飾られています。",
+  "hi": "ग्लोरी का चैपल 1326 और 1348 के बीच आर्कबिशप गोंसालो पेरेरा की समाधि स्थल के रूप में बना। उनकी कब्र, कोइंब्रा के मास्टर पेरो और लिस्बन के टेलो गार्सिया द्वारा, पुर्तगाली मध्ययुगीन समाधि मूर्तिकला का उल्लेखनीय नमूना मानी जाती है। यह अंसा पत्थर की है, संदूक पत्थर के शेरों पर टिका है, आर्कबिशप ऊपर पूरी ऊँचाई पर लेटे हैं, और एक ओर बारह प्रेरित तथा दूसरी ओर बारह पादरियों का समूह नक्काशीदार है। दीवारें ज्यामितीय पैटर्न से सजी हैं जो मूर कला याद दिलाते हैं।",
+  "zh": "荣耀礼拜堂建于1326至1348年，作为大主教贡萨洛·佩雷拉的墓地。其墓由科英布拉的佩罗师傅与里斯本的特洛·加西亚制作，被视为葡萄牙中世纪墓雕佳作。墓用安萨石制成，棺匣承于石狮之上，大主教等身卧于顶上；一侧雕十二宗徒，另一侧雕12名神职人员。墙饰几何纹样，令人想起摩尔艺术。"
+ },
+ "chateau-d-if": {
+  "source": {
+   "script_hash": "9482d361eaa7",
+   "approved": "2026-11-05",
+   "paragraphs": [
+    "2.4"
+   ]
+  },
+  "en": "Part of the stone came from Marseille itself. Besides the island's own limestone and stone from the quarries at La Couronne, the builders reused stone from parts of the city destroyed during the siege of 1524. The ring of bastioned walls around the whole island came later. In 1591, when Marseille refused to accept the Protestant King Henry IV, the governor of If called in troops from Florence, and they built the outer wall before the island was returned to France in 1598. In 1701 the great military engineer Vauban inspected the fort and was scathing about the later works, though not the original castle."
+ },
+ "coimbra-university": {
+  "source": {
+   "script_hash": "db5bce4f2c25",
+   "approved": "2026-10-28",
+   "paragraphs": [
+    "2.1",
+    "2.2"
+   ]
+  },
+  "en": "The University Tower rises over the courtyard of the Paço das Escolas, a Baroque clock tower built between 1728 and 1733 to a design by the Italian architect António Cannevari. The tower is the traditional emblem of Coimbra. Its clock and its four bells set the rhythm of student life. The best known bell is called the cabra, the goat. It was cast in 1741, and it rang to mark the students' day, calling them to classes in the morning and tolling again at night. A viewpoint at the top of the tower, above the clock, now looks out over the city and the Mondego valley.",
+  "de": "Der Universitätsturm erhebt sich über dem Hof des Paço das Escolas, ein barocker Uhrturm, der zwischen 1728 und 1733 nach einem Entwurf des italienischen Architekten António Cannevari erbaut wurde. Der Turm ist das traditionelle Wahrzeichen Coimbras. Seine Uhr und seine vier Glocken bestimmen den Rhythmus des Studentenlebens. Die bekannteste Glocke heißt die cabra, die Ziege. Sie wurde 1741 gegossen und markierte den Tag der Studenten: morgens zum Unterricht und abends erneut. Ein Aussichtspunkt oben am Turm, über der Uhr, blickt heute über die Stadt und das Mondego-Tal.",
+  "es": "La Torre de la Universidad se alza sobre el patio del Paço das Escolas, una torre del reloj barroca construida entre 1728 y 1733 según un diseño del arquitecto italiano António Cannevari. La torre es el emblema tradicional de Coimbra. Su reloj y sus cuatro campanas marcan el ritmo de la vida estudiantil. La más conocida se llama la cabra, la cabra. Se fundió en 1741 y marcaba el día de los estudiantes, llamándolos a clase por la mañana y tocando de nuevo por la noche. Un mirador en lo alto de la torre, encima del reloj, mira hoy sobre la ciudad y el valle del Mondego.",
+  "fr": "La tour de l'Université s'élève au-dessus de la cour du Paço das Escolas, une tour d'horloge baroque construite entre 1728 et 1733 sur un projet de l'architecte italien António Cannevari. La tour est l'emblème traditionnel de Coimbra. Son horloge et ses quatre cloches rythment la vie étudiante. La plus connue s'appelle la cabra, la chèvre. Fondue en 1741, elle marquait la journée des étudiants, les appelant aux cours le matin et sonnant encore le soir. Un belvédère au sommet de la tour, au-dessus de l'horloge, regarde aujourd'hui la ville et la vallée du Mondego.",
+  "it": "La Torre dell'Università si erge sul cortile del Paço das Escolas, una torre dell'orologio barocca costruita tra il 1728 e il 1733 su progetto dell'architetto italiano António Cannevari. La torre è l'emblema tradizionale di Coimbra. Il suo orologio e le sue quattro campane scandiscono la vita studentesca. La più nota si chiama la cabra, la capra. Fu fusa nel 1741 e segnava la giornata degli studenti, chiamandoli a lezione al mattino e suonando di nuovo la sera. Un belvedere in cima alla torre, sopra l'orologio, guarda oggi sulla città e sulla valle del Mondego.",
+  "pt": "A Torre da Universidade ergue-se sobre o pátio do Paço das Escolas, uma torre do relógio barroca construída entre 1728 e 1733 segundo um projeto do arquiteto italiano António Cannevari. A torre é o emblema tradicional de Coimbra. O seu relógio e os seus quatro sinos marcam o ritmo da vida estudantil. O mais conhecido chama-se a cabra. Foi fundido em 1741 e marcava o dia dos estudantes, chamando-os às aulas de manhã e tocando de novo à noite. Um miradouro no topo da torre, acima do relógio, olha hoje sobre a cidade e o vale do Mondego.",
+  "ru": "Университетская башня возвышается над двором Пасу даш Эшколаш — барочная часовая башня, построенная между 1728 и 1733 годами по проекту итальянского архитектора Антониу Канневари. Башня — традиционный символ Коимбры. Её часы и четыре колокола задают ритм студенческой жизни. Самый известный колокол зовут кабра, коза. Его отлили в 1741 году, и он отмечал день студентов: утром звал на занятия и снова звонил вечером. Смотровая площадка наверху башни, над часами, теперь смотрит на город и долину Мондегу.",
+  "ja": "大学の塔はパッソ・ダス・エスコーラスの中庭の上にそびえ、1728年から1733年にかけてイタリアの建築家アントニオ・カネヴァリの設計で建てられたバロックの時計塔です。塔はコインブラの伝統的な象徴です。時計と四つの鐘が学生生活のリズムを刻みます。いちばん有名な鐘はカブラ、山羊と呼ばれます。1741年に鋳造され、朝に授業へ呼び、夜にも鳴って学生の一日を区切りました。時計の上、塔頂の展望台からは、いま都市とモンデゴ渓谷が見渡せます。",
+  "hi": "विश्वविद्यालय की मीनार पासू दास इस्कोलास के आँगन के ऊपर उठती है — एक बारोक घड़ी-मीनार, जो 1728 से 1733 के बीच इतालवी वास्तुकार अंतोनियो कानेवारी के डिज़ाइन पर बनी। यह मीनार कोईम्ब्रा का पारंपरिक प्रतीक है। इसकी घड़ी और चार घंटियाँ छात्र जीवन की लय तय करती हैं। सबसे प्रसिद्ध घंटी काबरा, बकरी कहलाती है। इसे 1741 में ढाला गया, और यह छात्रों के दिन को चिह्नित करती थी — सुबह कक्षाओं के लिए बुलाती और रात को फिर बजती। मीनार के शीर्ष पर, घड़ी के ऊपर का दृश्य-बिंदु अब शहर और मोंदेगो घाटी पर नज़र डालता है।",
+  "zh": "大学塔楼耸立在学院宫庭院之上，是一座巴洛克钟楼，1728至1733年间按意大利建筑师安东尼奥·卡内瓦里的设计建造，十分醒目。这座塔是科英布拉的传统象征。它的钟与四口钟铃为大学生活定节拍。最有名的那口叫“山羊”，1741年铸造，用来标记学生的一天：早晨召集上课，夜里再敲。塔顶钟楼之上的观景台，如今可俯瞰城市与蒙德戈河谷。"
+ },
+ "dotonbori": {
+  "source": {
+   "script_hash": "b7227995d568",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "4.2",
+    "4.3"
+   ]
+  },
+  "en": "Theatres, teahouses and restaurants soon lined the canal. The biggest theatres were known as the Five Playhouses. The agency says two staged only kabuki and two were puppet theatres. Their rivalry produced Chikamatsu's Love Suicides at Sonezaki, first staged in 1703. This is Osaka Shōchikuza, a theatre known for its tall arched front. Its owner, Shōchiku, says it opened in May 1923 as the first full Western-style theatre in the Kansai region. It began as a cinema that also put on live shows."
+ },
+ "fushimi-inari": {
+  "source": {
+   "script_hash": "e4220c1db54b",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "6.2",
+    "6.3"
+   ]
+  },
+  "en": "Shrines once stood on the summits. In the fifteenth century, in the Ōnin War, the summit shrine burned. The shrine says there were several attempts to rebuild it, but typhoons and other causes destroyed the new buildings. What remains is a shinseki, the site of a former shrine. The shrine explains that the building is gone, but the kami remains. A priest called Hata no Nagatane drew a map of the old shrine sites on the summit, around 1531. To raise money for rebuilding, a prayer hall was set up to collect donations. It became a Buddhist temple, Aizen-ji, inside the shrine grounds. It was in use from the late seventeenth century to the end of the Edo period. It was destroyed at the start of the Meiji era, when Buddhism and Shinto were separated."
+ },
+ "gion-pontocho": {
+  "source": {
+   "script_hash": "aeded38a3a8f",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "3.2",
+    "3.3"
+   ]
+  },
+  "en": "Near the southern end is Gion Corner. It was created in 1962 to show traditional arts to visitors in the evening. The tourism agency says the show moved to a brand-new theatre in spring 2023. The theatre has 165 seats. The hour-long programme includes seven arts. There is tea ceremony, koto music, flower arranging, court dance, kyōgen comedy and Kyomai dance. Depending on the season, a scene of bunraku puppets or noh is added. The Kyomai part is danced by maiko of Gion Kōbu."
+ },
+ "gulbenkian": {
+  "source": {
+   "script_hash": "7d60792ce368",
+   "approved": "2026-10-28",
+   "paragraphs": [
+    "3.3"
+   ]
+  },
+  "en": "Several of the finest pictures in the collection came out of Russia. Between 1929 and 1930 the Soviet government, short of money, sold many works from the Hermitage in Leningrad to foreign buyers, and Gulbenkian made a series of purchases there. Among them, in 1930, was a portrait by Rubens of his young second wife, Helena Fourment. Rubens married her in 1630, when she was the daughter of a rich Antwerp silk and tapestry merchant. The painting is unusually tall and narrow, almost two metres high and less than a metre wide, and it shows her full length in a black satin dress and a wide-brimmed hat with an ostrich feather. Before Russia, it hung in England, in the Walpole collection at Houghton Hall in Norfolk, which was sold in 1779 to Catherine the Great, empress of Russia.",
+  "de": "Einige der schönsten Bilder der Sammlung stammen aus Russland. Zwischen 1929 und 1930 verkaufte die sowjetische Regierung, knapp bei Kasse, viele Werke aus der Eremitage in Leningrad an ausländische Käufer, und Gulbenkian tätigte dort eine Reihe von Käufen. Darunter war 1930 ein Porträt von Rubens seiner jungen zweiten Frau, Helena Fourment. Rubens heiratete sie 1630, als sie die Tochter eines reichen Antwerpener Seiden- und Tapisseriehändlers war. Das Gemälde ist ungewöhnlich hoch und schmal, fast zwei Meter hoch und weniger als einen Meter breit, und zeigt sie in ganzer Figur in einem schwarzen Satinkleid und einem breitkrempigen Hut mit Straußfeder. Vor Russland hing es in England, in der Walpole-Sammlung in Houghton Hall in Norfolk, die 1779 an Katharina die Große, Kaiserin von Russland, verkauft wurde.",
+  "es": "Varios de los mejores cuadros de la colección salieron de Rusia. Entre 1929 y 1930 el gobierno soviético, corto de dinero, vendió muchas obras del Hermitage en Leningrado a compradores extranjeros, y Gulbenkian hizo allí una serie de adquisiciones. Entre ellas, en 1930, estaba un retrato de Rubens de su joven segunda esposa, Helena Fourment. Rubens se casó con ella en 1630, cuando era hija de un rico mercader de seda y tapices de Amberes. El cuadro es inusualmente alto y estrecho, de casi dos metros de alto y menos de un metro de ancho, y la muestra de cuerpo entero con un vestido de satén negro y un sombrero de ala ancha con una pluma de avestruz. Antes de Rusia colgó en Inglaterra, en la colección Walpole de Houghton Hall en Norfolk, que se vendió en 1779 a Catalina la Grande, emperatriz de Rusia.",
+  "fr": "Plusieurs des plus beaux tableaux de la collection viennent de Russie. Entre 1929 et 1930, le gouvernement soviétique, à court d'argent, a vendu de nombreuses œuvres de l'Ermitage à Leningrad à des acheteurs étrangers, et Gulbenkian y a fait une série d'acquisitions. Parmi elles, en 1930, un portrait par Rubens de sa jeune seconde épouse, Helena Fourment. Rubens l'a épousée en 1630, alors qu'elle était la fille d'un riche marchand de soie et de tapisserie d'Anvers. Le tableau est d'une hauteur et d'une étroitesse inhabituelles, presque deux mètres de haut et moins d'un mètre de large, et il la montre en pied dans une robe de satin noir et un chapeau à larges bords orné d'une plume d'autruche. Avant la Russie, il était accroché en Angleterre, dans la collection Walpole à Houghton Hall, dans le Norfolk, vendue en 1779 à Catherine la Grande, impératrice de Russie.",
+  "it": "Parecchi dei migliori quadri della collezione arrivarono dalla Russia. Tra il 1929 e il 1930 il governo sovietico, a corto di denaro, vendette molte opere dell'Ermitage a Leningrado a compratori stranieri, e Gulbenkian fece lì una serie di acquisti. Tra questi, nel 1930, un ritratto di Rubens della sua giovane seconda moglie, Helena Fourment. Rubens la sposò nel 1630, quando era figlia di un ricco mercante di seta e arazzi di Anversa. Il dipinto è insolitamente alto e stretto, quasi due metri di altezza e meno di un metro di larghezza, e la mostra a figura intera in un abito di raso nero e un cappello a tesa larga con una piuma di struzzo. Prima della Russia era appeso in Inghilterra, nella collezione Walpole a Houghton Hall nel Norfolk, venduta nel 1779 a Caterina la Grande, imperatrice di Russia.",
+  "pt": "Vários dos melhores quadros da coleção vieram da Rússia. Entre 1929 e 1930 o governo soviético, a precisar de dinheiro, vendeu muitas obras do Hermitage em Leningrado a compradores estrangeiros, e Gulbenkian fez ali uma série de aquisições. Entre elas, em 1930, um retrato de Rubens da sua jovem segunda mulher, Helena Fourment. Rubens casou com ela em 1630, quando era filha de um rico mercador de seda e tapeçarias de Antuérpia. O quadro é invulgarmente alto e estreito, quase dois metros de altura e menos de um metro de largura, e mostra-a de corpo inteiro num vestido de cetim negro e num chapéu de abas largas com uma pena de avestruz. Antes da Rússia, esteve em Inglaterra, na coleção Walpole em Houghton Hall, no Norfolk, vendida em 1779 a Catarina, a Grande, imperatriz da Rússia.",
+  "ru": "Несколько лучших картин коллекции пришли из России. Между 1929 и 1930 годами советское правительство, нуждаясь в деньгах, продало много работ из Эрмитажа в Ленинграде иностранным покупателям, и Гюльбенкян сделал там ряд покупок. Среди них в 1930 году был портрет кисти Рубенса его молодой второй жены Елены Фоурман. Рубенс женился на ней в 1630 году, когда она была дочерью богатого антверпенского торговца шёлком и гобеленами. Картина необычно высока и узка — почти два метра в высоту и меньше метра в ширину — и показывает её во весь рост в чёрном атласном платье и широкополой шляпе со страусиным пером. До России она висела в Англии, в собрании Уолпола в Хоутон-холле в Норфолке, проданном в 1779 году Екатерине Великой, императрице России.",
+  "ja": "コレクション中の最も優れた絵のいくつかはロシアから来ました。1929年から1930年のあいだ、資金に困ったソビエト政府は、レニングラードのエルミタージュから多くの作品を外国人買い手に売り、グルベンキアンはそこで一連の購入をしました。その中に、1930年、ルーベンスが描いた若い二番目の妻ヘレーナ・フールマントの肖像がありました。ルーベンスは1630年に彼女と結婚しました。彼女はアントワープの裕福な絹とタペストリー商人の娘でした。この絵は異例なほど高くて狭く、高さはほぼ2メートル、幅は1メートル未満です。黒いサテンのドレスと、ダチョウの羽のついたつば広の帽子を着けた全身像です。ロシアの前はイングランドにあり、ノーフォークのホートン・ホールのウォルポール・コレクションにかかっていました。それは1779年にロシア女帝エカチェリーナ大帝に売られました。",
+  "hi": "संग्रह के कई सर्वश्रेष्ठ चित्र रूस से आए। 1929 और 1930 के बीच सोवियत सरकार, पैसे की कमी में, लेनिनग्राद के हर्मिटेज से कई कृतियाँ विदेशी खरीदारों को बेची, और गुल्बेंकियन ने वहाँ कई खरीदारी की। उनमें, 1930 में, रूबेन्स द्वारा उनकी युवा दूसरी पत्नी हेलेना फोरमेंट का एक चित्र था। रूबेन्स ने 1630 में उनसे विवाह किया, जब वे एंटवर्प के एक धनी रेशम और टेपेस्ट्री व्यापारी की पुत्री थीं। यह चित्र असामान्य रूप से ऊँचा और संकरा है, लगभग दो मीटर ऊँचा और एक मीटर से कम चौड़ा, और उन्हें काले साटन के पहनावे और शुतुरमुर्ग के पंख वाले चौड़े किनारे की टोपी में पूरे कद में दिखाता है। रूस से पहले यह इंग्लैंड में था, नॉरफ़ॉक के हॉटन हॉल में वालपोल संग्रह में, जो 1779 में रूस की महारानी कैथरीन महान को बेचा गया।",
+  "zh": "馆中若干最优秀的绘画来自俄罗斯。1929年到1930年间，苏联政府资金短缺，把列宁格勒冬宫的许多作品卖给外国买家，古尔本金安在那里连续购入。其中，1930年购入鲁本斯为年轻第二任妻子海伦娜·福尔芒绘制的肖像。鲁本斯于1630年娶她，当时她是安特卫普一位富有的丝绸与挂毯商的女儿。这幅画异常高而窄，高近2米，宽不足1米，全身像中她身着黑色缎裙，戴宽檐帽，帽上有一根鸵鸟羽毛。入藏俄罗斯之前，它曾挂在英格兰诺福克霍顿厅的沃波尔收藏中，1779年被卖给俄罗斯女皇叶卡捷琳娜大帝。"
+ },
+ "himeji-castle": {
+  "source": {
+   "script_hash": "3dc3a33686d2",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "2.3",
+    "2.4"
+   ]
+  },
+  "en": "The West Bailey is linked with Princess Sen. She was a granddaughter of Ieyasu. In 1603, aged six, she was married to the ten-year-old Toyotomi Hideyori, son of Hideyoshi. The match was meant to bind the two great families. It did not last. In 1615 Ieyasu attacked Hideyori's castle in Osaka and burned it. Princess Sen was rescued, but Hideyori took his own life. A year later, aged nineteen, she married Honda Tadatoki, the heir to Himeji. The tourism agency describes the marriage as a happy one. They had a daughter and a son. Then her son died at the age of two, and her husband a few years later. Princess Sen returned to Edo and became a Buddhist nun."
+ },
+ "hiroshima-peace-park": {
+  "source": {
+   "script_hash": "2e66cdf577dd",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "4.4",
+    "4.5",
+    "4.6"
+   ]
+  },
+  "en": "The vault under the mound holds the ashes of roughly 70,000 people. Some were never identified. For others, the whole family had died, so no one came to claim them. The mound is about 16 metres across and three and a half metres high. Its shape follows an imperial tomb of the late sixteenth century. A stone finial stands on top. Each year, the city publishes the names of people among the ashes whose identity is known. It hopes relatives will come forward."
+ },
+ "horyu-ji": {
+  "source": {
+   "script_hash": "a0e9528aa4f8",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "4.4",
+    "4.5"
+   ]
+  },
+  "en": "The walls were once covered with paintings, believed to date from the seventh century. On 26 January 1949, a fire broke out in the hall and badly damaged them. The Agency for Cultural Affairs says the loss shocked the country. It links the fire to the Cultural Properties Protection Law, passed the next year. Since 1955, 26 January has been the national day for fire prevention at cultural properties. The temple says the burnt paintings are kept in a storehouse built in 1952. The burnt timbers of the hall's first storey are kept with them. The tourism agency says a joint project with the Agency for Cultural Affairs to protect them began in 2015."
+ },
+ "imperial-east-gardens": {
+  "source": {
+   "script_hash": "3edc0053901d",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "4.1",
+    "4.2"
+   ]
+  },
+  "en": "In the Edo period, a vast palace covered most of the honmaru. This marker shows the site of the Matsu no Ōrōka, the Great Pine Corridor. It was named for the pine trees painted on its sliding doors. It was roughly 50 to 55 metres long and 4 metres wide. It linked the great reception hall with the shogun's own reception room. In 1701, the lord of Akō, Asano Naganori, was in charge of receiving envoys from the emperor. In this corridor he drew his sword and attacked Kira Yoshinaka, the official in charge of court ceremony. Kira was only lightly hurt. Asano was ordered to take his own life that same day."
+ },
+ "kamakura": {
+  "source": {
+   "script_hash": "dddd1de946e1",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "5.6",
+    "5.7"
+   ]
+  },
+  "en": "Down toward the sea stands the First Torii, about 500 metres from the shore. At 8.5 metres, it is the largest of the three torii on the avenue. Legend says the wife of the second Tokugawa shogun had a vision of Hachiman. He promised her a son if she built a great torii. The granite came by sea from faraway Bizen Province. The work dragged on, and was only finished in 1668. The Dankazura has changed over the centuries. Early in the Meiji era, the stretch between the first and second torii was lost. Repairs finished in 2016 replanted the cherry trees and replaced the lanterns."
+ },
+ "kanazawa": {
+  "source": {
+   "script_hash": "437786816b76",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "6.1",
+    "6.2",
+    "6.3"
+   ]
+  },
+  "en": "Kenroku-en means the garden of the combined six. The name comes from an ancient Chinese text. It listed six qualities of an ideal garden. They are hard to achieve in the same garden, because they come in opposing pairs. The first pair is spaciousness and seclusion. The second is human artifice and the effects of age. The third is water features and broad vistas. The tourism association lists the same six as spaciousness, tranquility, artifice, antiquity, water and magnificent views."
+ },
+ "kinkaku-ji": {
+  "source": {
+   "script_hash": "253e5a306e20",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "2.2",
+    "2.3"
+   ]
+  },
+  "en": "The ground floor is the Hōsui-in. It follows the shinden style of the old court nobles' palaces. The middle floor is the Chōon-dō. It is built in the buke style, the style of samurai houses in the Kamakura period. The top floor is the Kukkyōchō. It is built like a Chinese Zen Buddhist hall. The temple calls this blend of three styles a masterpiece of the Muromachi period. Japan's Agency for Cultural Affairs reads it as court, samurai and Buddhist culture in harmony."
+ },
+ "kiyomizu-higashiyama": {
+  "source": {
+   "script_hash": "360b4cd44ed3",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "2.2",
+    "2.3"
+   ]
+  },
+  "en": "The whole area started as a temple-gate town. It served the pilgrims of Kiyomizu-dera, Hōkan-ji and the Gion shrine. From the middle of the Edo period, houses spread along the paths that linked these holy places. Kyoto's growth in the Meiji and Taishō eras filled in the rest. In 1976 the city made this a preservation district for groups of traditional buildings. The protection goes beyond the houses. The stone steps and paving of both slopes are listed, along with the trees, stone markers, lanterns and walls."
+ },
+ "koyasan": {
+  "source": {
+   "script_hash": "1491e7e13ad8",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "2.5",
+    "2.6",
+    "2.7"
+   ]
+  },
+  "en": "The reason lies at the end of the path. In 835, Kōbō Daishi entered what Shingon believers call eternal meditation. The temple teaches that he did not die. It describes him as resting in deep meditation at his mausoleum, reaching out to save those who come. Wakayama's tourism office calls Okunoin one of the two most sacred sites on Kōyasan. The other is the Danjō Garan, the temple complex in the centre of town. On the night of 13 August, candles line the approach from Ichi-no-hashi to the Hall of Lamps. The temple holds its Mandō Kuyō-e memorial service that night."
+ },
+ "kumano-kodo": {
+  "source": {
+   "script_hash": "6b42b0f90ef1",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "6.4",
+    "6.5",
+    "6.6",
+    "6.7"
+   ]
+  },
+  "en": "The shrine calls itself the head of more than five thousand Kumano shrines. Its main god, Kumano Fusumi, is known for tying bonds, so it is called the Musubi no Miya. The agency says the inner sanctum holds six sanctuaries for thirteen gods. The sanctum is usually closed to the public. A sacred camphor tree over 850 years old stands before the worship hall. A passage runs through its trunk, called the Passage Through the Womb. For most of its history, the agency explains, this shrine and the temple next door formed one religious complex. After 1868 the government ordered Shinto and Buddhism apart."
+ },
+ "livraria-lello": {
+  "source": {
+   "script_hash": "ff2df9a97327",
+   "approved": "2026-10-28",
+   "paragraphs": [
+    "2.3",
+    "2.4",
+    "2.5"
+   ]
+  },
+  "en": "Rich decoration covers the ceilings, columns and walls. Combined with the Gothic arches, it makes a narrow city shop feel like a hall of its own, and it also carries touches of Art Deco. At the foot of the pillars, small rails run across the wooden floor. From the opening in 1906 until the early 1990s, books were moved on a little trolley along these rails, from the store room to the front of the shop. The room has changed with its times. When the shop was renewed in 1995, its stock was computerised, and space was made for an art gallery and for literary gatherings, which made the Lello a meeting place for Porto's cultural life as well as a shop. The shelves still hold books from many periods and in many languages.",
+  "de": "Reiche Dekoration bedeckt Decken, Säulen und Wände. Zusammen mit den gotischen Bögen lässt sie einen schmalen Stadtladen wie einen eigenen Saal wirken und trägt auch Anklänge an Art déco. Am Fuß der Pfeiler laufen kleine Schienen über den Holzfußboden. Von der Eröffnung 1906 bis Anfang der neunziger Jahre wurden Bücher auf einem kleinen Wagen entlang dieser Schienen vom Lager zur Ladenfront bewegt. Der Raum hat sich mit der Zeit verändert. Als der Laden 1995 erneuert wurde, wurde der Bestand computerisiert und Platz für eine Kunstgalerie und literarische Treffen geschaffen, was die Lello zu einem Treffpunkt des kulturellen Lebens Portos machte, nicht nur zu einem Laden. Die Regale halten noch Bücher aus vielen Epochen und in vielen Sprachen.",
+  "es": "Rica decoración cubre techos, columnas y paredes. Combinada con los arcos góticos, hace que una tienda estrecha de la ciudad se sienta como un salón propio, y también lleva toques de Art Déco. Al pie de los pilares, pequeños rieles cruzan el suelo de madera. Desde la apertura en 1906 hasta principios de los años 1990, los libros se movían en un carrito a lo largo de estos rieles, del almacén al frente de la tienda. La sala cambió con sus tiempos. Cuando la tienda se renovó en 1995, el stock se informatizó y se hizo espacio para una galería de arte y para reuniones literarias, lo que hizo de la Lello un punto de encuentro de la vida cultural de Oporto además de una tienda. Las estanterías aún guardan libros de muchas épocas y en muchos idiomas.",
+  "fr": "Une riche décoration couvre plafonds, colonnes et murs. Combinée aux arcs gothiques, elle fait d'une étroite boutique de ville une salle à part, et elle porte aussi des touches d'Art déco. Au pied des piliers, de petits rails traversent le plancher de bois. De l'ouverture en 1906 jusqu'au début des années 1990, les livres se déplaçaient sur un petit chariot le long de ces rails, du magasin à l'avant de la boutique. La salle a changé avec son temps. Quand la boutique fut rénovée en 1995, le stock fut informatisé et l'on fit de la place pour une galerie d'art et pour des réunions littéraires, ce qui fit de la Lello un lieu de rencontre de la vie culturelle de Porto autant qu'une boutique. Les rayons tiennent encore des livres de bien des époques et en bien des langues.",
+  "it": "Una ricca decorazione copre soffitti, colonne e pareti. Combinata con gli archi gotici, fa sì che un negozio stretto di città sembri una sala a sé, e porta anche tocchi di Art Déco. Ai piedi dei pilastri, piccoli binari attraversano il pavimento di legno. Dall'apertura nel 1906 fino ai primi anni Novanta, i libri si spostavano su un carrellino lungo questi binari, dal magazzino al fronte del negozio. La sala è cambiata con i tempi. Quando il negozio fu rinnovato nel 1995, lo stock fu informatizzato e si fece spazio per una galleria d'arte e per incontri letterari, il che rese la Lello un luogo d'incontro della vita culturale di Porto oltre che un negozio. Gli scaffali tengono ancora libri di molte epoche e in molte lingue.",
+  "pt": "Rica decoração cobre tetos, colunas e paredes. Combinada com os arcos góticos, faz uma loja estreita da cidade parecer um salão próprio, e traz também toques de Art Déco. Ao pé dos pilares, pequenos carris atravessam o soalho de madeira. Desde a abertura em 1906 até início da década de 1990, os livros deslocavam-se num carrinho ao longo destes carris, do armazém à frente da loja. A sala mudou com os tempos. Quando a loja foi renovada em 1995, o stock foi informatizado e fez-se espaço para uma galeria de arte e para tertúlias literárias, o que tornou a Lello um ponto de encontro da vida cultural do Porto além de uma loja. As estantes ainda têm livros de muitas épocas e em muitas línguas.",
+  "ru": "Богатое убранство покрывает потолки, колонны и стены. Вместе с готическими арками оно делает узкую городскую лавку похожей на собственный зал и несёт также черты ар-деко. У подножия столбов по деревянному полу идут маленькие рельсы. С открытия в тысяча девятьсот шестом до начала девяностых годов книги возили на тележке по этим рельсам со склада к передней части магазина. Зал менялся вместе со временем. Когда лавку обновили в тысяча девятьсот девяносто пятом, запас компьютеризировали и сделали место для художественной галереи и литературных встреч, так что Лелло стала местом встреч культурной жизни Порту, а не только магазином. Полки по-прежнему держат книги многих эпох и на многих языках.",
+  "ja": "豊かな装飾が天井、柱、壁を覆っています。ゴシックのアーチと合わさることで、狭い街の店が独自の広間のように感じられ、アール・デコの気配も帯びています。柱の足元では、小さなレールが木の床を横切っています。1906年の開店から1990年代の初めまで、本はこのレールに沿った小さな台車で、倉庫から店の前面まで運ばれていました。部屋は時代とともに変わってきました。1995年に店が改装されたとき、在庫はコンピュータ化され、美術館と文学の集いのための空間が設けられ、レロは店であると同時にポルトの文化生活の出会いの場となりました。棚には今も多くの時代、多くの言語の本が並んでいます。",
+  "hi": "छतों, स्तंभों और दीवारों पर भरपूर सजावट है। गॉथिक मेहराबों के साथ मिलकर यह एक संकरी शहरी दुकान को अपने आप में एक हॉल जैसा बना देती है, और इसमें आर्ट डेको की झलक भी है। स्तंभों के नीचे लकड़ी के फ़र्श पर छोटी पटरियाँ बिछी हैं। उन्नीस सौ छह में खुलने से लेकर उन्नीस सौ नब्बे के दशक की शुरुआत तक, किताबें एक छोटी ट्रॉली पर इन पटरियों के सहारे गोदाम से दुकान के आगे तक लाई जाती थीं। कमरा अपने समय के साथ बदला है। जब उन्नीस सौ पंचानवे में दुकान का नवीनीकरण हुआ, तो भंडार को कंप्यूटर पर लाया गया और एक कला दीर्घा और साहित्यिक गोष्ठियों के लिए जगह बनी, जिससे लेलो एक दुकान होने के साथ पोर्तो के सांस्कृतिक जीवन का मिलन-स्थल भी बन गई। अलमारियों में आज भी कई युगों और कई भाषाओं की किताबें हैं।",
+  "zh": "华丽的装饰布满天花板、柱子和墙面。它与哥特式拱券相配，让一家狭窄的城市小店像一座自成一体的大厅，也带着几分装饰艺术风格的味道。在柱脚处，细细的铁轨横穿木地板。从1906年开业一直到1990年代初，书都是装在小推车上，沿着这些铁轨从库房运到店堂前面的。这间屋子随着时代而改变。1995年书店翻新时，库存实现了电脑化，还腾出空间开设美术馆、举办文学聚会，使莱罗不仅是一家商店，也成了波尔图文化生活的聚会之所。书架上至今仍有许多时代、许多语言的书。"
+ },
+ "mafra": {
+  "source": {
+   "script_hash": "73cafc4a9229",
+   "approved": "2026-10-28",
+   "paragraphs": [
+    "3.3"
+   ]
+  },
+  "en": "The carillons fell silent around the year 2000. Between May 2018 and December 2019, most of the carillon bells were lowered from the towers for repair. The south tower carillon was brought back into full working order. The north tower carillon was restored but kept as a museum piece, because it has never been altered and still has its original tuning. On 2 February 2020 the restored carillon played a concert in the square in front of the palace, for more than six thousand people.",
+  "de": "Die Carillons verstummten um das Jahr 2000. Zwischen Mai 2018 und Dezember 2019 wurden die meisten Carillon-Glocken zur Reparatur aus den Türmen herabgelassen. Das Carillon des Südturms wurde wieder voll betriebsfähig gemacht. Das des Nordturms wurde restauriert, aber als Museumsstück belassen, weil es nie verändert wurde und noch seine originale Stimmung hat. Am 2. Februar 2020 gab das restaurierte Carillon ein Konzert auf dem Platz vor dem Palast vor mehr als sechstausend Menschen.",
+  "es": "Los carillones callaron alrededor del año 2000. Entre mayo de 2018 y diciembre de 2019, la mayor parte de las campanas de los carillones se bajaron de las torres para reparación. El carillón de la torre sur volvió a pleno funcionamiento. El de la torre norte se restauró pero se mantuvo como pieza de museo, porque nunca se ha alterado y aún tiene su afinación original. El 2 de febrero de 2020 el carillón restaurado dio un concierto en la plaza frente al palacio, para más de seis mil personas.",
+  "fr": "Les carillons se turent vers l'an 2000. Entre mai 2018 et décembre 2019, la plupart des cloches des carillons furent descendues des tours pour réparation. Le carillon de la tour sud fut remis en plein état de marche. Celui de la tour nord fut restauré mais gardé comme pièce de musée, car il n'a jamais été modifié et a encore son accord d'origine. Le 2 février 2020 le carillon restauré donna un concert sur la place devant le palais, pour plus de six mille personnes.",
+  "it": "I carillon tacquero intorno all'anno 2000. Tra maggio 2018 e dicembre 2019, la maggior parte delle campane dei carillon fu calata dalle torri per riparazione. Il carillon della torre sud tornò in pieno funzionamento. Quello della torre nord fu restaurato ma tenuto come pezzo da museo, perché non è mai stato alterato e ha ancora l'accordatura originale. Il 2 febbraio 2020 il carillon restaurato diede un concerto nella piazza davanti al palazzo, per più di seimila persone.",
+  "pt": "Os carrilhões ficaram em silêncio por volta do ano 2000. Entre maio de 2018 e dezembro de 2019, a maior parte dos sinos dos carrilhões foi descida das torres para reparação. O carrilhão da torre sul voltou a pleno funcionamento. O da torre norte foi restaurado mas mantido como peça de museu, porque nunca foi alterado e ainda tem a afinação original. A 2 de fevereiro de 2020 o carrilhão restaurado deu um concerto na praça em frente ao palácio, para mais de seis mil pessoas.",
+  "ru": "Карильоны замолчали около двухтысячного года. С мая две тысячи восемнадцатого по декабрь две тысячи девятнадцатого большую часть колоколов карильонов спустили с башен для ремонта. Карильон южной башни снова полностью заработал. Карильон северной башни восстановили, но оставили как музейный экспонат, потому что его никогда не меняли и он ещё имеет оригинальный строй. Второго февраля две тысячи двадцатого восстановленный карильон дал концерт на площади перед дворцом для более чем шести тысяч человек.",
+  "ja": "カリヨンは2000年ごろ沈黙しました。2018年5月から2019年12月にかけて、カリヨンの鐘のほとんどが修理のため塔から下ろされました。南塔のカリヨンは完全に稼働する状態に戻されました。北塔のカリヨンは修復されましたが、一度も改変されておらず原調を保つため博物館資料として残されました。2020年2月2日、修復されたカリヨンが宮殿前の広場で6000人を超える人々のために演奏会を開きました。",
+  "hi": "कैरिलॉन लगभग दो हज़ार के आसपास चुप हो गए। मई दो हज़ार अठारह और दिसंबर दो हज़ार उन्नीस के बीच अधिकांश कैरिलॉन घंटियाँ मरम्मत के लिए मीनारों से उतारी गईं। दक्षिण मीनार का कैरिलॉन फिर पूरी तरह काम करने लगा। उत्तर मीनार का कैरिलॉन बहाल किया गया पर संग्रहालय वस्तु के रूप में रखा गया, क्योंकि उसे कभी बदला नहीं गया और उसमें अभी मूल सुर है। दो फ़रवरी दो हज़ार बीस को बहाल कैरिलॉन ने महल के सामने चौक पर छह हज़ार से अधिक लोगों के लिए संगीत कार्यक्रम दिया।",
+  "zh": "排钟约在2000年沉寂。2018年5月至2019年12月，大部分排钟钟铃从塔上卸下修理。南塔排钟恢复全面运作。北塔排钟经修复后作为博物馆展品保存，因它从未改动，仍保留原调。2020年2月2日，修复后的排钟在宫殿前广场为6000多人举行音乐会。"
+ },
+ "matsumoto": {
+  "source": {
+   "script_hash": "648ca726ae61",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "3.2",
+    "3.3",
+    "3.4"
+   ]
+  },
+  "en": "The story begins with Ishikawa Kazumasa. He had long served Tokugawa Ieyasu, but in 1585 he changed sides and joined Toyotomi Hideyoshi. In 1590, Hideyoshi gave him Matsumoto. Kazumasa died only three years later. His son Yasunaga completed the keep, the Northwest Tower and the Roofed Passage. The agency dates them to 1594. The city's official view is that they were built in 1593 and 1594. The agency calls it the oldest surviving keep with five outer roofs and six floors inside. It stands 29.4 metres high, and the keep weighs about a thousand tonnes."
+ },
+ "meiji-jingu": {
+  "source": {
+   "script_hash": "b57a9f8a52a4",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "2.1",
+    "2.2"
+   ]
+  },
+  "en": "On one side of the path is a wall of straw-wrapped sake barrels, painted with the names of breweries. Across the path stands a row of wine barrels from Burgundy, in France. The shrine lists both among its offerings. The sake barrels are given every year by the Meiji Jingu Nationwide Sake Brewers Association. The brewers give them out of respect for the emperor and empress. The tourism agency's guide notes that these barrels are decorative and empty. The sake itself is offered in bottles, alongside them."
+ },
+ "mt-fuji-five-lakes": {
+  "source": {
+   "script_hash": "e2dadc8618bf",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "2.3",
+    "2.4"
+   ]
+  },
+  "en": "The goddess of the mountain is Konohanasakuya-hime. In early times, high and beautiful mountains were homes of the gods, and people did not climb them. They worshipped from below. The shrine below this mountain dates the first climb to 701, by a mountain ascetic called En no Ozunu, though it presents this as tradition. In the twelfth century, Fuji became a centre of training for ascetic Buddhism, mixed with Shinto. From the seventeenth century, ordinary people climbed in growing numbers, in pilgrim groups called Fuji-kō. Women were not officially allowed on the summit until 1872."
+ },
+ "nagasaki": {
+  "source": {
+   "script_hash": "4077d3fa9de4",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "2.4",
+    "2.5",
+    "2.6"
+   ]
+  },
+  "en": "The city's own words for the museum are direct. It says the heat and blast killed people without distinction. It adds that survivors suffered late effects for the rest of their lives. The city writes that survivors are growing old and their memories are fading. It calls passing on what happened to young people a duty. It says the citizens of Nagasaki pray that the experience will never be repeated on Earth. Nagasaki also has the National Peace Memorial Hall for the Atomic Bomb Victims. The hall describes itself as a place to remember those who died, and to pray for lasting peace."
+ },
+ "nara-park": {
+  "source": {
+   "script_hash": "7943b63acfba",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "3.2",
+    "3.3"
+   ]
+  },
+  "en": "In 1181 the monk Chōgen was put in charge of the rebuilding. He was 61. He spent more than twenty years on the task. The emperor Go-Shirakawa and the warrior leader Minamoto no Yoritomo gave him money and support. Chōgen brought in a new building style from Song China. The temple calls it the Daibutsu style. This gate shows it well. Its ridgepole was raised in 1199, and it was finished in 1203. Eighteen giant pillars hold up the roof. Each is about 19 metres tall. The whole gate rises 25.46 metres. The temple says it is the largest temple gate in Japan."
+ },
+ "nijo-castle": {
+  "source": {
+   "script_hash": "9b6be2840741",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "7.5",
+    "7.6",
+    "7.7",
+    "7.8"
+   ]
+  },
+  "en": "In 1915, the Taishō Emperor was enthroned at the Imperial Palace. The enthronement banquet was then held at Nijō. The South Gate was built as the emperor's entrance for that event. In 1939, the Imperial Household Ministry gave the castle to Kyoto City. It opened to the public the next year. Under Japan's cultural properties law, the Ninomaru Palace became a National Treasure in 1952. Twenty-two other buildings, including the East Gate, became Important Cultural Properties. This castle saw the first Tokugawa shogun arrive and the last one give up power."
+ },
+ "nikko": {
+  "source": {
+   "script_hash": "41a398f1ee6a",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "3.4",
+    "3.5"
+   ]
+  },
+  "en": "The pagoda is a Buddhist building at a Shinto shrine. A lord named Sakai Tadakatsu, of Obama in Wakasa, gave it in 1650. It burned in 1815, and his family rebuilt it in 1818. Nikko City describes a clever piece of engineering inside. The central pillar hangs from the fourth storey. Its foot does not rest on the base stone. It floats about ten centimetres above it. This keeps the tower's centre of gravity in line, against wind and earthquakes."
+ },
+ "osaka-castle": {
+  "source": {
+   "script_hash": "c81d5d8d716f",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "5.5",
+    "5.6",
+    "5.7"
+   ]
+  },
+  "en": "The tower is fifty-eight metres tall, built of steel and concrete. But it stands on the same stone and earth base as the seventeenth-century tower. The architects based the outside on old pictures of Hideyoshi's tower. The tourism agency points out a trick. From outside, the tower seems to have five storeys. Inside, there are eight floors, including a basement. On the 14th of August 1945, the day before Japan's surrender, a final bombing raid hit Osaka. The agency says a one-ton bomb likely exploded beside the tower. It buckled the stone base on the northeast side but spared the building."
+ },
+ "philosophers-path": {
+  "source": {
+   "script_hash": "e73807707e66",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "2.1",
+    "2.2",
+    "2.3"
+   ]
+  },
+  "en": "The broad terrace of raked sand is the Ginshadan, the Sea of Silver Sand. The tall cone with the flat top is the Kōgetsudai, often translated as the Moon-Viewing Platform. They are later additions to Yoshimasa's garden. The Japan Tourism Agency dates the Ginshadan to the early 1600s. It adds that the cone was once much lower and grew to about 180 centimetres. The Tourism Agency explains that the pale sand reflects light into the main hall. It says gardeners reshape both forms every four to six weeks."
+ },
+ "ryoanji-ninnaji": {
+  "source": {
+   "script_hash": "1f3ec1f33742",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "4.3",
+    "4.4",
+    "4.5"
+   ]
+  },
+  "en": "The temple says Uda gave up the throne in 897, and later became a monk. It counts him as its first head. The temple says members of the imperial family then served as abbots until 1867. The Ōnin War, which began in 1467, burned almost the whole temple. In 1634, the abbot Kakushin, a prince of the imperial family, asked the shogun Tokugawa Iemitsu to help rebuild. The shogun agreed, and the rebuilding was completed in 1646. Japan's tourism agency says this gate belongs to that rebuilding. The temple says it is 18.7 metres tall. The temple also points out that it faces straight onto the street, which is rare in Kyoto. It was counted among the three great gates of Kyoto."
+ },
+ "senso-ji-asakusa": {
+  "source": {
+   "script_hash": "ea8c5c4b68a1",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "2.3"
+   ]
+  },
+  "en": "The lane was paved in 1817. A local group of worshippers gave the stones, so pilgrims no longer had to wade through mud after rain. In 1885 the Tokyo authorities cleared the old stalls. In their place came rows of Western-style red-brick shops. The Great Kantō Earthquake of 1923 destroyed them. In 1925 the shops returned in reinforced concrete, painted red. The air raids of 1945 burned them out, leaving only their shells, and they were repaired after the war."
+ },
+ "shibuya": {
+  "source": {
+   "script_hash": "37bcc97fd678",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6"
+   ]
+  },
+  "en": "Tokyo's tourism office puts the crowd at more than a thousand people on a single green light. The crossing is sometimes called the busiest in the world. The same office says a wave of people floods the junction every two minutes. Watch how the walkers weave past each other without colliding. The scramble was introduced in 1973. For a long time it was just a place people passed through. A Kokugakuin University folklorist surveyed 751 students in 2001 and 2002. Asked what came to mind for Shibuya, the top answers were the 109 fashion building and Hachikō. Only fifty-eight named the crossing."
+ },
+ "shinjuku": {
+  "source": {
+   "script_hash": "40c3a37e304b",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "4.3",
+    "4.4",
+    "4.5"
+   ]
+  },
+  "en": "The air raids of 1945 wrecked the greenhouses. Only a few rare plants survived, including some orchids. Gardeners kept them alive through the winter by burning wood collected in the garden. In 1958, a large domed greenhouse opened. The agency calls it the largest in Asia at the time. The operator says it was the biggest in the East. In 2012, the display greenhouses were replaced by this one. It was designed to grow and show tropical and subtropical plants, and to protect endangered species."
+ },
+ "shirakawago-gokayama": {
+  "source": {
+   "script_hash": "cca1a3e6d515",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "2.2",
+    "2.3"
+   ]
+  },
+  "en": "For centuries the Wada were the largest landowners in Ogimachi. Family members held the hereditary post of village headman. From the late 1700s to the end of the Edo period, they also oversaw a government checkpoint. It controlled the people and goods moving in and out of Shirakawa-go. The family made its fortune first in saltpetre, an ingredient of gunpowder. From the second half of the 1800s, silk brought more wealth. In 1889, the head of the family became the first mayor of the new village of Shirakawa."
+ },
+ "sounion": {
+  "source": {
+   "script_hash": "55b5ef3d04af",
+   "approved": "2026-11-12T11:49+02:00",
+   "paragraphs": [
+    "3.3",
+    "3.4",
+    "3.5"
+   ]
+  },
+  "en": "Food mattered as much as warships. Thucydides says that in the war with Sparta, the Athenians walled Sunium so that grain ships could pass the cape safely. The walls run about four hundred metres along the north and east and take in some four hectares. They are three to three and a half metres thick, two stone faces with rubble and earth packed between. The fortress and its sanctuaries belonged to the district, or deme, of Sounion, which the Ministry traces to Kleisthenes' reform of 510 BC."
+ },
+ "takayama": {
+  "source": {
+   "script_hash": "21d1a2d6a8a3",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "5.2",
+    "5.3"
+   ]
+  },
+  "en": "Official records date the house to 1907; the city's tourism office gives 1908. The house was a sake brewery from early times. That is why a huge ball of cedar leaves hangs under the eaves. It is the old sign of a sake shop. The house is famous for its interior. The city describes the beauty of its wooden pillars and panelled doors. A staircase rises around the main pillar, through a lattice of beams and posts. Sunlight falls into the house from a high window."
+ },
+ "tomar-convent": {
+  "source": {
+   "script_hash": "f7031b810688",
+   "approved": "2026-10-28",
+   "paragraphs": [
+    "2.1",
+    "2.2"
+   ]
+  },
+  "en": "The Charola is the round church of the Templars and the heart of the convent, begun in the second half of the twelfth century as the knights' private oratory. From the outside it is a sixteen-sided building with strong buttresses, as solid as part of the castle. Inside, the plan is two rings. In the centre stands an octagon of great pillars, joined by arches to a ring-shaped aisle, the ambulatory, that runs all the way round. Like a few other Templar churches in Europe, it was inspired by the round church over the Holy Sepulchre in Jerusalem, the holiest place the crusaders knew.",
+  "de": "Die Charola ist die runde Kirche der Templer und das Herz des Konvents, begonnen in der zweiten Hälfte des zwölften Jahrhunderts als private Oratorium der Ritter. Von außen ist sie ein sechzehneckiges Gebäude mit starken Strebepfeilern, so massiv wie ein Teil der Burg. Innen besteht der Grundriss aus zwei Ringen. In der Mitte steht ein Oktogon großer Pfeiler, durch Bögen mit einem ringförmigen Seitenschiff verbunden, dem Umgang, der ganz herumläuft. Wie einige andere Templerkirchen in Europa war sie von der Rundkirche über dem Heiligen Grab in Jerusalem inspiriert, dem heiligsten Ort, den die Kreuzfahrer kannten.",
+  "es": "La Charola es la iglesia redonda de los templarios y el corazón del convento, comenzada en la segunda mitad del siglo doce como oratorio privado de los caballeros. Por fuera es un edificio de dieciséis lados con fuertes contrafuertes, tan sólido como parte del castillo. Dentro, la planta son dos anillos. En el centro se alza un octógono de grandes pilares, unidos por arcos a una nave anular, el deambulatorio, que da la vuelta completa. Como otras iglesias templarias de Europa, se inspiró en la iglesia redonda sobre el Santo Sepulcro de Jerusalén, el lugar más sagrado que conocían los cruzados.",
+  "fr": "La Charola est l'église ronde des Templiers et le cœur du couvent, commencée dans la seconde moitié du douzième siècle comme oratoire privé des chevaliers. Vue de l'extérieur, c'est un bâtiment à seize côtés aux puissants contreforts, aussi solide qu'une partie du château. À l'intérieur, le plan forme deux anneaux. Au centre se dresse un octogone de grands piliers, reliés par des arcs à une nef annulaire, le déambulatoire, qui fait tout le tour. Comme quelques autres églises templières d'Europe, elle s'inspirait de l'église ronde sur le Saint-Sépulcre à Jérusalem, le lieu le plus saint que connaissaient les croisés.",
+  "it": "La Charola è la chiesa rotonda dei templari e il cuore del convento, iniziata nella seconda metà del dodicesimo secolo come oratorio privato dei cavalieri. Dall'esterno è un edificio a sedici lati con robusti contrafforti, solido come parte del castello. Dentro, la pianta è fatta di due anelli. Al centro sorge un ottagono di grandi pilastri, uniti da archi a una navata anulare, il deambulatorio, che gira tutto intorno. Come poche altre chiese templari in Europa, fu ispirata alla chiesa rotonda sul Santo Sepolcro a Gerusalemme, il luogo più sacro che i crociati conoscessero.",
+  "pt": "A Charola é a igreja redonda dos templários e o coração do convento, começada na segunda metade do século doze como oratório privado dos cavaleiros. Por fora é um edifício de dezasseis lados com fortes contrafortes, tão sólido como parte do castelo. Por dentro, a planta são dois anéis. No centro ergue-se um octógono de grandes pilares, unidos por arcos a uma nave anelar, o deambulatório, que corre à volta. Como poucas outras igrejas templárias na Europa, inspirou-se na igreja redonda sobre o Santo Sepulcro em Jerusalém, o lugar mais sagrado que os cruzados conheciam.",
+  "ru": "Шарола — круглая церковь тамплиеров и сердце конвента; её начали во второй половине двенадцатого века как частный молельный дом рыцарей. Снаружи это шестнадцатигранное здание с мощными контрфорсами, прочное, как часть замка. Внутри план — два кольца. В центре стоит восьмиугольник из великих столбов, соединённых арками с кольцевым обходом — амбулаторием, который идёт кругом. Как и несколько других тамплиерских церквей в Европе, она была вдохновлена круглой церковью над Гробом Господним в Иерусалиме — самым святым местом, которое знали крестоносцы.",
+  "ja": "シャロラはテンプル騎士の円形教会であり、修道院の心臓部です。12世紀後半に騎士たちの私的な祈祷堂として着工されました。外から見ると、力強い控え壁をもつ16辺の建物で、城の一部のように堅固です。内部の平面は二重の環です。中央には八角の大柱が立ち、アーチで環状の側廊、つまり周歩廊につながり、ぐるりと一周します。ヨーロッパの他のテンプル教会と同様、十字軍が知る最聖の地、エルサレムの聖墓教会の円形堂に着想を得ています。",
+  "hi": "शारोला टेम्पलरों का गोल गिरजा और मठ का हृदय है, बारहवीं शताब्दी के उत्तरार्ध में शूरवीरों के निजी प्रार्थना-स्थान के रूप में शुरू किया गया। बाहर से यह सोलह भुजाओं वाली इमारत है मज़बूत बट्रेस के साथ, किले के हिस्से जितनी ठोस। भीतर योजना दो छल्ले हैं। बीच में विशाल स्तंभों का अष्टकोण खड़ा है, जो मेहराबों से एक छल्लाकार गलियारे—एम्बुलेटरी—से जुड़ा है जो चारों ओर घूमता है। यूरोप के कुछ अन्य टेम्पलर गिरजों की तरह, यह यरुशलम में पवित्र कब्र पर गोल गिरजे से प्रेरित था—सबसे पवित्र स्थान जो क्रूसेडर जानते थे।",
+  "zh": "圆形礼拜堂是圣殿骑士的圆形教堂，也是修道院的核心，始建于12世纪下半叶，作为骑士们的私人祈祷所。从外面看，它是一座十六边形建筑，有厚重扶壁，坚固得像城堡的一部分。内部平面是两圈：中央立着八角形巨柱，以拱廊连接到环绕四周的环形走道，也就是回廊式回廊。和欧洲另几座圣殿骑士教堂一样，它的灵感来自耶路撒冷圣墓教堂的圆形教堂，那是十字军所知最神圣的地方。"
+ },
+ "ueno": {
+  "source": {
+   "script_hash": "20d95c20c311",
+   "approved": "2026-11-25T14:13+02:00",
+   "paragraphs": [
+    "7.3",
+    "7.4",
+    "7.5",
+    "7.6"
+   ]
+  },
+  "en": "Black markets grew up near the busiest stations. Ueno was the gateway to northern Japan, and a market sprang up just south of the station. Sugar was scarce. The agency says traders sold sweets made from sweet potatoes, and travellers bought them eagerly. Merchants from the north brought goods by train and went home with bags of candy. The agency says the market soon had hundreds of candy shops. That gave it the nickname Ameya Yokochō, Candy Store Alley. Taito City tells a second part of the story. Near Okachimachi, shops sold surplus goods from the American occupation forces. That end was called America Yokochō. The city says the two names merged into Ameyoko."
+ }
+}
