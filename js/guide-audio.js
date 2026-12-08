@@ -62,8 +62,14 @@
     return keep || 'en';
   }
 
+  // A re-recorded stop keeps its old file and plays a new key, e.g. "-v2": data.suffix = {"3": "-v2"}.
+  function keySuffix(info, stop) {
+    var map = info && info.suffix;
+    return (map && typeof map[String(stop)] === 'string') ? map[String(stop)] : '';
+  }
+
   function clipUrl(lang, stop) {
-    return data.base + '/' + lang + '/' + data.id + '-' + stop + '.mp3';
+    return data.base + '/' + lang + '/' + data.id + '-' + stop + keySuffix(data, stop) + '.mp3';
   }
 
   function fmt(t) {
@@ -207,13 +213,16 @@
     if (info.base) data.base = info.base;
     data.mode = info.mode || data.mode || "full";
     if (info.languages) data.languages = info.languages;
+    if (info.suffix) data.suffix = info.suffix;
     if (dataEl) {
-      dataEl.textContent = JSON.stringify({
+      var out = {
         id: data.id,
         mode: data.mode,
         base: data.base,
         languages: data.languages
-      });
+      };
+      if (data.suffix) out.suffix = data.suffix;
+      dataEl.textContent = JSON.stringify(out);
     }
   }
 
@@ -264,7 +273,7 @@
     if (toolbar) toolbar.textContent = T("Full guide: every stop is unlocked in this browser. You can also play it in the Earwise app.");
     document.querySelectorAll(".audio-sample-label").forEach(function (el) { el.remove(); });
     var langs = expandLanguages(info.languages || data.languages, info.stops);
-    adoptCatalog({ id: info.id, base: info.base, mode: "full", languages: langs });
+    adoptCatalog({ id: info.id, base: info.base, mode: "full", languages: langs, suffix: info.suffix || data.suffix });
     var langSelect = document.getElementById("audio-lang-select");
     var lang = (langSelect && langSelect.value) || "en";
     document.querySelectorAll(".stop-locked").forEach(function (lock) {
@@ -279,7 +288,7 @@
       wrap.className = "stop-audio";
       wrap.setAttribute("data-stop", String(stop));
       wrap.setAttribute("data-title", T("stop {n}: {title}", { n: stop, title: title }));
-      var src = info.base + "/" + lang + "/" + info.id + "-" + stop + ".mp3";
+      var src = info.base + "/" + lang + "/" + info.id + "-" + stop + keySuffix(data, stop) + ".mp3";
       wrap.innerHTML =
         '<div class="player">' +
         '<button type="button" class="player-toggle" aria-label="' + T("Play stop {n}: {title}", { n: stop, title: title }).replace(/"/g, "&quot;") + '">' +

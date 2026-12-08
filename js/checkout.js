@@ -112,6 +112,7 @@
           id: guideId,
           base: all.base || current.base,
           languages: languages,
+          suffix: row.suffix || current.suffix,
           stops: stopCount || allStops.length,
           mode: "full"
         };
