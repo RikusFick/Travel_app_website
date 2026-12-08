@@ -412,6 +412,39 @@
         "saadiyat-cultural-district",
         "corniche-heritage-village-emirates-palace"
       ]
+    },
+    {
+      "id": "cape-town",
+      "href": "/tips/cape-town/",
+      "title": "Cape Town between the mountain and the sea",
+      "teaser": "Table Mountain, Lion’s Head and Signal Hill, the Company’s Garden and the Bo-Kaap, the V&A Waterfront, then down the peninsula to Cape Point and the Boulders penguins.",
+      "country": "South Africa",
+      "image": "/img/guides/table-mountain.jpg",
+      "imageAlt": "The flat top of Table Mountain above Cape Town",
+      "guides": [
+        "table-mountain",
+        "lions-head-signal-hill",
+        "cape-town-centre",
+        "va-waterfront",
+        "cape-point",
+        "boulders-simons-town"
+      ]
+    },
+    {
+      "id": "crete",
+      "href": "/tips/crete/",
+      "title": "Minoan palaces and Venetian harbours on Crete",
+      "teaser": "The palaces of Knossos and Phaistos and their treasures in Heraklion, the fortress island of Spinalonga, and the Venetian harbour of Chania.",
+      "country": "Greece",
+      "image": "/img/guides/knossos.jpg",
+      "imageAlt": "Restored red columns at the Minoan palace of Knossos on Crete",
+      "guides": [
+        "knossos",
+        "heraklion-museum",
+        "phaistos",
+        "spinalonga",
+        "chania"
+      ]
     }
   ]
 }
