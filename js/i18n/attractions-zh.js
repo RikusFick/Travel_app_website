@@ -2946,5 +2946,334 @@ window.EARWISE_ATTRACTIONS = [
   "country": "南非",
   "href": "/zh/soweto-hector-pieterson/",
   "q": "soweto south africa soweto 索韦托 南非"
+ },
+ {
+  "title": "察夫塔特",
+  "place": "Cavtat",
+  "country": "克罗地亚",
+  "href": "/zh/cavtat/",
+  "q": "cavtat croatia cavtat 察夫塔特 克罗地亚"
+ },
+ {
+  "title": "杜布罗夫尼克城墙",
+  "place": "Dubrovnik",
+  "country": "克罗地亚",
+  "href": "/zh/dubrovnik-city-walls/",
+  "q": "dubrovnik city walls croatia dubrovnik city walls 杜布罗夫尼克城墙 克罗地亚"
+ },
+ {
+  "title": "杜布罗夫尼克老城",
+  "place": "Dubrovnik",
+  "country": "克罗地亚",
+  "href": "/zh/dubrovnik-old-town/",
+  "q": "dubrovnik old town croatia dubrovnik old town 杜布罗夫尼克老城 克罗地亚"
+ },
+ {
+  "title": "埃拉菲特群岛",
+  "place": "Dubrovnik",
+  "country": "克罗地亚",
+  "href": "/zh/elaphiti-islands/",
+  "q": "elaphiti islands dubrovnik croatia elaphiti islands 埃拉菲特群岛 克罗地亚"
+ },
+ {
+  "title": "洛夫里耶纳茨要塞",
+  "place": "Dubrovnik",
+  "country": "克罗地亚",
+  "href": "/zh/fort-lovrijenac/",
+  "q": "fort lovrijenac dubrovnik croatia fort lovrijenac 洛夫里耶纳茨要塞 克罗地亚"
+ },
+ {
+  "title": "科纳夫莱：斯捷奇克与山谷",
+  "place": "Konavle",
+  "country": "克罗地亚",
+  "href": "/zh/konavle-stecci-dubravka/",
+  "q": "konavle stećci and the valley croatia konavle: stećci and the valley 科纳夫莱：斯捷奇克与山谷 克罗地亚"
+ },
+ {
+  "title": "科尔丘拉城",
+  "place": "Korčula",
+  "country": "克罗地亚",
+  "href": "/zh/korcula-town/",
+  "q": "korčula town croatia korčula town 科尔丘拉城 克罗地亚"
+ },
+ {
+  "title": "洛克鲁姆岛",
+  "place": "Dubrovnik",
+  "country": "克罗地亚",
+  "href": "/zh/lokrum/",
+  "q": "lokrum island dubrovnik croatia lokrum island 洛克鲁姆岛 克罗地亚"
+ },
+ {
+  "title": "斯尔季山与帝国堡垒",
+  "place": "Dubrovnik",
+  "country": "克罗地亚",
+  "href": "/zh/mount-srd-fort-imperial/",
+  "q": "mount srđ and fort imperial dubrovnik croatia mount srđ & fort imperial 斯尔季山与帝国堡垒 克罗地亚"
+ },
+ {
+  "title": "杜布罗夫尼克总督府",
+  "place": "Dubrovnik",
+  "country": "克罗地亚",
+  "href": "/zh/rectors-palace-dubrovnik/",
+  "q": "rector's palace dubrovnik croatia rector's palace, dubrovnik 杜布罗夫尼克总督府 克罗地亚"
+ },
+ {
+  "title": "斯通城墙",
+  "place": "Ston",
+  "country": "克罗地亚",
+  "href": "/zh/ston-walls/",
+  "q": "walls of ston croatia walls of ston 斯通城墙 克罗地亚"
+ },
+ {
+  "title": "特尔斯泰诺植物园",
+  "place": "Trsteno",
+  "country": "克罗地亚",
+  "href": "/zh/trsteno-arboretum/",
+  "q": "trsteno arboretum croatia trsteno arboretum 特尔斯泰诺植物园 克罗地亚"
+ },
+ {
+  "title": "圣杜姆尼乌斯大教堂和钟楼，斯普利特",
+  "place": "Split",
+  "country": "克罗地亚",
+  "href": "/zh/cathedral-st-domnius-split/",
+  "q": "cathedral of st domnius and bell tower split croatia cathedral of st domnius & bell tower, split 圣杜姆尼乌斯大教堂和钟楼，斯普利特 克罗地亚"
+ },
+ {
+  "title": "戴克里先宫，斯普利特",
+  "place": "Split",
+  "country": "克罗地亚",
+  "href": "/zh/diocletians-palace-split/",
+  "q": "diocletian's palace split croatia diocletian's palace, split 戴克里先宫，斯普利特 克罗地亚"
+ },
+ {
+  "title": "赫瓦尔",
+  "place": "Hvar",
+  "country": "克罗地亚",
+  "href": "/zh/hvar-town/",
+  "q": "hvar town croatia hvar town 赫瓦尔 克罗地亚"
+ },
+ {
+  "title": "克利斯要塞",
+  "place": "Klis",
+  "country": "克罗地亚",
+  "href": "/zh/klis-fortress/",
+  "q": "klis fortress croatia klis fortress 克利斯要塞 克罗地亚"
+ },
+ {
+  "title": "马卡尔斯卡与比奥科沃",
+  "place": "Makarska",
+  "country": "克罗地亚",
+  "href": "/zh/makarska-biokovo/",
+  "q": "makarska and biokovo croatia makarska and biokovo 马卡尔斯卡与比奥科沃 克罗地亚"
+ },
+ {
+  "title": "斯普利特的马里扬山",
+  "place": "Split",
+  "country": "克罗地亚",
+  "href": "/zh/marjan-hill/",
+  "q": "marjan hill split croatia marjan hill, split 斯普利特的马里扬山 克罗地亚"
+ },
+ {
+  "title": "梅什特罗维奇美术馆，斯普利特",
+  "place": "Split",
+  "country": "克罗地亚",
+  "href": "/zh/mestrovic-gallery-split/",
+  "q": "meštrović gallery split croatia meštrović gallery, split 梅什特罗维奇美术馆，斯普利特 克罗地亚"
+ },
+ {
+  "title": "奥米什与采蒂纳河",
+  "place": "Omiš",
+  "country": "克罗地亚",
+  "href": "/zh/omis-cetina/",
+  "q": "omiš and the cetina croatia omiš and the cetina 奥米什与采蒂纳河 克罗地亚"
+ },
+ {
+  "title": "萨洛纳，索林",
+  "place": "Solin",
+  "country": "克罗地亚",
+  "href": "/zh/salona/",
+  "q": "salona (solin) solin croatia salona (solin) 萨洛纳，索林 克罗地亚"
+ },
+ {
+  "title": "锡尼与阿尔卡",
+  "place": "Sinj",
+  "country": "克罗地亚",
+  "href": "/zh/sinj/",
+  "q": "sinj and the alka croatia sinj and the alka 锡尼与阿尔卡 克罗地亚"
+ },
+ {
+  "title": "宫殿之外的斯普利特",
+  "place": "Split",
+  "country": "克罗地亚",
+  "href": "/zh/split-beyond-palace/",
+  "q": "split beyond the palace croatia split beyond the palace 宫殿之外的斯普利特 克罗地亚"
+ },
+ {
+  "title": "特罗吉尔老城",
+  "place": "Trogir",
+  "country": "克罗地亚",
+  "href": "/zh/trogir-old-town/",
+  "q": "trogir old town croatia trogir old town 特罗吉尔老城 克罗地亚"
+ },
+ {
+  "title": "巴罗内要塞，希贝尼克",
+  "place": "Šibenik",
+  "country": "克罗地亚",
+  "href": "/zh/barone-subicevac-sibenik/",
+  "q": "barone fortress šibenik croatia barone fortress, šibenik 巴罗内要塞，希贝尼克 克罗地亚"
+ },
+ {
+  "title": "科尔纳提国家公园",
+  "place": "Kornati Islands",
+  "country": "克罗地亚",
+  "href": "/zh/kornati/",
+  "q": "kornati national park islands croatia kornati national park 科尔纳提国家公园 克罗地亚"
+ },
+ {
+  "title": "克尔卡国家公园",
+  "place": "Skradin",
+  "country": "克罗地亚",
+  "href": "/zh/krka-national-park/",
+  "q": "krka national park skradin croatia krka national park 克尔卡国家公园 克罗地亚"
+ },
+ {
+  "title": "宁",
+  "place": "Nin",
+  "country": "克罗地亚",
+  "href": "/zh/nin/",
+  "q": "nin croatia nin 宁 克罗地亚"
+ },
+ {
+  "title": "帕克莱尼察国家公园",
+  "place": "Starigrad-Paklenica",
+  "country": "克罗地亚",
+  "href": "/zh/paklenica/",
+  "q": "paklenica national park starigrad-paklenica croatia paklenica national park 帕克莱尼察国家公园 克罗地亚"
+ },
+ {
+  "title": "普利特维采湖国家公园",
+  "place": "Plitvice Lakes",
+  "country": "克罗地亚",
+  "href": "/zh/plitvice-lakes/",
+  "q": "plitvice lakes national park croatia plitvice lakes national park 普利特维采湖国家公园 克罗地亚"
+ },
+ {
+  "title": "普里莫什滕",
+  "place": "Primošten",
+  "country": "克罗地亚",
+  "href": "/zh/primosten/",
+  "q": "primošten croatia primošten 普里莫什滕 克罗地亚"
+ },
+ {
+  "title": "希贝尼克，圣雅各大教堂与老城",
+  "place": "Šibenik",
+  "country": "克罗地亚",
+  "href": "/zh/sibenik-cathedral-old-town/",
+  "q": "šibenik st james cathedral and old town croatia šibenik: st james cathedral and old town 希贝尼克，圣雅各大教堂与老城 克罗地亚"
+ },
+ {
+  "title": "圣尼古拉要塞，希贝尼克",
+  "place": "Šibenik",
+  "country": "克罗地亚",
+  "href": "/zh/st-nicholas-fortress-sibenik/",
+  "q": "st nicholas fortress šibenik croatia st nicholas fortress, šibenik 圣尼古拉要塞，希贝尼克 克罗地亚"
+ },
+ {
+  "title": "泰拉什奇察自然公园",
+  "place": "Dugi Otok",
+  "country": "克罗地亚",
+  "href": "/zh/telascica/",
+  "q": "telašćica nature park dugi otok croatia telašćica nature park 泰拉什奇察自然公园 克罗地亚"
+ },
+ {
+  "title": "扎达尔老城",
+  "place": "Zadar",
+  "country": "克罗地亚",
+  "href": "/zh/zadar-old-town/",
+  "q": "zadar old town croatia zadar old town 扎达尔老城 克罗地亚"
+ },
+ {
+  "title": "贝拉姆：什克里利内的圣玛利亚",
+  "place": "Beram, Istria",
+  "country": "克罗地亚",
+  "href": "/zh/beram/",
+  "q": "beram st mary of škriline istria croatia beram: st mary of škriline 贝拉姆：什克里利内的圣玛利亚 克罗地亚"
+ },
+ {
+  "title": "布里俄尼国家公园",
+  "place": "Fažana, Istria",
+  "country": "克罗地亚",
+  "href": "/zh/brijuni/",
+  "q": "brijuni national park fažana istria croatia brijuni national park 布里俄尼国家公园 克罗地亚"
+ },
+ {
+  "title": "欧福拉西乌斯圣殿与波雷奇老城",
+  "place": "Poreč",
+  "country": "克罗地亚",
+  "href": "/zh/euphrasian-basilica-porec/",
+  "q": "euphrasian basilica and poreč old town croatia euphrasian basilica & poreč old town 欧福拉西乌斯圣殿与波雷奇老城 克罗地亚"
+ },
+ {
+  "title": "格罗日尼扬与胡姆",
+  "place": "Istria",
+  "country": "克罗地亚",
+  "href": "/zh/groznjan-hum/",
+  "q": "grožnjan and hum istria croatia grožnjan and hum 格罗日尼扬与胡姆 克罗地亚"
+ },
+ {
+  "title": "莫托文",
+  "place": "Motovun",
+  "country": "克罗地亚",
+  "href": "/zh/motovun/",
+  "q": "motovun croatia motovun 莫托文 克罗地亚"
+ },
+ {
+  "title": "奥帕蒂亚",
+  "place": "Opatija",
+  "country": "克罗地亚",
+  "href": "/zh/opatija/",
+  "q": "opatija croatia opatija 奥帕蒂亚 克罗地亚"
+ },
+ {
+  "title": "普拉竞技场与罗马时代的普拉",
+  "place": "Pula",
+  "country": "克罗地亚",
+  "href": "/zh/pula-arena-roman-pula/",
+  "q": "pula arena and roman croatia pula arena and roman pula 普拉竞技场与罗马时代的普拉 克罗地亚"
+ },
+ {
+  "title": "里耶卡的特尔萨特",
+  "place": "Rijeka",
+  "country": "克罗地亚",
+  "href": "/zh/rijeka-trsat/",
+  "q": "trsat rijeka croatia trsat, rijeka 里耶卡的特尔萨特 克罗地亚"
+ },
+ {
+  "title": "罗维尼老城",
+  "place": "Rovinj",
+  "country": "克罗地亚",
+  "href": "/zh/rovinj-old-town/",
+  "q": "rovinj old town croatia rovinj old town 罗维尼老城 克罗地亚"
+ },
+ {
+  "title": "米罗戈伊公墓",
+  "place": "Zagreb",
+  "country": "克罗地亚",
+  "href": "/zh/mirogoj-cemetery/",
+  "q": "mirogoj cemetery zagreb croatia mirogoj cemetery 米罗戈伊公墓 克罗地亚"
+ },
+ {
+  "title": "萨格勒布下城和绿色马蹄",
+  "place": "Zagreb",
+  "country": "克罗地亚",
+  "href": "/zh/zagreb-lower-town/",
+  "q": "zagreb lower town and the green horseshoe croatia zagreb lower town and the green horseshoe 萨格勒布下城和绿色马蹄 克罗地亚"
+ },
+ {
+  "title": "萨格勒布上城",
+  "place": "Zagreb",
+  "country": "克罗地亚",
+  "href": "/zh/zagreb-upper-town/",
+  "q": "zagreb upper town croatia zagreb upper town 萨格勒布上城 克罗地亚"
  }
 ];

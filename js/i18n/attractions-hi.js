@@ -2946,5 +2946,334 @@ window.EARWISE_ATTRACTIONS = [
   "country": "दक्षिण अफ़्रीका",
   "href": "/hi/soweto-hector-pieterson/",
   "q": "soweto south africa soweto सोवेटो दक्षिण अफ़्रीका"
+ },
+ {
+  "title": "त्सावताट",
+  "place": "Cavtat",
+  "country": "क्रोएशिया",
+  "href": "/hi/cavtat/",
+  "q": "cavtat croatia cavtat त्सावताट क्रोएशिया"
+ },
+ {
+  "title": "दुब्रोवनिक की शहरपनाह",
+  "place": "Dubrovnik",
+  "country": "क्रोएशिया",
+  "href": "/hi/dubrovnik-city-walls/",
+  "q": "dubrovnik city walls croatia dubrovnik city walls दुब्रोवनिक की शहरपनाह क्रोएशिया"
+ },
+ {
+  "title": "दुब्रोवनिक का पुराना शहर",
+  "place": "Dubrovnik",
+  "country": "क्रोएशिया",
+  "href": "/hi/dubrovnik-old-town/",
+  "q": "dubrovnik old town croatia dubrovnik old town दुब्रोवनिक का पुराना शहर क्रोएशिया"
+ },
+ {
+  "title": "एलाफिती द्वीप",
+  "place": "Dubrovnik",
+  "country": "क्रोएशिया",
+  "href": "/hi/elaphiti-islands/",
+  "q": "elaphiti islands dubrovnik croatia elaphiti islands एलाफिती द्वीप क्रोएशिया"
+ },
+ {
+  "title": "लोव्रिएनाक किला",
+  "place": "Dubrovnik",
+  "country": "क्रोएशिया",
+  "href": "/hi/fort-lovrijenac/",
+  "q": "fort lovrijenac dubrovnik croatia fort lovrijenac लोव्रिएनाक किला क्रोएशिया"
+ },
+ {
+  "title": "कोनावले: स्तेचची और घाटी",
+  "place": "Konavle",
+  "country": "क्रोएशिया",
+  "href": "/hi/konavle-stecci-dubravka/",
+  "q": "konavle stećci and the valley croatia konavle: stećci and the valley कोनावले: स्तेचची और घाटी क्रोएशिया"
+ },
+ {
+  "title": "कोरचुला नगर",
+  "place": "Korčula",
+  "country": "क्रोएशिया",
+  "href": "/hi/korcula-town/",
+  "q": "korčula town croatia korčula town कोरचुला नगर क्रोएशिया"
+ },
+ {
+  "title": "लोक्रुम द्वीप",
+  "place": "Dubrovnik",
+  "country": "क्रोएशिया",
+  "href": "/hi/lokrum/",
+  "q": "lokrum island dubrovnik croatia lokrum island लोक्रुम द्वीप क्रोएशिया"
+ },
+ {
+  "title": "श्रद पर्वत और फ़ोर्ट इम्पीरियल",
+  "place": "Dubrovnik",
+  "country": "क्रोएशिया",
+  "href": "/hi/mount-srd-fort-imperial/",
+  "q": "mount srđ and fort imperial dubrovnik croatia mount srđ & fort imperial श्रद पर्वत और फ़ोर्ट इम्पीरियल क्रोएशिया"
+ },
+ {
+  "title": "दुब्रोव्निक का रेक्टर महल",
+  "place": "Dubrovnik",
+  "country": "क्रोएशिया",
+  "href": "/hi/rectors-palace-dubrovnik/",
+  "q": "rector's palace dubrovnik croatia rector's palace, dubrovnik दुब्रोव्निक का रेक्टर महल क्रोएशिया"
+ },
+ {
+  "title": "स्टोन की दीवारें",
+  "place": "Ston",
+  "country": "क्रोएशिया",
+  "href": "/hi/ston-walls/",
+  "q": "walls of ston croatia walls of ston स्टोन की दीवारें क्रोएशिया"
+ },
+ {
+  "title": "त्रस्तेनो आर्बोरेटम",
+  "place": "Trsteno",
+  "country": "क्रोएशिया",
+  "href": "/hi/trsteno-arboretum/",
+  "q": "trsteno arboretum croatia trsteno arboretum त्रस्तेनो आर्बोरेटम क्रोएशिया"
+ },
+ {
+  "title": "संत डोम्नियस का कैथेड्रल और घंटाघर, स्प्लिट",
+  "place": "Split",
+  "country": "क्रोएशिया",
+  "href": "/hi/cathedral-st-domnius-split/",
+  "q": "cathedral of st domnius and bell tower split croatia cathedral of st domnius & bell tower, split संत डोम्नियस का कैथेड्रल और घंटाघर, स्प्लिट क्रोएशिया"
+ },
+ {
+  "title": "डायोक्लीशियन का महल, स्प्लिट",
+  "place": "Split",
+  "country": "क्रोएशिया",
+  "href": "/hi/diocletians-palace-split/",
+  "q": "diocletian's palace split croatia diocletian's palace, split डायोक्लीशियन का महल, स्प्लिट क्रोएशिया"
+ },
+ {
+  "title": "ह्वार",
+  "place": "Hvar",
+  "country": "क्रोएशिया",
+  "href": "/hi/hvar-town/",
+  "q": "hvar town croatia hvar town ह्वार क्रोएशिया"
+ },
+ {
+  "title": "क्लिस किला",
+  "place": "Klis",
+  "country": "क्रोएशिया",
+  "href": "/hi/klis-fortress/",
+  "q": "klis fortress croatia klis fortress क्लिस किला क्रोएशिया"
+ },
+ {
+  "title": "मकार्स्का और बियोकोवो",
+  "place": "Makarska",
+  "country": "क्रोएशिया",
+  "href": "/hi/makarska-biokovo/",
+  "q": "makarska and biokovo croatia makarska and biokovo मकार्स्का और बियोकोवो क्रोएशिया"
+ },
+ {
+  "title": "मार्यान पहाड़ी, स्प्लिट",
+  "place": "Split",
+  "country": "क्रोएशिया",
+  "href": "/hi/marjan-hill/",
+  "q": "marjan hill split croatia marjan hill, split मार्यान पहाड़ी, स्प्लिट क्रोएशिया"
+ },
+ {
+  "title": "मेश्त्रोविच गैलरी, स्प्लिट",
+  "place": "Split",
+  "country": "क्रोएशिया",
+  "href": "/hi/mestrovic-gallery-split/",
+  "q": "meštrović gallery split croatia meštrović gallery, split मेश्त्रोविच गैलरी, स्प्लिट क्रोएशिया"
+ },
+ {
+  "title": "ओमिश और चेतिना",
+  "place": "Omiš",
+  "country": "क्रोएशिया",
+  "href": "/hi/omis-cetina/",
+  "q": "omiš and the cetina croatia omiš and the cetina ओमिश और चेतिना क्रोएशिया"
+ },
+ {
+  "title": "सालोना, सोलिन",
+  "place": "Solin",
+  "country": "क्रोएशिया",
+  "href": "/hi/salona/",
+  "q": "salona (solin) solin croatia salona (solin) सालोना, सोलिन क्रोएशिया"
+ },
+ {
+  "title": "सिन्य और अल्का",
+  "place": "Sinj",
+  "country": "क्रोएशिया",
+  "href": "/hi/sinj/",
+  "q": "sinj and the alka croatia sinj and the alka सिन्य और अल्का क्रोएशिया"
+ },
+ {
+  "title": "महल के पार स्प्लिट",
+  "place": "Split",
+  "country": "क्रोएशिया",
+  "href": "/hi/split-beyond-palace/",
+  "q": "split beyond the palace croatia split beyond the palace महल के पार स्प्लिट क्रोएशिया"
+ },
+ {
+  "title": "त्रोगिर का पुराना शहर",
+  "place": "Trogir",
+  "country": "क्रोएशिया",
+  "href": "/hi/trogir-old-town/",
+  "q": "trogir old town croatia trogir old town त्रोगिर का पुराना शहर क्रोएशिया"
+ },
+ {
+  "title": "बारोने किला, शिबेनिक",
+  "place": "Šibenik",
+  "country": "क्रोएशिया",
+  "href": "/hi/barone-subicevac-sibenik/",
+  "q": "barone fortress šibenik croatia barone fortress, šibenik बारोने किला, शिबेनिक क्रोएशिया"
+ },
+ {
+  "title": "कोर्नाती राष्ट्रीय उद्यान",
+  "place": "Kornati Islands",
+  "country": "क्रोएशिया",
+  "href": "/hi/kornati/",
+  "q": "kornati national park islands croatia kornati national park कोर्नाती राष्ट्रीय उद्यान क्रोएशिया"
+ },
+ {
+  "title": "क्रका राष्ट्रीय उद्यान",
+  "place": "Skradin",
+  "country": "क्रोएशिया",
+  "href": "/hi/krka-national-park/",
+  "q": "krka national park skradin croatia krka national park क्रका राष्ट्रीय उद्यान क्रोएशिया"
+ },
+ {
+  "title": "नीन",
+  "place": "Nin",
+  "country": "क्रोएशिया",
+  "href": "/hi/nin/",
+  "q": "nin croatia nin नीन क्रोएशिया"
+ },
+ {
+  "title": "पाक्लेनित्सा राष्ट्रीय उद्यान",
+  "place": "Starigrad-Paklenica",
+  "country": "क्रोएशिया",
+  "href": "/hi/paklenica/",
+  "q": "paklenica national park starigrad-paklenica croatia paklenica national park पाक्लेनित्सा राष्ट्रीय उद्यान क्रोएशिया"
+ },
+ {
+  "title": "प्लितविचे झीलें राष्ट्रीय उद्यान",
+  "place": "Plitvice Lakes",
+  "country": "क्रोएशिया",
+  "href": "/hi/plitvice-lakes/",
+  "q": "plitvice lakes national park croatia plitvice lakes national park प्लितविचे झीलें राष्ट्रीय उद्यान क्रोएशिया"
+ },
+ {
+  "title": "प्रिमोश्तेन",
+  "place": "Primošten",
+  "country": "क्रोएशिया",
+  "href": "/hi/primosten/",
+  "q": "primošten croatia primošten प्रिमोश्तेन क्रोएशिया"
+ },
+ {
+  "title": "शिबेनिक, सेंट जेम्स कैथेड्रल और पुराना शहर",
+  "place": "Šibenik",
+  "country": "क्रोएशिया",
+  "href": "/hi/sibenik-cathedral-old-town/",
+  "q": "šibenik st james cathedral and old town croatia šibenik: st james cathedral and old town शिबेनिक, सेंट जेम्स कैथेड्रल और पुराना शहर क्रोएशिया"
+ },
+ {
+  "title": "संत निकोलस किला, शिबेनिक",
+  "place": "Šibenik",
+  "country": "क्रोएशिया",
+  "href": "/hi/st-nicholas-fortress-sibenik/",
+  "q": "st nicholas fortress šibenik croatia st nicholas fortress, šibenik संत निकोलस किला, शिबेनिक क्रोएशिया"
+ },
+ {
+  "title": "तेलाश्चित्सा प्रकृति उद्यान",
+  "place": "Dugi Otok",
+  "country": "क्रोएशिया",
+  "href": "/hi/telascica/",
+  "q": "telašćica nature park dugi otok croatia telašćica nature park तेलाश्चित्सा प्रकृति उद्यान क्रोएशिया"
+ },
+ {
+  "title": "ज़ादर का पुराना शहर",
+  "place": "Zadar",
+  "country": "क्रोएशिया",
+  "href": "/hi/zadar-old-town/",
+  "q": "zadar old town croatia zadar old town ज़ादर का पुराना शहर क्रोएशिया"
+ },
+ {
+  "title": "बेरम: श्क्रिलिने की संत मरियम",
+  "place": "Beram, Istria",
+  "country": "क्रोएशिया",
+  "href": "/hi/beram/",
+  "q": "beram st mary of škriline istria croatia beram: st mary of škriline बेरम: श्क्रिलिने की संत मरियम क्रोएशिया"
+ },
+ {
+  "title": "ब्रियूनी राष्ट्रीय उद्यान",
+  "place": "Fažana, Istria",
+  "country": "क्रोएशिया",
+  "href": "/hi/brijuni/",
+  "q": "brijuni national park fažana istria croatia brijuni national park ब्रियूनी राष्ट्रीय उद्यान क्रोएशिया"
+ },
+ {
+  "title": "यूफ्रेसियन बेसिलिका और पोरेच का पुराना शहर",
+  "place": "Poreč",
+  "country": "क्रोएशिया",
+  "href": "/hi/euphrasian-basilica-porec/",
+  "q": "euphrasian basilica and poreč old town croatia euphrasian basilica & poreč old town यूफ्रेसियन बेसिलिका और पोरेच का पुराना शहर क्रोएशिया"
+ },
+ {
+  "title": "ग्रोझ्न्यान और हुम",
+  "place": "Istria",
+  "country": "क्रोएशिया",
+  "href": "/hi/groznjan-hum/",
+  "q": "grožnjan and hum istria croatia grožnjan and hum ग्रोझ्न्यान और हुम क्रोएशिया"
+ },
+ {
+  "title": "मोतोवुन",
+  "place": "Motovun",
+  "country": "क्रोएशिया",
+  "href": "/hi/motovun/",
+  "q": "motovun croatia motovun मोतोवुन क्रोएशिया"
+ },
+ {
+  "title": "ओपातिया",
+  "place": "Opatija",
+  "country": "क्रोएशिया",
+  "href": "/hi/opatija/",
+  "q": "opatija croatia opatija ओपातिया क्रोएशिया"
+ },
+ {
+  "title": "पूला एरीना और रोमन पूला",
+  "place": "Pula",
+  "country": "क्रोएशिया",
+  "href": "/hi/pula-arena-roman-pula/",
+  "q": "pula arena and roman croatia pula arena and roman pula पूला एरीना और रोमन पूला क्रोएशिया"
+ },
+ {
+  "title": "रेयेका में त्रसात",
+  "place": "Rijeka",
+  "country": "क्रोएशिया",
+  "href": "/hi/rijeka-trsat/",
+  "q": "trsat rijeka croatia trsat, rijeka रेयेका में त्रसात क्रोएशिया"
+ },
+ {
+  "title": "रोविन्य का पुराना शहर",
+  "place": "Rovinj",
+  "country": "क्रोएशिया",
+  "href": "/hi/rovinj-old-town/",
+  "q": "rovinj old town croatia rovinj old town रोविन्य का पुराना शहर क्रोएशिया"
+ },
+ {
+  "title": "मिरोगोज़ क़ब्रिस्तान",
+  "place": "Zagreb",
+  "country": "क्रोएशिया",
+  "href": "/hi/mirogoj-cemetery/",
+  "q": "mirogoj cemetery zagreb croatia mirogoj cemetery मिरोगोज़ क़ब्रिस्तान क्रोएशिया"
+ },
+ {
+  "title": "ज़ाग्रेब का निचला शहर और हरी नाल",
+  "place": "Zagreb",
+  "country": "क्रोएशिया",
+  "href": "/hi/zagreb-lower-town/",
+  "q": "zagreb lower town and the green horseshoe croatia zagreb lower town and the green horseshoe ज़ाग्रेब का निचला शहर और हरी नाल क्रोएशिया"
+ },
+ {
+  "title": "ज़ाग्रेब का ऊपरी शहर",
+  "place": "Zagreb",
+  "country": "क्रोएशिया",
+  "href": "/hi/zagreb-upper-town/",
+  "q": "zagreb upper town croatia zagreb upper town ज़ाग्रेब का ऊपरी शहर क्रोएशिया"
  }
 ];

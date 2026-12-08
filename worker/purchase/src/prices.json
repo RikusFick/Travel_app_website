@@ -442,6 +442,16 @@
       "free": false
     },
     {
+      "id": "barone-subicevac-sibenik",
+      "title": "Barone Fortress, Šibenik",
+      "country": "croatia",
+      "place": "Šibenik",
+      "stops": 3,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "basilica-cistern",
       "title": "Basilica Cistern",
       "country": "turkey",
@@ -497,6 +507,16 @@
       "country": "morocco",
       "place": "Marrakech",
       "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "beram",
+      "title": "Beram: St Mary of Škriline",
+      "country": "croatia",
+      "place": "Beram, Istria",
+      "stops": 3,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -607,6 +627,16 @@
       "country": "portugal",
       "place": "Braga",
       "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "brijuni",
+      "title": "Brijuni National Park",
+      "country": "croatia",
+      "place": "Fažana, Istria",
+      "stops": 6,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -787,6 +817,26 @@
       "country": "turkey",
       "place": "Çumra",
       "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "cathedral-st-domnius-split",
+      "title": "Cathedral of St Domnius & Bell Tower, Split",
+      "country": "croatia",
+      "place": "Split",
+      "stops": 11,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "cavtat",
+      "title": "Cavtat",
+      "country": "croatia",
+      "place": "Cavtat",
+      "stops": 7,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -1192,6 +1242,16 @@
       "free": false
     },
     {
+      "id": "diocletians-palace-split",
+      "title": "Diocletian's Palace, Split",
+      "country": "croatia",
+      "place": "Split",
+      "stops": 18,
+      "price": 3.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "dion",
       "title": "Dion",
       "country": "greece",
@@ -1262,6 +1322,26 @@
       "free": false
     },
     {
+      "id": "dubrovnik-city-walls",
+      "title": "Dubrovnik City Walls",
+      "country": "croatia",
+      "place": "Dubrovnik",
+      "stops": 17,
+      "price": 3.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "dubrovnik-old-town",
+      "title": "Dubrovnik Old Town",
+      "country": "croatia",
+      "place": "Dubrovnik",
+      "stops": 22,
+      "price": 3.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "dune-du-pilat",
       "title": "Dune du Pilat & Arcachon Bay",
       "country": "france",
@@ -1322,6 +1402,16 @@
       "free": false
     },
     {
+      "id": "elaphiti-islands",
+      "title": "Elaphiti Islands",
+      "country": "croatia",
+      "place": "Dubrovnik",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "elephantine-island",
       "title": "Elephantine Island",
       "country": "egypt",
@@ -1370,6 +1460,16 @@
       "price": 0.0,
       "currency": "EUR",
       "free": true
+    },
+    {
+      "id": "euphrasian-basilica-porec",
+      "title": "Euphrasian Basilica & Poreč Old Town",
+      "country": "croatia",
+      "place": "Poreč",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
     },
     {
       "id": "eze-saint-paul",
@@ -1467,6 +1567,16 @@
       "country": "france",
       "place": "Fontainebleau",
       "stops": 13,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "fort-lovrijenac",
+      "title": "Fort Lovrijenac",
+      "country": "croatia",
+      "place": "Dubrovnik",
+      "stops": 7,
       "price": 2.99,
       "currency": "EUR",
       "free": false
@@ -1652,6 +1762,16 @@
       "free": false
     },
     {
+      "id": "groznjan-hum",
+      "title": "Grožnjan and Hum",
+      "country": "croatia",
+      "place": "Istria",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "guggenheim-bilbao",
       "title": "Guggenheim Bilbao",
       "country": "spain",
@@ -1832,6 +1952,16 @@
       "free": false
     },
     {
+      "id": "hvar-town",
+      "title": "Hvar Town",
+      "country": "croatia",
+      "place": "Hvar",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "ibn-tulun",
       "title": "Mosque of Ibn Tulun",
       "country": "egypt",
@@ -1992,6 +2122,16 @@
       "free": false
     },
     {
+      "id": "klis-fortress",
+      "title": "Klis Fortress",
+      "country": "croatia",
+      "place": "Klis",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "knossos",
       "title": "Knossos",
       "country": "greece",
@@ -2022,6 +2162,16 @@
       "free": false
     },
     {
+      "id": "konavle-stecci-dubravka",
+      "title": "Konavle: stećci and the valley",
+      "country": "croatia",
+      "place": "Konavle",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "konya-mevlana-seljuk",
       "title": "Konya & Mevlana",
       "country": "turkey",
@@ -2032,11 +2182,41 @@
       "free": false
     },
     {
+      "id": "korcula-town",
+      "title": "Korčula Town",
+      "country": "croatia",
+      "place": "Korčula",
+      "stops": 13,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "kornati",
+      "title": "Kornati National Park",
+      "country": "croatia",
+      "place": "Kornati Islands",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "koutoubia-jemaa-el-fna",
       "title": "Koutoubia & Jemaa el-Fna",
       "country": "morocco",
       "place": "Marrakech",
       "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "krka-national-park",
+      "title": "Krka National Park",
+      "country": "croatia",
+      "place": "Skradin",
+      "stops": 7,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -2192,6 +2372,16 @@
       "free": false
     },
     {
+      "id": "lokrum",
+      "title": "Lokrum Island",
+      "country": "croatia",
+      "place": "Dubrovnik",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "lourdes",
       "title": "Lourdes Sanctuary",
       "country": "france",
@@ -2292,6 +2482,16 @@
       "free": false
     },
     {
+      "id": "makarska-biokovo",
+      "title": "Makarska and Biokovo",
+      "country": "croatia",
+      "place": "Makarska",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "malaga-alcazaba",
       "title": "Málaga Alcazaba",
       "country": "spain",
@@ -2308,6 +2508,16 @@
       "place": "Limpopo",
       "stops": 5,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "marjan-hill",
+      "title": "Marjan Hill, Split",
+      "country": "croatia",
+      "place": "Split",
+      "stops": 9,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -2382,6 +2592,16 @@
       "free": false
     },
     {
+      "id": "mestrovic-gallery-split",
+      "title": "Meštrović Gallery, Split",
+      "country": "croatia",
+      "place": "Split",
+      "stops": 3,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "meteora",
       "title": "Meteora",
       "country": "greece",
@@ -2418,6 +2638,16 @@
       "place": "Balat",
       "stops": 11,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "mirogoj-cemetery",
+      "title": "Mirogoj Cemetery",
+      "country": "croatia",
+      "place": "Zagreb",
+      "stops": 10,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -2462,6 +2692,16 @@
       "free": false
     },
     {
+      "id": "motovun",
+      "title": "Motovun",
+      "country": "croatia",
+      "place": "Motovun",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "mount-nebo",
       "title": "Mount Nebo",
       "country": "jordan",
@@ -2488,6 +2728,16 @@
       "place": "Sinai",
       "stops": 7,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "mount-srd-fort-imperial",
+      "title": "Mount Srđ & Fort Imperial",
+      "country": "croatia",
+      "place": "Dubrovnik",
+      "stops": 4,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -2622,6 +2872,16 @@
       "free": false
     },
     {
+      "id": "nin",
+      "title": "Nin",
+      "country": "croatia",
+      "place": "Nin",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "nmec-royal-mummies",
       "title": "NMEC: The Royal Mummies Hall",
       "country": "egypt",
@@ -2692,6 +2952,26 @@
       "free": false
     },
     {
+      "id": "omis-cetina",
+      "title": "Omiš and the Cetina",
+      "country": "croatia",
+      "place": "Omiš",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "opatija",
+      "title": "Opatija",
+      "country": "croatia",
+      "place": "Opatija",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "orange-theatre",
       "title": "Orange Roman Theatre",
       "country": "france",
@@ -2706,6 +2986,16 @@
       "title": "Ortahisar",
       "country": "turkey",
       "place": "Ortahisar",
+      "stops": 3,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "paklenica",
+      "title": "Paklenica National Park",
+      "country": "croatia",
+      "place": "Starigrad-Paklenica",
       "stops": 3,
       "price": 1.99,
       "currency": "EUR",
@@ -2992,6 +3282,16 @@
       "free": false
     },
     {
+      "id": "plitvice-lakes",
+      "title": "Plitvice Lakes National Park",
+      "country": "croatia",
+      "place": "Plitvice Lakes",
+      "stops": 11,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "pompeii",
       "title": "Pompeii",
       "country": "italy",
@@ -3037,6 +3337,26 @@
       "country": "turkey",
       "place": "Güllübahçe",
       "stops": 9,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "primosten",
+      "title": "Primošten",
+      "country": "croatia",
+      "place": "Primošten",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "pula-arena-roman-pula",
+      "title": "Pula Arena and Roman Pula",
+      "country": "croatia",
+      "place": "Pula",
+      "stops": 7,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -3102,6 +3422,16 @@
       "free": false
     },
     {
+      "id": "rectors-palace-dubrovnik",
+      "title": "Rector's Palace, Dubrovnik",
+      "country": "croatia",
+      "place": "Dubrovnik",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "regaleira",
       "title": "Quinta da Regaleira",
       "country": "portugal",
@@ -3137,6 +3467,16 @@
       "country": "greece",
       "place": "Rhodes",
       "stops": 10,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rijeka-trsat",
+      "title": "Trsat, Rijeka",
+      "country": "croatia",
+      "place": "Rijeka",
+      "stops": 4,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -3178,6 +3518,16 @@
       "place": "Ronda",
       "stops": 7,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rovinj-old-town",
+      "title": "Rovinj Old Town",
+      "country": "croatia",
+      "place": "Rovinj",
+      "stops": 8,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -3277,6 +3627,16 @@
       "country": "spain",
       "place": "Salamanca",
       "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "salona",
+      "title": "Salona (Solin)",
+      "country": "croatia",
+      "place": "Solin",
+      "stops": 7,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -3392,6 +3752,16 @@
       "free": false
     },
     {
+      "id": "sibenik-cathedral-old-town",
+      "title": "Šibenik: St James Cathedral and Old Town",
+      "country": "croatia",
+      "place": "Šibenik",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "side",
       "title": "Side",
       "country": "turkey",
@@ -3410,6 +3780,16 @@
       "price": 1.99,
       "currency": "EUR",
       "free": false
+    },
+    {
+      "id": "sinj",
+      "title": "Sinj and the Alka",
+      "country": "croatia",
+      "place": "Sinj",
+      "stops": 6,
+      "price": 0,
+      "currency": "EUR",
+      "free": true
     },
     {
       "id": "sintra-palace",
@@ -3482,6 +3862,16 @@
       "free": false
     },
     {
+      "id": "split-beyond-palace",
+      "title": "Split beyond the Palace",
+      "country": "croatia",
+      "place": "Split",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "st-marks-square-basilica",
       "title": "St Mark's",
       "country": "italy",
@@ -3492,12 +3882,32 @@
       "free": false
     },
     {
+      "id": "st-nicholas-fortress-sibenik",
+      "title": "St Nicholas Fortress, Šibenik",
+      "country": "croatia",
+      "place": "Šibenik",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "st-peters-basilica",
       "title": "St Peter's",
       "country": "italy",
       "place": "Vatican City",
       "stops": 10,
       "price": 3.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "ston-walls",
+      "title": "Walls of Ston",
+      "country": "croatia",
+      "place": "Ston",
+      "stops": 9,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -3572,6 +3982,16 @@
       "free": false
     },
     {
+      "id": "telascica",
+      "title": "Telašćica Nature Park",
+      "country": "croatia",
+      "place": "Dugi Otok",
+      "stops": 3,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "termessos",
       "title": "Termessos",
       "country": "turkey",
@@ -3642,12 +4062,32 @@
       "free": true
     },
     {
+      "id": "trogir-old-town",
+      "title": "Trogir Old Town",
+      "country": "croatia",
+      "place": "Trogir",
+      "stops": 17,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "troy",
       "title": "Troy",
       "country": "turkey",
       "place": "Tevfikiye",
       "stops": 9,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "trsteno-arboretum",
+      "title": "Trsteno Arboretum",
+      "country": "croatia",
+      "place": "Trsteno",
+      "stops": 6,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -3880,6 +4320,36 @@
       "price": 0.0,
       "currency": "EUR",
       "free": true
+    },
+    {
+      "id": "zadar-old-town",
+      "title": "Zadar Old Town",
+      "country": "croatia",
+      "place": "Zadar",
+      "stops": 9,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "zagreb-lower-town",
+      "title": "Zagreb Lower Town and the Green Horseshoe",
+      "country": "croatia",
+      "place": "Zagreb",
+      "stops": 8,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "zagreb-upper-town",
+      "title": "Zagreb Upper Town",
+      "country": "croatia",
+      "place": "Zagreb",
+      "stops": 14,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
     },
     {
       "id": "zelve-pasabag",

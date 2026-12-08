@@ -2946,5 +2946,334 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Sudáfrica",
   "href": "/es/soweto-hector-pieterson/",
   "q": "soweto south africa soweto soweto sudáfrica"
+ },
+ {
+  "title": "Cavtat",
+  "place": "Cavtat",
+  "country": "Croacia",
+  "href": "/es/cavtat/",
+  "q": "cavtat croatia cavtat cavtat croacia"
+ },
+ {
+  "title": "Las murallas de Dubrovnik",
+  "place": "Dubrovnik",
+  "country": "Croacia",
+  "href": "/es/dubrovnik-city-walls/",
+  "q": "dubrovnik city walls croatia dubrovnik city walls las murallas de dubrovnik croacia"
+ },
+ {
+  "title": "El casco antiguo de Dubrovnik",
+  "place": "Dubrovnik",
+  "country": "Croacia",
+  "href": "/es/dubrovnik-old-town/",
+  "q": "dubrovnik old town croatia dubrovnik old town el casco antiguo de dubrovnik croacia"
+ },
+ {
+  "title": "Las islas Elafitas",
+  "place": "Dubrovnik",
+  "country": "Croacia",
+  "href": "/es/elaphiti-islands/",
+  "q": "elaphiti islands dubrovnik croatia elaphiti islands las islas elafitas croacia"
+ },
+ {
+  "title": "Fortaleza de Lovrijenac",
+  "place": "Dubrovnik",
+  "country": "Croacia",
+  "href": "/es/fort-lovrijenac/",
+  "q": "fort lovrijenac dubrovnik croatia fort lovrijenac fortaleza de lovrijenac croacia"
+ },
+ {
+  "title": "Konavle: los stećci y el valle",
+  "place": "Konavle",
+  "country": "Croacia",
+  "href": "/es/konavle-stecci-dubravka/",
+  "q": "konavle stećci and the valley croatia konavle: stećci and the valley konavle: los stećci y el valle croacia"
+ },
+ {
+  "title": "Ciudad de Korčula",
+  "place": "Korčula",
+  "country": "Croacia",
+  "href": "/es/korcula-town/",
+  "q": "korčula town croatia korčula town ciudad de korčula croacia"
+ },
+ {
+  "title": "Isla de Lokrum",
+  "place": "Dubrovnik",
+  "country": "Croacia",
+  "href": "/es/lokrum/",
+  "q": "lokrum island dubrovnik croatia lokrum island isla de lokrum croacia"
+ },
+ {
+  "title": "Monte Srđ y fuerte Imperial",
+  "place": "Dubrovnik",
+  "country": "Croacia",
+  "href": "/es/mount-srd-fort-imperial/",
+  "q": "mount srđ and fort imperial dubrovnik croatia mount srđ & fort imperial monte srđ y fuerte imperial croacia"
+ },
+ {
+  "title": "Palacio del Rector de Dubrovnik",
+  "place": "Dubrovnik",
+  "country": "Croacia",
+  "href": "/es/rectors-palace-dubrovnik/",
+  "q": "rector's palace dubrovnik croatia rector's palace, dubrovnik palacio del rector de dubrovnik croacia"
+ },
+ {
+  "title": "Las murallas de Ston",
+  "place": "Ston",
+  "country": "Croacia",
+  "href": "/es/ston-walls/",
+  "q": "walls of ston croatia walls of ston las murallas de ston croacia"
+ },
+ {
+  "title": "Arboreto de Trsteno",
+  "place": "Trsteno",
+  "country": "Croacia",
+  "href": "/es/trsteno-arboretum/",
+  "q": "trsteno arboretum croatia trsteno arboretum arboreto de trsteno croacia"
+ },
+ {
+  "title": "Catedral de San Domnio y campanario, Split",
+  "place": "Split",
+  "country": "Croacia",
+  "href": "/es/cathedral-st-domnius-split/",
+  "q": "cathedral of st domnius and bell tower split croatia cathedral of st domnius & bell tower, split catedral de san domnio y campanario, split croacia"
+ },
+ {
+  "title": "Palacio de Diocleciano, Split",
+  "place": "Split",
+  "country": "Croacia",
+  "href": "/es/diocletians-palace-split/",
+  "q": "diocletian's palace split croatia diocletian's palace, split palacio de diocleciano, split croacia"
+ },
+ {
+  "title": "Hvar",
+  "place": "Hvar",
+  "country": "Croacia",
+  "href": "/es/hvar-town/",
+  "q": "hvar town croatia hvar town hvar croacia"
+ },
+ {
+  "title": "Fortaleza de Klis",
+  "place": "Klis",
+  "country": "Croacia",
+  "href": "/es/klis-fortress/",
+  "q": "klis fortress croatia klis fortress fortaleza de klis croacia"
+ },
+ {
+  "title": "Makarska y Biokovo",
+  "place": "Makarska",
+  "country": "Croacia",
+  "href": "/es/makarska-biokovo/",
+  "q": "makarska and biokovo croatia makarska and biokovo makarska y biokovo croacia"
+ },
+ {
+  "title": "La colina de Marjan, Split",
+  "place": "Split",
+  "country": "Croacia",
+  "href": "/es/marjan-hill/",
+  "q": "marjan hill split croatia marjan hill, split la colina de marjan, split croacia"
+ },
+ {
+  "title": "Galería Meštrović, Split",
+  "place": "Split",
+  "country": "Croacia",
+  "href": "/es/mestrovic-gallery-split/",
+  "q": "meštrović gallery split croatia meštrović gallery, split galería meštrović, split croacia"
+ },
+ {
+  "title": "Omiš y el Cetina",
+  "place": "Omiš",
+  "country": "Croacia",
+  "href": "/es/omis-cetina/",
+  "q": "omiš and the cetina croatia omiš and the cetina omiš y el cetina croacia"
+ },
+ {
+  "title": "Salona, Solin",
+  "place": "Solin",
+  "country": "Croacia",
+  "href": "/es/salona/",
+  "q": "salona (solin) solin croatia salona (solin) salona, solin croacia"
+ },
+ {
+  "title": "Sinj y la Alka",
+  "place": "Sinj",
+  "country": "Croacia",
+  "href": "/es/sinj/",
+  "q": "sinj and the alka croatia sinj and the alka sinj y la alka croacia"
+ },
+ {
+  "title": "Split más allá del Palacio",
+  "place": "Split",
+  "country": "Croacia",
+  "href": "/es/split-beyond-palace/",
+  "q": "split beyond the palace croatia split beyond the palace split más allá del palacio croacia"
+ },
+ {
+  "title": "Casco antiguo de Trogir",
+  "place": "Trogir",
+  "country": "Croacia",
+  "href": "/es/trogir-old-town/",
+  "q": "trogir old town croatia trogir old town casco antiguo de trogir croacia"
+ },
+ {
+  "title": "Fortaleza de Barone, Šibenik",
+  "place": "Šibenik",
+  "country": "Croacia",
+  "href": "/es/barone-subicevac-sibenik/",
+  "q": "barone fortress šibenik croatia barone fortress, šibenik fortaleza de barone, šibenik croacia"
+ },
+ {
+  "title": "Parque Nacional Kornati",
+  "place": "Kornati Islands",
+  "country": "Croacia",
+  "href": "/es/kornati/",
+  "q": "kornati national park islands croatia kornati national park parque nacional kornati croacia"
+ },
+ {
+  "title": "Parque Nacional de Krka",
+  "place": "Skradin",
+  "country": "Croacia",
+  "href": "/es/krka-national-park/",
+  "q": "krka national park skradin croatia krka national park parque nacional de krka croacia"
+ },
+ {
+  "title": "Nin",
+  "place": "Nin",
+  "country": "Croacia",
+  "href": "/es/nin/",
+  "q": "nin croatia nin nin croacia"
+ },
+ {
+  "title": "Parque Nacional de Paklenica",
+  "place": "Starigrad-Paklenica",
+  "country": "Croacia",
+  "href": "/es/paklenica/",
+  "q": "paklenica national park starigrad-paklenica croatia paklenica national park parque nacional de paklenica croacia"
+ },
+ {
+  "title": "Parque Nacional de los Lagos de Plitvice",
+  "place": "Plitvice Lakes",
+  "country": "Croacia",
+  "href": "/es/plitvice-lakes/",
+  "q": "plitvice lakes national park croatia plitvice lakes national park parque nacional de los lagos de plitvice croacia"
+ },
+ {
+  "title": "Primošten",
+  "place": "Primošten",
+  "country": "Croacia",
+  "href": "/es/primosten/",
+  "q": "primošten croatia primošten primošten croacia"
+ },
+ {
+  "title": "Šibenik, catedral de Santiago y casco antiguo",
+  "place": "Šibenik",
+  "country": "Croacia",
+  "href": "/es/sibenik-cathedral-old-town/",
+  "q": "šibenik st james cathedral and old town croatia šibenik: st james cathedral and old town šibenik, catedral de santiago y casco antiguo croacia"
+ },
+ {
+  "title": "Fortaleza de San Nicolás, Šibenik",
+  "place": "Šibenik",
+  "country": "Croacia",
+  "href": "/es/st-nicholas-fortress-sibenik/",
+  "q": "st nicholas fortress šibenik croatia st nicholas fortress, šibenik fortaleza de san nicolás, šibenik croacia"
+ },
+ {
+  "title": "Parque Natural de Telašćica",
+  "place": "Dugi Otok",
+  "country": "Croacia",
+  "href": "/es/telascica/",
+  "q": "telašćica nature park dugi otok croatia telašćica nature park parque natural de telašćica croacia"
+ },
+ {
+  "title": "Casco antiguo de Zadar",
+  "place": "Zadar",
+  "country": "Croacia",
+  "href": "/es/zadar-old-town/",
+  "q": "zadar old town croatia zadar old town casco antiguo de zadar croacia"
+ },
+ {
+  "title": "Beram: Santa María de Škriline",
+  "place": "Beram, Istria",
+  "country": "Croacia",
+  "href": "/es/beram/",
+  "q": "beram st mary of škriline istria croatia beram: st mary of škriline beram: santa maría de škriline croacia"
+ },
+ {
+  "title": "Parque Nacional de Brijuni",
+  "place": "Fažana, Istria",
+  "country": "Croacia",
+  "href": "/es/brijuni/",
+  "q": "brijuni national park fažana istria croatia brijuni national park parque nacional de brijuni croacia"
+ },
+ {
+  "title": "Basílica Eufrasiana y casco antiguo de Poreč",
+  "place": "Poreč",
+  "country": "Croacia",
+  "href": "/es/euphrasian-basilica-porec/",
+  "q": "euphrasian basilica and poreč old town croatia euphrasian basilica & poreč old town basílica eufrasiana y casco antiguo de poreč croacia"
+ },
+ {
+  "title": "Grožnjan y Hum",
+  "place": "Istria",
+  "country": "Croacia",
+  "href": "/es/groznjan-hum/",
+  "q": "grožnjan and hum istria croatia grožnjan and hum grožnjan y hum croacia"
+ },
+ {
+  "title": "Motovun",
+  "place": "Motovun",
+  "country": "Croacia",
+  "href": "/es/motovun/",
+  "q": "motovun croatia motovun motovun croacia"
+ },
+ {
+  "title": "Opatija",
+  "place": "Opatija",
+  "country": "Croacia",
+  "href": "/es/opatija/",
+  "q": "opatija croatia opatija opatija croacia"
+ },
+ {
+  "title": "Arena de Pula y la Pula romana",
+  "place": "Pula",
+  "country": "Croacia",
+  "href": "/es/pula-arena-roman-pula/",
+  "q": "pula arena and roman croatia pula arena and roman pula arena de pula y la pula romana croacia"
+ },
+ {
+  "title": "Trsat, en Rijeka",
+  "place": "Rijeka",
+  "country": "Croacia",
+  "href": "/es/rijeka-trsat/",
+  "q": "trsat rijeka croatia trsat, rijeka trsat, en rijeka croacia"
+ },
+ {
+  "title": "Rovinj, casco antiguo",
+  "place": "Rovinj",
+  "country": "Croacia",
+  "href": "/es/rovinj-old-town/",
+  "q": "rovinj old town croatia rovinj old town rovinj, casco antiguo croacia"
+ },
+ {
+  "title": "Cementerio de Mirogoj",
+  "place": "Zagreb",
+  "country": "Croacia",
+  "href": "/es/mirogoj-cemetery/",
+  "q": "mirogoj cemetery zagreb croatia mirogoj cemetery cementerio de mirogoj croacia"
+ },
+ {
+  "title": "Ciudad Baja de Zagreb y la Herradura Verde",
+  "place": "Zagreb",
+  "country": "Croacia",
+  "href": "/es/zagreb-lower-town/",
+  "q": "zagreb lower town and the green horseshoe croatia zagreb lower town and the green horseshoe ciudad baja de zagreb y la herradura verde croacia"
+ },
+ {
+  "title": "Ciudad Alta de Zagreb",
+  "place": "Zagreb",
+  "country": "Croacia",
+  "href": "/es/zagreb-upper-town/",
+  "q": "zagreb upper town croatia zagreb upper town ciudad alta de zagreb croacia"
  }
 ];

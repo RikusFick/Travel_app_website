@@ -2946,5 +2946,334 @@ window.EARWISE_ATTRACTIONS = [
   "country": "南アフリカ",
   "href": "/ja/soweto-hector-pieterson/",
   "q": "soweto south africa soweto ソウェト 南アフリカ"
+ },
+ {
+  "title": "ツァヴタト",
+  "place": "Cavtat",
+  "country": "クロアチア",
+  "href": "/ja/cavtat/",
+  "q": "cavtat croatia cavtat ツァヴタト クロアチア"
+ },
+ {
+  "title": "ドゥブロヴニクの城壁",
+  "place": "Dubrovnik",
+  "country": "クロアチア",
+  "href": "/ja/dubrovnik-city-walls/",
+  "q": "dubrovnik city walls croatia dubrovnik city walls ドゥブロヴニクの城壁 クロアチア"
+ },
+ {
+  "title": "ドゥブロヴニク旧市街",
+  "place": "Dubrovnik",
+  "country": "クロアチア",
+  "href": "/ja/dubrovnik-old-town/",
+  "q": "dubrovnik old town croatia dubrovnik old town ドゥブロヴニク旧市街 クロアチア"
+ },
+ {
+  "title": "エラフィティ諸島",
+  "place": "Dubrovnik",
+  "country": "クロアチア",
+  "href": "/ja/elaphiti-islands/",
+  "q": "elaphiti islands dubrovnik croatia elaphiti islands エラフィティ諸島 クロアチア"
+ },
+ {
+  "title": "ロヴリイェナツ要塞",
+  "place": "Dubrovnik",
+  "country": "クロアチア",
+  "href": "/ja/fort-lovrijenac/",
+  "q": "fort lovrijenac dubrovnik croatia fort lovrijenac ロヴリイェナツ要塞 クロアチア"
+ },
+ {
+  "title": "コナヴレ：ステチツィと谷",
+  "place": "Konavle",
+  "country": "クロアチア",
+  "href": "/ja/konavle-stecci-dubravka/",
+  "q": "konavle stećci and the valley croatia konavle: stećci and the valley コナヴレ：ステチツィと谷 クロアチア"
+ },
+ {
+  "title": "コルチュラの町",
+  "place": "Korčula",
+  "country": "クロアチア",
+  "href": "/ja/korcula-town/",
+  "q": "korčula town croatia korčula town コルチュラの町 クロアチア"
+ },
+ {
+  "title": "ロクルム島",
+  "place": "Dubrovnik",
+  "country": "クロアチア",
+  "href": "/ja/lokrum/",
+  "q": "lokrum island dubrovnik croatia lokrum island ロクルム島 クロアチア"
+ },
+ {
+  "title": "スルジ山とインペリアル要塞",
+  "place": "Dubrovnik",
+  "country": "クロアチア",
+  "href": "/ja/mount-srd-fort-imperial/",
+  "q": "mount srđ and fort imperial dubrovnik croatia mount srđ & fort imperial スルジ山とインペリアル要塞 クロアチア"
+ },
+ {
+  "title": "ドゥブロヴニクの総督邸",
+  "place": "Dubrovnik",
+  "country": "クロアチア",
+  "href": "/ja/rectors-palace-dubrovnik/",
+  "q": "rector's palace dubrovnik croatia rector's palace, dubrovnik ドゥブロヴニクの総督邸 クロアチア"
+ },
+ {
+  "title": "ストンの城壁",
+  "place": "Ston",
+  "country": "クロアチア",
+  "href": "/ja/ston-walls/",
+  "q": "walls of ston croatia walls of ston ストンの城壁 クロアチア"
+ },
+ {
+  "title": "トルステノ樹木園",
+  "place": "Trsteno",
+  "country": "クロアチア",
+  "href": "/ja/trsteno-arboretum/",
+  "q": "trsteno arboretum croatia trsteno arboretum トルステノ樹木園 クロアチア"
+ },
+ {
+  "title": "聖ドムニウス大聖堂と鐘楼、スプリト",
+  "place": "Split",
+  "country": "クロアチア",
+  "href": "/ja/cathedral-st-domnius-split/",
+  "q": "cathedral of st domnius and bell tower split croatia cathedral of st domnius & bell tower, split 聖ドムニウス大聖堂と鐘楼、スプリト クロアチア"
+ },
+ {
+  "title": "ディオクレティアヌス宮殿、スプリト",
+  "place": "Split",
+  "country": "クロアチア",
+  "href": "/ja/diocletians-palace-split/",
+  "q": "diocletian's palace split croatia diocletian's palace, split ディオクレティアヌス宮殿、スプリト クロアチア"
+ },
+ {
+  "title": "フヴァル",
+  "place": "Hvar",
+  "country": "クロアチア",
+  "href": "/ja/hvar-town/",
+  "q": "hvar town croatia hvar town フヴァル クロアチア"
+ },
+ {
+  "title": "クリス要塞",
+  "place": "Klis",
+  "country": "クロアチア",
+  "href": "/ja/klis-fortress/",
+  "q": "klis fortress croatia klis fortress クリス要塞 クロアチア"
+ },
+ {
+  "title": "マカルスカとビオコヴォ",
+  "place": "Makarska",
+  "country": "クロアチア",
+  "href": "/ja/makarska-biokovo/",
+  "q": "makarska and biokovo croatia makarska and biokovo マカルスカとビオコヴォ クロアチア"
+ },
+ {
+  "title": "スプリトのマリヤンの丘",
+  "place": "Split",
+  "country": "クロアチア",
+  "href": "/ja/marjan-hill/",
+  "q": "marjan hill split croatia marjan hill, split スプリトのマリヤンの丘 クロアチア"
+ },
+ {
+  "title": "メシュトロヴィチ美術館、スプリット",
+  "place": "Split",
+  "country": "クロアチア",
+  "href": "/ja/mestrovic-gallery-split/",
+  "q": "meštrović gallery split croatia meštrović gallery, split メシュトロヴィチ美術館、スプリット クロアチア"
+ },
+ {
+  "title": "オミシュとツェティナ川",
+  "place": "Omiš",
+  "country": "クロアチア",
+  "href": "/ja/omis-cetina/",
+  "q": "omiš and the cetina croatia omiš and the cetina オミシュとツェティナ川 クロアチア"
+ },
+ {
+  "title": "サロナ、ソリン",
+  "place": "Solin",
+  "country": "クロアチア",
+  "href": "/ja/salona/",
+  "q": "salona (solin) solin croatia salona (solin) サロナ、ソリン クロアチア"
+ },
+ {
+  "title": "シニとアルカ",
+  "place": "Sinj",
+  "country": "クロアチア",
+  "href": "/ja/sinj/",
+  "q": "sinj and the alka croatia sinj and the alka シニとアルカ クロアチア"
+ },
+ {
+  "title": "宮殿の外のスプリト",
+  "place": "Split",
+  "country": "クロアチア",
+  "href": "/ja/split-beyond-palace/",
+  "q": "split beyond the palace croatia split beyond the palace 宮殿の外のスプリト クロアチア"
+ },
+ {
+  "title": "トロギル旧市街",
+  "place": "Trogir",
+  "country": "クロアチア",
+  "href": "/ja/trogir-old-town/",
+  "q": "trogir old town croatia trogir old town トロギル旧市街 クロアチア"
+ },
+ {
+  "title": "バローネ要塞、シベニク",
+  "place": "Šibenik",
+  "country": "クロアチア",
+  "href": "/ja/barone-subicevac-sibenik/",
+  "q": "barone fortress šibenik croatia barone fortress, šibenik バローネ要塞、シベニク クロアチア"
+ },
+ {
+  "title": "コルナティ国立公園",
+  "place": "Kornati Islands",
+  "country": "クロアチア",
+  "href": "/ja/kornati/",
+  "q": "kornati national park islands croatia kornati national park コルナティ国立公園 クロアチア"
+ },
+ {
+  "title": "クルカ国立公園",
+  "place": "Skradin",
+  "country": "クロアチア",
+  "href": "/ja/krka-national-park/",
+  "q": "krka national park skradin croatia krka national park クルカ国立公園 クロアチア"
+ },
+ {
+  "title": "ニン",
+  "place": "Nin",
+  "country": "クロアチア",
+  "href": "/ja/nin/",
+  "q": "nin croatia nin ニン クロアチア"
+ },
+ {
+  "title": "パクレニツァ国立公園",
+  "place": "Starigrad-Paklenica",
+  "country": "クロアチア",
+  "href": "/ja/paklenica/",
+  "q": "paklenica national park starigrad-paklenica croatia paklenica national park パクレニツァ国立公園 クロアチア"
+ },
+ {
+  "title": "プリトヴィッツェ湖群国立公園",
+  "place": "Plitvice Lakes",
+  "country": "クロアチア",
+  "href": "/ja/plitvice-lakes/",
+  "q": "plitvice lakes national park croatia plitvice lakes national park プリトヴィッツェ湖群国立公園 クロアチア"
+ },
+ {
+  "title": "プリモシュテン",
+  "place": "Primošten",
+  "country": "クロアチア",
+  "href": "/ja/primosten/",
+  "q": "primošten croatia primošten プリモシュテン クロアチア"
+ },
+ {
+  "title": "シベニク、聖ヤコブ大聖堂と旧市街",
+  "place": "Šibenik",
+  "country": "クロアチア",
+  "href": "/ja/sibenik-cathedral-old-town/",
+  "q": "šibenik st james cathedral and old town croatia šibenik: st james cathedral and old town シベニク、聖ヤコブ大聖堂と旧市街 クロアチア"
+ },
+ {
+  "title": "聖ニコラ要塞、シベニク",
+  "place": "Šibenik",
+  "country": "クロアチア",
+  "href": "/ja/st-nicholas-fortress-sibenik/",
+  "q": "st nicholas fortress šibenik croatia st nicholas fortress, šibenik 聖ニコラ要塞、シベニク クロアチア"
+ },
+ {
+  "title": "テラシュチツァ自然公園",
+  "place": "Dugi Otok",
+  "country": "クロアチア",
+  "href": "/ja/telascica/",
+  "q": "telašćica nature park dugi otok croatia telašćica nature park テラシュチツァ自然公園 クロアチア"
+ },
+ {
+  "title": "ザダル旧市街",
+  "place": "Zadar",
+  "country": "クロアチア",
+  "href": "/ja/zadar-old-town/",
+  "q": "zadar old town croatia zadar old town ザダル旧市街 クロアチア"
+ },
+ {
+  "title": "ベラム、シュクリリネの聖マリア",
+  "place": "Beram, Istria",
+  "country": "クロアチア",
+  "href": "/ja/beram/",
+  "q": "beram st mary of škriline istria croatia beram: st mary of škriline ベラム、シュクリリネの聖マリア クロアチア"
+ },
+ {
+  "title": "ブリユニ国立公園",
+  "place": "Fažana, Istria",
+  "country": "クロアチア",
+  "href": "/ja/brijuni/",
+  "q": "brijuni national park fažana istria croatia brijuni national park ブリユニ国立公園 クロアチア"
+ },
+ {
+  "title": "エウフラシウス聖堂とポレチの旧市街",
+  "place": "Poreč",
+  "country": "クロアチア",
+  "href": "/ja/euphrasian-basilica-porec/",
+  "q": "euphrasian basilica and poreč old town croatia euphrasian basilica & poreč old town エウフラシウス聖堂とポレチの旧市街 クロアチア"
+ },
+ {
+  "title": "グロジュニャンとフム",
+  "place": "Istria",
+  "country": "クロアチア",
+  "href": "/ja/groznjan-hum/",
+  "q": "grožnjan and hum istria croatia grožnjan and hum グロジュニャンとフム クロアチア"
+ },
+ {
+  "title": "モトヴン",
+  "place": "Motovun",
+  "country": "クロアチア",
+  "href": "/ja/motovun/",
+  "q": "motovun croatia motovun モトヴン クロアチア"
+ },
+ {
+  "title": "オパティヤ",
+  "place": "Opatija",
+  "country": "クロアチア",
+  "href": "/ja/opatija/",
+  "q": "opatija croatia opatija オパティヤ クロアチア"
+ },
+ {
+  "title": "プーラの円形闘技場とローマのプーラ",
+  "place": "Pula",
+  "country": "クロアチア",
+  "href": "/ja/pula-arena-roman-pula/",
+  "q": "pula arena and roman croatia pula arena and roman pula プーラの円形闘技場とローマのプーラ クロアチア"
+ },
+ {
+  "title": "リエカのトルサト",
+  "place": "Rijeka",
+  "country": "クロアチア",
+  "href": "/ja/rijeka-trsat/",
+  "q": "trsat rijeka croatia trsat, rijeka リエカのトルサト クロアチア"
+ },
+ {
+  "title": "ロヴィニュ旧市街",
+  "place": "Rovinj",
+  "country": "クロアチア",
+  "href": "/ja/rovinj-old-town/",
+  "q": "rovinj old town croatia rovinj old town ロヴィニュ旧市街 クロアチア"
+ },
+ {
+  "title": "ミロゴイ墓地",
+  "place": "Zagreb",
+  "country": "クロアチア",
+  "href": "/ja/mirogoj-cemetery/",
+  "q": "mirogoj cemetery zagreb croatia mirogoj cemetery ミロゴイ墓地 クロアチア"
+ },
+ {
+  "title": "ザグレブ下町と緑の馬蹄",
+  "place": "Zagreb",
+  "country": "クロアチア",
+  "href": "/ja/zagreb-lower-town/",
+  "q": "zagreb lower town and the green horseshoe croatia zagreb lower town and the green horseshoe ザグレブ下町と緑の馬蹄 クロアチア"
+ },
+ {
+  "title": "ザグレブ上町",
+  "place": "Zagreb",
+  "country": "クロアチア",
+  "href": "/ja/zagreb-upper-town/",
+  "q": "zagreb upper town croatia zagreb upper town ザグレブ上町 クロアチア"
  }
 ];

@@ -2194,6 +2194,33 @@
   "tagline": "Donde Juan bautizó a Jesús junto al Jordán",
   "title": "Sitio del Bautismo"
  },
+ "barone-subicevac-sibenik": {
+  "stops": {
+   "1": {
+    "line": "Barone se construyó en 1646, un año después de que estallara la guerra entre Venecia y los otomanos por Creta, en la colina de Vidakuša, sobre la ciudad.",
+    "paragraphs": [
+     "Barone se construyó en 1646, un año después de que estallara la guerra entre Venecia y los otomanos por Creta, en la colina de Vidakuša, sobre la ciudad. Se levantó al mismo tiempo que la vecina fortaleza de San Juan, y juntas respondieron a la amenaza de las alturas que dominan Šibenik por el norte. Split, que se enfrentaba al mismo problema, lo resolvió con la fortaleza de Gripe.",
+     "Recibió el nombre del barón Christoph Martin von Degenfeld, un general al servicio de Venecia, que la mandó construir y dirigió la defensa de la ciudad. A principios del siglo veinte pasó a llamarse Šubićevac, en honor de la familia noble medieval de los Šubić; una fuente fecha el nuevo nombre en 1906 y otra en 1911.",
+     "Al principio Barone era solo un pequeño fuerte, levantado probablemente a toda prisa con piedra en seco. En italiano, un fuerte así se llamaba ridotto, y el ridotto del Barón fue uno de una serie de pequeños fuertes provisionales alzados alrededor de Šibenik al comienzo de la guerra. Fue el único que se elevó a la categoría de fortaleza, por su posición estratégica sobre la ciudad, apenas algo más baja que la fortaleza de San Juan.",
+     "Junto con San Juan y dos baluartes de la muralla oriental, el de Bernardo y el de Santa Catalina, Barone fue una pieza central del sistema de baluartes de Šibenik del siglo diecisiete.",
+     "Cuando los arqueólogos excavaron aquí antes de la restauración, encontraron los restos de una antigua muralla con un camino de ronda en lo alto. También hallaron la entrada original de la fortaleza, en el lugar donde la muestran todos los dibujos antiguos, y atraviesa los restos de la muralla más antigua. Eso demuestra que la muralla pertenecía a la primera fase, cuando el pequeño ridotto estaba aquí solo. Una vista de Šibenik hecha durante el primer ataque otomano de 1646 por Giovanni di Namur, un ingeniero holandés al servicio de Venecia, llama a la futura fortaleza simplemente un reducto.",
+     "Desde al menos mediados del siglo dieciséis, los rectores y enviados de Šibenik habían pedido que se construyeran fuertes en las colinas al norte de la ciudad. Las murallas y la fortaleza de San Miguel no se habían construido para resistir un largo ataque de artillería. El senado veneciano seguía negándose, por falta de fondos. En la primavera de 1646, el pachá bosnio empezó a reunir un gran ejército, la ciudad pidió otra vez, y Venecia volvió a negar el dinero, pero no prohibió a los ciudadanos construir. Así que los habitantes de Šibenik se encargaron del asunto ellos mismos. Las obras de Barone y de San Juan comenzaron el uno de agosto de 1646, y en solo cincuenta y ocho días se levantaron los dos fuertes.",
+     "Degenfeld era un noble alemán que sirvió a Venecia de 1642 a 1649 y se hizo cargo de la defensa de la ciudad. Al mismo tiempo llegó a Šibenik el ingeniero militar genovés fray Antonio Leni, que esbozó las mejoras que necesitaban las defensas de la ciudad."
+    ],
+    "title": "Entrada de la fortaleza y nivel inferior"
+   },
+   "2": {
+    "line": "El fuerte ayudó a romper el asedio otomano de Šibenik en 1647.",
+    "title": "Nivel defensivo superior"
+   },
+   "3": {
+    "line": "Dentro, los visitantes hacen un recorrido digital por el pasado de Šibenik, con realidad aumentada y otros recursos multimedia.",
+    "title": "Exposición y multimedia"
+   }
+  },
+  "tagline": "El fuerte en la colina que ayudó a romper el asedio de 1647",
+  "title": "Fortaleza de Barone, Šibenik"
+ },
  "basilica-cistern": {
   "stops": {
    "1": {
@@ -2411,6 +2438,30 @@
   },
   "tagline": "El gran colegio saadí de Marrakech, de cedro tallado y azulejo",
   "title": "Madrasa Ben Youssef, Marrakech"
+ },
+ "beram": {
+  "stops": {
+   "1": {
+    "line": "Beram es un pequeño pueblo a cinco kilómetros al oeste de Pazin, en el centro de Istria, y está sobre una colina.",
+    "paragraphs": [
+     "Beram es un pequeño pueblo a cinco kilómetros al oeste de Pazin, en el centro de Istria, y está sobre una colina.",
+     "Su historia escrita empieza en 911, cuando el rey Berengario entregó Beram al obispo de Trieste.",
+     "El documento habla de dos castillos, Beram de Arriba y Beram de Abajo, y quien lo dio fue Berengario el Primero, rey de Italia. La colina tiene trescientos veinticinco metros de altura, y el pueblo creció en el lugar de un castro de las edades del Bronce y del Hierro; más tarde los bizantinos construyeron aquí un pequeño fuerte para proteger los asentamientos agrícolas de alrededor. Con el tiempo Beram pasó a formar parte del condado de Pazin.",
+     "Los siglos dieciséis y diecisiete fueron duros. Beram sufrió en la guerra entre la Liga de Cambrai y Venecia, de 1508 a 1510, y una incursión otomana lo asoló en 1511. Refugiados croatas de tierras bajo dominio otomano se asentaron aquí y lo devolvieron a la vida, y a finales del siglo dieciséis tenía categoría de pequeña ciudad. Después fue duramente golpeado otra vez en la guerra de los uscoques, de 1615 a 1617. Hoy la parte más nueva del pueblo, Podberam, se extiende a lo largo de la carretera al pie de la colina."
+    ],
+    "title": "El pueblo en lo alto de Beram"
+   },
+   "2": {
+    "line": "San Martín es la iglesia parroquial de Beram, y se remonta a 1431.",
+    "title": "Iglesia parroquial de San Martín"
+   },
+   "3": {
+    "line": "Santa María de Škriline es una pequeña capilla en el cementerio de Beram, y sus pinturas murales se consideran la cumbre de la pintura mural en Istria.",
+    "title": "Santa María de Škriline"
+   }
+  },
+  "tagline": "Un pueblo en lo alto de una colina y su danza de la muerte pintada",
+  "title": "Beram: Santa María de Škriline"
  },
  "bernabeu": {
   "stops": {
@@ -2794,6 +2845,44 @@
   },
   "tagline": "La puerta de Braga, su antigua catedral y un palacio rococó",
   "title": "El casco antiguo de Braga"
+ },
+ "brijuni": {
+  "stops": {
+   "1": {
+    "line": "Entre 1864 y 1900 los austriacos construyeron un sistema de fuertes en Veliki y Mali Brijun para defender Pula.",
+    "paragraphs": [
+     "Entre 1864 y 1900 los austriacos construyeron un sistema de fuertes en Veliki y Mali Brijun para defender Pula. Luego, en 1893, el industrial austriaco Paul Kupelwieser compró las islas y se propuso convertirlas en un lugar de descanso para la aristocracia.",
+     "La malaria fue el primer obstáculo. El propio Kupelwieser la contrajo en sus primeras visitas y fue tratado en Londres. En 1900 invitó a Robert Koch, que entonces estudiaba la malaria y su tratamiento con quinina. Siguiendo las instrucciones de Koch se drenaron los estanques y pantanos donde se criaban los mosquitos, y a los enfermos se les dio quinina. En unos dos años las islas quedaron libres de malaria, en 1901 según una versión y en 1902 según otra. Una herma de mármol aquí honra a Koch, que en 1905 recibió el Premio Nobel por su trabajo sobre la tuberculosis. El guardabosques Alojz Čufar, de Labin, ayudó a transformar las islas de matorral enmarañado en jardines.",
+     "Solo entonces llegó la gran afluencia de huéspedes. Se levantaron hoteles al estilo de la Secesión vienesa, con una piscina cubierta de agua de mar caliente, un casino y campos deportivos, entre ellos un gran campo de golf y pistas de tenis. El lugar se convirtió en un elegante retiro de verano y de salud para la clase alta de Viena. El veinticinco de abril de 1945 un bombardeo dañó gravemente o destruyó dos hoteles, muchas casas y buena parte del muelle.",
+     "El archipiélago tiene catorce islas, dos mayores y doce islotes, con algo más de siete kilómetros cuadrados de tierra; solo Veliki Brijun ocupa unos cinco y medio. El canal de Fažana, de hasta cuatro kilómetros y medio de ancho, las separa de la costa de Istria. Las islas son de caliza bajo una gruesa capa de tierra roja, y el clima es suave, con unos novecientos milímetros de lluvia al año. La vegetación es exuberante: encina, laurel y romero, con agaves y palmeras plantadas entre ellos. En cuatro puntos de Veliki Brijun se han hallado más de doscientas huellas de dinosaurio del período Cretácico.",
+     "La gente vivía aquí mucho antes de Roma, en castros de la primera Edad del Bronce: Gradina y Straža en Veliki Brijun, y San Nicolás en Mali Brijun. Roma tomó las islas en el 177 antes de Cristo y las conocía como Pullariae. En época romana eran un retiro de verano para ciudadanos ricos de Pietas Iulia, la actual Pula, y se conservan muchos restos romanos. Tras la caída del Imperio romano de Occidente se sucedieron ostrogodos, bizantinos, francos y venecianos, y las islas perdieron importancia. Venecia tomó el control definitivo en 1331, y bajo Venecia las islas se explotaron como canteras: su piedra fue a parar a los palacios y puentes de Venecia.",
+     "Desde 1936 las islas pertenecieron al Estado italiano, y después de la Segunda Guerra Mundial se convirtieron en la residencia de verano de Tito. En 1983, tres años después de su muerte, fueron declaradas parque nacional, que con el mar alrededor de las islas abarca casi treinta y cuatro kilómetros cuadrados. En 1991 una reunión aquí dio nombre al Acuerdo de Brioni."
+    ],
+    "title": "Puerto de Veliki Brijun y memorial de Koch"
+   },
+   "2": {
+    "line": "El Safari Park alberga animales exóticos, muchos de ellos regalos a Tito de líderes extranjeros, entre ellos elefantes indios.",
+    "title": "Paseo en tren y Parque Safari"
+   },
+   "3": {
+    "line": "La villa romana de la bahía de Verige data del siglo primero y es una de las villas mejor conservadas de su tipo en Croacia.",
+    "title": "Villa romana de la bahía de Verige"
+   },
+   "4": {
+    "line": "El castrum bizantino cubre algo más de una hectárea y es el yacimiento más rico en capas de las islas.",
+    "title": "Castrum bizantino"
+   },
+   "5": {
+    "line": "La basílica de Santa María está cerca del castrum, construida en el siglo cinco o seis para su numerosa población.",
+    "title": "Basílica de Santa María"
+   },
+   "6": {
+    "line": "San Germán es una iglesia gótica, construida en 1481 en el lugar de una iglesia románica más antigua.",
+    "title": "Iglesia de San Germán"
+   }
+  },
+  "tagline": "Villas romanas, un fuerte bizantino y las islas de un estadista",
+  "title": "Parque Nacional de Brijuni"
  },
  "burgos-cathedral": {
   "stops": {
@@ -3446,6 +3535,99 @@
    }
   },
   "tagline": "Uno de los mayores asentamientos neolíticos jamás hallados"
+ },
+ "cathedral-st-domnius-split": {
+  "stops": {
+   "1": {
+    "line": "Las puertas de Buvina son las grandes puertas de madera de la catedral, talladas en 1214 por un maestro local, Andrija Buvina.",
+    "paragraphs": [
+     "Las puertas de Buvina son las grandes puertas de madera de la catedral, talladas en 1214 por un maestro local, Andrija Buvina.",
+     "Están hechas de nogal, en dos hojas, y cada hoja se divide en catorce paneles, veintiocho en total. Juntos cuentan la vida de Cristo, desde la Anunciación hasta la Ascensión. Su ordenado programa de escenas se describe como sin paralelo en el arte románico europeo.",
+     "Las puertas miden unos cinco metros treinta de alto y tres metros sesenta de ancho. El nogal está colocado sobre un soporte de tablones de roble, y una rica talla cubre toda la superficie. En cada hoja los catorce paneles se disponen de dos en dos en siete filas. El orden es deliberado: la hoja izquierda se lee de arriba abajo, desde la Anunciación hasta la resurrección de Lázaro, y la hoja derecha se lee de abajo arriba, a través de la Pasión y la muerte de Cristo hasta la Ascensión. Sabemos quién las hizo porque una nota añadida más tarde a un manuscrito de la Historia de Salona del cronista de Split Tomás el Arcediano nombra a Buvina."
+    ],
+    "title": "Puertas de Buvina"
+   },
+   "10": {
+    "line": "El campanario de San Domnio es la alta torre románica sobre la catedral, de cincuenta y siete metros de altura.",
+    "title": "Campanario"
+   },
+   "11": {
+    "line": "El Templo de Júpiter es el pequeño templo romano convertido en baptisterio de la catedral, dedicado a San Juan Bautista.",
+    "title": "Templo de Júpiter"
+   },
+   "2": {
+    "line": "El interior del mausoleo es el espacio que Diocleciano construyó como su propia tumba, dentro de su palacio.",
+    "title": "Interior del mausoleo"
+   },
+   "3": {
+    "line": "El púlpito es un púlpito románico hexagonal del siglo trece, hecho de preciosa piedra de pórfido.",
+    "title": "Púlpito"
+   },
+   "4": {
+    "line": "El antiguo altar de San Domnio fue hecho en 1427 por el escultor Bonino da Milano, en estilo gótico tardío.",
+    "title": "Altar de San Domnio"
+   },
+   "5": {
+    "line": "El altar de San Anastasio fue tallado en 1448 por Juraj Dalmatinac, el maestro de la catedral de Šibenik.",
+    "title": "Altar de San Anastasio"
+   },
+   "6": {
+    "line": "Este altar barroco es el nuevo altar de San Domnio, obra del escultor veneciano Giovanni Maria Morlaiter, que lo hizo en 1767.",
+    "title": "Nuevo altar de San Domnio"
+   },
+   "7": {
+    "line": "El coro se añadió al lado oriental del mausoleo en el siglo diecisiete.",
+    "title": "Coro"
+   },
+   "8": {
+    "line": "El tesoro, en el primer piso de la sacristía, guarda reliquias de San Domnio y obras de arte eclesiástico.",
+    "title": "Tesoro"
+   },
+   "9": {
+    "line": "Bajo la catedral, que fue el mausoleo de Diocleciano, está su cripta, una capilla dedicada a Santa Lucía.",
+    "title": "Cripta"
+   }
+  },
+  "tagline": "Una tumba imperial que se convirtió en catedral",
+  "title": "Catedral de San Domnio y campanario, Split"
+ },
+ "cavtat": {
+  "stops": {
+   "1": {
+    "line": "El puerto de Cavtat está donde se alzaba la antigua Epidaurum, Epidauros para los griegos, y más tarde una ciudad romana.",
+    "paragraphs": [
+     "El puerto de Cavtat está donde se alzaba la antigua Epidaurum, Epidauros para los griegos, y más tarde una ciudad romana. A comienzos del siglo séptimo la destruyeron ávaros y eslavos, y los refugiados que huyeron de ella fundaron Dubrovnik. El nombre Cavtat viene del latín civitas vetus, la ciudad vieja.",
+     "El lugar nació como asentamiento ilirio en el siglo sexto antes de Cristo y aparece nombrado por primera vez, como Epidaurum, en el 47 antes de Cristo. Probablemente bajo Augusto se convirtió en colonia romana y creció hasta ser un centro de navegación y comercio. En la ciudad se conservan restos romanos, entre ellos huellas de un teatro, de las murallas, de un acueducto y de un ninfeo. Durante la guerra gótica del siglo sexto, aquí hicieron escala los barcos de guerra que el emperador Justiniano envió contra los ostrogodos, y en 530 consta un obispado de Epidaurum. Muchos hallazgos arqueológicos yacen en el fondo del mar alrededor de Cavtat, entre ellos barcos perdidos en naufragios; el buque de guerra Giuseppe Garibaldi se hundió en 1915 y fue hallado en 2008.",
+     "Tras su destrucción el lugar quedó vacío hasta el siglo trece, cuando consta sobre las ruinas un asentamiento llamado Civitas vetus. Cavtat perteneció a Dubrovnik desde mediados del siglo trece hasta 1391, salvo un breve periodo bajo dominio serbio en 1302, luego a los señores bosnios Pavlović, y volvió definitivamente a Dubrovnik en 1427. En la bahía se ven el islote de Supetar y la roca de Superka."
+    ],
+    "title": "El puerto y Epidaurum"
+   },
+   "2": {
+    "line": "El monasterio franciscano está cerca de la capilla Račić, en la colina.",
+    "title": "Monasterio de Nuestra Señora de las Nieves"
+   },
+   "3": {
+    "line": "El mausoleo Račić, obra de Ivan Meštrović, se construyó entre 1920 y 1922 en el cementerio de San Roque, sobre la ciudad.",
+    "title": "Cementerio de San Roque y mausoleo Račić"
+   },
+   "4": {
+    "line": "Cavtat tuvo su propio astillero, que perdió importancia cuando se construyó el astillero privilegiado de Gruž, en Dubrovnik.",
+    "title": "La calle Prijeko"
+   },
+   "5": {
+    "line": "La casa de Vlaho Bukovac es la casa natal del pintor, que vivió de 1855 a 1922, y guarda una colección de sus cuadros.",
+    "title": "Casa de Vlaho Bukovac"
+   },
+   "6": {
+    "line": "San Nicolás es la iglesia parroquial barroca de la ciudad, con altares de madera.",
+    "title": "Iglesia parroquial de San Nicolás"
+   },
+   "7": {
+    "line": "El Palacio del Rector, renacentista, del siglo dieciséis, alberga la colección de Baltazar Bogišić, que vivió de 1834 a 1908.",
+    "title": "Palacio del Rector con la colección Bogišić"
+   }
+  },
+  "tagline": "La vieja ciudad que fundó Dubrovnik"
  },
  "cavusin": {
   "stops": {
@@ -5104,6 +5286,91 @@
   "tagline": "El colosal Templo de Apolo, sede de un famoso oráculo",
   "title": "Dídima"
  },
+ "diocletians-palace-split": {
+  "stops": {
+   "1": {
+    "line": "La Puerta Dorada es la puerta norte del Palacio de Diocleciano, construida como su puerta principal y ricamente decorada para marcar su rango, y el camino que pasaba por ella llevaba al norte, a Salona, la capital de la Dalmacia romana.",
+    "paragraphs": [
+     "La Puerta Dorada es la puerta norte del Palacio de Diocleciano, construida como su puerta principal y ricamente decorada para marcar su rango, y el camino que pasaba por ella llevaba al norte, a Salona, la capital de la Dalmacia romana.",
+     "El palacio que hay detrás lo construyó el emperador romano Diocleciano para su retiro, con obras que se cree que comenzaron hacia 295. En 305 Diocleciano abdicó, y vivió aquí hasta su muerte en 316, aunque quizá el palacio aún no estaba terminado.",
+     "Lo que construyó combina una villa imperial, una ciudad helenística y un campamento militar fortificado. El palacio es un rectángulo amurallado, ligeramente irregular, de unos doscientos quince metros en el lado este y de entre ciento setenta y cinco y ciento ochenta y dos en los lados norte y sur. La parte norte, detrás de esta puerta, albergaba edificios para los sirvientes, los soldados y los almacenes. La parte sur, más suntuosa, junto al mar, albergaba los edificios de la familia imperial.",
+     "Tras la abertura exterior de la puerta hay un patio, el propugnaculum, vigilado en otro tiempo por guardias desde pasajes en sus muros altos, y luego viene la abertura interior.",
+     "El palacio se construyó sobre todo con piedra caliza blanca de la isla de Brač, con columnas de granito importadas de Egipto. La UNESCO incluyó el palacio en su Lista del Patrimonio Mundial en 1979."
+    ],
+    "title": "Puerta Dorada"
+   },
+   "10": {
+    "line": "El Templo de Júpiter es el templo romano de este callejón, construido para el dios supremo de Roma y convertido más tarde en baptisterio dedicado a San Juan Bautista.",
+    "title": "Templo de Júpiter"
+   },
+   "11": {
+    "line": "Las subestructuras son las salas abovedadas bajo el extremo sur del palacio, que sostenían antaño los aposentos privados de Diocleciano.",
+    "title": "Las subestructuras"
+   },
+   "12": {
+    "line": "La Puerta de Bronce es la puerta en medio de la muralla sur, la puerta del palacio al mar.",
+    "title": "Puerta de Bronce"
+   },
+   "13": {
+    "line": "La Riva es el paseo marítimo de Split junto al lado sur del Palacio de Diocleciano, donde en época romana el mar llegaba al muro.",
+    "title": "La Riva"
+   },
+   "14": {
+    "line": "La Puerta de Plata es la puerta este del palacio, la Porta argentea.",
+    "title": "Puerta de Plata"
+   },
+   "15": {
+    "line": "La Puerta de Hierro es la puerta oeste del Palacio de Diocleciano, la Porta ferrea.",
+    "title": "Puerta de Hierro"
+   },
+   "16": {
+    "line": "La sinagoga de Split está construida en la muralla oeste del palacio, en el callejón estrecho llamado Židovski prolaz, el Pasaje Judío.",
+    "title": "La sinagoga"
+   },
+   "17": {
+    "line": "Pjaca, la Plaza del Pueblo, es la plaza justo fuera de la muralla oeste del palacio, y el ayuntamiento que hay en ella perteneció a un conjunto gótico tardío del siglo quince.",
+    "title": "Pjaca y el antiguo ayuntamiento"
+   },
+   "18": {
+    "line": "El reloj de la ciudad junto a la Puerta de Hierro es raro: tiene veinticuatro números y no doce.",
+    "title": "El reloj de la ciudad"
+   },
+   "2": {
+    "line": "La iglesia de San Martín es una diminuta iglesia sobre la Puerta Dorada, instalada en el estrecho pasaje de los guardias sobre el muro de la puerta.",
+    "title": "Iglesia de San Martín"
+   },
+   "3": {
+    "line": "La gigantesca figura de bronce de aquí es Grgur Ninski, Gregorio de Nin, una estatua de ocho metros y medio de altura del escultor croata Ivan Meštrović.",
+    "title": "Estatua de Grgur Ninski"
+   },
+   "4": {
+    "line": "El Cardo es la calle principal norte-sur del palacio, que lleva de la Puerta Dorada al Peristilo.",
+    "title": "El Cardo"
+   },
+   "5": {
+    "line": "El Peristilo es el patio abierto en el corazón del Palacio de Diocleciano, donde se encontraban las dos calles principales, flanqueado por columnas que sostienen arcos.",
+    "title": "El Peristilo"
+   },
+   "6": {
+    "line": "El Protirón es el pórtico con columnas en el extremo sur del Peristilo, desde el que se entraba al Vestíbulo, la sala delante de las habitaciones del emperador.",
+    "title": "El Protirón"
+   },
+   "7": {
+    "line": "El campanario de San Domnio es la alta torre románica que se alza sobre el Peristilo, de cincuenta y siete metros de altura, comenzada en el siglo trece.",
+    "title": "Campanario de San Domnio"
+   },
+   "8": {
+    "line": "El Vestíbulo es el primer tramo del corredor imperial, que lleva del Peristilo hacia las estancias del emperador.",
+    "title": "El Vestíbulo"
+   },
+   "9": {
+    "line": "La catedral de San Domnio se construyó como mausoleo de Diocleciano, que murió en 316.",
+    "title": "Catedral de San Domnio"
+   }
+  },
+  "tagline": "La residencia de retiro de un emperador que se convirtió en ciudad",
+  "title": "Palacio de Diocleciano, Split"
+ },
  "dion": {
   "stops": {
    "1": {
@@ -5393,6 +5660,186 @@
   },
   "tagline": "Dunas rojas, órices salvajes y las viejas costumbres del desierto"
  },
+ "dubrovnik-city-walls": {
+  "stops": {
+   "1": {
+    "line": "Las murallas de Dubrovnik recorren sin interrupción unos mil novecientos cuarenta metros alrededor de la mayor parte del casco antiguo, y la escalera de aquí, en la puerta Pile, es una de las tres formas de subir a ellas.",
+    "paragraphs": [
+     "Las murallas de Dubrovnik recorren sin interrupción unos mil novecientos cuarenta metros alrededor de la mayor parte del casco antiguo, y la escalera de aquí, en la puerta Pile, es una de las tres formas de subir a ellas.",
+     "Desde esta altura puedes seguir su trazado, un anillo de piedra de hasta unos veinticinco metros de altura. Del lado de tierra, la muralla principal tiene entre cuatro y seis metros de grosor; del lado del mar, entre uno y medio y tres metros. Debajo de la muralla principal se añadieron fuertes muros exteriores, con una hilera de torres bajas y semicirculares.",
+     "Las murallas alcanzaron su tamaño actual en el siglo trece, y los constructores nunca llegaron a parar del todo: el último baluarte, el de San Esteban, se terminó en 1660. La caída de Constantinopla en manos de los otomanos en 1453 fue una clara señal para Dubrovnik de que había que reforzar rápidamente sus defensas. Dubrovnik respondió a la era del cañón duplicando sus murallas, rebajando sus torres y construyendo plataformas más anchas para la artillería pesada.",
+     "A lo largo del circuito se alzan torres redondas y cuadradas, baluartes y la gran fortaleza de San Juan. Otras dos fortalezas se alzan aparte del anillo: Lovrijenac sobre su roca al oeste y Revelin al este, al otro lado de un foso profundo. Entre los nombres de los hombres que las construyeron están Nikifor Ranjina, Paskoje Miličević, Juraj Dalmatinac, el florentino Michelozzo y Antonio Ferramolino de Bérgamo.",
+     "Todo ello servía para proteger la libertad de la República de Dubrovnik, que conservó esa libertad hasta que el ejército de Napoleón ocupó la ciudad en 1806."
+    ],
+    "title": "Puerta Pile y las murallas"
+   },
+   "10": {
+    "line": "Kaše es el rompeolas que resguarda el puerto viejo, diseñado por Paskoje Miličević y construido entre 1484 y 1487.",
+    "title": "Rompeolas de Kaše"
+   },
+   "11": {
+    "line": "La torre de San Lucas guarda el puerto viejo por el norte, y la cadena nocturna se tendía desde la fortaleza de San Juan hasta esta torre.",
+    "title": "Torre de San Lucas y el puerto viejo"
+   },
+   "12": {
+    "line": "Revelin, la fortaleza fuera de las murallas que tienes delante, protege el acceso por tierra a la puerta Ploče oriental.",
+    "title": "Revelin y la puerta Ploče"
+   },
+   "13": {
+    "line": "La puerta exterior de Ploče la construyó Simon della Cava en 1450, y su puente de un solo arco, un año antes.",
+    "title": "Torre Asimon"
+   },
+   "14": {
+    "line": "La muralla norte sobre la puerta Buža forma parte de las murallas de tierra, de cuatro a seis metros de grosor.",
+    "title": "La muralla norte sobre la puerta Buža"
+   },
+   "15": {
+    "line": "Minčeta es la gran torre redonda en el punto más alto de las murallas, y es un símbolo de la ciudad.",
+    "title": "Torre Minčeta"
+   },
+   "16": {
+    "line": "Desde Minčeta, el punto más alto de las murallas, hay una magnífica vista de la ciudad bajo el monte Srđ por un lado y del mar abierto por el otro.",
+    "title": "Terraza superior de Minčeta"
+   },
+   "17": {
+    "line": "La Esquina Superior, Gornji Ugao, es la torre en la esquina de la antigua zona de las tenazas, con Minčeta en la otra esquina.",
+    "title": "La esquina superior"
+   },
+   "2": {
+    "line": "El fuerte Bokar, también llamado Zvjezdan, es la fortaleza redondeada que tienes debajo, en el extremo oeste de las murallas, cerca de Lovrijenac.",
+    "title": "Fuerte Bokar"
+   },
+   "3": {
+    "line": "El fuerte Lovrijenac, la fortaleza de San Lorenzo, se alza sobre una roca de treinta y siete metros al otro lado de la bahía, fuera de las murallas.",
+    "title": "Vista a Lovrijenac"
+   },
+   "4": {
+    "line": "Puncjela es la torre cuadrada justo al norte de Bokar, iniciada en 1305 en los terrenos del convento de Santa Clara.",
+    "title": "Puncjela y Santa Clara"
+   },
+   "5": {
+    "line": "Ahora estás en la muralla marina principal, que va desde el fuerte Bokar, en el oeste, hasta la fortaleza de San Juan, en el sur.",
+    "title": "Torre de Santa María y las murallas marinas del sur"
+   },
+   "6": {
+    "line": "En el siglo diecisiete, cuando los cañones eran cada vez más potentes, se construyeron baluartes sobre la muralla principal: fuertes pentagonales, a la altura de lo alto del muro.",
+    "title": "Baluarte de la Campana de los Muertos"
+   },
+   "7": {
+    "line": "El baluarte de Santa Margarita se construyó durante las guerras entre los otomanos y Venecia, igual que la fortaleza de San Juan y Revelin.",
+    "title": "Baluarte de Santa Margarita"
+   },
+   "8": {
+    "line": "El baluarte de San Esteban, en las murallas del sur, fue la última parte de las murallas que se terminó, en 1660.",
+    "title": "Baluarte de San Esteban"
+   },
+   "9": {
+    "line": "La fortaleza de San Juan es el macizo edificio del lado sur de las murallas, iniciado en 1346, y su tarea principal era defender el puerto de la ciudad.",
+    "title": "Fortaleza de San Juan"
+   }
+  },
+  "tagline": "Dos kilómetros de piedra alrededor de una república libre",
+  "title": "Las murallas de Dubrovnik"
+ },
+ "dubrovnik-old-town": {
+  "stops": {
+   "1": {
+    "line": "La puerta Pile es la entrada occidental a la antigua Dubrovnik, y sobre su arco exterior hay una estatua de san Blas, el santo patrón de la ciudad.",
+    "paragraphs": [
+     "La puerta Pile es la entrada occidental a la antigua Dubrovnik, y sobre su arco exterior hay una estatua de san Blas, el santo patrón de la ciudad.",
+     "El puente de piedra que tiene delante lo construyó en 1471 Paskoje Miličević, y termina en un puente levadizo de madera que se alzaba cada noche en tiempos de la República. La ciudad misma se remonta probablemente al siglo siete, cuando la fundaron refugiados de Epidauro, y creció hasta ser la capital de la República de Ragusa. La estatua de san Blas sobre la puerta interior es de Ivan Meštrović. En 1667 un terremoto desastroso mató a unas cinco mil personas y destruyó gran parte de la ciudad. El trazado de las calles es más antiguo: tras un incendio que destruyó la mayor parte de la ciudad en 1296, se elaboró un nuevo plano urbano.",
+     "En 1991 la ciudad fue sitiada durante siete meses y sufrió graves daños por los bombardeos."
+    ],
+    "title": "Puerta Pile"
+   },
+   "10": {
+    "line": "La primera torre del reloj de la ciudad, construida en 1444, se alzaba treinta y un metros sobre el final de la Stradun.",
+    "title": "Torre del reloj de la ciudad"
+   },
+   "11": {
+    "line": "La Pequeña Fuente de Onofrio está en el extremo oriental de la Stradun, y abastecía de agua al mercado de la plaza Luža.",
+    "title": "Pequeña fuente de Onofrio"
+   },
+   "12": {
+    "line": "La iglesia de San Blas es la iglesia barroca del santo patrón de Dubrovnik, en la plaza Luža.",
+    "title": "Iglesia de San Blas"
+   },
+   "13": {
+    "line": "El Ayuntamiento está frente a la iglesia de San Blas, que se construyó delante de él.",
+    "title": "Ayuntamiento"
+   },
+   "14": {
+    "line": "El Palacio del Rector se construyó como sede del gobierno y hogar del Rector, el cargo más alto de la República de Dubrovnik.",
+    "title": "Palacio del Rector"
+   },
+   "15": {
+    "line": "La catedral de la Asunción es la iglesia barroca que tienes delante, construida entre 1671 y 1713 en el lugar de la catedral destruida en el terremoto de 1667.",
+    "title": "Catedral de la Asunción"
+   },
+   "16": {
+    "line": "La plaza Gundulić toma su nombre de la estatua del centro, el poeta Ivan Gundulić, obra del escultor croata Ivan Rendić, erigida el veinte de mayo de 1893.",
+    "title": "Plaza Gundulić"
+   },
+   "17": {
+    "line": "La escalera de los Jesuitas sube desde la plaza Gundulić hasta la iglesia jesuita de San Ignacio y el colegio jesuita, el Collegium Ragusinum, de 1658.",
+    "title": "Escalera de los Jesuitas"
+   },
+   "18": {
+    "line": "El colegio jesuita está en el lado sur de la ciudad vieja, con las murallas marinas inmediatamente al sur.",
+    "title": "Pustjerna"
+   },
+   "19": {
+    "line": "El puerto de la ciudad es el puerto viejo de Dubrovnik, resguardado por el rompeolas de Kaše, construido en 1485 según el diseño de Paskoje Miličević.",
+    "title": "Puerto de la ciudad"
+   },
+   "2": {
+    "line": "La Gran Fuente de Onofrio es la fuente de piedra de muchas caras que tienes delante, uno de los dos lugares del centro donde la gente de Dubrovnik podía conseguir agua.",
+    "title": "Gran fuente de Onofrio"
+   },
+   "20": {
+    "line": "El monasterio dominico está en el este del casco antiguo, junto a las murallas; los dominicos lo fundaron en 1225.",
+    "title": "Monasterio dominico"
+   },
+   "21": {
+    "line": "La puerta Ploče es la entrada oriental a la antigua Dubrovnik, construida como la puerta Pile con puertas exterior e interior, un puente de piedra sobre el foso y un puente levadizo de madera.",
+    "title": "Puerta Ploče"
+   },
+   "22": {
+    "line": "Los lazaretos son los edificios unidos a trescientos metros al este de las murallas, donde se mantenía en cuarentena a viajeros y mercancías de zonas de peste.",
+    "title": "Los lazaretos"
+   },
+   "3": {
+    "line": "La iglesia del Santo Salvador es la pequeña iglesia junto a la puerta, construida como ofrenda de gratitud después de que un terremoto golpeara la ciudad el diecisiete de mayo de 1520.",
+    "title": "Iglesia del Santo Salvador"
+   },
+   "4": {
+    "line": "El monasterio franciscano está en el extremo occidental de la calle principal, y las obras del convento dentro de las murallas empezaron en 1317.",
+    "title": "Monasterio franciscano"
+   },
+   "5": {
+    "line": "La Stradun, también llamada Placa, es la calle principal de Dubrovnik, unos trescientos metros de pavimento de piedra caliza a través del casco antiguo.",
+    "title": "La Stradun"
+   },
+   "6": {
+    "line": "Las calles con escalones que tienes delante suben hasta Prijeko, donde el palacio Isusović-Braichi es una de las mejores casas renacentistas de la ciudad.",
+    "title": "Prijeko y las calles laterales"
+   },
+   "7": {
+    "line": "La sinagoga de Dubrovnik se describe a menudo como la sinagoga sefardí más antigua todavía en uso y la segunda sinagoga más antigua de Europa.",
+    "title": "La sinagoga"
+   },
+   "8": {
+    "line": "La columna de Orlando es la escultura pública más antigua de Dubrovnik, un caballero de piedra con la espada alzada.",
+    "title": "Columna de Orlando"
+   },
+   "9": {
+    "line": "El palacio Sponza, también llamado Divona, es un palacio gótico-renacentista que se construyó ante todo como aduana de la República.",
+    "title": "Palacio Sponza"
+   }
+  },
+  "tagline": "Calles de piedra de una república que vivía según sus reglas",
+  "title": "El casco antiguo de Dubrovnik"
+ },
  "dune-du-pilat": {
   "stops": {
    "1": {
@@ -5666,6 +6113,41 @@
   },
   "tagline": "El inmenso monasterio-palacio de Felipe II en la sierra"
  },
+ "elaphiti-islands": {
+  "stops": {
+   "1": {
+    "line": "Koločep, también llamada Kalamota, está a solo un kilómetro de la costa, al otro lado del canal de Koločep.",
+    "paragraphs": [
+     "Koločep, también llamada Kalamota, está a solo un kilómetro de la costa, al otro lado del canal de Koločep. Está cubierta de bosque de pino carrasco y de maquia, con olivares. La isla mide unos tres kilómetros de largo y poco más de uno de ancho, y sus principales calas son Sapluni y Porat.",
+     "La isla es pequeña, de unos dos kilómetros cuadrados y medio, y se eleva solo hasta unos ciento veinticinco metros. Pequeñas iglesias prerrománicas de los siglos nueve a once, de la época de los reyes croatas, muestran lo pronto que se pobló, y en los siglos catorce y quince aquí creció la navegación. En los registros antiguos la isla aparece como Calamota, Calametum y Calaphodium. En el siglo trece, Koločep, Šipan y Lopud formaban juntas uno de los seis condados de la República, gobernado por un conde de las islas que residía en Šipan; desde 1457 Koločep perteneció a un nuevo condado con sede en Lopud.",
+     "En los siglos quince y dieciséis se construyeron en Koločep varias torres defensivas contra los piratas y los otomanos, y en 1571 los otomanos atacaron y saquearon la isla. Tras la abolición de la República en 1808 pasó a los franceses, y desde 1815, con toda la antigua República, a la Monarquía de los Habsburgo.",
+     "Plinio el Viejo mencionó las Elafitas en el siglo uno. Šipan, Lopud y Koločep son las tres islas habitadas, y todas pertenecieron a la República de Dubrovnik; figuran en su estatuto de 1272.",
+     "El nombre que usó Plinio viene de la antigua palabra griega para ciervo, y el antiguo nombre de Lopud, Lafota, procede de la misma palabra. Plinio escribió que antaño vivían ciervos en las islas en gran número, pero no hay pruebas de que los hubiera. Solo estas tres islas tienen habitantes todo el año; el resto del grupo son islas e islotes pequeños y vacíos.",
+     "El islote deshabitado de Daksa albergó un monasterio franciscano de santa Sabina del siglo trece. Fue abandonado en tiempos de la conquista de Napoleón, a principios del siglo diecinueve.",
+     "Además de las tres islas habitadas, el grupo incluye Jakljan, Olipa, Tajan, Ruda y Daksa y unos islotes menores; algunos cuentan también Lokrum. El archivo de Dubrovnik las llama sencillamente las Islas, Insulae en latín, o, en el habla local, Školji. Hoy viven menos de mil personas en las tres islas habitadas."
+    ],
+    "title": "Koločep, Kalamota"
+   },
+   "2": {
+    "line": "Lopud prosperó gracias a la navegación y tuvo su propio astillero.",
+    "title": "Ciudad de Lopud"
+   },
+   "3": {
+    "line": "Šunj es una de las dos bahías de Lopud, y la isla es famosa por sus playas de arena, sobre todo Šunj.",
+    "title": "Bahía de Šunj"
+   },
+   "4": {
+    "line": "En Suđurađ, en Šipan, hay dos fincas rurales fortificadas del siglo dieciséis, construidas por Tomo y Vice Stjepović-Skočibuha.",
+    "title": "Suđurađ y la villa Skočibuha"
+   },
+   "5": {
+    "line": "Šipanska Luka es uno de los solo dos pueblos de Šipan, la mayor de las Elafitas; el otro es Suđurađ.",
+    "title": "Šipanska Luka"
+   }
+  },
+  "tagline": "Tres islas habitadas de la República de Dubrovnik",
+  "title": "Las islas Elafitas"
+ },
  "elephantine-island": {
   "stops": {
    "1": {
@@ -5924,6 +6406,44 @@
   },
   "tagline": "Arcos de creta y una aguja en el mar que pintó Monet",
   "title": "Acantilados de Étretat"
+ },
+ "euphrasian-basilica-porec": {
+  "stops": {
+   "1": {
+    "line": "La Torre Pentagonal, a la entrada de la ciudad, es el único resto de las antiguas puertas de Poreč.",
+    "paragraphs": [
+     "La Torre Pentagonal, a la entrada de la ciudad, es el único resto de las antiguas puertas de Poreč.",
+     "La torre se construyó por primera vez en 1249 y 1250, se reconstruyó a mediados del siglo quince y se restauró en la década de 1990. Poreč había pasado a Venecia en 1267. Aquel año el conde de Gorizia amenazó con arrebatar este territorio al patriarca de Aquileia, y la ciudad juró lealtad a la República de Venecia."
+    ],
+    "title": "Torre Pentagonal"
+   },
+   "2": {
+    "line": "El Decumano es una de las dos calles principales de Poreč, aún con su forma original, en una ciudad de casi dos mil años.",
+    "title": "Decumano"
+   },
+   "3": {
+    "line": "En la guerra entre Venecia y Génova de 1354, Poreč sufrió mucho; las reliquias de sus santos Mauro y Eleuterio fueron llevadas a Génova y no volvieron hasta 1934, y el estatuto de la ciudad ardió, de modo que hubo que escribir uno nuevo.",
+    "title": "Torre Redonda"
+   },
+   "4": {
+    "line": "La plaza Marafor era el foro de la Poreč romana, y aquí aún quedan partes del pavimento romano original.",
+    "title": "Marafor"
+   },
+   "5": {
+    "line": "La Sala del Parlamento de Istria empezó como iglesia franciscana, construida a finales del siglo trece.",
+    "title": "Sala del Parlamento de Istria"
+   },
+   "6": {
+    "line": "La Basílica Eufrasiana es el corazón del único complejo episcopal paleocristiano totalmente conservado del mundo.",
+    "title": "Basílica Eufrasiana"
+   },
+   "7": {
+    "line": "Los mosaicos del ábside de la Basílica Eufrasiana son del siglo seis, y se cuentan entre los monumentos más importantes de la pintura de ese siglo.",
+    "title": "Mosaicos del ábside"
+   }
+  },
+  "tagline": "Mosaicos dorados del siglo seis en una ciudad romana",
+  "title": "Basílica Eufrasiana y casco antiguo de Poreč"
  },
  "eze-saint-paul": {
   "stops": {
@@ -6367,6 +6887,47 @@
    }
   },
   "tagline": "Ocho siglos de reyes y el patio del adiós de Napoleón"
+ },
+ "fort-lovrijenac": {
+  "stops": {
+   "1": {
+    "line": "La fortaleza de Lovrijenac se alza sola fuera de las murallas occidentales de Dubrovnik, sobre una roca a treinta y siete metros sobre el mar.",
+    "paragraphs": [
+     "La fortaleza de Lovrijenac se alza sola fuera de las murallas occidentales de Dubrovnik, sobre una roca a treinta y siete metros sobre el mar. A menudo se la llama el Gibraltar de Dubrovnik.",
+     "Lleva el nombre de san Lorenzo, cuya iglesia estuvo antaño en esta roca. Los cronistas fechan sus comienzos en 1018 o 1038, y el primer registro conservado de la fortaleza es de 1301, cuando la ciudad nombró a su comandante.",
+     "A principios del siglo once, según se cuenta, Venecia planeó construir un fuerte en esta misma roca y mantener la ciudad bajo su control. Dubrovnik se enteró del plan y sus ciudadanos se adelantaron a los venecianos. Cuando llegaron las naves venecianas cargadas de materiales de construcción, no tuvieron más remedio que volver a Venecia.",
+     "La fortaleza fue reforzada una y otra vez en los siglos siguientes, y tomó el aspecto que ves hoy en los siglos dieciséis y diecisiete. Quedó muy dañada en el gran terremoto de 1667 y se reparó a finales de ese siglo.",
+     "Según los cronistas, los habitantes de Dubrovnik levantaron aquí la primera fortaleza en solo tres meses. Lovrijenac y la fortaleza de Revelin son las dos fortalezas exentas que defienden la ciudad fuera de sus murallas."
+    ],
+    "title": "Acceso a Lovrijenac"
+   },
+   "2": {
+    "line": "Sobre la puerta de Lovrijenac hay una inscripción en latín: Non bene pro toto libertas venditur auro.",
+    "title": "Puerta con la inscripción Libertas"
+   },
+   "3": {
+    "line": "El patio en el corazón de Lovrijenac está rodeado de poderosos arcos, y sobre él la fortaleza se eleva en tres niveles de plataformas abiertas con almenas.",
+    "title": "Patio"
+   },
+   "4": {
+    "line": "La capilla de san Lorenzo guarda el recuerdo de la iglesia que dio nombre a la fortaleza.",
+    "title": "Capilla de san Lorenzo"
+   },
+   "5": {
+    "line": "La estatua de la hornacina de la esquina noroeste representa a san Blas.",
+    "title": "Estatua de san Blas"
+   },
+   "6": {
+    "line": "La terraza marina sur es la más ancha de las tres terrazas de Lovrijenac, y da al mar abierto.",
+    "title": "Terraza marina sur"
+   },
+   "7": {
+    "line": "El muro de Lovrijenac que mira a la ciudad no tiene más de sesenta centímetros de grosor.",
+    "title": "Muro hacia la ciudad y vista a Bokar"
+   }
+  },
+  "tagline": "La fortaleza marina de Dubrovnik y su voto de libertad",
+  "title": "Fortaleza de Lovrijenac"
  },
  "gaia-serra-pilar": {
   "stops": {
@@ -7298,6 +7859,46 @@
   "tagline": "Alejandro, los Ptolomeos y Roma, en su propia ciudad",
   "title": "Museo Grecorromano, Alejandría"
  },
+ "groznjan-hum": {
+  "stops": {
+   "1": {
+    "line": "La puerta principal de Grožnjan es del siglo quince o dieciséis.",
+    "paragraphs": [
+     "La puerta principal de Grožnjan es del siglo quince o dieciséis. El pueblo está en una meseta sobre el valle del Mirna, a 288 metros sobre el mar. La puerta, en el lado este, es la principal pieza que queda de las antiguas fortificaciones, junto con parte de las murallas. Justo fuera de la puerta está la pequeña iglesia de los santos Cosme y Damián, con un pequeño pórtico cubierto de 1554, reconstruido en 1834, y pinturas murales de Ivan Lovrenčić de 1990.",
+     "Desde 1965 Grožnjan es un pueblo de artistas, lleno de galerías, y alberga el centro cultural internacional de las Juventudes Musicales de Croacia. La federación internacional de Juventudes Musicales tiene aquí una sede desde 1969, y hay una escuela de música de verano.",
+     "Grožnjan aparece por escrito por primera vez en 1102, cuando el margrave Ulrico II y su esposa Adelaida cedieron sus tierras al patriarca de Aquilea; el documento llama al fuerte Castrum Grisiniana. Cambió de manos muchas veces, hasta que Ulrico de Reifenberg lo vendió a Venecia en 1358 por 4.000 ducados para pagar sus deudas. Venecia gobernó aquí hasta su propia caída en 1797. Al año siguiente el capitán veneciano de Umag se trasladó aquí y reforzó las murallas, y Grožnjan fue sede de un capitán hasta 1394.",
+     "Tras la terrible peste de 1630 la zona quedó casi totalmente despoblada. Venecia trajo familias italianas del Véneto y del Friuli, y colonos que huían del Imperio otomano, entre ellos morlacos de Dalmacia, para trabajar las tierras abandonadas. En 1902 llegó el ferrocarril Parenzana e impulsó el comercio y la agricultura; el vino, el aceite de oliva y los huevos se vendían en Koper y Trieste."
+    ],
+    "title": "Puerta principal de Grožnjan"
+   },
+   "2": {
+    "line": "La logia de Grožnjan es un edificio renacentista de 1587, situado justo al cruzar la puerta.",
+    "title": "Logia de Grožnjan"
+   },
+   "3": {
+    "line": "La iglesia parroquial de Grožnjan, de Santa María y los santos Vito, Modesto y Crescencia, es barroca, de 1770.",
+    "title": "Iglesia parroquial de Grožnjan"
+   },
+   "4": {
+    "line": "La Avenida de los Sacerdotes Glagolíticos bordea la carretera entre Roč y Hum: once monumentos, diez de piedra y uno, la Puerta de Hum, de cobre.",
+    "title": "Avenida de los Sacerdotes Glagolíticos"
+   },
+   "5": {
+    "line": "La puerta de Hum es el último monumento de la Avenida, diseñada por Želimir Janeš, con doce medallones que muestran los meses.",
+    "title": "Puerta de Hum"
+   },
+   "6": {
+    "line": "A Hum se la llama a menudo la ciudad más pequeña del mundo.",
+    "title": "Calle mayor y logia de Hum"
+   },
+   "7": {
+    "line": "La iglesia románica de San Jerónimo de Hum, del siglo doce, está pintada con frescos de influencia bizantina.",
+    "title": "Iglesia de San Jerónimo, Hum"
+   }
+  },
+  "tagline": "Un pueblo de artistas en lo alto y la ciudad más pequeña del mundo",
+  "title": "Grožnjan y Hum"
+ },
  "guggenheim-bilbao": {
   "stops": {
    "1": {
@@ -8015,6 +8616,46 @@
   "tagline": "Capilla venerada como la última casa de la Virgen María",
   "title": "Casa de la Virgen María"
  },
+ "hvar-town": {
+  "stops": {
+   "1": {
+    "line": "La plaza de San Esteban, la Pjaca, es la plaza mayor de Hvar, con la catedral al fondo.",
+    "paragraphs": [
+     "La plaza de San Esteban, la Pjaca, es la plaza mayor de Hvar, con la catedral al fondo.",
+     "En 1278 Hvar pasó a dominio de Venecia y se convirtió en el centro del gobierno de la isla. Durante siglos fue una base de la flota veneciana. En 1571 los otomanos incendiaron la ciudad.",
+     "En 1868 un grupo de ciudadanos encabezado por el obispo fundó la Sociedad Higiénica para mejorar la ciudad para los visitantes. Desde entonces, la ciudad fue levantando sus hoteles y su vida como centro de veraneo.",
+     "Mucho antes de Venecia, donde hoy está la fortaleza había un castro, y más tarde los romanos ampliaron el poblamiento de la isla. Hacia el siglo octavo se asentaron en la isla los eslavos.",
+     "El dominio veneciano no fue continuo. De 1358 a 1420 la ciudad reconoció en su lugar a soberanos croata-húngaros y bosnios, antes de que Venecia regresara. Fue en el siglo quince cuando el centro tomó la forma que ves a tu alrededor, y Hvar se convirtió en el corazón de la vida económica, política y cultural de la isla.",
+     "Hasta 1774 fue el puerto de guerra de invierno de la armada veneciana. De 1805 a 1814 la ciudad fue una sólida base francesa, y desde 1814 Dalmacia pasó a Austria.",
+     "En el 385 antes de Cristo, los griegos fundaron un asentamiento llamado Dimos en el lugar de la ciudad actual; en el siglo tercero antes de Cristo lo conquistó el soberano ilirio Argón. En el 219 antes de Cristo los romanos tomaron la isla y construyeron un asentamiento alrededor del puerto, en la hondonada llamada Dolac, y la ciudad fue sede de una prefectura de Salona. El asentamiento de la Antigüedad tardía, de los siglos quinto a séptimo, subió hasta debajo de la actual fortaleza.",
+     "La comuna aparece por primera vez en 1146, y la ciudad en sí en 1205. En 1242 el rey croata-húngaro Béla IV concedió a los nobles de Hvar el derecho a elegir a su conde y a su obispo, y en el siglo trece el obispado se trasladó aquí desde Stari Grad. Ya en 1331 Hvar tenía un estatuto comunal. En medio de la plaza está el pozo de la ciudad, de 1520. El obispo que encabezó la Sociedad Higiénica fue Juraj Duboković. De 1918 a 1921 el ejército italiano ocupó la isla, hasta que pasó al Reino de Yugoslavia."
+    ],
+    "title": "Plaza de San Esteban"
+   },
+   "2": {
+    "line": "La catedral de San Esteban cierra la parte alta de la plaza, una iglesia renacentista construida en los siglos dieciséis y diecisiete por maestros de obras locales, sobre una iglesia paleocristiana.",
+    "title": "Catedral de San Esteban"
+   },
+   "3": {
+    "line": "El Arsenal y el teatro comparten un mismo edificio.",
+    "title": "Arsenal y teatro"
+   },
+   "4": {
+    "line": "La logia y la torre del reloj son lo que queda de la antigua sede de los gobernadores venecianos de Hvar.",
+    "title": "Logia y torre del reloj"
+   },
+   "5": {
+    "line": "La Fortica, también llamada Fortaleza Española, es la fortaleza de la colina sobre Hvar.",
+    "title": "Fortica"
+   },
+   "6": {
+    "line": "El monasterio franciscano está en la orilla, justo fuera del casco antiguo, construido entre 1465 y 1471.",
+    "title": "Monasterio franciscano"
+   }
+  },
+  "tagline": "El puerto isleño de Venecia, con un teatro de 1612",
+  "title": "Hvar"
+ },
  "ibn-tulun": {
   "stops": {
    "1": {
@@ -8708,6 +9349,44 @@
   "tagline": "El gran bazar de El Cairo, sus cafés y el santuario de Husayn",
   "title": "Jan el-Jalili y al-Husayn"
  },
+ "klis-fortress": {
+  "stops": {
+   "1": {
+    "line": "La Primera Puerta abre la más exterior de las tres líneas defensivas que trepan por la roca de la fortaleza de Klis, cada una cerrada por muros con su propia entrada.",
+    "paragraphs": [
+     "La Primera Puerta abre la más exterior de las tres líneas defensivas que trepan por la roca de la fortaleza de Klis, cada una cerrada por muros con su propia entrada. Esta entrada principal la construyeron los austríacos a principios del siglo diecinueve, en el lugar de una anterior veneciana.",
+     "Klis se alza en el paso entre los montes Mosor y Kozjak, sobre el camino de Split a Sinj. El paso de Klis es la ruta más fácil entre las ciudades de la Dalmacia central y el interior. Se menciona por primera vez en 852, en una carta del duque croata Trpimir, como su corte.",
+     "En la prehistoria hubo aquí un castro, y en la época romana tardía un campamento fortificado. Desde el siglo doce Klis pasó por muchas manos; entre sus poseedores estuvieron los caballeros templarios, a quienes el rey Andrés dio el castillo en 1217.",
+     "El duque Mislav ya había hecho de Klis la sede de su trono a mediados del siglo nueve. Para los primeros gobernantes croatas de la dinastía Trpimirović, Klis fue un centro de poder, en ese sentido una capital.",
+     "En tiempos de los gobernantes croatas Klis era el centro de un condado que Constantino Porfirogéneto, en el siglo diez, llamó Parathalassia, y que se extendía desde el interior de Trogir hasta Poljica. Entre sus poseedores posteriores estuvieron el arzobispo de Split, Domald, conde de Split, en el siglo trece, los condes de Bribir y el rey bosnio Tvrtko I en el catorce, y la familia Talovac en el quince. En 1460 pasó al ban Pavao Špirančić, y en 1466 quedó bajo los reyes croata-húngaros. También se han hallado cerca huellas de vida neolítica, en la cueva de Krčine.",
+     "Las construcciones son en su mayoría irregulares, hechas a la medida de la roca. A lo largo de los siglos sirvió a muchos ejércitos y se reconstruyó una y otra vez para seguir el ritmo de las armas nuevas. La fortaleza es larga y estrecha, así que cada reconstrucción destruyó parte de las capas anteriores."
+    ],
+    "title": "Primera puerta"
+   },
+   "2": {
+    "line": "La Segunda Puerta conduce a la antigua parte medieval de la fortaleza, y a lo largo del muro norte se alza la torre llamada Oprah, mencionada por primera vez en 1355.",
+    "title": "Segunda puerta"
+   },
+   "3": {
+    "line": "La Fortaleza Superior corona la roca en su extremo oriental, el más alto: el bastión central que los venecianos llamaban Položaj maggiore, la Gran posición.",
+    "title": "Fortaleza superior"
+   },
+   "4": {
+    "line": "La iglesia de san Vito se construyó como mezquita, para la guarnición, justo después de la caída de Klis en 1537.",
+    "title": "Iglesia de san Vito"
+   },
+   "5": {
+    "line": "La Armería, en un antiguo arsenal austriaco, muestra una colección de armas, armaduras y uniformes tradicionales.",
+    "title": "Armería"
+   },
+   "6": {
+    "line": "Los Muros Superiores son el punto más alto de la fortaleza de Klis.",
+    "title": "Muros superiores"
+   }
+  },
+  "tagline": "La fortaleza de roca que guardaba el camino a Split",
+  "title": "Fortaleza de Klis"
+ },
  "knossos": {
   "stops": {
    "1": {
@@ -8838,6 +9517,50 @@
   "tagline": "El templo doble del cocodrilo y el halcón",
   "title": "Templo de Kom Ombo"
  },
+ "konavle-stecci-dubravka": {
+  "stops": {
+   "1": {
+    "line": "Alrededor de la pequeña iglesia de santa Bárbara, en una colina sobre Dubravka, dentro de un muro de piedra seca, se alzan ciento cuatro stećci, lápidas medievales de los siglos catorce y quince.",
+    "paragraphs": [
+     "Alrededor de la pequeña iglesia de santa Bárbara, en una colina sobre Dubravka, dentro de un muro de piedra seca, se alzan ciento cuatro stećci, lápidas medievales de los siglos catorce y quince. Es el mayor cementerio medieval conservado de Konavle. De las ciento cuatro piedras, noventa y cuatro están enteras y diez son fragmentos; sesenta y nueve son losas planas y treinta y cinco son cofres. Su talla incluye zarcillos de vid estilizados, cintas retorcidas, rosetas con cruces, un arco y una flecha, y la huella de una mano.",
+     "Desde 2016 figura en la Lista del Patrimonio Mundial de la UNESCO, uno de veintiocho cementerios de stećci inscritos juntos en Bosnia y Herzegovina, Croacia, Montenegro y Serbia. La iglesia en sí es mucho más joven: se construyó a finales del siglo diecinueve. Dubravka está en un paso natural entre Konavle y Herzegovina, en un antiguo camino que usaban las caravanas comerciales entre el interior y Dubrovnik, y el pueblo era conocido por su feria fronteriza. En la guerra de independencia croata el pueblo fue destruido por completo, saqueado e incendiado, y desde entonces se ha reconstruido del todo.",
+     "Konavle es la parte más meridional de la Croacia continental, abarca unos doscientos kilómetros cuadrados y se extiende unos veinte kilómetros desde Plat, en el noroeste, hasta el cabo Oštra, en el sureste. Su nombre procede probablemente del latín cannabula, una zanja de drenaje, adecuado para un campo fértil cruzado por ríos que se hunden, el Ljuta, el Konavoštica y el Kopačica. Desde 1958 el campo se drena por un túnel abierto en la cresta costera cerca del pueblo de Popovići.",
+     "La tierra está habitada desde el Neolítico, y desde alrededor del año 1000 antes de Cristo por las tribus ilirias de los plereos y los ardieos. Roma la tomó en 167 antes de Cristo, y Epidaurum, la actual Cavtat, se convirtió en el centro del dominio romano en este tramo de costa. Konavle aparece por primera vez en las fuentes escritas a mediados del siglo diez, en la obra del emperador bizantino Constantino Porfirogéneto, que dice que era un territorio separado bajo su propio gobernante desde la primera mitad del siglo nueve. Más tarde formó parte de Duklja, luego de la Serbia de los Nemanjić y sus señores, y desde 1378 del rey bosnio Tvrtko I, tras cuya muerte las familias nobles bosnias se lo repartieron."
+    ],
+    "title": "Santa Bárbara, Dubravka: los stećci"
+   },
+   "2": {
+    "line": "Sokol Grad está construido sobre una roca, con su forma siguiendo la piedra natural, en el lugar de fortificaciones ilirias y romanas; la cerámica y los ladrillos romanos de sus muros son parte de las pruebas.",
+    "title": "Sokol Grad, Dunave"
+   },
+   "3": {
+    "line": "Junto a la iglesia de san Lucas, en Brotnice, hay otro cementerio medieval, con una docena de stećci: cofres, losas y una piedra de cumbrera a dos aguas.",
+    "title": "Stećci de Brotnice"
+   },
+   "4": {
+    "line": "En el paisaje protegido del río Ljuta se alza un conjunto de molinos y batanes, llamados stupe: ocho molinos de harina, dos molinos de aceite y tres batanes para golpear paño.",
+    "title": "Molinos de agua de Ljuta"
+   },
+   "5": {
+    "line": "Tras tomar Konavle, Dubrovnik decidió que su rector viviera en Sveti Martin, la actual Pridvorje, en el centro mismo de Konavle.",
+    "title": "Pridvorje: palacio del Rector y monasterio de san Blas"
+   },
+   "6": {
+    "line": "Cerca de Mikulići, no lejos de la iglesia de san Jorge, se alza el más impresionante de los más de cien túmulos prehistóricos de Konavle, de cuarenta y cinco metros de ancho y seis coma seis metros de alto.",
+    "title": "Túmulo ilirio, Mikulići"
+   },
+   "7": {
+    "line": "El Mitreo de Močići es un santuario de época romana del culto de Mitra, en una hondonada natural de caliza con un manantial, con un relieve tallado en la roca sobre la gruta.",
+    "title": "Mitreo, Močići"
+   },
+   "8": {
+    "line": "El Museo del condado de Konavle, en Čilipi, se fundó en 1974 en un antiguo edificio de la tesorería del pueblo de 1909.",
+    "title": "Museo del condado de Konavle, Čilipi"
+   }
+  },
+  "tagline": "Lápidas medievales, una fortaleza de roca y los molinos de Ljuta",
+  "title": "Konavle: los stećci y el valle"
+ },
  "konya-mevlana-seljuk": {
   "stops": {
    "1": {
@@ -8880,6 +9603,109 @@
   "tagline": "La tumba de cúpula verde de Rumi y los monumentos selyúcidas",
   "title": "Konya: Museo de Mevlana y monumentos selyúcidas"
  },
+ "korcula-town": {
+  "stops": {
+   "1": {
+    "line": "La Puerta de Tierra, o Puerta Sur, es la entrada principal al casco antiguo de Korčula, junto a la gran torre Revelin, construida en 1485.",
+    "paragraphs": [
+     "La Puerta de Tierra, o Puerta Sur, es la entrada principal al casco antiguo de Korčula, junto a la gran torre Revelin, construida en 1485.",
+     "Sobre la puerta están el león alado de San Marcos, signo del dominio veneciano, y una placa colocada en 1925 para conmemorar los mil años de la coronación de Tomislav, el primer rey croata. Las murallas que rodean la ciudad datan del siglo quince, cuando un florecimiento de la cantería desencadenó una oleada de construcciones y reconstrucciones.",
+     "Korčula es también la patria de la Moreška, un drama danzado con espadas, documentado por primera vez en 1666. Dos ejércitos, el Blanco y el Negro, luchan con espadas de hierro de verdad por el destino de una doncella cautiva, la Bula. Hoy Korčula es el único lugar de Croacia donde aún se baila la Moreška. Tradicionalmente se representa el veintinueve de julio, fiesta de San Teodoro, patrón de la ciudad.",
+     "La ciudad entra en la historia en el siglo diez, cuando el emperador bizantino Constantino Porfirogéneta registró tanto la isla como la ciudad de Korčula. Venecia ocupó brevemente la isla hacia el año 1000, y en los siglos once y doce la dominaron los gobernantes de Zahumlje y Duklja. Durante un segundo periodo veneciano, en 1130, el conde Filip Zorzi levantó la primera torre defensiva en el lugar de la ciudad actual. De 1180 a 1221 ciudad e isla pertenecieron al reino croata-húngaro. En un tercer periodo veneciano, de 1254 a 1358, la ciudad fue amurallada, y en 1265 el conde Marcel Zorzi reforzó las murallas con una torre cuadrada sobre la puerta de la ciudad; la copia más antigua conservada del estatuto de la ciudad es del mismo año. Tras breves periodos bajo el rey bosnio Tvrtko I y la República de Dubrovnik, el dominio veneciano se asentó en 1420."
+    ],
+    "title": "Puerta de Tierra y Revelin"
+   },
+   "10": {
+    "line": "La iglesia de Todos los Santos es de los siglos trece a diecisiete.",
+    "title": "Iglesia de Todos los Santos"
+   },
+   "11": {
+    "line": "La torre de Todos los Santos, llamada también torre Cappello, es una de las torres de las murallas de Korčula del siglo quince.",
+    "title": "Torre de Todos los Santos"
+   },
+   "12": {
+    "line": "Las torres Grande y Pequeña del gobernador son dos de las torres de las murallas.",
+    "title": "Torres del gobernador"
+   },
+   "13": {
+    "line": "La Puerta del Mar es la segunda puerta del casco antiguo.",
+    "title": "Puerta del Mar y murallas occidentales"
+   },
+   "2": {
+    "line": "Las calles están trazadas en espina de pez, ramificándose a ambos lados como las espinas de un pez.",
+    "title": "Calle Mayor"
+   },
+   "3": {
+    "line": "La plaza de San Marcos se extiende frente a la catedral, que se alza en el punto más alto de la península.",
+    "title": "Plaza de San Marcos"
+   },
+   "4": {
+    "line": "La catedral de San Marcos es una iglesia gótico-renacentista de los siglos catorce y quince, en la que trabajaron maestros extranjeros y locales.",
+    "title": "Catedral de San Marcos"
+   },
+   "5": {
+    "line": "El tesoro del palacio del abad guarda plata litúrgica y ornamentos, pinturas de maestros locales y extranjeros, y manuscritos iluminados.",
+    "title": "Tesoro del obispo"
+   },
+   "6": {
+    "line": "El museo de la ciudad ocupa el palacio Gabrielis, un palacio renacentista del siglo dieciséis.",
+    "title": "Museo de la ciudad"
+   },
+   "7": {
+    "line": "El palacio Arneri es uno de los palacios de las familias ricas que vivían en la ciudad.",
+    "title": "Palacio Arneri"
+   },
+   "8": {
+    "line": "La iglesia de San Pedro data del siglo doce al quince.",
+    "title": "Iglesia de San Pedro"
+   },
+   "9": {
+    "line": "La casa de Marco Polo es la casa donde, según la creencia local, nació Marco Polo.",
+    "title": "Casa de Marco Polo"
+   }
+  },
+  "tagline": "Una ciudad en espina de pez de canteros y marineros",
+  "title": "Ciudad de Korčula"
+ },
+ "kornati": {
+  "stops": {
+   "1": {
+    "line": "El estrecho de Proversa es la entrada al parque.",
+    "paragraphs": [
+     "El estrecho de Proversa es la entrada al parque. En el angosto estrecho de Mala Proversa quedan los restos de una villa romana.",
+     "El archipiélago de las Kornati se extiende unos treinta y cinco kilómetros de punta a punta y unos trece de ancho. Las islas no tienen manantiales ni arroyos; el agua dulce y salobre solo aparece aquí y allá en pozas kársticas. El parque tiene una sola charca grande que casi nunca se seca, en el campo de Tarac, en Kornat.",
+     "Las islas se protegieron por primera vez en 1967 y se declararon parque nacional en 1980, y en 1988 el parque se redujo a sus 224 kilómetros cuadrados actuales. Su desnudez es obra exclusiva de las personas, que usaron las islas durante siglos como pasto para ovejas. Nunca tuvieron población permanente, y aparte de cabañas de pastores y pequeños grupos de casas en calas resguardadas, no hay pueblos. La mayor parte de la tierra pertenece a gente de Murter y Dugi Otok, que viene de vez en cuando y cría ovejas aquí.",
+     "El archipiélago se divide en dos grupos. Las Kornati Altas están más cerca de tierra firme, alrededor de la isla de Žut. Las Kornati Bajas miran a mar abierto, alrededor de la propia Kornat, y el parque abarca las Kornati Bajas y el mar que las rodea: ochenta y nueve islas, islotes y arrecifes. Solo pequeñas parcelas en las hondonadas se dividieron en olivares cercados con piedra seca.",
+     "Todo el archipiélago cuenta unas 140 islas, islotes y arrecifes, con solo sesenta y nueve kilómetros cuadrados de tierra repartidos por trescientos kilómetros cuadrados de mar. Aparte de Kornat, las islas más grandes son Žut, Piškera, Levrnaka, Lavsa y Kurba Vela. El clima es suave: la media de enero ronda los siete grados y la de julio los veinticuatro, y las temperaturas nunca bajan de siete bajo cero ni suben de treinta y tres. El pasto pedregoso cubre la mayor parte de la tierra; solo en el lado nordeste de Kornat crecen encinas. El mar de alrededor es uno de los caladeros más ricos del Adriático.",
+     "El escritor romano Plinio el Joven es el primero en mencionar las islas, en el siglo primero, con el nombre de Cratea. En un mapa de Gastaldi de 1546 el archipiélago aparece como Incoronata, la coronada, y en un mapa de 1684 como Coronata, el probable origen del nombre Kornat, aunque el lingüista Skok lo consideraba una etimología popular.",
+     "Los muros de piedra seca recorren las islas a lo largo de unos trescientos treinta kilómetros en el parque, doscientos sesenta de ellos solo en Kornat. La mayoría se levantó después de que la gente de Murter y Betina comprara la tierra a finales del siglo diecinueve. Como las islas son largas y estrechas, los muros se hicieron de mar a mar. Los muros entre pastos suelen tener cuatro pies, unos 130 centímetros, lo justo para que una oveja no los salte, y los que rodean campos seis pies, unos dos metros; y se construyen anchos para aguantar el viento y el bora. El plan de gestión del parque calcula el trabajo que encierran en unos doscientos años para un solo equipo, normalmente marido y mujer con la ayuda de sus hijos. Los investigadores han contado diecinueve tipos de construcción en piedra seca en las islas, que se remontan a castros prehistóricos y túmulos funerarios."
+    ],
+    "title": "Estrecho de Vela y Mala Proversa, en la entrada del parque"
+   },
+   "2": {
+    "line": "El fuerte de la colina de Tureta data más o menos del siglo sexto y se cree que formaba parte del sistema de fuertes del emperador Justiniano.",
+    "title": "Fuerte de Tureta y Santa María, Gospa od Tarca"
+   },
+   "3": {
+    "line": "Piškera, también llamada Jadra, conserva restos de época romana.",
+    "title": "Piškera, también Jadra"
+   },
+   "4": {
+    "line": "En Svršata los romanos construyeron un vivero de peces.",
+    "title": "Svršata"
+   },
+   "5": {
+    "line": "Mana tiene algunos de los acantilados más altos del parque, de hasta sesenta y cinco metros.",
+    "title": "Acantilados de Mana"
+   },
+   "6": {
+    "line": "Klobučar tiene el acantilado más alto de las Kornati, de unos ochenta metros.",
+    "title": "Klobučar"
+   }
+  },
+  "tagline": "Islas desnudas, piedras romanas y los acantilados llamados coronas",
+  "title": "Parque Nacional Kornati"
+ },
  "koutoubia-jemaa-el-fna": {
   "stops": {
    "1": {
@@ -8905,6 +9731,48 @@
   },
   "tagline": "El alminar almohade y la plaza que nunca duerme",
   "title": "Mezquita Kutubia y Yamaa el Fna"
+ },
+ "krka-national-park": {
+  "stops": {
+   "1": {
+    "line": "Skradinski buk es la última y más larga de las siete barreras de travertino del río Krka.",
+    "paragraphs": [
+     "Skradinski buk es la última y más larga de las siete barreras de travertino del río Krka.",
+     "Aquí el Krka, al que se une el río Čikola, cae por diecisiete escalones repartidos a lo largo de unos ochocientos metros. Las cascadas miden entre doscientos y cuatrocientos metros de ancho, y de arriba abajo el agua cae cuarenta y cinco coma siete metros.",
+     "En el agua, los musgos construyen cortinas y barbas de travertino en las empinadas paredes de las cascadas. Al crecer la barrera, represó el Krka hasta Roški slap e inundó tres kilómetros del curso bajo del Čikola. En la parte alta de las cascadas el travertino forma umbrales, islotes, cortinas y pequeñas barreras, y en la parte baja semicuevas, cuevas y barbas.",
+     "Este tramo del río es parque nacional desde 1985 y abarca ciento nueve kilómetros cuadrados.",
+     "El Krka mide setenta y dos kilómetros y medio. Nace cerca de Knin, al pie del monte Dinara, y llega al mar cerca de Šibenik. Aquí, en Skradinski buk, lleva de media entre unos cincuenta y cincuenta y cinco metros cúbicos de agua por segundo, según la fuente y los años medidos. Siete barreras de travertino jalonan su curso, y esta es la séptima. Debajo de Skradinski buk empieza el estuario sumergido del río. Río arriba, los fuertes medievales de Nečven y Trošenj se miran a través del cañón, unidos en otro tiempo por un puente de madera.",
+     "Río abajo se encuentra Skradin, la antigua Scardona. Estrabón, Plinio y Ptolomeo la nombran como una ciudad de Liburnia. Bajo Augusto se convirtió en sede de uno de los tres distritos judiciales de la provincia, y bajo Vespasiano pasó a ser un municipio. Se han hallado restos de un acueducto romano que corría por encima de las cascadas del Krka hasta Skradin, de edificios con mosaicos y frescos, y de un almacén del puerto."
+    ],
+    "title": "Skradinski buk"
+   },
+   "2": {
+    "line": "La central de Jaruga fue el inicio de uno de los primeros sistemas completos de corriente alterna: producción, transmisión, distribución y uso.",
+    "title": "Central hidroeléctrica de Jaruga"
+   },
+   "3": {
+    "line": "Visovac es una pequeña isla del lago, y desde 1445 es hogar de frailes franciscanos, que en 1576 construyeron el monasterio y la iglesia de Nuestra Señora de la Misericordia.",
+    "title": "Visovac"
+   },
+   "4": {
+    "line": "Roški slap, la sexta cascada del Krka, mide seiscientos cincuenta metros de largo y veinticinco coma cinco de alto.",
+    "title": "Roški slap"
+   },
+   "5": {
+    "line": "Los edificios de piedra junto al agua son molinos restaurados, un mazo para trabajar la lana y un batán para lavar paños, monumentos de la construcción y la economía tradicionales de la zona.",
+    "title": "Molinos de agua de Roški slap"
+   },
+   "6": {
+    "line": "Oziđana pećina es una cueva en lo alto del cañón sobre Roški slap, a la que se llega por quinientos diecisiete escalones de madera.",
+    "title": "Oziđana pećina"
+   },
+   "7": {
+    "line": "El monasterio de Krka es un monasterio ortodoxo serbio del arcángel Miguel, en un tranquilo ensanche del río llamado Carigradska draga.",
+    "title": "Monasterio de Krka"
+   }
+  },
+  "tagline": "Cascadas de travertino, un monasterio en una isla y la luz temprana",
+  "title": "Parque Nacional de Krka"
  },
  "kruger-central": {
   "stops": {
@@ -9491,6 +10359,49 @@
   },
   "tagline": "La librería neogótica de Oporto y su famosa escalera"
  },
+ "lokrum": {
+  "stops": {
+   "1": {
+    "line": "Lokrum es una pequeña isla boscosa justo frente a Dubrovnik, una reserva natural protegida.",
+    "paragraphs": [
+     "Lokrum es una pequeña isla boscosa justo frente a Dubrovnik, una reserva natural protegida. Su nombre procede probablemente del latín acrumen, que significa ácido o fruta cítrica.",
+     "Monjes benedictinos se establecieron aquí en la primera mitad del siglo once, y el primer registro escrito de su monasterio es de 1023. En 1859 la isla fue comprada por el archiduque Maximiliano de Habsburgo, hermano del emperador Francisco José. Convirtió el monasterio en residencia de verano y trazó jardines por toda la isla. También trajo pavos reales de las islas Canarias, y sus descendientes siguen viviendo en la isla.",
+     "Maximiliano estuvo por última vez en su isla a finales de 1863. Se convirtió en el efímero emperador de México y allí fue ejecutado. Lokrum siguió en manos de la familia Habsburgo hasta fines del siglo, y más tarde pasó a la archiduquesa Isabel María, que se casó con la familia Windisch-Graetz.",
+     "Hoy toda la isla está protegida como reserva especial de vegetación forestal.",
+     "Los ajuares funerarios del Museo de Dubrovnik muestran que Lokrum estuvo habitada en tiempos prehistóricos, y la isla probablemente sirvió de escala en el comercio del Adriático. En 1859 una explosión destruyó el buque de la marina austríaca Triton, fondeado frente a Lokrum, y solo diez de sus tripulantes sobrevivieron; la tragedia llevó a la isla al archiduque Maximiliano, entonces comandante de la marina. Hizo grabar los nombres de los marineros muertos en la cruz erigida en su memoria sobre la bahía de Skalica, y compró la isla de la que se había enamorado a primera vista.",
+     "La isla ocupa cero coma sesenta y nueve kilómetros cuadrados, y su costa, casi sin ensenadas, se extiende unos cinco kilómetros. Está protegida desde 1976. Los hallazgos apuntan a los liburnos ilirios en los siglos seis y cinco antes de Cristo, a los griegos en los siglos cuatro y tres, y a los romanos desde el siglo primero hasta el cuarto después de Cristo.",
+     "El registro de 1023 tiene una historia detrás. Tras un incendio en la ciudad, los ciudadanos de Dubrovnik prometieron a san Benito que construirían una iglesia en la isla, y el gobierno entregó entonces Lokrum a los benedictinos. El nuevo Reino de los Serbios, Croatas y Eslovenos reclamó la isla desde 1919 y la obtuvo en 1925, mediante un acuerdo con la princesa Isabel María Windischgrätz."
+    ],
+    "title": "Lokrum"
+   },
+   "2": {
+    "line": "Las alamedas de Maximiliano, un sistema de tres, suben desde la parte baja de la isla hacia el Fuerte Real; la central, el Camino del Paraíso, estuvo antaño bordeada de cipreses.",
+    "title": "Las alamedas de Maximiliano"
+   },
+   "3": {
+    "line": "La abadía benedictina de Santa María de Lokrum fue la más antigua e importante de la región de Dubrovnik.",
+    "title": "Monasterio benedictino"
+   },
+   "4": {
+    "line": "El monasterio tiene dos claustros, uno más antiguo, románico, y otro más reciente, gótico-renacentista.",
+    "title": "Claustro del monasterio"
+   },
+   "5": {
+    "line": "El Jardín Botánico de Lokrum cultiva plantas exóticas cerca del antiguo monasterio.",
+    "title": "Jardín botánico"
+   },
+   "6": {
+    "line": "El Fuerte Real está en Glavica, el punto más alto de Lokrum, a noventa y uno, noventa y seis o noventa y siete metros sobre el mar según la fuente, y se hizo para vigilar la entrada al puerto de Dubrovnik.",
+    "title": "Fuerte Real"
+   },
+   "7": {
+    "line": "El Mar Muerto es un pequeño lago salado en el sur de Lokrum, de unos diez metros de profundidad.",
+    "title": "Mar Muerto"
+   }
+  },
+  "tagline": "Monjes, un archiduque y pavos reales frente a Dubrovnik",
+  "title": "Isla de Lokrum"
+ },
  "lourdes": {
   "stops": {
    "1": {
@@ -10063,6 +10974,43 @@
   "tagline": "El jardín azul de un pintor, salvado por un modisto",
   "title": "Jardín Majorelle, Marrakech"
  },
+ "makarska-biokovo": {
+  "stops": {
+   "1": {
+    "line": "La plaza Kačić lleva el nombre del fraile y escritor Andrija Kačić Miošić, cuya estatua, aquí, es obra del escultor Ivan Rendić.",
+    "paragraphs": [
+     "La plaza Kačić lleva el nombre del fraile y escritor Andrija Kačić Miošić, cuya estatua, aquí, es obra del escultor Ivan Rendić. San Marcos, construida como catedral entre 1700 y 1758, es la iglesia barroca de la ciudad.",
+     "Delante de la iglesia hay una fuente pública de 1755 con el escudo de piedra más antiguo de Makarska. El núcleo de la ciudad creció en el siglo dieciocho, con la catedral, la plaza mayor y la calle principal, la Kalalarga.",
+     "Andrija Kačić Miošić nació en 1704 en Brist, un pueblo cerca de Makarska. Hizo sus primeros estudios en el convento franciscano de Zaostrog, más abajo en esta costa. Enseñó durante diez años en la escuela de teología de Šibenik, y pasó sus últimos años de nuevo en Zaostrog, donde murió en 1760.",
+     "Su gran libro, Razgovor ugodni naroda slovinskoga, Conversación agradable del pueblo eslavo, salió en 1756. Cuenta la historia de los eslavos del sur en verso y en prosa, y el verso sigue el decasílabo de la épica popular. Kačić quería que los lectores que no sabían más lengua que la suya aprendieran con él su verdadero pasado. En 1759 siguió una edición ampliada. En el siglo diecinueve fue el libro más impreso de la literatura croata antigua, y sus poemas pasaron a la memoria del pueblo, transmitidos de generación en generación.",
+     "La estatua es de 1889 según una fuente y de 1890 según otra. Alrededor de la plaza y en las callejas de detrás hay casas barrocas de piedra, como los palacios Alačević y Vuković. En la península de San Pedro hay otra iglesia barroca, en un lugar donde ya en tiempos de Justiniano había una iglesia paleocristiana y un fuerte. La playa de guijarros de la ciudad se extiende un kilómetro y medio."
+    ],
+    "title": "Plaza Kačić y San Marcos"
+   },
+   "2": {
+    "line": "El monasterio franciscano se remonta a finales del siglo quince, cuando llegaron los frailes; en 1518 pasó a ser convento oficial.",
+    "title": "Monasterio franciscano"
+   },
+   "3": {
+    "line": "El monumento a Marmont es un obelisco de piedra.",
+    "title": "Monumento a Marmont"
+   },
+   "4": {
+    "line": "Biokovo se alza empinado directamente desde el mar, y Sveti Jure es su pico más alto.",
+    "title": "Entrada al Parque Natural de Biokovo"
+   },
+   "5": {
+    "line": "El Skywalk está a 1.228 metros, en Ravna Vlaška, en el kilómetro trece de la carretera de Biokovo.",
+    "title": "Skywalk"
+   },
+   "6": {
+    "line": "Sveti Jure, con 1.762 metros, es el pico más alto de Biokovo, y una carretera asfaltada sube hasta él.",
+    "title": "Cumbre de Sveti Jure"
+   }
+  },
+  "tagline": "De la plaza del puerto a una cornisa de cristal sobre el mar",
+  "title": "Makarska y Biokovo"
+ },
  "malaga-alcazaba": {
   "stops": {
    "1": {
@@ -10130,6 +11078,55 @@
    }
   },
   "tagline": "Un reino temprano, un rinoceronte de oro y la confluencia del Limpopo"
+ },
+ "marjan-hill": {
+  "stops": {
+   "1": {
+    "line": "Las escaleras de Marjan suben desde el viejo barrio de Veli Varoš hasta la colina.",
+    "paragraphs": [
+     "Las escaleras de Marjan suben desde el viejo barrio de Veli Varoš hasta la colina. Marjan es una altura caliza al oeste de la ciudad, de unos tres kilómetros y medio de largo, cubierta en gran parte de pinar. Ese bosque lo plantaron las personas. La plantación se intensificó a partir de 1882, y en 1964 Marjan fue declarado bosque parque protegido.",
+     "Junto a las escaleras está el cementerio judío, fundado en 1573. Tiene más de 700 tumbas, y el último entierro fue en 1945.",
+     "Ya en su estatuto de 1312, Split prohibió cortar leña o ramas en la colina, llamada entonces Seranda. Desde 1339 se elegían cada año dos nobles para vigilar Marjan por medio de sus guardas, y en 1358 la ciudad puso guardas permanentes. Aun así, el avance de los poblados, la tala, el pastoreo, la guerra y el fuego acabaron con el bosque, y en el siglo diecisiete Marjan era karst pelado.",
+     "Hoy el pino carrasco forma cerca del noventa por ciento de las plantas de Marjan. Desde la colina ves la costa, las islas de Brač y Šolta, la ciudad y, detrás, las crestas montañosas del Kozjak y el Mosor.",
+     "Los primeros árboles se sembraron en 1852 junto al cementerio judío, pagados por la comunidad judía. En 1882 empezó una campaña más intensa, dirigida por el profesor y naturalista de Split Juraj Kolombatović. En 1903 se fundó la Sociedad Marjan para impulsar el trabajo, con Kolombatović como primer presidente, y se siguió plantando hasta la década de 1950. Los plantadores esperaban recuperar el encinar autóctono, pero el suelo pobre de Marjan pedía otra cosa. Eligieron el pino carrasco, un árbol de fuera que aguanta la sequía, no necesita suelo profundo y crea suelo nuevo con sus agujas caídas. Entre los pinos está volviendo el matorral autóctono que antes cubría Marjan. En 1903 la Sociedad abrió un camino de Veli Varoš a la primera cumbre, y en 1905, con donativos voluntarios, un camino a la segunda cumbre y dos miradores. En 1907 rehízo el viejo sendero de detrás del cementerio judío como la escalinata de piedra por la que estás subiendo. Cuando Kolombatović murió en 1908, se plantó un ciprés en su honor junto al Museo de Historia Natural."
+    ],
+    "title": "Escaleras de Marjan y cementerio judío"
+   },
+   "2": {
+    "line": "Prva Vidilica, el primer mirador, está junto al cementerio judío, con vistas sobre la ciudad y las islas.",
+    "title": "Prva Vidilica, el primer mirador"
+   },
+   "3": {
+    "line": "San Nicolás el Viajero se construyó en 1219.",
+    "title": "San Nicolás el Viajero"
+   },
+   "4": {
+    "line": "Telegrin es el punto más alto de Marjan, a 178 metros.",
+    "title": "Cumbre de Telegrin"
+   },
+   "5": {
+    "line": "Nuestra Señora de Belén se construyó probablemente antes de 1500, cuando la vida eremítica en Marjan cobró fuerza, y es una de las pocas iglesias de Croacia dedicadas al nacimiento de Cristo.",
+    "title": "Nuestra Señora de Belén, Betlem"
+   },
+   "6": {
+    "line": "Nadie sabe exactamente cuándo se construyó la iglesia de San Jerónimo, pero en 1480 estaba terminada.",
+    "title": "San Jerónimo y las cuevas de los ermitaños"
+   },
+   "7": {
+    "line": "Nuestra Señora de los Siete Dolores aparece ya en 1362, y partes de ella son del siglo quince.",
+    "title": "Nuestra Señora de los Siete Dolores"
+   },
+   "8": {
+    "line": "San Jorge en el cabo Marjan es una pequeña iglesia construida a comienzos del siglo noveno.",
+    "title": "San Jorge en el cabo Marjan"
+   },
+   "9": {
+    "line": "De San Benito solo quedan restos, redescubiertos por los arqueólogos en 2002; aparece ya en 1362 y se data a finales del siglo once o comienzos del doce.",
+    "title": "Ruinas de San Benito en Bene"
+   }
+  },
+  "tagline": "Pinares, ermitas y la colina verde de Split",
+  "title": "La colina de Marjan, Split"
  },
  "marrakech-souks": {
   "stops": {
@@ -10454,6 +11451,34 @@
   "tagline": "Las mejores ruinas romanas de España: teatro y puente",
   "title": "Mérida romana"
  },
+ "mestrovic-gallery-split": {
+  "stops": {
+   "1": {
+    "line": "La villa de Meje, bajo Marjan y frente al mar, fue construida por Ivan Meštrović como su propia residencia, entre 1931 y 1939.",
+    "paragraphs": [
+     "La villa de Meje, bajo Marjan y frente al mar, fue construida por Ivan Meštrović como su propia residencia, entre 1931 y 1939. Meštrović era un escultor que también había estudiado arquitectura, y diseñó la casa él mismo.",
+     "En 1952 se la donó al pueblo croata, junto con la parte occidental de la finca cercana de Crikvine, su casa y estudio de Zagreb, la iglesia familiar y la tumba de Otavice, y muchísimas de sus obras. Desde 2007 se gestionan juntos como los Museos de Ivan Meštrović.",
+     "Meštrović nació en 1883 en Vrpolje, en Eslavonia, pero creció en Otavice, el pueblo de sus padres en el interior de Dalmacia. De niño, en Otavice, ya tallaba sus primeras piezas en piedra y madera. En 1900 fue admitido en el taller de cantería de Pavle Bilinić, aquí en Split, y en 1901 ingresó en la Academia de Bellas Artes de Viena, donde desde 1903 expuso con la Secesión.",
+     "En 1908 se trasladó a París y se hizo amigo de Rodin. En la exposición internacional de Roma de 1911 ganó el primer premio de escultura. Durante la Primera Guerra Mundial vivió en el extranjero, y como miembro del Comité Yugoslavo fue activo en la política en París y Londres. Después de la guerra se instaló en Zagreb, donde enseñó en la Academia de Bellas Artes y llegó a dirigirla.",
+     "Fueron los años de sus grandes monumentos públicos: Marko Marulić y Gregorio de Nin aquí en Split, y los Indios en Chicago. En 1927 diseñó una muchacha que toca el arpa para las monedas del Estado Libre de Irlanda; el diseño llegó demasiado tarde para las monedas, pero desde 1965 el Banco Central de Irlanda lo usó en su sello.",
+     "Desde el verano de 1932 esta villa fue el lugar de residencia favorito de la familia; los inviernos los pasaban en Zagreb.",
+     "En 1909, aquí en Split, él y el pintor Emanuel Vidović fundaron la sociedad de artistas croatas Medulić. Inspirado por la batalla de Kosovo de 1389, trabajó en un ciclo de estatuas de Kosovo para un templo nacional. El templo nunca se construyó. Durante la guerra trabajó en el extranjero, entre otros lugares en París, Ginebra y Cannes.",
+     "Meštrović pasó años comprando parcelas aquí, y la casa creció por etapas, empezando por el este. Fue la mente de todo el diseño, y trabajó con los arquitectos Lavoslav Horvat y Harold Bilinić y el constructor Marin Marasović. Primero vino el muro de límite sur, con dos pequeños edificios junto a la entrada, diseñados por Fabijan Kaliterna; más tarde se levantó encima una pérgola de vigas de madera sobre pilares de piedra. En 1931 comenzaron las obras de la parte oriental de la casa, con su estudio y su despacho. En 1934 añadió un segundo estudio, para modelar esculturas en arcilla, y en 1935, fuera del recinto hacia el mar, dos talleres donde se tallaron las cariátides de piedra de su Monumento al Héroe Desconocido en el monte Avala, cerca de Belgrado. La parte central siguió en 1937, y la parte occidental, con un almacén para sus modelos y la gran sala superior, en 1938 y 1939. Planeó la casa en torno a tres usos: trabajar, vivir y exponer. Las estancias privadas estaban en las alas laterales, las públicas en el bloque central, y el jardín se trazó según sus instrucciones, con plantas mediterráneas."
+    ],
+    "title": "Villa, jardín y entrada"
+   },
+   "2": {
+    "line": "Las salas de la galería albergan algunas de las obras más conocidas de Meštrović: la Psique de mármol de 1927 y la Contemplación de 1924, y el Job de bronce de 1946.",
+    "title": "Salas de la galería"
+   },
+   "3": {
+    "line": "Kaštilac es una finca agrícola fortificada de la familia Capogrosso del siglo dieciséis, cuya restauración Meštrović comenzó en 1939, construyendo la iglesia de la Santa Cruz.",
+    "title": "Crikvine y Kaštilac, iglesia de la Santa Cruz"
+   }
+  },
+  "tagline": "La casa junto al mar, la galería y la capilla de un escultor",
+  "title": "Galería Meštrović, Split"
+ },
  "meteora": {
   "stops": {
    "1": {
@@ -10617,6 +11642,60 @@
   },
   "tagline": "Gran ciudad portuaria jonia con un enorme teatro romano",
   "title": "Mileto"
+ },
+ "mirogoj-cemetery": {
+  "stops": {
+   "1": {
+    "line": "La entrada principal y las arcadas de Mirogoj son obra del arquitecto Hermann Bollé.",
+    "paragraphs": [
+     "La entrada principal y las arcadas de Mirogoj son obra del arquitecto Hermann Bollé.",
+     "Estas tierras fueron la finca del lingüista Ljudevit Gaj. La ciudad las compró tras su muerte, en 1872, y el cementerio se abrió en 1876; la propia historia del cementerio fecha la compra el veinticuatro de enero de 1873. Pertenece a la ciudad y se fundó como cementerio común para personas de todas las confesiones. Su primer estatuto asignó a cada confesión su propia sección: la A para los católicos, la B para los ortodoxos, la C para los protestantes y la D para los judíos. Bollé empezó las arcadas en 1879 y las terminó en 1917, aunque aún sin el pórtico y la capilla que unen las alas sur y norte.",
+     "Hermann Bollé nació en Colonia en 1845 y murió en Zagreb en 1926. Llegó a Croacia en 1876 para ayudar a terminar la catedral de Đakovo, se instaló en Zagreb en 1878 y se le considera uno de los arquitectos más prolíficos y respetados de Croacia. Entre sus otras obras están la restauración de la catedral de Zagreb y el Museo de Artes y Oficios. Ayudó a fundar el museo y su escuela de oficios, que dirigió hasta su jubilación en 1914.",
+     "El cementerio se inauguró oficialmente el seis de noviembre de 1876. Para entonces los viejos cementerios de Zagreb estaban saturados, y en 1872 la ciudad acordó con la archidiócesis cerrar varios de ellos; los antiguos cementerios habían pertenecido a las iglesias, pero Mirogoj pertenecía a la ciudad. El estatuto decía que todas las confesiones tenían aquí los mismos derechos y deberes, y que no se permitían vallas entre las secciones.",
+     "El estatuto imaginaba las arcadas como un edificio magnífico que separaba la parte interior del cementerio de la exterior a lo largo de todo su lado occidental. Están inspiradas en los cementerios italianos del Renacimiento. Hacia la ciudad muestran un muro cerrado, marcado por cúpulas; hacia las tumbas se abren. El material principal es el ladrillo, con piedra para las bases y las cornisas, y las cúpulas están cubiertas de cobre. Bollé usó además materiales entonces muy nuevos, el acero y el hormigón armado. El edificio demostró ser sólido: cuando un fuerte terremoto sacudió Zagreb en 1880 y dañó gravemente unas mil setecientas casas, las arcadas no sufrieron el más mínimo daño. Las cúpulas llevan los símbolos de las confesiones, uno junto a otro: la cruz católica, la cruz ortodoxa y la estrella de David.",
+     "En marzo de 2020 un fuerte terremoto causó graves daños en toda Zagreb, también en las arcadas de Mirogoj. El histórico cementerio fue incluido entonces en la lista de los siete sitios patrimoniales más amenazados de Europa para 2021."
+    ],
+    "title": "Entrada principal y arcadas"
+   },
+   "10": {
+    "line": "El monumento a la Primera Guerra Mundial, homenaje de Mirogoj a los soldados croatas caídos, data de 1919.",
+    "title": "Monumento a la Primera Guerra Mundial"
+   },
+   "2": {
+    "line": "La iglesia de Cristo Rey fue el último de los grandes edificios de Mirogoj.",
+    "title": "Iglesia de Cristo Rey"
+   },
+   "3": {
+    "line": "La Arcada del Renacimiento Nacional se terminó el quince de octubre de 1885, cuando se depositaron en ella los restos de los líderes del renacimiento nacional croata del siglo diecinueve.",
+    "title": "Arcada del Renacimiento Nacional"
+   },
+   "4": {
+    "line": "La capilla ortodoxa de San Pedro y San Pablo se construyó en 1891, una obra típica del eclecticismo de Bollé, de estilo neobizantino, dominada por su cúpula.",
+    "title": "Capilla ortodoxa"
+   },
+   "5": {
+    "line": "La tumba de Stjepan Radić guarda al líder del Partido Campesino Croata.",
+    "title": "Tumba de Stjepan Radić"
+   },
+   "6": {
+    "line": "La tumba de Petar Preradović, el poeta del siglo diecinueve, lleva uno de los monumentos más famosos de Mirogoj, obra del escultor Ivan Rendić.",
+    "title": "Tumba de Petar Preradović"
+   },
+   "7": {
+    "line": "La tumba de Dražen Petrović guarda al jugador de baloncesto croata.",
+    "title": "Tumba de Dražen Petrović"
+   },
+   "8": {
+    "line": "La tumba de Franjo Tuđman guarda al primer presidente de Croacia.",
+    "title": "Tumba de Franjo Tuđman"
+   },
+   "9": {
+    "line": "El Muro del Dolor, oficialmente la Voz de las Víctimas Croatas, es el monumento a los muertos en la Guerra de Independencia, obra del escultor Dušan Džamonja, inaugurado en 2004.",
+    "title": "Muro del Dolor"
+   }
+  },
+  "tagline": "Las arcadas de Bollé y las tumbas de una nación",
+  "title": "Cementerio de Mirogoj"
  },
  "monemvasia": {
   "stops": {
@@ -10812,6 +11891,48 @@
   "tagline": "Las murallas moras de Sintra a lo largo de la cresta",
   "title": "Castillo Moro"
  },
+ "motovun": {
+  "stops": {
+   "1": {
+    "line": "Gradiziol es el arrabal a la entrada de la ciudad histórica, y creció en los siglos catorce y quince.",
+    "paragraphs": [
+     "Gradiziol es el arrabal a la entrada de la ciudad histórica, y creció en los siglos catorce y quince. Su iglesia de Nuestra Señora de los Servitas pertenecía a un monasterio que los frailes servitas construyeron en el siglo dieciséis.",
+     "Motovun aparece mencionada por primera vez en 804, en el Placitum de Rižana, como Montona. El nombre es celta y significa más o menos ciudad en la colina, que es exactamente lo que es. Mucho antes ya vivía gente en esta cima: un castro prehistórico, llamado en Istria kastelir, se alzaba donde hoy está la ciudad.",
+     "En 929 el rey Hugo concedió al obispo de Poreč el derecho de cobrar el diezmo alrededor de Motovun, y el emperador Otón II lo confirmó en 983. Después de 1100, Motovun pasó a ser un dominio hereditario de los marqueses de Istria, y desde 1209, cuando el patriarca de Aquileia fue puesto al frente del marquesado, quedó bajo los patriarcas."
+    ],
+    "title": "Gradiziol y la iglesia de los Servitas"
+   },
+   "2": {
+    "line": "El Borgo, la calle que sube hasta la puerta, surgió en el siglo catorce y en el diecisiete ya tenía sus propias murallas.",
+    "title": "Borgo, San Cipriano, puerta gótica, San Juan y Nuestra Señora de la Puerta"
+   },
+   "3": {
+    "line": "La plaza de Josef Ressel lleva el nombre del inventor de la hélice de los barcos, que vivió y trabajó en Motovun.",
+    "title": "Plaza de Josef Ressel y la logia"
+   },
+   "4": {
+    "line": "La puerta principal lleva de la plaza baja a la ciudadela, la parte más antigua del pueblo.",
+    "title": "Puerta principal y torre"
+   },
+   "5": {
+    "line": "La plaza alta es la cima de la ciudad, con la iglesia parroquial de San Esteban a un lado.",
+    "title": "Plaza de Andrea Antico, San Esteban y el campanario"
+   },
+   "6": {
+    "line": "El palacio comunal es el edificio público románico mejor conservado de Istria y de Croacia.",
+    "title": "Palacio comunal"
+   },
+   "7": {
+    "line": "La familia Polesini era la más rica de los patricios de Motovun y se convirtió en marquesa en el siglo dieciocho.",
+    "title": "Palacio Polesini"
+   },
+   "8": {
+    "line": "El paseo de ronda sigue unas murallas que son en su mayor parte de los siglos trece y catorce y rodean todo el casco antiguo.",
+    "title": "Paseo de ronda"
+   }
+  },
+  "tagline": "Una ciudad amurallada en lo alto de una colina sobre el valle del Mirna"
+ },
  "mount-nebo": {
   "stops": {
    "1": {
@@ -10964,6 +12085,35 @@
   },
   "tagline": "Sube de noche al monte de Moisés",
   "title": "El monte Sinaí, Gebel Musa"
+ },
+ "mount-srd-fort-imperial": {
+  "stops": {
+   "1": {
+    "line": "El teleférico de Dubrovnik une el barrio de Ploče con la cima del monte Srđ, y asciende hasta cuatrocientos cinco metros sobre el mar.",
+    "paragraphs": [
+     "El teleférico de Dubrovnik une el barrio de Ploče con la cima del monte Srđ, y asciende hasta cuatrocientos cinco metros sobre el mar.",
+     "El primer teleférico se inauguró aquí el veintiuno de julio de 1969, y entonces era el único teleférico del Adriático. Durante el sitio de Dubrovnik en 1991 fue bombardeado y destruido. El teleférico reconstruido empezó a funcionar el diez de julio de 2010, el día de apertura del Festival de Verano de Dubrovnik. Dos cabinas, cada una para treinta pasajeros, hacen el trayecto en unos cuatro minutos.",
+     "Desde aquí arriba se ve todo el casco antiguo amurallado, con la isla de Lokrum frente a la costa y las islas Elafitas a lo largo del litoral.",
+     "El Srđ se alza cuatrocientos doce metros sobre la ciudad que tiene a sus pies.",
+     "El monte toma su nombre de san Sergio, Srđ en croata. San Sergio fue uno de los santos patronos de Dubrovnik hasta el año 972, cuando san Blas ocupó su lugar."
+    ],
+    "title": "Teleférico de Dubrovnik"
+   },
+   "2": {
+    "line": "El fuerte Imperial es una fortaleza napoleónica, construida para guardar los accesos del norte a Dubrovnik.",
+    "title": "Fuerte Imperial"
+   },
+   "3": {
+    "line": "El Museo de la Guerra de Independencia ocupa la planta baja del fuerte Imperial con la exposición Dubrovnik en la Guerra de Independencia, de 1991 a 1995.",
+    "title": "Museo de la Guerra de Independencia"
+   },
+   "4": {
+    "line": "La cruz de Srđ es una gran cruz blanca de piedra de la isla de Brač, visible desde toda Dubrovnik.",
+    "title": "La cruz de Srđ"
+   }
+  },
+  "tagline": "La colina que resistió cuando Dubrovnik fue sitiada",
+  "title": "Monte Srđ y fuerte Imperial"
  },
  "musee-orangerie": {
   "stops": {
@@ -11501,6 +12651,49 @@
   "tagline": "Un anfiteatro romano, el templo de la Maison Carrée y la Torre Magne",
   "title": "Nimes"
  },
+ "nin": {
+  "stops": {
+   "1": {
+    "line": "El puente bajo lleva a la isla en el corazón del viejo Nin, y a su lado flota en el agua la réplica de una barca croata antigua.",
+    "paragraphs": [
+     "El puente bajo lleva a la isla en el corazón del viejo Nin, y a su lado flota en el agua la réplica de una barca croata antigua. El casco antiguo de Nin está en un islote unido a tierra firme por puentes, y no siempre fue isla: en 1346 la península de Ždrijac se convirtió en una. Algunas fuentes datan los puentes actuales en el siglo dieciséis, otras en el dieciocho.",
+     "Nin fue un asentamiento liburnio y luego la ciudad romana de Aenona. Desde el siglo noveno fue sede de un obispo y uno de los principales centros del primer Estado croata.",
+     "El islote mide menos de un cuarto de kilómetro cuadrado, en la laguna poco profunda del extremo sur de la bahía de Nin. Ya en época liburnia Nin era un puerto importante, y las necrópolis de la Edad del Hierro han dado ricos ajuares: fíbulas, joyas, armas y cerámica. A comienzos del siglo primero los romanos dieron a Aenona el rango de municipio. La fortificaron, la unieron a tierra firme con puentes y construyeron una calzada hasta Zadar. La ciudad romana tenía foro, anfiteatro y un trazado de calles octogonal, y aquí se han hallado estatuas de emperadores de la familia Julio-Claudia. En la Antigüedad tardía Nin parece haber perdido su carácter de ciudad clásica y haberse convertido en fortaleza.",
+     "Hoy la laguna aún le da a Nin unas salinas y depósitos de barro medicinal."
+    ],
+    "title": "Puerta baja y puente"
+   },
+   "2": {
+    "line": "San Anselmo es la antigua catedral de Nin.",
+    "title": "Iglesia de San Anselmo, capilla de Gospa od Zečeva, tesoro"
+   },
+   "3": {
+    "line": "La estatua del obispo Gregorio de Nin, Grgur Ninski, es una réplica más pequeña de la que Ivan Meštrović hizo para Varaždin, y Meštrović hizo también su gran estatua de Split.",
+    "title": "Estatua del obispo Gregorio de Nin"
+   },
+   "4": {
+    "line": "El templo romano de Aenona se construyó en la segunda mitad del siglo primero, bajo el emperador Vespasiano, cuyo nombre aparece en la inscripción del friso.",
+    "title": "Templo romano"
+   },
+   "5": {
+    "line": "El Museo de Antigüedades de Nin guarda dos barcas croatas antiguas originales del siglo once, conocidas como Condura Croatica.",
+    "title": "Museo de Antigüedades de Nin"
+   },
+   "6": {
+    "line": "La iglesia de la Santa Cruz es una iglesia prerrománica de planta en cruz y con cúpula.",
+    "title": "Iglesia de la Santa Cruz"
+   },
+   "7": {
+    "line": "San Ambrosio es una iglesia de una sola nave del siglo trece cerca de la Puerta Alta, donde hubo un monasterio benedictino.",
+    "title": "San Ambrosio y la puerta alta"
+   },
+   "8": {
+    "line": "San Nicolás es una iglesia románica temprana de finales del siglo once o principios del doce.",
+    "title": "San Nicolás en Prahulje"
+   }
+  },
+  "tagline": "Una ciudad isla donde la Croacia temprana tuvo a sus obispos"
+ },
  "nmec-royal-mummies": {
   "stops": {
    "1": {
@@ -11877,6 +13070,72 @@
   },
   "tagline": "Ciudad portuaria licia de tumbas y templos en un valle boscoso"
  },
+ "omis-cetina": {
+  "stops": {
+   "1": {
+    "line": "El casco antiguo de Omiš se extiende donde el río Cetina se encuentra con el mar, y se conservan partes de sus murallas medievales.",
+    "paragraphs": [
+     "El casco antiguo de Omiš se extiende donde el río Cetina se encuentra con el mar, y se conservan partes de sus murallas medievales. En los siglos doce y trece Omiš fue la sede de los príncipes Kačić. Aquí se celebra el Festival de la klapa dálmata, el canto sin acompañamiento de Dalmacia.",
+     "La primera ciudad de aquí no estaba en la orilla. La antigua Oneum se alzaba en lo alto de las laderas de la Dinara de Omiš, sobre la población, en la aldea de Baučići, y las inscripciones imperiales de Tiberio y Claudio halladas allí muestran que era un asentamiento importante. Piedra tallada y muchas inscripciones de los siglos primero a tercero hablan de ella. Antes de los romanos, esta costa era la tierra de la tribu ilírica de los dálmatas. En la alta Edad Media el asentamiento perteneció al principado de los narentinos, y se menciona por primera vez con su nombre actual en el siglo once.",
+     "La ciudad de la desembocadura se construyó para la defensa. Justo junto al puente, en el lecho del río, está la Mostina, un muro submarino invisible desde arriba. Las barcas ligeras y poco profundas de los piratas de Omiš pasaban por encima; los barcos enemigos, más pesados, encallaban en él.",
+     "A finales del siglo trece Omiš pasó de los Kačić a los príncipes de Bribir, y durante el siglo catorce y principios del quince la gobernaron por turnos gobernantes bosnios y señores poderosos. Hasta que Venecia la tomó en 1444, Omiš era poco más que un castillo con un pequeño poblado debajo. Bajo Venecia se amplió según un plan y se fortificó, y las murallas se reforzaron con torres en las esquinas y un foso defensivo. Parte de esas murallas se conserva, junto con una puerta de la ciudad.",
+     "En las callejuelas se alzan la iglesia parroquial de San Miguel, del siglo diecisiete, con su campanario; la iglesia del Espíritu Santo, de finales del siglo dieciséis; y la iglesia de Nuestra Señora del Carmen, conocida como Nuestra Señora de las Escaleras, de 1714. Se conservan varias casas renacentistas y barrocas, entre ellas los palacios del barroco tardío de las familias Karalipović, Dražojević-Jelić y Benković. En el cementerio de la ciudad está la capilla de San Lucas, de 1619, y aquí se halló una inscripción funeraria de los príncipes Kačić del siglo trece. El festival de klapa se celebra desde 1967."
+    ],
+    "title": "Casco antiguo y San Miguel"
+   },
+   "2": {
+    "line": "Mirabela, llamada también Peovica, es la fortaleza sobre el casco antiguo, construida en la primera mitad del siglo trece por los príncipes Kačić en el lugar de un fuerte de la Antigüedad tardía o bizantino.",
+    "title": "Mirabela, llamada Peovica"
+   },
+   "3": {
+    "line": "Fortica, llamada también Starigrad, es la fortaleza alta de Omiš.",
+    "title": "Fortica, llamada Starigrad"
+   },
+   "4": {
+    "line": "San Pedro en Priko, al otro lado del río, es una iglesia prerrománica mencionada ya en 1074, con el rey Slavac.",
+    "title": "San Pedro en Priko"
+   },
+   "5": {
+    "line": "El cañón del Cetina, desde Omiš ocho kilómetros río arriba hasta Tisne stine, es paisaje protegido desde 1963.",
+    "title": "El cañón del Cetina hasta Radmanove mlinice"
+   }
+  },
+  "tagline": "Una ciudad de piratas donde el Cetina se encuentra con el mar",
+  "title": "Omiš y el Cetina"
+ },
+ "opatija": {
+  "stops": {
+   "1": {
+    "line": "La Villa Angiolina la construyó en 1844 Iginio Scarpa, un patricio de Rijeka, y su construcción se toma como el comienzo del turismo en Opatija; según una versión, la vieja casa de aquí no se convirtió en villa hasta 1848.",
+    "paragraphs": [
+     "La Villa Angiolina la construyó en 1844 Iginio Scarpa, un patricio de Rijeka, y su construcción se toma como el comienzo del turismo en Opatija; según una versión, la vieja casa de aquí no se convirtió en villa hasta 1848. La villa se alza en su propio parque, hoy un arboreto, y desde 2007 alberga el Museo Croata del Turismo.",
+     "La casa es una villa de tipo palladiano, y con los Scarpa fue el punto de encuentro de la élite de Rijeka, con fiestas de verano en sus terrazas. El jardín se llenó de plantas exóticas y su valor se disparó: Scarpa había comprado el terreno por 700 florines, y en 1910 la villa y su parque se vendieron por dos millones y medio de coronas.",
+     "Opatija está en la bahía de Rijeka, a diez kilómetros al noroeste de la ciudad, al pie del monte Učka.",
+     "En 1875 la villa pasó al conde Viktor Chorinsky, y siete años después él la vendió a la Compañía del Ferrocarril del Sur, que empezó a invertir en Opatija; fue entonces cuando llegó el verdadero auge.",
+     "Antes de eso, esto era un pequeño pueblo de pescadores junto a la abadía. La ciudad moderna empezó a tomar forma tras construirse la carretera a Rijeka en 1843. Scarpa le puso a la villa el nombre de su esposa, y los muchos conocidos de la pareja de todo el mundo venían a alojarse, por eso 1844 se cuenta como el inicio del turismo aquí. En 1889 Opatija se convirtió en balneario oficial de la Monarquía austrohúngara, el primero en la parte croata del Adriático, y sigue siendo uno de los centros turísticos más antiguos de todo el Mediterráneo.",
+     "Iginio Scarpa era comerciante mayorista de madera y grano. Formó parte del gobierno municipal de Rijeka y presidió su Cámara de Comercio desde 1857 hasta su muerte en 1866, e impulsó las conexiones por carretera y ferrocarril entre Rijeka y su interior."
+    ],
+    "title": "Villa Angiolina y su parque"
+   },
+   "2": {
+    "line": "La iglesia de Santiago le dio su nombre a Opatija.",
+    "title": "Iglesia de Santiago"
+   },
+   "3": {
+    "line": "El Hotel Kvarner abrió en 1884 y se considera el hotel croata más antiguo del Adriático.",
+    "title": "Hotel Kvarner"
+   },
+   "4": {
+    "line": "El Lungomare recorre unos doce kilómetros de costa, de Volosko a Lovran.",
+    "title": "Paseo del Lungomare"
+   },
+   "5": {
+    "line": "La Muchacha de la Gaviota es obra del escultor Zvonko Car.",
+    "title": "La Muchacha de la Gaviota"
+   }
+  },
+  "tagline": "Donde empezó el turismo en el Adriático, por un paseo junto al mar"
+ },
  "orange-theatre": {
   "stops": {
    "1": {
@@ -11933,6 +13192,35 @@
    }
   },
   "tagline": "Pueblo de Capadocia bajo un imponente castillo de roca"
+ },
+ "paklenica": {
+  "stops": {
+   "1": {
+    "line": "Velika Paklenica es el mayor de los dos cañones en torno a los cuales se organiza este parque nacional.",
+    "paragraphs": [
+     "Velika Paklenica es el mayor de los dos cañones en torno a los cuales se organiza este parque nacional. Paklenica fue declarada parque nacional en 1949. La razón principal fue proteger el bosque más grande y mejor conservado de Dalmacia. Está en las laderas del sur del Velebit, las que miran al mar, y abarca unos noventa y cinco kilómetros cuadrados, o noventa y seis según otro cálculo.",
+     "Los dos cañones, Velika y Mala Paklenica, bajan uno al lado del otro por la montaña hasta el mar. Por encima se alzan las cumbres más altas del Velebit, el Vaganski vrh, de 1757 metros, y el Sveto brdo, de 1753. Desde 2017 Paklenica forma parte además de los antiguos hayedos de Europa incluidos en la lista de la UNESCO.",
+     "La gente usaba estos cañones mucho antes del parque. En la Edad del Bronce los liburnios, el pueblo de esta costa antes de Roma, construyeron aquí las primeras fortificaciones, y vigilaban el ganado y las rutas comerciales que subían por Paklenica hasta el Velebit y seguían hacia Lika. En época romana surgió junto al mar una ciudad, Argyruntum, en la actual Starigrad, fortificada con murallas y torres.",
+     "Cerca de la entrada se excavaron túneles en la roca en tiempos de Tito, un complejo militar escondido en la boca del cañón.",
+     "Para un área tan pequeña, el parque guarda una variedad notable de plantas y animales. En la montaña viven osos pardos y rebecos, y halcones peregrinos y águilas culebreras están entre las aves que anidan aquí.",
+     "Los dos cañones son gargantas torrenciales que van desde unos cien metros sobre el mar hasta mil setecientos. El cañón de Velika Paklenica tiene catorce kilómetros de largo y de quinientos a ochocientos metros de ancho, y algunas de sus paredes superan los setecientos metros; en su punto más estrecho, junto a los viejos túneles, mide solo cincuenta metros. Mala Paklenica es más pequeño, de doce kilómetros, pero en un punto tiene solo diez metros de ancho.",
+     "Hay ochenta y dos especies de mariposas, entre ellas una subespecie endémica de erebia que lleva el nombre del Vaganski vrh, y treinta y una especies de anfibios y reptiles. Las serpientes más comunes son inofensivas, pero aquí vive también la venenosa víbora cornuda, y la rara víbora de prado. De doscientas doce especies de aves, noventa y siete anidan en el parque, entre ellas el trepador rupestre, el roquero solitario, el búho real y el gavilán. Las cuarenta y siete especies de mamíferos incluyen el corzo, el ciervo y el jabalí, y entre los depredadores lobos y linces además de osos.",
+     "El ejército yugoslavo excavó los túneles entre 1950 y 1953, durante la crisis política entre Yugoslavia y la Unión Soviética. Forman un gran refugio subterráneo, tallado en el cañón. Lo que había detrás de las aberturas tapiadas fue un secreto muy bien guardado hasta 1991. Cuando terminó la crisis, el refugio perdió su razón de ser, y en 1991 el Ejército croata empezó a usarlo como almacén. Sus más de mil quinientos metros cuadrados abrieron en 2016 como centro de visitantes del parque, la Ciudad Subterránea de Paklenica.",
+     "Al propio arroyo también se le dio trabajo. En la primera mitad del siglo diecinueve se construyeron quince molinos de agua a lo largo de Velika Paklenica, cada uno conocido por un apellido: entre ellos los molinos Marasović, Ramić, Parić y Knežević. Junto al molino Ramić de arriba hay un batán, una stupa, que todavía funciona. Hasta la década de 1960 estos molinos molían grano para la gente del pie de monte costero, y a menudo también para los pueblos de Ravni kotari y las islas frente a Zadar. Ya no funciona ninguno, aunque la mayoría siguen estructuralmente en buen estado. Para conservar uno como ejemplo de construcción tradicional, el parque, con ayuda de restauradores, restauró en 2000 el molino Marasović del medio."
+    ],
+    "title": "Entrada de Velika Paklenica"
+   },
+   "2": {
+    "line": "Anića kuk es la más impresionante de las paredes verticales del cañón.",
+    "title": "El cañón y Anića kuk"
+   },
+   "3": {
+    "line": "Manita peć es la única cueva del parque abierta a los visitantes.",
+    "title": "Cueva de Manita peć"
+   }
+  },
+  "tagline": "Dos cañones tallados en la cara del Velebit que mira al mar",
+  "title": "Parque Nacional de Paklenica"
  },
  "palacio-bolsa": {
   "stops": {
@@ -13132,6 +14420,62 @@
   "tagline": "Una gran plaza de 1929 con azulejos, canal y puentes",
   "title": "Plaza de España y parque de María Luisa"
  },
+ "plitvice-lakes": {
+  "stops": {
+   "1": {
+    "line": "El mirador de la entrada uno se asoma al final de los Lagos Inferiores, con la Gran Cascada muy cerca.",
+    "paragraphs": [
+     "El mirador de la entrada uno se asoma al final de los Lagos Inferiores, con la Gran Cascada muy cerca.",
+     "Los lagos de Plitvice son dieciséis lagos mayores y muchos menores, que se extienden unos ocho kilómetros de sur a norte y bajan escalonados desde unos seiscientos treinta y seis metros de altitud hasta quinientos tres. En 1949 fue el primer parque nacional de Croacia y en 1979 entró en la Lista del Patrimonio Mundial de la UNESCO.",
+     "Los visitantes entran por una de dos entradas, la uno al norte y la dos al sur. Desde la uno, los itinerarios cruzan el cañón calcáreo de los Lagos Inferiores; desde la dos, un breve trayecto en barco por el Kozjak lleva a los Lagos Superiores.",
+     "Juntos, los lagos cubren algo menos de dos kilómetros cuadrados, mientras que el parque que los rodea cubre casi doscientos noventa y cinco. Se encuentran entre las montañas Mala Kapela y Plješevica, en la cabecera del Korana, y los alimentan los ríos Negro y Blanco y el Rječica. Los visitantes llegaron pronto. La primera posada se construyó en 1852 y el primer hotel en 1896, y una sociedad para el cuidado y embellecimiento de los lagos, fundada en Zagreb en 1893, cuidó de los alrededores y atrajo visitantes."
+    ],
+    "title": "Mirador de la entrada uno"
+   },
+   "10": {
+    "line": "Labudovac es el extremo superior del recorrido de seis kilómetros y medio del tren panorámico, junto a los lagos.",
+    "title": "Labudovac"
+   },
+   "11": {
+    "line": "El Prošćansko es el más alto de los lagos de Plitvice, a unos seiscientos treinta y seis metros de altitud, y el segundo mayor tras el Kozjak.",
+    "title": "El lago Prošćansko"
+   },
+   "2": {
+    "line": "Veliki Slap, la Gran Cascada, es la cascada más alta del parque y de Croacia, setenta y ocho metros desde arriba hasta la primera poza de abajo.",
+    "title": "Veliki Slap"
+   },
+   "3": {
+    "line": "Los Lagos Inferiores son los cuatro lagos del cañón: Milanovac, Gavanovac, Kaluđerovac y, el más bajo de todos, Novakovića Brod.",
+    "title": "Los Lagos Inferiores"
+   },
+   "4": {
+    "line": "La cueva de Šupljara está sobre el lago Kaluđerovac.",
+    "title": "Cueva de Šupljara"
+   },
+   "5": {
+    "line": "Las cascadas de Milka Trnina, entre Milanovac y Gavanovac, recibieron su nombre en 1898 de la cantante de ópera croata Milka Trnina, que dio dinero de sus conciertos para proteger el parque y construir sus senderos.",
+    "title": "Cascadas de Milka Trnina"
+   },
+   "6": {
+    "line": "El Kozjak es el mayor y más profundo lago de Plitvice.",
+    "title": "El lago Kozjak"
+   },
+   "7": {
+    "line": "El embarcadero de Kozjak, junto a la entrada dos, es donde muchos empiezan, con los barcos eléctricos y el tren panorámico que circula desde 1977.",
+    "title": "Entrada dos y embarcadero de Kozjak"
+   },
+   "8": {
+    "line": "Los Lagos Superiores son los doce lagos desde el Prošćansko hasta el Kozjak, sobre roca mayormente dolomítica.",
+    "title": "Los Lagos Superiores"
+   },
+   "9": {
+    "line": "Veliki Prštavac cae unos veintiocho metros desde el borde del lago Galovac, y junto a su vecina menor, Mali Prštavac, es una de las cascadas mayores y más hermosas de los Lagos Superiores.",
+    "title": "Veliki Prštavac"
+   }
+  },
+  "tagline": "Dieciséis lagos que descienden escalonados por el bosque",
+  "title": "Parque Nacional de los Lagos de Plitvice"
+ },
  "pompeii": {
   "stops": {
    "1": {
@@ -13399,6 +14743,80 @@
    }
   },
   "tagline": "Ciudad griega en cuadrícula en la ladera, con un Templo de Atenea"
+ },
+ "primosten": {
+  "stops": {
+   "1": {
+    "line": "La calzada que pisas explica el nombre de Primošten.",
+    "paragraphs": [
+     "La calzada que pisas explica el nombre de Primošten. El casco antiguo creció en un islote, y frente a la amenaza otomana se amuralló, con dos torres, y se unió a tierra por un puente. El verbo primostiti significa tender un puente, y de ahí tomó el pueblo su nombre. Más tarde el puente se sustituyó por esta calzada, y la isla se convirtió en península.",
+     "El pueblo aparece registrado por primera vez con su nombre croata en 1564. En documentos antiguos el islote lleva un nombre latino que significa la cabeza pelada, Caput Cista.",
+     "Las defensas se levantaron en 1542: murallas y un puente levadizo que podía alzarse frente a los atacantes. La muralla y sus dos torres se derribaron a finales del siglo diecinueve, así que lo que ves ahora es el pueblo que creció dentro de ellas.",
+     "Mira hacia el mar y verás las islitas que hay frente a Primošten: Smokvica, Maslinovik, Lukovnjak, Grbavac y Barilac."
+    ],
+    "title": "Calzada y entrada al casco antiguo"
+   },
+   "2": {
+    "line": "El casco antiguo nació como refugio.",
+    "title": "Callejuelas del casco antiguo"
+   },
+   "3": {
+    "line": "La iglesia parroquial de San Jorge corona la colina del casco antiguo.",
+    "title": "Iglesia parroquial de San Jorge"
+   },
+   "4": {
+    "line": "Bucavac está plantado con cepas de babić en un suelo pobre y pedregoso.",
+    "title": "Viñedo de Bucavac"
+   },
+   "5": {
+    "line": "La estatua de Nuestra Señora de Loreto en la colina de Gaj se inauguró en 2017.",
+    "title": "Estatua de Nuestra Señora de Loreto, colina de Gaj"
+   }
+  },
+  "tagline": "Un pueblo isla con puente, su iglesia y sus viñedos"
+ },
+ "pula-arena-roman-pula": {
+  "stops": {
+   "1": {
+    "line": "La Arena de Pula es un anfiteatro romano, por tamaño el sexto anfiteatro conservado del mundo, y su muro exterior sigue en pie completo, alzándose en pisos de arcos de piedra sobre el puerto.",
+    "paragraphs": [
+     "La Arena de Pula es un anfiteatro romano, por tamaño el sexto anfiteatro conservado del mundo, y su muro exterior sigue en pie completo, alzándose en pisos de arcos de piedra sobre el puerto.",
+     "Se empezó bajo el emperador Augusto y se amplió bajo Vespasiano, en el siglo uno después de Cristo. El óvalo mide unos 132 por 105 metros, y el muro alcanza unos 32 metros. Se construyó con caliza local, y estaba a unos doscientos metros fuera de las murallas de la ciudad. Hasta unas 23.000 personas podían mirar desde aquí.",
+     "Las cuatro torres rectangulares encajadas en el muro exterior lo distinguen de otros anfiteatros. Albergaban escaleras de madera, y en lo alto de cada una había dos cisternas que recogían el agua de lluvia.",
+     "En la arena de abajo, el público veía luchar a los gladiadores y cacerías de animales salvajes. La entrada era gratis, pero dónde te sentabas dependía de tu lugar en la sociedad.",
+     "Cuando se prohibieron los combates de gladiadores a principios del siglo cinco, la Arena quedó abandonada, y con los siglos se llevaron buena parte de su piedra interior. El muro exterior sobrevivió. En 1583 el Senado veneciano propuso desmontar el anfiteatro y reconstruirlo en Venecia, y una placa de piedra en una de las torres honra al senador Gabriele Emo, que se opuso al plan.",
+     "Hoy la Arena acoge el Festival de Cine de Pula, conciertos y ópera.",
+     "Como los demás grandes edificios públicos, el teatro grande y las obras hidráulicas, el anfiteatro estaba fuera de las murallas. Dentro, el foro dominaba la parte oeste de la ciudad y un teatro pequeño la parte este."
+    ],
+    "title": "Arena de Pula"
+   },
+   "2": {
+    "line": "El Arco de los Sergios es un arco conmemorativo privado, añadido a finales del siglo uno antes de Cristo o a principios del siglo uno después de Cristo, y uno de los primeros arcos de la época imperial.",
+    "title": "Arco de los Sergios"
+   },
+   "3": {
+    "line": "El Foro era la plaza principal de la Pula romana, su centro religioso y administrativo.",
+    "title": "Foro y Palacio Comunal"
+   },
+   "4": {
+    "line": "El Templo de Augusto estaba dedicado a la diosa Roma y al emperador Augusto, y su inscripción lo fecha entre el año 2 antes de Cristo y el 14 después de Cristo.",
+    "title": "Templo de Augusto"
+   },
+   "5": {
+    "line": "Las Puertas Gemelas, la Porta Gemina, son una puerta romana de la ciudad del siglo dos después de Cristo, con dos arcos iguales uno al lado del otro.",
+    "title": "Puertas Gemelas"
+   },
+   "6": {
+    "line": "La catedral de Pula, la catedral de la Asunción, se remonta a una basílica de tres naves del siglo cinco.",
+    "title": "Catedral de Pula"
+   },
+   "7": {
+    "line": "El Kaštel es una fortaleza veneciana con cuatro bastiones, empezada en 1630 en la colina del corazón de Pula.",
+    "title": "Kaštel"
+   }
+  },
+  "tagline": "Una arena romana, un templo a Augusto y una puerta dorada",
+  "title": "Arena de Pula y la Pula romana"
  },
  "qaitbay-citadel": {
   "stops": {
@@ -13669,6 +15087,43 @@
   "tagline": "Donde se unen dos golfos: coral, manglares y un pecio de inodoros",
   "title": "Parque Nacional de Ras Mohammed, Sinaí"
  },
+ "rectors-palace-dubrovnik": {
+  "stops": {
+   "1": {
+    "line": "El Palacio del Rector fue la sede de la República de Dubrovnik.",
+    "paragraphs": [
+     "El Palacio del Rector fue la sede de la República de Dubrovnik. Aquí vivía el rector, aquí se reunían los consejos, y aquí estaban también las oficinas del Estado, la notaría, las prisiones y la armería.",
+     "Empezó como un castillo fortificado, mencionado por primera vez en el estatuto de la ciudad de 1272. A principios del siglo quince era un edificio de dos plantas con un pórtico y torres en el lado oeste. Luego, en 1435, la pólvora guardada en la armería explotó y el fuego se llevó gran parte. La reconstrucción pasó a Onofrio della Cava, de Nápoles, el hombre que construyó el abastecimiento de agua de la ciudad.",
+     "El pórtico bajo el que estás viene de esa obra: seis arcos sobre cinco columnas y dos semicolumnas. Los capiteles los talló Pietro di Martino, de Milán. El medio capitel con Esculapio, el dios antiguo de la medicina, se conserva en la semicolumna derecha del pórtico. Los capiteles están ricamente tallados con muchas figuras distintas.",
+     "En 1463 la pólvora explotó otra vez. Michelozzo, de Florencia, y después Juraj Dalmatinac trabajaron poco tiempo en la reconstrucción, pero el Gran Consejo rechazó el diseño de Michelozzo, y el Senado había decidido que el palacio se rehiciera según el modelo de Onofrio. Salvi di Michele, de Florencia, tomó el relevo en 1467. El palacio perdió una planta, y el primer piso recibió ocho ventanas de dos luces.",
+     "Junto al palacio estaba la sala del consejo, y sobre su puerta corría el lema de la República en latín: Obliti privatorum publica curate. Olvidad los asuntos privados, cuidad los públicos."
+    ],
+    "title": "Pórtico y fachada oeste"
+   },
+   "2": {
+    "line": "El atrio era el corazón abierto del palacio.",
+    "title": "Atrio"
+   },
+   "3": {
+    "line": "La planta baja albergaba la notaría y cancillería, la sala de justicia y las prisiones.",
+    "title": "Planta baja, oficinas del Estado, sala de justicia y prisión"
+   },
+   "4": {
+    "line": "El palacio alberga hoy el Museo de Historia de la Cultura, con la colección de monedas de la República, una armería y objetos de la farmacia de Domus Christi del siglo quince.",
+    "title": "Entreplanta, monedas, armería y farmacia de Domus Christi"
+   },
+   "5": {
+    "line": "El primer piso alberga la capilla y las salas de recepción.",
+    "title": "Primer piso, capilla y salas de recepción"
+   },
+   "6": {
+    "line": "Las habitaciones del propio rector estaban también en el primer piso, y su familia vivía con él en el palacio.",
+    "title": "Apartamento del rector"
+   }
+  },
+  "tagline": "Donde una república gobernaba, juzgaba y guardaba su pólvora",
+  "title": "Palacio del Rector de Dubrovnik"
+ },
  "regaleira": {
   "stops": {
    "1": {
@@ -13813,6 +15268,36 @@
    }
   },
   "tagline": "La ciudad medieval amurallada de los caballeros de San Juan"
+ },
+ "rijeka-trsat": {
+  "stops": {
+   "1": {
+    "line": "Los escalones de Petar Kružić los empezó en 1531 el capitán Petar Kružić, y suben desde la ciudad hasta el santuario de Trsat.",
+    "paragraphs": [
+     "Los escalones de Petar Kružić los empezó en 1531 el capitán Petar Kružić, y suben desde la ciudad hasta el santuario de Trsat. Son quinientos sesenta y un escalones en total.",
+     "Empiezan con un pórtico de entrada barroco, y por el camino hay una cadena de pequeñas capillas de peregrinos. Era un camino de peregrinos, la subida al santuario de la colina.",
+     "El propio Kružić está enterrado en la iglesia de Trsat, arriba.",
+     "Petar Kružić fue un soldado de las guerras contra los otomanos. Sirvió en la fortaleza de Klis, sobre Split, fue su capitán y desde 1522 también capitán de Senj. Venció a los otomanos cerca de Klis en 1524. Más tarde dejó el mando de Senj para dedicarse a mantener y abastecer Klis, que para entonces estaba aislada del resto de Croacia. En 1537, con Klis sitiada, trajo una fuerza de socorro, pero los otomanos la rechazaron, y Kružić fue capturado y muerto cerca de Solin. Se cuenta entre los comandantes croatas más conocidos de aquellas guerras.",
+     "Los escalones unen dos lugares que estuvieron mucho tiempo separados. Abajo, junto al mar, en la orilla occidental del Rječina, en el solar de la romana Tarsatica, creció una nueva ciudad medieval, registrada como Flumen Sancti Viti, el río de San Vito: es Rijeka. Mientras Trsat pertenecía a los Frankopan, Rijeka pasó por manos de los condes de Duino, los Frankopan y la familia Walsee, y en 1466 la tomaron los Habsburgo. En el siglo dieciséis fue un notable centro cultural donde se imprimían libros en escritura glagolítica. En 1719 Carlos VI declaró a Rijeka puerto franco, y empezó su gran crecimiento. La propia Trsat pasó a formar parte de la nueva ciudad de Sušak en la segunda mitad del siglo diecinueve, y Sušak y Rijeka se unieron en una sola ciudad tras la Segunda Guerra Mundial, en 1945 o 1947 según las fuentes.",
+     "Los escalones no se construyeron de una vez. La escalera de Kružić empezó con ciento veintiocho escalones; ha crecido hasta su longitud actual, con capillas votivas por el camino. El punto de partida es el pórtico de entrada barroco, con un relieve de la Virgen con el Niño."
+    ],
+    "title": "Los escalones de Petar Kružić"
+   },
+   "2": {
+    "line": "El Santuario de Nuestra Señora de Trsat es el santuario mariano más antiguo de Croacia.",
+    "title": "Santuario de Nuestra Señora de Trsat y monasterio franciscano"
+   },
+   "3": {
+    "line": "La iglesia de San Jorge, bajo el castillo, era la parroquia de Trsat.",
+    "title": "Iglesia de San Jorge"
+   },
+   "4": {
+    "line": "El castillo de Trsat se alza en la colina sobre Rijeka, dominando el desfiladero del Rječina y el camino que baja al mar.",
+    "title": "Castillo de Trsat"
+   }
+  },
+  "tagline": "Escalones de peregrinos hacia un santuario y un castillo sobre Rijeka",
+  "title": "Trsat, en Rijeka"
  },
  "rocamadour": {
   "stops": {
@@ -13963,6 +15448,51 @@
    }
   },
   "tagline": "Un pueblo blanco partido por un tajo y su puente"
+ },
+ "rovinj-old-town": {
+  "stops": {
+   "1": {
+    "line": "La plaza de Tito, Trg maršala Tita, está en el puerto, al pie del casco antiguo.",
+    "paragraphs": [
+     "La plaza de Tito, Trg maršala Tita, está en el puerto, al pie del casco antiguo.",
+     "Lo que ves al otro lado de la plaza fue una isla. La ciudad más antigua creció en su colina desde el siglo tres, y durante siglos un estrecho canal de mar la separó de tierra firme. En el siglo diecisiete la ciudad se llenó tanto que se extendió más allá de sus murallas, y en 1763 la isla se unió a tierra firme. Rovinj se hizo península.",
+     "De 1283 a 1797 Rovinj fue gobernada por Venecia. En esos siglos se convirtió en una de las ciudades principales del norte del Adriático, centro de construcción naval, navegación y pesca.",
+     "La ciudad aparece por primera vez por escrito en el siglo seis, en la Cosmografía del Anónimo de Rávena, como Ruvigno. Estuvo bajo Bizancio desde el siglo seis y bajo los francos desde 788. Las frecuentes incursiones de los narentinos, croatas y sarracenos en los siglos nueve y diez llevaron a sus primeras murallas. Del siglo diez al doce resistió la presión veneciana y logró autogobierno, con su propio Gran Consejo, y en el siglo doce el geógrafo árabe al-Idrisi la describió como una ciudad grande y populosa, con un campo bien poblado. Desde 1209 la gobernaron los patriarcas de Aquileia.",
+     "Bajo Venecia el autogobierno era limitado, pero la ciudad creció. En el siglo diecisiete tenía más de cuatro mil habitantes, la mayoría viviendo del mar, y sus canteras y los bosques cercanos daban buen dinero a los venecianos. Austria tomó Rovinj cuando cayó la República, con un breve intervalo francés de 1805 a 1813. En el siglo diecinueve se levantaron fábricas de pasta, cemento, tabaco, cera, vidrio y procesado de pescado, y la población subió de nueve mil cuatrocientos uno en 1857 a doce mil trescientos veintitrés en 1910. Tras 1918 Rovinj pasó a Italia. Entre las guerras su economía se debilitó y el fascismo avivó la hostilidad entre italianos y croatas. Tras la rendición italiana de 1943 estuvo bajo dominio alemán hasta el final de la guerra, y el tratado de paz de París de 1947 la dio a Croacia."
+    ],
+    "title": "Plaza de Tito"
+   },
+   "2": {
+    "line": "El Museo de la Ciudad de Rovinj está en el Palacio Califfi, un palacio barroco de los condes Califfi del siglo diecisiete o dieciocho.",
+    "title": "Museo de la Ciudad de Rovinj"
+   },
+   "3": {
+    "line": "El Arco de Balbi es una puerta barroca, construida en 1678 y 1679 en el lugar de la antigua puerta principal de la ciudad, la Puerta del Mercado de Pescado.",
+    "title": "Arco de Balbi"
+   },
+   "4": {
+    "line": "La Grisia es la calle escalonada que sube a la iglesia de santa Eufemia.",
+    "title": "Grisia"
+   },
+   "5": {
+    "line": "La iglesia de santa Eufemia corona lo alto de la antigua isla.",
+    "title": "Iglesia de santa Eufemia"
+   },
+   "6": {
+    "line": "El sarcófago de mármol de santa Eufemia guarda las reliquias de la patrona de Rovinj.",
+    "title": "Sarcófago de santa Eufemia"
+   },
+   "7": {
+    "line": "El campanario de santa Eufemia es el gran símbolo de Rovinj, empezado en 1654 y terminado en 1680 según una versión y en 1687 según otra.",
+    "title": "Campanario de santa Eufemia"
+   },
+   "8": {
+    "line": "La Casa de la Batana es un museo dedicado a la batana, la barca tradicional de madera de Rovinj.",
+    "title": "Casa de la Batana"
+   }
+  },
+  "tagline": "Una ciudad isla sobre una colina, coronada por santa Eufemia",
+  "title": "Rovinj, casco antiguo"
  },
  "royal-palace-madrid": {
   "stops": {
@@ -14352,6 +15882,46 @@
    }
   },
   "tagline": "Piedra dorada, una universidad antigua y dos catedrales"
+ },
+ "salona": {
+  "stops": {
+   "1": {
+    "line": "Tusculum es la casa construida en 1898 por idea del arqueólogo Frane Bulić, como base para las excavaciones de Salona y para sus visitantes.",
+    "paragraphs": [
+     "Tusculum es la casa construida en 1898 por idea del arqueólogo Frane Bulić, como base para las excavaciones de Salona y para sus visitantes. Hoy muestra una pequeña parte de los hallazgos, en una sala conmemorativa de Bulić, y él la bautizó con el nombre del retiro romano favorito de Cicerón.",
+     "Salona fue la capital de la provincia romana de Dalmacia. La investigación principal de Bulić fue sobre los restos antiguos y paleocristianos de Solin. En 1894 organizó en Split y Salona el Primer Congreso Internacional de Arqueología Cristiana, porque los restos de aquí están entre los más importantes del mundo para la historia del cristianismo primitivo.",
+     "Bulić era sacerdote además de erudito, y participó también en la política, en el parlamento dálmata de Zadar y en el Consejo Imperial de Viena. Sus hallazgos cerca de Solin llegaron a la historia croata temprana. En 1891, en Rižinice, encontró un fragmento de piedra con el nombre del duque croata Trpimir. En 1898 descubrió el sarcófago de la reina Jelena, del año 976, y leyó su inscripción dañada. También sacó a la luz los restos de las iglesias de Santa María y San Esteban, lugares de enterramiento de gobernantes croatas. En 1894 fundó en Split la sociedad llamada Bihać.",
+     "En Gospin otok, la isla de Nuestra Señora, se construyó en el siglo diez una iglesia de San Esteban de tres naves con atrio, como mausoleo de los reyes croatas, y fue entre sus ruinas donde salió a la luz el sarcófago roto de la reina Jelena. Al este de la ciudad, en el lugar llamado Šuplja crkva, se construyó en el siglo once una basílica protorrománica de San Pedro y Moisés dentro de una iglesia paleocristiana, y allí fue coronado el rey Zvonimir. Los recién llegados se asentaron fuera de las ruinas, al este a lo largo del río Jadro, y sus cementerios croatas tempranos, ricos en joyas de bronce, plata y oro, se han encontrado cerca."
+    ],
+    "title": "Tusculum"
+   },
+   "2": {
+    "line": "Manastirine es un cementerio paleocristiano fuera de las murallas, en torno a la tumba de Domnio, el obispo de Salona martirizado bajo el emperador Diocleciano en 304.",
+    "title": "Manastirine"
+   },
+   "3": {
+    "line": "El centro episcopal fue el corazón de la Salona cristiana.",
+    "title": "Centro episcopal"
+   },
+   "4": {
+    "line": "La Porta Caesarea es la puerta de la parte más antigua de Salona, probablemente de la época del emperador Augusto.",
+    "title": "Porta Caesarea"
+   },
+   "5": {
+    "line": "El anfiteatro de Salona se construyó en el siglo dos d.",
+    "title": "Anfiteatro"
+   },
+   "6": {
+    "line": "Kapljuč son las ruinas de la basílica cementerial más antigua de Salona, fuera de las murallas, a unos doscientos metros al este del anfiteatro.",
+    "title": "Kapljuč"
+   },
+   "7": {
+    "line": "Marusinac es un cementerio paleocristiano que creció en torno al mausoleo de san Anastasio, mártir de Salona.",
+    "title": "Marusinac"
+   }
+  },
+  "tagline": "La capital romana de la que nació Split",
+  "title": "Salona, Solin"
  },
  "san-sebastian": {
   "stops": {
@@ -14772,6 +16342,51 @@
   "tagline": "Mármol blanco, oro y luz en la gran mezquita de Abu Dabi",
   "title": "Gran Mezquita Sheikh Zayed"
  },
+ "sibenik-cathedral-old-town": {
+  "stops": {
+   "1": {
+    "line": "La catedral de Santiago está hecha toda de piedra, muros, bóvedas y tejado por igual, y une elementos góticos y del primer Renacimiento en un conjunto armonioso.",
+    "paragraphs": [
+     "La catedral de Santiago está hecha toda de piedra, muros, bóvedas y tejado por igual, y une elementos góticos y del primer Renacimiento en un conjunto armonioso. Desde 2000 figura en la Lista del Patrimonio Mundial de la UNESCO.",
+     "Šibenik aparece por primera vez por escrito el día de Navidad de 1066, en una carta del rey Petar Krešimir IV. Fue una fundación croata, no levantada sobre una ciudad romana anterior.",
+     "La catedral tiene tres naves y mide unos treinta y ocho metros por catorce. Su piedra procede de la isla de Brač y de otras islas del Adriático.",
+     "Las obras empezaron en 1431 o 1432, con constructores de Venecia. En 1441 se hizo cargo el maestro Juraj Dalmatinac, Jorge de Dalmacia. Cambió el plan original y dirigió las obras hasta su muerte en 1473. Después Niccolò di Giovanni Fiorentino continuó el trabajo en estilo renacentista. Maestros posteriores, Bartolomeo de Mestre y luego su hijo Jakov, terminaron las bóvedas y levantaron el remate trilobulado de la fachada oeste. La catedral se terminó un siglo después de empezar las obras, más o menos, y se consagró en 1555.",
+     "Lo que la hace única es cómo se construyó. Grandes losas de piedra se cortaron a medida con precisión y se encajaron como en carpintería, sin argamasa: el borde de una losa entra en una ranura de la siguiente, sujeta en un marco de pilares y nervios de piedra. Niccolò adaptó el mismo método a las bóvedas y al tejado, colocando largas losas de piedra en hiladas superpuestas.",
+     "La cúpula descansa sobre un tambor octogonal, y su ejecución se cuenta entre los mayores logros de la arquitectura renacentista.",
+     "En el exterior de los ábsides Juraj colocó un friso de unas setenta cabezas talladas en piedra: hombres, mujeres y niños de todas las edades, tan individuales que se cree que son retratos de gente de su tiempo.",
+     "El dieciocho de septiembre de 1991, durante la Guerra de Independencia, la cúpula fue alcanzada por tres proyectiles. Se reparó entre agosto de 1996 y marzo de 1997, sin rastro visible del daño.",
+     "Se sabe poco de la historia más temprana de la ciudad. Se cree que se fundó en tiempos del príncipe Domagoj, en el siglo nueve, como fortaleza sobre una colina a setenta metros sobre el mar, donde no se ha hallado rastro de ninguna ciudad romana. En 1066 el rey Petar Krešimir IV fortalecía las ciudades croatas como contrapeso a las ciudades de habla romance de la Dalmacia bizantina. En 1105 Šibenik aceptó al rey Colomán, y hasta 1180 Venecia, Bizancio y los reyes Árpád se la disputaron. Desde hacia 1200 reconoció a príncipes croatas, primero Domald y luego los príncipes de Bribir. En 1298, tras una larga disputa con Trogir, obtuvo su propio obispado, y con él el rango de ciudad. Dentro de la catedral hay muchos altares y esculturas del Manierismo y del Barroco."
+    ],
+    "title": "Catedral de Santiago"
+   },
+   "2": {
+    "line": "La Puerta de los Leones es la entrada norte de la catedral, y partes de su talla se remontan al primer maestro, Bonino de Milán.",
+    "title": "Puerta de los Leones"
+   },
+   "3": {
+    "line": "El baptisterio de la catedral es una pequeña sala metida bajo el ábside sur, y es una de las obras maestras de Juraj Dalmatinac.",
+    "title": "Baptisterio"
+   },
+   "4": {
+    "line": "El ayuntamiento mira a la catedral desde el otro lado de la plaza, un edificio renacentista con arcadas de piedra.",
+    "title": "Ayuntamiento"
+   },
+   "5": {
+    "line": "El palacio del Príncipe fue la sede de los gobernadores de Šibenik, y se alza junto a la catedral, en su lado este.",
+    "title": "Palacio del Príncipe"
+   },
+   "6": {
+    "line": "Los Cuatro Pozos son los brocales de una gran cisterna pública, contratada en 1446 con el maestro Jacobus Correr de Apulia.",
+    "title": "Cuatro Pozos"
+   },
+   "7": {
+    "line": "La fortaleza de San Miguel es la fortaleza más antigua de Šibenik, el bastión medieval de la colina donde nació la ciudad.",
+    "title": "Fortaleza de San Miguel"
+   }
+  },
+  "tagline": "Una catedral de piedra pura y sus setenta y un rostros",
+  "title": "Šibenik, catedral de Santiago y casco antiguo"
+ },
  "side": {
   "stops": {
    "1": {
@@ -14853,6 +16468,65 @@
    }
   },
   "tagline": "La Piazza del Campo en forma de concha, la torre del ayuntamiento y la catedral a rayas de Siena"
+ },
+ "sinj": {
+  "stops": {
+   "1": {
+    "line": "El santuario de Nuestra Señora de Sinj guarda la pintura milagrosa que está en el centro de la historia de la ciudad.",
+    "paragraphs": [
+     "El santuario de Nuestra Señora de Sinj guarda la pintura milagrosa que está en el centro de la historia de la ciudad. Sinj está en el campo de Sinj, a treinta y cuatro kilómetros al noreste de Split.",
+     "La pintura la trajeron aquí desde Rama franciscanos que huían de los otomanos con su gente. La iglesia, dedicada a la Madre de la Misericordia, la empezó en 1698 el constructor Ignacije Franjo Macanović. Fue derribada más de una vez y recibió su forma barroca en el siglo dieciocho.",
+     "En 1715 unos setecientos defensores sostuvieron Sinj frente a un ejército otomano mucho mayor. Durante el asedio los otomanos incendiaron la iglesia, pero los defensores salvaron la pintura, y la devoción popular atribuyó la victoria a la intercesión de la Virgen María, a quien la gente de Sinj honra hasta hoy. En 1716 la pintura fue coronada.",
+     "Las puertas de bronce de la iglesia las hizo en 1987 el escultor Stipe Sikirica. Junto a la iglesia está el convento franciscano del siglo dieciocho, sede de un instituto que fue el primer instituto público de Dalmacia en enseñar en croata. La enciclopedia lo fecha en 1852 y la propia escuela en 1854, con raíces que se remontan a 1838."
+    ],
+    "title": "Santuario de Nuestra Señora de Sinj"
+   },
+   "2": {
+    "line": "El Museo de la Alka de Sinj está en los Alkarski dvori, un cuartel barroco restaurado de 1760 construido para la caballería veneciana.",
+    "paragraphs": [
+     "El Museo de la Alka de Sinj está en los Alkarski dvori, un cuartel barroco restaurado de 1760 construido para la caballería veneciana. El museo en sí se fundó en 2015.",
+     "La Alka es un torneo de jinetes que se celebra cada año el primer domingo de agosto. Conmemora el asedio de 1715, el último asedio otomano de Sinj, durante la guerra entre Venecia y los otomanos de 1714 a 1718."
+    ],
+    "title": "Museo de la Alka de Sinj"
+   },
+   "3": {
+    "line": "El monumento al alkar, un jinete del escultor Stipe Sikirica, se erigió en 1965 al comienzo de la pista de la Alka.",
+    "paragraphs": [
+     "El monumento al alkar, un jinete del escultor Stipe Sikirica, se erigió en 1965 al comienzo de la pista de la Alka. Está en el Biljeg, el lugar donde los jinetes inician el galope."
+    ],
+    "title": "Monumento al alkar"
+   },
+   "4": {
+    "line": "Kamičak es un fuerte en pleno centro de la ciudad, con una torre y un reloj.",
+    "paragraphs": [
+     "Kamičak es un fuerte en pleno centro de la ciudad, con una torre y un reloj. Está unido al antiguo cuartel de caballería, los actuales Alkarski dvori.",
+     "Kamičak lo construyó en el siglo dieciocho Ignacije Macanović. Pertenece a la época en que la ciudad bajo la antigua fortaleza creció deprisa: el asentamiento se llamó al principio Cetina, y solo desde mediados del siglo dieciocho tomó el nombre de Sinj.",
+     "El fuerte se levantó en 1712 sobre una pequeña colina de caliza, obra de maestros constructores locales, Ignacije Macanović y Jakov Cincidela. Es un fuerte veneciano de planta en forma de estrella, y en su lado este el baluarte estrellado está relleno de tierra. En 1890 estaba ya amurallado y plantado de pinos. La torre del centro se construyó en el siglo diecinueve con una marga local llamada muljika. Fue en su día un puesto de vigía sobre el campo de Sinj, atento a las incursiones otomanas. Su reloj funciona con un mecanismo unido a la campana de arriba: suena tres minutos antes de cada hora y luego da la hora misma. La campana de bronce la fundió en 1828 Giovanni Colbachini en Trieste, de una famosa familia de fundidores, y está decorada con flores y cuatro relieves: Nuestra Señora del Carmen con el Niño, san Cristóbal, la Crucifixión y san Jorge matando al dragón. Alrededor de su parte superior corre una oración que pide al Señor librar a la ciudad del rayo y la tormenta."
+    ],
+    "title": "Kamičak"
+   },
+   "5": {
+    "line": "La pista de la Alka es donde se corre el torneo.",
+    "paragraphs": [
+     "La pista de la Alka es donde se corre el torneo. Los jinetes, al galope, apuntan con una lanza a un pequeño aro de metal, la alka, colgado sobre la pista. Acertar en el pequeño aro central da tres puntos, el campo superior dos, y cada campo inferior uno.",
+     "La carrera mide ciento sesenta metros y se cabalga a todo galope. La lanza mide unos tres metros. La alka misma es pequeña: dos aros de hierro forjado unidos por tres radios, de unos trece centímetros por fuera, y el aro interior de solo tres centímetros y medio. Cuelga de una cuerda tensada muy alta sobre la pista. Cada jinete tiene tres carreras, y gana el que suma más puntos.",
+     "Participan entre once y diecisiete jinetes. Cada alkar cabalga con el uniforme de los defensores del siglo dieciocho y va acompañado de un escudero con traje popular antiguo, que lleva armas.",
+     "La palabra alka, aro, es de origen turco, huella del largo contacto entre los dos mundos. También lo son los títulos de algunos de sus oficiales, como el alaj-čauš y el arambaša, y el nombre del buzdovan, una maza. La Alka de Sinj es la única superviviente de los torneos caballerescos que se celebraban en las ciudades de esta costa, y desde 2010 figura en la lista de la UNESCO del patrimonio inmaterial de la humanidad."
+    ],
+    "title": "Pista de la Alka"
+   },
+   "6": {
+    "line": "Stari grad, la antigua fortaleza en la colina sobre Sinj, data de la Edad Media.",
+    "paragraphs": [
+     "Stari grad, la antigua fortaleza en la colina sobre Sinj, data de la Edad Media. Una pequeña iglesia en la cima, construida en 1887, honra a Nuestra Señora de Sinj, y desde 2008 su estatua de bronce se alza a su lado.",
+     "La zona está habitada desde el Neolítico. Una inscripción en un altar romano, dedicada al Genio de los osiniates, muestra que en la Antigüedad hubo aquí un castro de los osiniates dálmatas, y el nombre de Sinj viene de ese antiguo asentamiento, Osinium. Más tarde el asentamiento bajó a la llanura, donde se han hallado restos paleocristianos, entre ellos un edificio con mosaico.",
+     "La fortaleza medieval de esta colina perteneció al condado de Cetina. Desde finales del siglo trece la tuvieron los señores Šubić de Bribir, y desde mediados del catorce la familia Nelipčić. El nombre aparece en un documento de 1341, y en 1345 el rey Luis I de Anjou confirmó a Ivan Nelipčić su derecho al castrum Zyn. Tras la muerte de Ivaniš Nelipčić en 1434 la tuvieron por turno varias familias nobles: los Frankopan, los Talovac y los condes de Celje. Los otomanos gobernaron Sinj de 1524 a 1686. Luego la tomaron los venecianos, y la Paz de Karlowitz de 1699 la hizo parte de su línea fronteriza fortificada, la linea Grimani. El dominio veneciano duró hasta 1797, y siguió el austríaco."
+    ],
+    "title": "Fortaleza de Stari grad"
+   }
+  },
+  "tagline": "Una ciudad que resistió en 1715 y todavía cabalga por ello",
+  "title": "Sinj y la Alka"
  },
  "sintra-palace": {
   "stops": {
@@ -15116,6 +16790,44 @@
   },
   "tagline": "Una fortaleza veneciana que se convirtió en leprosería"
  },
+ "split-beyond-palace": {
+  "stops": {
+   "1": {
+    "line": "La Pjaca, la plaza del Pueblo, es adonde Split trasladó su plaza principal cuando la ciudad creció al oeste del palacio de Diocleciano.",
+    "paragraphs": [
+     "La Pjaca, la plaza del Pueblo, es adonde Split trasladó su plaza principal cuando la ciudad creció al oeste del palacio de Diocleciano. Cuando la ciudad medieval se extendió hacia el oeste en el siglo trece, esta se convirtió en la nueva plaza mayor, llamada primero plaza de San Lorenzo y mencionada por primera vez en 1225.",
+     "El ayuntamiento gótico tardío del lado norte era la sede del gobierno de la ciudad, unido por ventanas geminadas góticas al palacio Karepić de al lado. Alrededor de la plaza están la casa renacentista Karepić y el palacio Nakić de 1902, de estilo Secesión."
+    ],
+    "title": "Pjaca, plaza del Pueblo"
+   },
+   "2": {
+    "line": "Sobre la plaza de la Fruta se alza una torre octogonal, lo único que queda del castillo veneciano construido en el siglo quince, después de que Split pasara a Venecia en 1420.",
+    "title": "Plaza de la Fruta, torre veneciana, palacio Milesi, estatua de Marulić"
+   },
+   "3": {
+    "line": "La iglesia de San Francisco, junto al puerto, se remonta a la Antigüedad tardía, cuando estaba dedicada a San Félix.",
+    "title": "Riva oeste, iglesia de San Francisco"
+   },
+   "4": {
+    "line": "Las Prokurative, la plaza de la República, se construyeron por iniciativa del alcalde Ante Bajamonti: el ala oeste entre 1863 y 1867, el ala este entre 1909 y 1928.",
+    "title": "Prokurative, plaza de la República"
+   },
+   "5": {
+    "line": "La nave del mercado de pescado se construyó en 1890 según el proyecto de Ante Bezić, donde antes se vendía pescado en puestos de madera.",
+    "title": "Mercado de pescado Ribarnica"
+   },
+   "6": {
+    "line": "La Matejuška fue durante siglos el puerto de los pescadores de Split de Veli Varoš, el barrio que queda justo encima.",
+    "title": "Matejuška"
+   },
+   "7": {
+    "line": "Varoš creció fuera de las murallas, un barrio de campesinos y pescadores.",
+    "title": "Varoš, San Mikula y callejuelas"
+   }
+  },
+  "tagline": "La ciudad medieval y moderna fuera de las murallas de Diocleciano",
+  "title": "Split más allá del Palacio"
+ },
  "st-marks-square-basilica": {
   "stops": {
    "1": {
@@ -15149,6 +16861,37 @@
   },
   "tagline": "La gran plaza de Venecia y su basílica dorada, con el campanario y la torre del reloj",
   "title": "Plaza y Basílica de San Marcos"
+ },
+ "st-nicholas-fortress-sibenik": {
+  "stops": {
+   "1": {
+    "line": "El canal de San Antonio es el paso marítimo que lleva a la bahía de Šibenik, y la fortaleza de San Nicolás está justo a su entrada.",
+    "paragraphs": [
+     "El canal de San Antonio es el paso marítimo que lleva a la bahía de Šibenik, y la fortaleza de San Nicolás está justo a su entrada.",
+     "La fortaleza se alza en el pequeño islote de Ljuljevac. Se construyó en la década de 1540, cuando Venecia estaba asegurando una de sus ciudades más importantes de esta costa en una época de guerras frecuentes con los otomanos. Las obras empezaron en 1540, según el proyecto del joven arquitecto militar Giangirolamo Sanmicheli, sobrino del famoso Michele Sanmicheli de Verona. Un monasterio benedictino de San Nicolás que había en el islote se derribó para dejar sitio, y la fortaleza conservó su nombre.",
+     "La construcción fue más lenta de lo previsto. En 1542 se pidió más ayuda a Venecia, y en 1547 todavía faltaban unos veinte mil ducados, porque no se habían construido los parapetos. Un viajero, Ludwig von Rauter, cruzó el canal en 1569 y la describió: una pequeña fortaleza en un islote diminuto, casi en forma de corazón, con dos medias torres juntas a un lado y una torre redonda en la punta, abovedada por dentro bajo la muralla y armada con cañones abajo y arriba."
+    ],
+    "title": "Canal de San Antonio"
+   },
+   "2": {
+    "line": "La entrada desde el mar la enmarca una portada renacentista, la única decoración tallada del exterior de la fortaleza de San Nicolás.",
+    "title": "Entrada desde el mar"
+   },
+   "3": {
+    "line": "El Torrione es el bastión redondo de la fortaleza, frente al canal.",
+    "title": "Torrione"
+   },
+   "4": {
+    "line": "A los niveles interiores de la fortaleza se llega por rampas.",
+    "title": "Niveles interiores"
+   },
+   "5": {
+    "line": "La terraza cubre lo alto de la fortaleza de San Nicolás.",
+    "title": "Terraza"
+   }
+  },
+  "tagline": "La fortaleza marítima de Venecia en la boca del canal",
+  "title": "Fortaleza de San Nicolás, Šibenik"
  },
  "st-peters-basilica": {
   "stops": {
@@ -15195,6 +16938,54 @@
   },
   "tagline": "La plaza de Bernini, la Piedad y la cúpula de Miguel Ángel, y la tumba de san Pedro",
   "title": "Basílica y Plaza de San Pedro"
+ },
+ "ston-walls": {
+  "stops": {
+   "1": {
+    "line": "Las salinas de Ston son la razón de que exista todo lo demás.",
+    "paragraphs": [
+     "Las salinas de Ston son la razón de que exista todo lo demás. La importancia de Ston se basaba en la sal, y la sal era un monopolio estatal de la República de Dubrovnik.",
+     "Ston pasó a Dubrovnik en 1333, junto con toda la península de Pelješac, y la construcción de las defensas empezó de inmediato. Las salinas, las nuevas ciudades y las murallas se planearon juntas, y Dubrovnik impulsó las obras tan rápido como pudo.",
+     "En esta bahía poco profunda se trabajaba la sal mucho antes de que llegara Dubrovnik. Ya se recogía aquí en época romana, y la República se hizo cargo de un comercio de siglos y lo organizó como fuente de ingresos del Estado.",
+     "Aquí vivía gente mucho antes de que se organizaran las salinas. Los hallazgos de la cueva de Gudnja, sobre el campo de Ston, muestran poblamiento en el Neolítico, y túmulos de la Edad del Hierro bordean el istmo. Los ilirios levantaron castros en las colinas de Humac y Gradac. Con Roma, la zona se gobernaba desde Narona, y el mapa romano de caminos conocido como Tabla de Peutinger señala el lugar como Turris Stagni. Los romanos también dividieron el campo de Ston en parcelas regulares, y esa división se respeta todavía hoy en los lindes de los campos. Ston fue probablemente sede episcopal desde el siglo quinto hasta 1828, y tras el asentamiento de los eslavos se convirtió en sede de los príncipes de Zahumlje. Con Dubrovnik se creó en la ciudad una Oficina de la Sal, y los contemporáneos llamaban a Ston la segunda ciudad de la República."
+    ],
+    "title": "Salinas de Ston"
+   },
+   "2": {
+    "line": "Veliki Kaštio, el Gran Castillo, guarda el extremo de Ston de las murallas, junto a las salinas.",
+    "title": "Veliki Kaštio"
+   },
+   "3": {
+    "line": "El casco de Ston no es una maraña medieval.",
+    "title": "Casco de Ston, palacios del Rector y del Obispo"
+   },
+   "4": {
+    "line": "La Gran Muralla de Ston cruzaba el istmo, la franja de tierra que une Pelješac con el continente.",
+    "title": "Subida a la Gran Muralla"
+   },
+   "5": {
+    "line": "La fortaleza de Podzvizd está a 224 metros, el punto más alto de todo el sistema de murallas.",
+    "title": "Fortaleza de Podzvizd, 224 m"
+   },
+   "6": {
+    "line": "Bartolomija y las torres altas llevan la muralla por el tramo más empinado de la colina.",
+    "title": "Bartolomija y las torres altas"
+   },
+   "7": {
+    "line": "Koruna es la ciudadela de Mali Ston.",
+    "title": "Fortaleza de Koruna, Mali Ston"
+   },
+   "8": {
+    "line": "El puerto de Mali Ston es la hermana pequeña de Ston, a cerca de un kilómetro.",
+    "title": "Puerto de Mali Ston y torre Toljevac"
+   },
+   "9": {
+    "line": "La capilla de San Miguel se alza en la colina de San Miguel, sobre el campo de Ston.",
+    "title": "Capilla de San Miguel, opcional"
+   }
+  },
+  "tagline": "Sal, piedra y murallas a lo ancho de todo un istmo",
+  "title": "Las murallas de Ston"
  },
  "strasbourg": {
   "stops": {
@@ -15462,6 +17253,35 @@
   },
   "tagline": "El pico más alto de España, un volcán en Tenerife",
   "title": "Parque Nacional del Teide"
+ },
+ "telascica": {
+  "stops": {
+   "1": {
+    "line": "Telašćica es una de las bahías más grandes y hermosas del Adriático, y se adentra en el extremo sureste de Dugi otok.",
+    "paragraphs": [
+     "Telašćica es una de las bahías más grandes y hermosas del Adriático, y se adentra en el extremo sureste de Dugi otok. En la Edad Media se llamaba Tilagus, y el parque explica el nombre por su aspecto de tres lagos unidos.",
+     "La bahía son en realidad tres bahías más pequeñas en fila, unidas por pasos estrechos, y por eso es un puerto tan seguro para barcos de cualquier tamaño. Mide diez kilómetros de largo y entre doscientos metros y casi dos kilómetros de ancho. A lo largo de sus orillas hay veinticinco pequeñas playas. En su parte interior tiene hasta doce metros de profundidad, y en la exterior hasta sesenta. En la orilla este se abren las calas de Čuška, Dumboka, Ošćenica, Gozdenjak, Rakvić, Kraševica y Mangrovica; en la oeste, Strižna, Tripuljak, Mir, Jaz y Pasjak. Alrededor hay trece islas e islotes, y otros seis dentro de la propia bahía, entre ellos Korotan, Gozdenjak y Farfarikulac.",
+     "La gente lleva muchísimo tiempo usando este refugio. Los hallazgos aquí se remontan al Paleolítico, y también hay restos liburnos y romanos.",
+     "La zona está protegida desde 1980. En 1988 fue declarada parque natural. El parque abarca unos setenta kilómetros cuadrados, y casi dos tercios son mar.",
+     "Los restos de iglesias antiguas y de un poblado medieval son de los siglos diez y once. En la orilla oeste, en el campo de Stivanje, estaba el poblado de Telagus, del siglo diez, que dio nombre a la bahía. Las pequeñas iglesias prerrománicas son San Víctor, San Juan, San Lucas y San Antonio.",
+     "En el estrecho paso de Mala Proversa están los restos de una villa romana construida en tiempos del emperador Trajano. La primera mención escrita de la pesca entre los croatas, de finales del siglo diez, procede de estas orillas.",
+     "La vida bajo el agua es muy rica: un estudio de 2002 y 2003 encontró diecinueve de las treinta y tres comunidades de fondo marino que se cree que existen en el Adriático. Bajo los acantilados crecen densas colonias de gorgonias, y el coral rojo, especie protegida, vive en las grietas de la roca. En tierra, los investigadores han registrado sesenta y cinco especies de moluscos terrestres, entre ellas un caracol, Delima edmibrani, que solo existe en Dugi otok.",
+     "El agua en tierra siempre fue escasa: Dugi otok no tiene manantiales ni arroyos, y en verano llueve muy poco. En cada campo de Telašćica los campesinos cavaban una charca, una lokva, para regar los cultivos y dar de beber a los animales y, en los años secos, para beber ellos.",
+     "Los campos que rodean la bahía tienen viejos olivares, en Dugo polje, Stivanje, Jaz y otros lugares, cercados por muros de piedra seca que dividen las parcelas, mantienen fuera a los animales e impiden que las lluvias fuertes arrastren la tierra. En cada campo y olivar hay pequeñas chozas de piedra, llamadas kućeri o bunje, donde los campesinos podían dormir o refugiarse del mal tiempo, y el parque tiene más de doscientas. A principios del siglo veinte, cuando Sali tenía su mayor población, aquí se cultivaban unas cuatrocientas hectáreas, más de la mitad de olivos, y unos siete de cada diez árboles eran de la variedad oblica. Durante siglos los olivares pertenecieron a grandes terratenientes, y la gente de Sali los trabajaba como siervos, entregando parte de la cosecha; a finales del siglo diecinueve y principios del veinte compraron los olivares y empezaron a trabajar para sí mismos. Las aceitunas se recogían a mano o vareando las ramas con una larga pértiga de madera, luego se bajaban en burro hasta las calas de Telašćica y se llevaban en barca a Sali. El propio parque cuenta cómo se hacía el aceite. La forma más antigua era aplastar el fruto, echarle agua de mar caliente por encima y luego recoger el aceite de la superficie. Más tarde, Sali tuvo nueve almazaras. En cada una, una sola gran piedra de molino, de un metro veinte de diámetro y cuarenta centímetros de grosor, giraba sobre una viga de unos seis metros empujada por doce personas, sobre todo mujeres. La pasta se metía luego en sacos redondos de cuerda de cerca de un metro de diámetro, apilados hasta diez de alto, y se exprimía en una prensa de husillo, echando agua de mar caliente por encima para soltar el aceite. En una jornada de doce horas, una almazara podía prensar hasta mil doscientos kilos de aceitunas."
+    ],
+    "title": "Bahía de Telašćica y sus islotes"
+   },
+   "2": {
+    "line": "Mir es un lago salado en la estrecha franja de tierra entre la bahía y el mar abierto.",
+    "title": "Lago salado Mir"
+   },
+   "3": {
+    "line": "Los acantilados, llamados stene, bordean aquí el lado de Dugi otok que da al mar, paredes verticales que caen directamente al mar abierto.",
+    "title": "Los acantilados, stene"
+   }
+  },
+  "tagline": "Una gran bahía resguardada, un lago salado y acantilados cortados a pico",
+  "title": "Parque Natural de Telašćica"
  },
  "termessos": {
   "stops": {
@@ -15854,6 +17674,86 @@
   },
   "tagline": "La Roma barroca a pie: Piazza Navona, la Fontana di Trevi y la Escalinata de la Plaza de España"
  },
+ "trogir-old-town": {
+  "stops": {
+   "1": {
+    "line": "La Puerta Norte es la principal entrada por tierra al viejo Trogir, construida en su forma actual entre 1656 y 1660.",
+    "paragraphs": [
+     "La Puerta Norte es la principal entrada por tierra al viejo Trogir, construida en su forma actual entre 1656 y 1660. Sobre el arco hay una estatua barroca de San Juan de Trogir, el patrón de la ciudad.",
+     "Trogir está en una pequeña isla entre el continente y la isla de Čiovo. Nació como Tragurion, un asentamiento de colonos griegos de la isla de Issa, la actual Vis.",
+     "En 1242, durante la invasión tártara, el rey Bela IV de Hungría y Croacia se refugió aquí. En 1420, tras un asedio, Trogir pasó a dominio veneciano, la última de las ciudades dálmatas en hacerlo.",
+     "Su núcleo de piedra tomó forma entre los siglos trece y quince dentro de las antiguas murallas, y en 1997 entró en la Lista del Patrimonio Mundial de la UNESCO."
+    ],
+    "title": "Puerta Norte de la ciudad"
+   },
+   "10": {
+    "line": "La iglesia de San Juan Bautista es una iglesia románica de una sola nave, construida a finales del siglo doce y principios del trece.",
+    "title": "Iglesia de San Juan Bautista"
+   },
+   "11": {
+    "line": "La iglesia y el convento benedictinos de San Nicolás se fundaron en 1064, y la iglesia actual es del siglo quince.",
+    "title": "Monasterio de San Nicolás"
+   },
+   "12": {
+    "line": "La puerta del mar en la muralla, junto al paseo marítimo, es de 1593 y lleva una inscripción.",
+    "title": "Puerta Sur de la ciudad"
+   },
+   "13": {
+    "line": "La Riva es el paseo marítimo de Trogir, frente al canal entre la islita del casco antiguo y Čiovo, y lleva hacia el oeste hasta la fortaleza de Kamerlengo.",
+    "title": "Riva"
+   },
+   "14": {
+    "line": "La iglesia y el monasterio de Santo Domingo, en el paseo marítimo, se construyeron entre los siglos catorce y dieciocho, en la plaza que lleva el nombre del beato Agustín Kažotić.",
+    "title": "Iglesia y monasterio de Santo Domingo"
+   },
+   "15": {
+    "line": "La fortaleza de Kamerlengo se construyó de 1420 a 1437, después de que Venecia conquistara Trogir, para vigilar el canal y el acceso al puerto.",
+    "title": "Fortaleza de Kamerlengo"
+   },
+   "16": {
+    "line": "La glorieta de Marmont es un pequeño pabellón clásico de seis columnas dóricas, construido en 1808 o 1809, durante el breve dominio francés.",
+    "title": "Glorieta de Marmont"
+   },
+   "17": {
+    "line": "La torre de San Marcos es una torre redonda que Venecia construyó en el siglo quince, adaptada para resistir el fuego de cañón, en la época de las incursiones otomanas.",
+    "title": "Torre de San Marcos"
+   },
+   "2": {
+    "line": "El Museo de la Ciudad de Trogir está en el palacio Garagnin-Fanfogna, frente a la Puerta Norte.",
+    "title": "Museo de la Ciudad"
+   },
+   "3": {
+    "line": "Los palacios Ćipiko, el Grande y el Pequeño, son casas góticas de la familia Ćipiko.",
+    "title": "Palacios Ćipiko"
+   },
+   "4": {
+    "line": "La catedral de San Lorenzo es la gran iglesia de Trogir: las obras empezaron en 1213 y no terminaron hasta 1589, con el último piso del campanario.",
+    "title": "Catedral de San Lorenzo"
+   },
+   "5": {
+    "line": "La portada de Radovan es la entrada principal tallada de la catedral, y se considera la portada medieval más importante del Adriático oriental.",
+    "title": "Portada de Radovan"
+   },
+   "6": {
+    "line": "La capilla de San Juan de Trogir se considera uno de los monumentos renacentistas más bellos de Europa, y el contrato para construirla se firmó en 1468.",
+    "title": "Capilla de San Juan de Trogir"
+   },
+   "7": {
+    "line": "La logia de la ciudad es la galería abierta de la plaza mayor; su techo de madera descansa sobre columnas con capiteles corintios, con una baranda de piedra entre ellas.",
+    "title": "Logia de la ciudad"
+   },
+   "8": {
+    "line": "El ayuntamiento está en el lado este de la plaza mayor, en el lugar del palacio gótico del rector, y se reconstruyó en 1890.",
+    "title": "Ayuntamiento"
+   },
+   "9": {
+    "line": "La pequeña iglesia de San Sebastián, con su torre del reloj, se levantó en 1476 como voto por la liberación de la ciudad de la peste, y es obra de Niccolò di Giovanni Fiorentino.",
+    "title": "Iglesia de San Sebastián y torre del reloj"
+   }
+  },
+  "tagline": "Una ciudad isla de piedra y la portada tallada de Radovan",
+  "title": "Casco antiguo de Trogir"
+ },
  "troy": {
   "stops": {
    "1": {
@@ -15895,6 +17795,45 @@
   },
   "tagline": "La legendaria ciudad de la Ilíada de Homero y sus murallas",
   "title": "Troya"
+ },
+ "trsteno-arboretum": {
+  "stops": {
+   "1": {
+    "line": "El pabellón, o belvedere, está unido directamente a la villa, y marca el final de un eje que atraviesa el centro de la casa.",
+    "paragraphs": [
+     "El pabellón, o belvedere, está unido directamente a la villa, y marca el final de un eje que atraviesa el centro de la casa.",
+     "En el Barroco el eje largo del jardín se prolongó por la arboleda hasta el arroyo, uniendo pabellón, villa, capilla, fuente y acueducto en una sola fila.",
+     "Esta era la finca de la familia Gučetić, o Gozze. Está protegida desde 1948 y la cuida la Academia Croata de Ciencias y Artes; tiene unas 25 hectáreas, o 28 según el propio cálculo de la Academia.",
+     "Trsteno es el monumento de arquitectura de jardines más antiguo de Croacia. Lo que hace inusual el eje es la costumbre local: los jardines renacentistas de Dubrovnik solían trazarse como una red irregular, mientras que un único eje principal era lo habitual en los jardines italianos.",
+     "Trsteno está a diecinueve kilómetros al noroeste de Dubrovnik, y este es el único arboreto de la costa adriática croata.",
+     "Trsteno era tanto una finca agrícola en funcionamiento como un jardín, con viejos olivares además de sus jardines. Los responsables del jardín enumeran diez edificios: la villa, el pabellón, la capilla, la fuente y el acueducto, y para el trabajo una almazara, un almacén a su lado, un horno de pan, un establo y un edificio agrícola. Todos los edificios dentro del arboreto se conservan y están protegidos como un solo conjunto; además, justo fuera, al norte del acueducto, hay un molino de grano.",
+     "La iglesia parroquial del pueblo es un edificio gótico y renacentista con altares barrocos, y a su lado hay varias lápidas medievales con figuras talladas. En la capilla de Nuestra Señora de las Nieves cuelga una Virgen con el Niño del siglo dieciséis del pintor renacentista flamenco Pieter Coecke van Aelst, y abajo, junto al mar, está la Villa Nardelli, una casa neogótica construida en 1908 según el proyecto de Ćiril Iveković."
+    ],
+    "title": "Pabellón, belvedere"
+   },
+   "2": {
+    "line": "Trsteno pasó a formar parte de la República de Dubrovnik en 1399, y desde el siglo quince la familia Gučetić tuvo tierras aquí.",
+    "title": "Villa de verano Gučetić"
+   },
+   "3": {
+    "line": "La capilla de San Jerónimo está en el camino principal de la villa a la fuente, y se aprecia por su arquitectura y su mobiliario.",
+    "title": "Capilla de San Jerónimo"
+   },
+   "4": {
+    "line": "La fuente de Neptuno es de 1736: una cueva artificial, o gruta, con una estatua de Neptuno en el centro, dos ninfas que echan agua a los lados, un jinete y delfines en un estanque poco profundo.",
+    "title": "Fuente de Neptuno y acueducto"
+   },
+   "5": {
+    "line": "La vieja almazara es un edificio de trabajo, con herramientas y máquinas antiguas para prensar aceite de los siglos dieciocho y diecinueve.",
+    "title": "Almazara y olivar histórico"
+   },
+   "6": {
+    "line": "Drvarica es un parque posterior, empezado en 1905 en la parte oeste de la finca, en parte sobre viejo olivar y en parte sobre maquis silvestre.",
+    "title": "Jardín neorromántico Drvarica"
+   }
+  },
+  "tagline": "Un jardín renacentista en una sola línea del mar a la fuente",
+  "title": "Arboreto de Trsteno"
  },
  "tsitsikamma-storms-river": {
   "stops": {
@@ -16959,6 +18898,167 @@
   },
   "tagline": "Santuario rupestre hitita tallado con procesiones de dioses",
   "title": "Yazılıkaya, el santuario rupestre hitita"
+ },
+ "zadar-old-town": {
+  "stops": {
+   "1": {
+    "line": "La Puerta de Tierra es la gran entrada renacentista al viejo Zadar, construida en 1543 según el diseño del arquitecto veneciano Michele Sanmicheli.",
+    "paragraphs": [
+     "La Puerta de Tierra es la gran entrada renacentista al viejo Zadar, construida en 1543 según el diseño del arquitecto veneciano Michele Sanmicheli.",
+     "Tiene la forma de un gran arco de triunfo, con un arco más pequeño a cada lado. En lo alto de la puerta, sobre el patrón de la ciudad, san Crisógono a caballo, está el león de San Marcos, emblema de Venecia, sosteniendo un libro abierto.",
+     "Aquí creció un asentamiento llamado Iadera, que se convirtió en un importante centro liburnio que comerciaba con las colonias griegas del Adriático. A finales del siglo primero antes de Cristo se convirtió en colonia romana, y desde 537 fue la capital de la Dalmacia bizantina y la sede del gobernador imperial. En 1202, durante la Cuarta Cruzada, el dux Enrico Dandolo contrató a los cruzados para tomar la ciudad, que fue casi completamente destruida y saqueada. En 1409 Ladislao de Nápoles vendió Zadar a Venecia, y siguió siendo veneciana hasta la caída de la República en 1797.",
+     "En el Renacimiento Venecia construyó nuevas murallas con bastiones, y esta puerta forma parte de esa obra. Desde 2017 las murallas de Zadar forman parte del sitio del Patrimonio Mundial de la UNESCO de las Obras de Defensa Venecianas.",
+     "La puerta la construyó Gian Girolamo Sanmicheli según los planos de Michele Sanmicheli. Las huellas de vida más antiguas de aquí, fíbulas y cerámica de la cultura liburnia, se remontan al siglo noveno antes de Cristo, y muchos hallazgos de cerámica griega muestran los estrechos lazos de la ciudad con el sur de Italia y Grecia. El emperador Constantino VII Porfirogéneta la registró en el siglo décimo como Diadora, la única vez que se conoce a la ciudad con ese nombre. En 923 el gobernante croata Tomislav gobernó la ciudad como procónsul bizantino. La diócesis de Zadar conservó la liturgia glagolítica hasta la época moderna. Venecia tomó la ciudad por primera vez hacia el año 1000, y el siglo once fue un tira y afloja entre Venecia y los gobernantes croatas; Petar Krešimir IV, que se hacía llamar rey de Dalmacia, llegó a obtener el título de patricio de Zadar. En 1105 la ciudad aceptó al rey croata-húngaro Colomán."
+    ],
+    "title": "Puerta de Tierra"
+   },
+   "2": {
+    "line": "La plaza de los Cinco Pozos se construyó en 1574, en una época de asedios otomanos, cuando se cubrió el antiguo foso defensivo del lado oeste del bastión.",
+    "title": "Plaza de los Cinco Pozos"
+   },
+   "3": {
+    "line": "La plaza del Pueblo era la Platea Magna del Zadar medieval, el centro de la vida de la ciudad, y sigue siendo el centro del gobierno municipal.",
+    "title": "Plaza del Pueblo"
+   },
+   "4": {
+    "line": "La iglesia de San Simeón guarda sobre su altar mayor el arca de plata de san Simeón, considerada una obra maestra del arte medieval y una de las obras de orfebrería más interesantes de Europa.",
+    "title": "Iglesia de San Simeón"
+   },
+   "5": {
+    "line": "El Foro romano era la plaza pública principal del Zadar romano, en el extremo occidental de la ciudad, con un capitolio elevado y un templo a su lado.",
+    "title": "Foro romano"
+   },
+   "6": {
+    "line": "La iglesia de San Donato es una gran iglesia redonda del siglo noveno, el edificio prerrománico más valioso de Croacia y el símbolo de Zadar.",
+    "title": "Iglesia de San Donato"
+   },
+   "7": {
+    "line": "La catedral de Santa Anastasia, Sveta Stošija, es una iglesia románica de tres naves, la mayor de Dalmacia, construida en los siglos doce y trece en el lugar de una basílica paleocristiana.",
+    "title": "Catedral de Santa Anastasia"
+   },
+   "8": {
+    "line": "El Órgano del Mar es un instrumento que toca el mar, diseñado por el arquitecto Nikola Bašić e inaugurado en 2005.",
+    "title": "Órgano del Mar"
+   },
+   "9": {
+    "line": "El Saludo al Sol es un círculo de 22 metros de diámetro encastrado en el paseo, hecho de 300 placas de vidrio con módulos solares debajo.",
+    "title": "Saludo al Sol"
+   }
+  },
+  "tagline": "Un foro romano, un relicario de plata y un órgano que tocan las olas",
+  "title": "Casco antiguo de Zadar"
+ },
+ "zagreb-lower-town": {
+  "stops": {
+   "1": {
+    "line": "La plaza del Ban Jelačić es el animado centro de Zagreb, un lugar de encuentro muy popular y un núcleo de tiendas y tranvías.",
+    "paragraphs": [
+     "La plaza del Ban Jelačić es el animado centro de Zagreb, un lugar de encuentro muy popular y un núcleo de tiendas y tranvías. Cuando la estatua se colocó por primera vez, en 1866, miraba al norte, porque la parte sur de la ciudad aún no existía; desde su regreso en 1990 mira al sur.",
+     "La estatua ecuestre representa al ban Josip Jelačić, gobernador de Croacia, obra del escultor Anton Dominik Fernkorn, inaugurada en 1866. Al sur de aquí, en la segunda mitad del siglo diecinueve, la ciudad se extendió y tomó forma la Ciudad Baja, enmarcada por una cadena de parques bordeados de grandes edificios historicistas.",
+     "Josip Jelačić nació en Petrovaradin en 1801 y murió en Zagreb en 1859. Fue un oficial del ejército que se unió al movimiento nacional bajo la influencia de Ljudevit Gaj. Cuando estalló la revolución en la monarquía de los Habsburgo en marzo de 1848, el rey Fernando lo nombró ban el veintitrés de marzo, sin que lo supiera el gobierno húngaro, y dos días después una gran asamblea nacional en Zagreb lo aclamó como ban. El veinticinco de abril confirmó la abolición de las prestaciones de trabajo de la servidumbre y de los diezmos eclesiásticos. Fernkorn, nacido en Erfurt y dueño de su propia fundición en Viena, hizo la estatua. Fue retirada en 1947 y colocada de nuevo en 1990. La Ciudad Baja creció cuando un terraplén permitió unir los viejos arrabales en una cuadrícula regular de manzanas."
+    ],
+    "title": "Plaza del Ban Jelačić"
+   },
+   "2": {
+    "line": "Zrinjevac es la más antigua de las siete plazas de la Ciudad Baja que forman la Herradura Verde.",
+    "title": "Zrinjevac"
+   },
+   "3": {
+    "line": "La plaza Strossmayer es el segundo eslabón de la Herradura Verde, y lleva el nombre del obispo que fundó la Academia Croata de Ciencias y Artes.",
+    "title": "Plaza Strossmayer"
+   },
+   "4": {
+    "line": "La plaza del Rey Tomislav es la última plaza del brazo oriental, junto a la estación central de trenes.",
+    "title": "Plaza del Rey Tomislav"
+   },
+   "5": {
+    "line": "El Pabellón de Arte es la sala de exposiciones de la plaza del Rey Tomislav, terminada en 1898 según un diseño del estudio vienés de Fellner y Helmer, que también diseñó el teatro nacional.",
+    "title": "Pabellón de Arte"
+   },
+   "6": {
+    "line": "El Jardín Botánico de Zagreb lo fundó en 1889 Antun Heinz, de la Universidad de Zagreb, y forma parte del lado sur de la Herradura Verde.",
+    "title": "Jardín Botánico"
+   },
+   "7": {
+    "line": "En la plaza Marulić se encuentra la antigua Biblioteca Nacional y Universitaria, construida entre 1911 y 1913 según el diseño de Rudolf Lubynski.",
+    "title": "Plaza Marulić"
+   },
+   "8": {
+    "line": "El Teatro Nacional Croata, en la plaza de la República de Croacia, se inauguró en 1895, diseñado con espíritu historicista por los arquitectos vieneses Fellner y Helmer.",
+    "title": "Teatro Nacional Croata"
+   }
+  },
+  "tagline": "Una ciudad planificada de parques, teatros y palacios",
+  "title": "Ciudad Baja de Zagreb y la Herradura Verde"
+ },
+ "zagreb-upper-town": {
+  "stops": {
+   "1": {
+    "line": "La plaza del Ban Jelačić es la plaza principal de Zagreb, y nació como mercado: en el siglo diecisiete los mercados semanales y las grandes ferias anuales se trasladaron aquí, junto al manantial de Manduševac.",
+    "paragraphs": [
+     "La plaza del Ban Jelačić es la plaza principal de Zagreb, y nació como mercado: en el siglo diecisiete los mercados semanales y las grandes ferias anuales se trasladaron aquí, junto al manantial de Manduševac.",
+     "Su antiguo nombre era Harmica, de la palabra húngara para treinta, porque la aduana de aquí cobraba un impuesto de una trigésima parte. El veintitrés de junio de 1848 la plaza recibió el nombre de Josip Jelačić, el ban, es decir, el gobernador de Croacia, cuando él aún vivía.",
+     "El jinete de bronce del centro es el propio Jelačić, obra de Anton Dominik Fernkorn, inaugurada en 1866. Tras la Segunda Guerra Mundial la plaza pasó a ser la plaza de la República, y en 1947 las autoridades comunistas retiraron la estatua. En 1990 una petición popular la trajo de vuelta. Se inauguró de nuevo el dieciséis de octubre, día del cumpleaños de Jelačić, ante más de cien mil personas. Antes la estatua miraba al norte, hacia la Ciudad Alta, entonces la parte más poblada de la ciudad; hoy mira al sur.",
+     "El caballo es Emir, un regalo al ban de Mahmud-beg Bašić de Bihać, y sirvió de modelo a Fernkorn.",
+     "En el lado este está la fuente de Manduševac, sobre un antiguo manantial; se cubrió en 1898 al pavimentar la plaza, se redescubrió en 1986 y se restauró a petición del público. Una leyenda une el manantial con el nombre de la ciudad: un caballero encontró aquí a una muchacha llamada Manda y le pidió que, querida Manda, le sacara un poco de agua, zagrabi en croata. De esas palabras, según cuentan, tomaron su nombre tanto Zagreb como Manduševac."
+    ],
+    "title": "Plaza del Ban Jelačić"
+   },
+   "10": {
+    "line": "La torre Lotrščak es una de las partes mejor conservadas de las antiguas defensas de Gradec, construida en el siglo trece para guardar la puerta sur de la ciudad.",
+    "title": "Torre Lotrščak"
+   },
+   "11": {
+    "line": "El paseo Strossmayer recorre el borde sur de Gradec; la antigua puerta de Dverce se derribó en 1812, cuando se trazó el paseo.",
+    "title": "Paseo Strossmayer"
+   },
+   "12": {
+    "line": "El funicular de Zagreb une la Ciudad Alta con la Ciudad Baja; entró oficialmente en servicio en 1890, y los viajes regulares empezaron en 1893.",
+    "title": "Funicular de Zagreb"
+   },
+   "13": {
+    "line": "El Parque del Arte está bajo la Ciudad Alta, en la calle Tomić, y una de las salidas laterales del túnel de Grič da a él.",
+    "title": "Parque del Arte"
+   },
+   "14": {
+    "line": "El túnel de Grič es un pasaje de 350 metros bajo Gradec, construido durante la Segunda Guerra Mundial como refugio antiaéreo.",
+    "title": "Túnel de Grič"
+   },
+   "2": {
+    "line": "El mercado de Dolac es el mercado más grande y conocido de Zagreb, entre la plaza del Ban Jelačić, Kaptol y la Ciudad Alta.",
+    "title": "Mercado de Dolac"
+   },
+   "3": {
+    "line": "La catedral de Zagreb es la iglesia más grande de Croacia, y sus torres gemelas, de unos 108 metros de altura, se alzaron sobre el casco antiguo hasta el terremoto de 2020; otra fuente da 105 metros.",
+    "title": "Catedral de Zagreb"
+   },
+   "4": {
+    "line": "La calle Tkalčićeva fue en su día un arroyo, el Medveščak, bordeado de árboles y de molinos que construyeron los señores de Kaptol y de Gradec.",
+    "title": "Calle Tkalčićeva"
+   },
+   "5": {
+    "line": "La Puerta de Piedra es la única puerta de Gradec que sigue en pie; se construyó en el siglo trece y recibió su forma actual en 1760.",
+    "title": "Puerta de Piedra"
+   },
+   "6": {
+    "line": "La iglesia de San Marcos, en la plaza de San Marcos, es uno de los edificios más antiguos de Zagreb, conocida por su tejado de tejas de colores dispuestas en dos escudos.",
+    "title": "Iglesia de San Marcos"
+   },
+   "7": {
+    "line": "La plaza de San Marcos es el corazón político de Croacia: alrededor de la iglesia están las sedes del Parlamento croata, el Gobierno y el Tribunal Constitucional.",
+    "title": "Plaza de San Marcos"
+   },
+   "8": {
+    "line": "El Antiguo Ayuntamiento es la sede de la Asamblea de la Ciudad de Zagreb, y en este lugar consta una casa del concejo de Gradec ya en 1439.",
+    "title": "Antiguo Ayuntamiento"
+   },
+   "9": {
+    "line": "La iglesia de Santa Catalina la construyeron los jesuitas entre 1620 y 1632, y es la iglesia barroca más conocida de Croacia.",
+    "title": "Iglesia de Santa Catalina"
+   }
+  },
+  "tagline": "Dos ciudades en colinas, una puerta sagrada y un cañón de mediodía",
+  "title": "Ciudad Alta de Zagreb"
  },
  "zelve-pasabag": {
   "stops": {
