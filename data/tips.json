@@ -445,6 +445,40 @@
         "spinalonga",
         "chania"
       ]
+    },
+    {
+      "id": "dubrovnik",
+      "href": "/tips/dubrovnik/",
+      "title": "Dubrovnik, from the walls to Mount Srđ",
+      "teaser": "The Stradun and the Rector’s Palace, a walk round the city walls, Fort Lovrijenac on its rock, the island of Lokrum, and the view from Mount Srđ.",
+      "country": "Croatia",
+      "image": "/img/guides/dubrovnik-old-town.jpg",
+      "imageAlt": "The Stradun, the main street of Dubrovnik Old Town",
+      "guides": [
+        "dubrovnik-old-town",
+        "rectors-palace-dubrovnik",
+        "dubrovnik-city-walls",
+        "fort-lovrijenac",
+        "lokrum",
+        "mount-srd-fort-imperial"
+      ]
+    },
+    {
+      "id": "loire-valley",
+      "href": "/tips/loire-valley/",
+      "title": "Kings, queens and Leonardo in the Loire Valley",
+      "teaser": "Chambord’s double staircase, Chenonceau across the Cher, Leonardo’s last home at Amboise, the gardens of Villandry, Azay-le-Rideau on its island, and the fortress of Angers.",
+      "country": "France",
+      "image": "/img/guides/chambord.jpg",
+      "imageAlt": "The Loire château of Chambord and its ornamental roofline",
+      "guides": [
+        "chambord",
+        "chenonceau",
+        "amboise",
+        "villandry",
+        "azay-le-rideau",
+        "chateau-angers"
+      ]
     }
   ]
 }
