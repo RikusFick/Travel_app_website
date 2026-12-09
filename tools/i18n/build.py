@@ -703,15 +703,16 @@ def git_lastmod() -> dict:
 def write_sitemap(pages):
     """sitemap.xml: every indexable page in every language, with <lastmod>.
 
-    English URLs come from the existing sitemap plus every country page and
-    ENGLISH_ONLY page, so a country leaves the sitemap while it is coming soon
-    and comes back by itself once it has guides. <lastmod> is the date of the
-    page file's last commit (today for a page that is not committed yet)."""
+    English URLs come from the existing sitemap plus every public page that is
+    not in NOINDEX and not in COMING_SOON, so a new guide is listed on the next
+    build. A country leaves the sitemap while it is coming soon and comes back
+    by itself once it has guides. <lastmod> is the date of the page file's last
+    commit (today for a page that is not committed yet)."""
     sm = ROOT / "sitemap.xml"
     text = sm.read_text(encoding="utf-8")
     locs = re.findall(r"<loc>(.*?)</loc>", text)
     en_locs = [l for l in locs if not re.match(re.escape(SITE) + r"/(" + "|".join(LANG_PATHS) + r")/", l)]
-    extra = sorted(SITE + url_of(r) for r in pages if COUNTRY_RE.match(r) or r in ENGLISH_ONLY)
+    extra = sorted(SITE + url_of(r) for r in pages if r not in NOINDEX and r not in COMING_SOON)
     for loc in extra:
         if loc not in en_locs:
             en_locs.append(loc)
