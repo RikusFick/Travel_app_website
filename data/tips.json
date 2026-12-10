@@ -479,6 +479,39 @@
         "azay-le-rideau",
         "chateau-angers"
       ]
+    },
+    {
+      "id": "split",
+      "href": "/tips/split/",
+      "title": "How Split moved into an emperor’s palace",
+      "teaser": "Diocletian’s Palace and the cathedral in his tomb, the pine woods of Marjan, Klis on its rock, Roman Salona, and the island town of Trogir.",
+      "country": "Croatia",
+      "image": "/img/guides/diocletians-palace-split.jpg",
+      "imageAlt": "Golden Gate of Diocletian’s Palace, Split",
+      "guides": [
+        "diocletians-palace-split",
+        "cathedral-st-domnius-split",
+        "marjan-hill",
+        "klis-fortress",
+        "salona",
+        "trogir-old-town"
+      ]
+    },
+    {
+      "id": "antalya",
+      "href": "/tips/antalya/",
+      "title": "Antalya’s old harbour and the ancient cities nearby",
+      "teaser": "Hadrian’s Gate and the old harbour in Kaleiçi, then Perge, the great theatre of Aspendos, Side on its peninsula, and Termessos high in the mountains.",
+      "country": "Turkey",
+      "image": "/img/guides/antalya-kaleici.jpg",
+      "imageAlt": "Old harbour and red-roofed Ottoman houses in Antalya Kaleiçi",
+      "guides": [
+        "antalya-kaleici",
+        "perge",
+        "aspendos",
+        "side",
+        "termessos"
+      ]
     }
   ]
 }
