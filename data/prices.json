@@ -192,6 +192,46 @@
       "free": false
     },
     {
+      "id": "am-anavilhanas",
+      "title": "Anavilhanas & Novo Airão",
+      "country": "brazil",
+      "place": "Novo Airão, Amazonas",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "am-manaus-centre",
+      "title": "Manaus Historic Centre",
+      "country": "brazil",
+      "place": "Manaus",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "am-meeting-of-waters",
+      "title": "Meeting of the Waters, Manaus",
+      "country": "brazil",
+      "place": "Manaus",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "am-teatro-amazonas",
+      "title": "Teatro Amazonas, Manaus",
+      "country": "brazil",
+      "place": "Manaus",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "amalfi-coast-drive",
       "title": "Amalfi Coast",
       "country": "italy",
@@ -407,6 +447,46 @@
       "country": "egypt",
       "place": "Cairo",
       "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "ba-bonfim",
+      "title": "Bonfim Church & Itapagipe, Salvador",
+      "country": "brazil",
+      "place": "Salvador",
+      "stops": 9,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "ba-chapada-pai-inacio",
+      "title": "Chapada Diamantina: Lençóis & Pai Inácio",
+      "country": "brazil",
+      "place": "Lençóis, Bahia",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "ba-cidade-baixa-lacerda",
+      "title": "Salvador: Lower City & Lacerda Lift",
+      "country": "brazil",
+      "place": "Salvador",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "ba-pelourinho",
+      "title": "Pelourinho & Terreiro de Jesus, Salvador",
+      "country": "brazil",
+      "place": "Salvador",
+      "stops": 9,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -852,6 +932,16 @@
       "free": true
     },
     {
+      "id": "ce-jericoacoara",
+      "title": "Jericoacoara",
+      "country": "brazil",
+      "place": "Jericoacoara, Ceará",
+      "stops": 8,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "chambord",
       "title": "Château de Chambord",
       "country": "france",
@@ -1227,6 +1317,46 @@
       "country": "turkey",
       "place": "Derinkuyu",
       "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "df-alvorada-jk",
+      "title": "Brasília: Alvorada, JK Bridge & Lake",
+      "country": "brazil",
+      "place": "Brasília",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "df-catedral-esplanada",
+      "title": "Brasília: Cathedral & Esplanade",
+      "country": "brazil",
+      "place": "Brasília",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "df-plano-piloto",
+      "title": "Brasília: Plano Piloto & TV Tower",
+      "country": "brazil",
+      "place": "Brasília",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "df-tres-poderes",
+      "title": "Brasília: Three Powers Square",
+      "country": "brazil",
+      "place": "Brasília",
+      "stops": 9,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -1658,6 +1788,26 @@
       "place": "Giverny",
       "stops": 6,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "go-chapada-veadeiros-saltos",
+      "title": "Chapada dos Veadeiros",
+      "country": "brazil",
+      "place": "Alto Paraíso de Goiás",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "go-cidade-de-goias",
+      "title": "Cidade de Goiás",
+      "country": "brazil",
+      "place": "Goiás, Goiás",
+      "stops": 9,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -2442,6 +2592,36 @@
       "free": false
     },
     {
+      "id": "ma-lencois-atins-santo-amaro",
+      "title": "Lençóis Maranhenses: Atins & Santo Amaro",
+      "country": "brazil",
+      "place": "Santo Amaro do Maranhão",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "ma-lencois-barreirinhas",
+      "title": "Lençóis Maranhenses from Barreirinhas",
+      "country": "brazil",
+      "place": "Barreirinhas, Maranhão",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "ma-sao-luis",
+      "title": "São Luís Historic Centre",
+      "country": "brazil",
+      "place": "São Luís",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "madaba",
       "title": "Madaba",
       "country": "jordan",
@@ -2622,6 +2802,96 @@
       "free": false
     },
     {
+      "id": "mg-congonhas",
+      "title": "Congonhas: Sanctuary of Bom Jesus",
+      "country": "brazil",
+      "place": "Congonhas, Minas Gerais",
+      "stops": 8,
+      "price": 3.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "mg-diamantina",
+      "title": "Diamantina",
+      "country": "brazil",
+      "place": "Diamantina, Minas Gerais",
+      "stops": 8,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "mg-inhotim",
+      "title": "Inhotim, Brumadinho",
+      "country": "brazil",
+      "place": "Brumadinho, Minas Gerais",
+      "stops": 13,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "mg-mariana",
+      "title": "Mariana",
+      "country": "brazil",
+      "place": "Mariana, Minas Gerais",
+      "stops": 7,
+      "price": 3.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "mg-ouro-preto-centre",
+      "title": "Ouro Preto Historic Centre",
+      "country": "brazil",
+      "place": "Ouro Preto",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "mg-ouro-preto-churches",
+      "title": "Ouro Preto Churches & Aleijadinho",
+      "country": "brazil",
+      "place": "Ouro Preto",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "mg-pampulha",
+      "title": "Pampulha Modern Ensemble",
+      "country": "brazil",
+      "place": "Belo Horizonte",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "mg-sao-joao-del-rei",
+      "title": "São João del-Rei Historic Centre",
+      "country": "brazil",
+      "place": "São João del-Rei",
+      "stops": 8,
+      "price": 3.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "mg-tiradentes",
+      "title": "Tiradentes",
+      "country": "brazil",
+      "place": "Tiradentes, Minas Gerais",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "milan-duomo",
       "title": "Milan Cathedral",
       "country": "italy",
@@ -2737,6 +3007,26 @@
       "country": "croatia",
       "place": "Dubrovnik",
       "stops": 4,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "ms-pantanal-south",
+      "title": "Pantanal South",
+      "country": "brazil",
+      "place": "Miranda & Corumbá, Mato Grosso do Sul",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "mt-pantanal-north",
+      "title": "Pantanal North",
+      "country": "brazil",
+      "place": "Poconé, Mato Grosso",
+      "stops": 6,
       "price": 2.99,
       "currency": "EUR",
       "free": false
@@ -2992,6 +3282,46 @@
       "free": false
     },
     {
+      "id": "pa-alter-do-chao",
+      "title": "Alter do Chão & Santarém",
+      "country": "brazil",
+      "place": "Santarém, Pará",
+      "stops": 9,
+      "price": 3.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "pa-cidade-velha",
+      "title": "Belém Old Town (Cidade Velha)",
+      "country": "brazil",
+      "place": "Belém",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "pa-teatro-da-paz",
+      "title": "Theatro da Paz & Praça da República",
+      "country": "brazil",
+      "place": "Belém",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "pa-ver-o-peso",
+      "title": "Ver-o-Peso, Belém",
+      "country": "brazil",
+      "place": "Belém",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "paklenica",
       "title": "Paklenica National Park",
       "country": "croatia",
@@ -3097,6 +3427,36 @@
       "country": "greece",
       "place": "Patmos",
       "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "pe-fernando-de-noronha",
+      "title": "Fernando de Noronha",
+      "country": "brazil",
+      "place": "Fernando de Noronha",
+      "stops": 8,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "pe-olinda",
+      "title": "Olinda Historic Centre",
+      "country": "brazil",
+      "place": "Olinda",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "pe-recife-antigo",
+      "title": "Recife Antigo",
+      "country": "brazil",
+      "place": "Recife",
+      "stops": 6,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -3232,6 +3592,16 @@
       "free": false
     },
     {
+      "id": "pi-serra-da-capivara-circuits",
+      "title": "Serra da Capivara",
+      "country": "brazil",
+      "place": "São Raimundo Nonato, Piauí",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "pierrefonds",
       "title": "Château de Pierrefonds",
       "country": "france",
@@ -3320,6 +3690,36 @@
       "price": 0.0,
       "currency": "EUR",
       "free": true
+    },
+    {
+      "id": "pr-curitiba-jardim-botanico",
+      "title": "Curitiba Botanical Garden",
+      "country": "brazil",
+      "place": "Curitiba",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "pr-iguacu-argentina",
+      "title": "Iguazú Falls, Argentine Side",
+      "country": "brazil",
+      "place": "Puerto Iguazú, Argentina",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "pr-iguacu-brazil",
+      "title": "Iguaçu Falls, Brazilian Side",
+      "country": "brazil",
+      "place": "Foz do Iguaçu",
+      "stops": 8,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
     },
     {
       "id": "prado",
@@ -3482,6 +3882,216 @@
       "free": false
     },
     {
+      "id": "rio-burle-marx-site",
+      "title": "Sítio Roberto Burle Marx",
+      "country": "brazil",
+      "place": "Rio de Janeiro",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rio-christ-redeemer-corcovado",
+      "title": "Christ the Redeemer & Corcovado",
+      "country": "brazil",
+      "place": "Rio de Janeiro",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rio-confeitaria-colombo-centro",
+      "title": "Confeitaria Colombo, Rio",
+      "country": "brazil",
+      "place": "Rio de Janeiro",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rio-copacabana-leme",
+      "title": "Copacabana & Leme",
+      "country": "brazil",
+      "place": "Rio de Janeiro",
+      "stops": 5,
+      "price": 0,
+      "currency": "EUR",
+      "free": true
+    },
+    {
+      "id": "rio-escadaria-selaron",
+      "title": "Selarón Steps",
+      "country": "brazil",
+      "place": "Rio de Janeiro",
+      "stops": 5,
+      "price": 0,
+      "currency": "EUR",
+      "free": true
+    },
+    {
+      "id": "rio-ipanema-arpoador-leblon",
+      "title": "Ipanema, Arpoador & Leblon",
+      "country": "brazil",
+      "place": "Rio de Janeiro",
+      "stops": 8,
+      "price": 0,
+      "currency": "EUR",
+      "free": true
+    },
+    {
+      "id": "rio-jardim-botanico",
+      "title": "Rio Botanical Garden",
+      "country": "brazil",
+      "place": "Rio de Janeiro",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rio-lapa-arcos",
+      "title": "Lapa & the Arcos da Lapa",
+      "country": "brazil",
+      "place": "Rio de Janeiro",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rio-maracana",
+      "title": "Maracanã Stadium",
+      "country": "brazil",
+      "place": "Rio de Janeiro",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rio-museu-do-amanha-porto",
+      "title": "Museu do Amanhã & Porto Maravilha",
+      "country": "brazil",
+      "place": "Rio de Janeiro",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rio-niteroi-mac-niemeyer",
+      "title": "Niterói: MAC & Caminho Niemeyer",
+      "country": "brazil",
+      "place": "Niterói",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rio-parque-lage",
+      "title": "Parque Lage",
+      "country": "brazil",
+      "place": "Rio de Janeiro",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rio-praca-xv-imperial-centre",
+      "title": "Praça XV & Imperial Rio",
+      "country": "brazil",
+      "place": "Rio de Janeiro",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rio-santa-teresa",
+      "title": "Santa Teresa & the Bonde",
+      "country": "brazil",
+      "place": "Rio de Janeiro",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rio-sugarloaf-urca",
+      "title": "Sugarloaf Mountain & Urca",
+      "country": "brazil",
+      "place": "Rio de Janeiro",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rio-theatro-municipal-cinelandia",
+      "title": "Theatro Municipal & Cinelândia",
+      "country": "brazil",
+      "place": "Rio de Janeiro",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rio-tijuca-forest",
+      "title": "Tijuca National Park",
+      "country": "brazil",
+      "place": "Rio de Janeiro",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rio-valongo-little-africa",
+      "title": "Valongo Wharf & Little Africa",
+      "country": "brazil",
+      "place": "Rio de Janeiro",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rj-ilha-grande-abraao",
+      "title": "Ilha Grande: Abraão & Lopes Mendes",
+      "country": "brazil",
+      "place": "Ilha Grande, Rio de Janeiro",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rj-paraty-historic-centre",
+      "title": "Paraty Historic Centre",
+      "country": "brazil",
+      "place": "Paraty",
+      "stops": 9,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rj-petropolis-imperial",
+      "title": "Petrópolis: Imperial City",
+      "country": "brazil",
+      "place": "Petrópolis",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "rocamadour",
       "title": "Rocamadour",
       "country": "france",
@@ -3538,6 +4148,26 @@
       "place": "Madrid",
       "stops": 10,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rs-gramado",
+      "title": "Gramado",
+      "country": "brazil",
+      "place": "Gramado, Rio Grande do Sul",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rs-sao-miguel-missoes",
+      "title": "São Miguel das Missões Jesuit Ruins",
+      "country": "brazil",
+      "place": "São Miguel das Missões",
+      "stops": 8,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -3702,6 +4332,16 @@
       "free": false
     },
     {
+      "id": "se-sao-cristovao",
+      "title": "São Cristóvão, Sergipe",
+      "country": "brazil",
+      "place": "São Cristóvão, Sergipe",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "segovia",
       "title": "Segovia",
       "country": "spain",
@@ -3840,6 +4480,106 @@
       "price": 0,
       "currency": "EUR",
       "free": true
+    },
+    {
+      "id": "sp-aparecida",
+      "title": "Aparecida National Shrine",
+      "country": "brazil",
+      "place": "Aparecida, São Paulo",
+      "stops": 11,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "sp-avenida-paulista",
+      "title": "Avenida Paulista",
+      "country": "brazil",
+      "place": "São Paulo",
+      "stops": 7,
+      "price": 0,
+      "currency": "EUR",
+      "free": true
+    },
+    {
+      "id": "sp-beco-do-batman",
+      "title": "Beco do Batman & Vila Madalena",
+      "country": "brazil",
+      "place": "São Paulo",
+      "stops": 6,
+      "price": 0,
+      "currency": "EUR",
+      "free": true
+    },
+    {
+      "id": "sp-ibirapuera",
+      "title": "Ibirapuera Park, São Paulo",
+      "country": "brazil",
+      "place": "São Paulo",
+      "stops": 10,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "sp-liberdade",
+      "title": "Liberdade, São Paulo",
+      "country": "brazil",
+      "place": "São Paulo",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "sp-masp",
+      "title": "MASP, São Paulo Museum of Art",
+      "country": "brazil",
+      "place": "São Paulo",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "sp-mercado-municipal",
+      "title": "Mercado Municipal, São Paulo",
+      "country": "brazil",
+      "place": "São Paulo",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "sp-pinacoteca-luz",
+      "title": "Luz & the Pinacoteca, São Paulo",
+      "country": "brazil",
+      "place": "São Paulo",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "sp-se-patio-colegio",
+      "title": "Sé & Pátio do Colégio, São Paulo",
+      "country": "brazil",
+      "place": "São Paulo",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "sp-triangulo-centro",
+      "title": "São Paulo Historic Centre",
+      "country": "brazil",
+      "place": "São Paulo",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
     },
     {
       "id": "sphinx-valley-temples",

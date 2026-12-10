@@ -3275,5 +3275,523 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Croazia",
   "href": "/it/zagreb-upper-town/",
   "q": "zagreb upper town croatia zagreb upper town città alta di zagabria croazia"
+ },
+ {
+  "title": "Congonhas: Santuario di Bom Jesus",
+  "place": "Congonhas, Minas Gerais",
+  "country": "Brasile",
+  "href": "/it/mg-congonhas/",
+  "q": "congonhas sanctuary of bom jesus minas gerais brazil congonhas: sanctuary of bom jesus congonhas: santuario di bom jesus brasile"
+ },
+ {
+  "title": "Diamantina",
+  "place": "Diamantina, Minas Gerais",
+  "country": "Brasile",
+  "href": "/it/mg-diamantina/",
+  "q": "diamantina minas gerais brazil diamantina diamantina brasile"
+ },
+ {
+  "title": "Inhotim, Brumadinho",
+  "place": "Brumadinho, Minas Gerais",
+  "country": "Brasile",
+  "href": "/it/mg-inhotim/",
+  "q": "inhotim brumadinho minas gerais brazil inhotim, brumadinho inhotim, brumadinho brasile"
+ },
+ {
+  "title": "Mariana",
+  "place": "Mariana, Minas Gerais",
+  "country": "Brasile",
+  "href": "/it/mg-mariana/",
+  "q": "mariana minas gerais brazil mariana mariana brasile"
+ },
+ {
+  "title": "Il centro storico di Ouro Preto",
+  "place": "Ouro Preto",
+  "country": "Brasile",
+  "href": "/it/mg-ouro-preto-centre/",
+  "q": "ouro preto historic centre brazil ouro preto historic centre il centro storico di ouro preto brasile"
+ },
+ {
+  "title": "Le chiese di Ouro Preto e Aleijadinho",
+  "place": "Ouro Preto",
+  "country": "Brasile",
+  "href": "/it/mg-ouro-preto-churches/",
+  "q": "ouro preto churches and aleijadinho brazil ouro preto churches & aleijadinho le chiese di ouro preto e aleijadinho brasile"
+ },
+ {
+  "title": "Il complesso moderno di Pampulha",
+  "place": "Belo Horizonte",
+  "country": "Brasile",
+  "href": "/it/mg-pampulha/",
+  "q": "pampulha modern ensemble belo horizonte brazil pampulha modern ensemble il complesso moderno di pampulha brasile"
+ },
+ {
+  "title": "Centro storico di São João del-Rei",
+  "place": "São João del-Rei",
+  "country": "Brasile",
+  "href": "/it/mg-sao-joao-del-rei/",
+  "q": "são joão del-rei historic centre brazil são joão del-rei historic centre centro storico di são joão del-rei brasile"
+ },
+ {
+  "title": "Tiradentes",
+  "place": "Tiradentes, Minas Gerais",
+  "country": "Brasile",
+  "href": "/it/mg-tiradentes/",
+  "q": "tiradentes minas gerais brazil tiradentes tiradentes brasile"
+ },
+ {
+  "title": "Sítio Roberto Burle Marx",
+  "place": "Rio de Janeiro",
+  "country": "Brasile",
+  "href": "/it/rio-burle-marx-site/",
+  "q": "sítio roberto burle marx rio de janeiro brazil sítio roberto burle marx sítio roberto burle marx brasile"
+ },
+ {
+  "title": "Cristo Redentore e Corcovado",
+  "place": "Rio de Janeiro",
+  "country": "Brasile",
+  "href": "/it/rio-christ-redeemer-corcovado/",
+  "q": "christ the redeemer and corcovado rio de janeiro brazil christ the redeemer & corcovado cristo redentore e corcovado brasile"
+ },
+ {
+  "title": "Confeitaria Colombo, Rio de Janeiro",
+  "place": "Rio de Janeiro",
+  "country": "Brasile",
+  "href": "/it/rio-confeitaria-colombo-centro/",
+  "q": "confeitaria colombo rio de janeiro brazil confeitaria colombo, rio confeitaria colombo, rio de janeiro brasile"
+ },
+ {
+  "title": "Copacabana e Leme",
+  "place": "Rio de Janeiro",
+  "country": "Brasile",
+  "href": "/it/rio-copacabana-leme/",
+  "q": "copacabana and leme rio de janeiro brazil copacabana & leme copacabana e leme brasile"
+ },
+ {
+  "title": "Escadaria Selarón",
+  "place": "Rio de Janeiro",
+  "country": "Brasile",
+  "href": "/it/rio-escadaria-selaron/",
+  "q": "selarón steps rio de janeiro brazil selarón steps escadaria selarón brasile"
+ },
+ {
+  "title": "Ipanema, Arpoador e Leblon",
+  "place": "Rio de Janeiro",
+  "country": "Brasile",
+  "href": "/it/rio-ipanema-arpoador-leblon/",
+  "q": "ipanema arpoador and leblon rio de janeiro brazil ipanema, arpoador & leblon ipanema, arpoador e leblon brasile"
+ },
+ {
+  "title": "Jardim Botânico",
+  "place": "Rio de Janeiro",
+  "country": "Brasile",
+  "href": "/it/rio-jardim-botanico/",
+  "q": "rio botanical garden de janeiro brazil rio botanical garden jardim botânico brasile"
+ },
+ {
+  "title": "Lapa e Arcos da Lapa",
+  "place": "Rio de Janeiro",
+  "country": "Brasile",
+  "href": "/it/rio-lapa-arcos/",
+  "q": "lapa and the arcos da rio de janeiro brazil lapa & the arcos da lapa lapa e arcos da lapa brasile"
+ },
+ {
+  "title": "Stadio del Maracanã",
+  "place": "Rio de Janeiro",
+  "country": "Brasile",
+  "href": "/it/rio-maracana/",
+  "q": "maracanã stadium rio de janeiro brazil maracanã stadium stadio del maracanã brasile"
+ },
+ {
+  "title": "Museu do Amanhã e Porto Maravilha",
+  "place": "Rio de Janeiro",
+  "country": "Brasile",
+  "href": "/it/rio-museu-do-amanha-porto/",
+  "q": "museu do amanhã and porto maravilha rio de janeiro brazil museu do amanhã & porto maravilha museu do amanhã e porto maravilha brasile"
+ },
+ {
+  "title": "Niterói, MAC e Caminho Niemeyer",
+  "place": "Niterói",
+  "country": "Brasile",
+  "href": "/it/rio-niteroi-mac-niemeyer/",
+  "q": "niterói mac and caminho niemeyer brazil niterói: mac & caminho niemeyer niterói, mac e caminho niemeyer brasile"
+ },
+ {
+  "title": "Parque Lage",
+  "place": "Rio de Janeiro",
+  "country": "Brasile",
+  "href": "/it/rio-parque-lage/",
+  "q": "parque lage rio de janeiro brazil parque lage parque lage brasile"
+ },
+ {
+  "title": "Praça XV e la Rio imperiale",
+  "place": "Rio de Janeiro",
+  "country": "Brasile",
+  "href": "/it/rio-praca-xv-imperial-centre/",
+  "q": "praça xv and imperial rio de janeiro brazil praça xv & imperial rio praça xv e la rio imperiale brasile"
+ },
+ {
+  "title": "Santa Teresa e il tram Bonde",
+  "place": "Rio de Janeiro",
+  "country": "Brasile",
+  "href": "/it/rio-santa-teresa/",
+  "q": "santa teresa and the bonde rio de janeiro brazil santa teresa & the bonde santa teresa e il tram bonde brasile"
+ },
+ {
+  "title": "Pan di Zucchero e Urca",
+  "place": "Rio de Janeiro",
+  "country": "Brasile",
+  "href": "/it/rio-sugarloaf-urca/",
+  "q": "sugarloaf mountain and urca rio de janeiro brazil sugarloaf mountain & urca pan di zucchero e urca brasile"
+ },
+ {
+  "title": "Theatro Municipal e Cinelândia",
+  "place": "Rio de Janeiro",
+  "country": "Brasile",
+  "href": "/it/rio-theatro-municipal-cinelandia/",
+  "q": "theatro municipal and cinelândia rio de janeiro brazil theatro municipal & cinelândia theatro municipal e cinelândia brasile"
+ },
+ {
+  "title": "Parco Nazionale di Tijuca",
+  "place": "Rio de Janeiro",
+  "country": "Brasile",
+  "href": "/it/rio-tijuca-forest/",
+  "q": "tijuca national park rio de janeiro brazil tijuca national park parco nazionale di tijuca brasile"
+ },
+ {
+  "title": "Cais do Valongo",
+  "place": "Rio de Janeiro",
+  "country": "Brasile",
+  "href": "/it/rio-valongo-little-africa/",
+  "q": "valongo wharf and little africa rio de janeiro brazil valongo wharf & little africa cais do valongo brasile"
+ },
+ {
+  "title": "Ilha Grande: Abraão",
+  "place": "Ilha Grande, Rio de Janeiro",
+  "country": "Brasile",
+  "href": "/it/rj-ilha-grande-abraao/",
+  "q": "ilha grande abraão and lopes mendes rio de janeiro brazil ilha grande: abraão & lopes mendes ilha grande: abraão brasile"
+ },
+ {
+  "title": "Centro storico di Paraty",
+  "place": "Paraty",
+  "country": "Brasile",
+  "href": "/it/rj-paraty-historic-centre/",
+  "q": "paraty historic centre brazil paraty historic centre centro storico di paraty brasile"
+ },
+ {
+  "title": "Petrópolis",
+  "place": "Petrópolis",
+  "country": "Brasile",
+  "href": "/it/rj-petropolis-imperial/",
+  "q": "petrópolis imperial city brazil petrópolis: imperial city petrópolis brasile"
+ },
+ {
+  "title": "Aparecida",
+  "place": "Aparecida, São Paulo",
+  "country": "Brasile",
+  "href": "/it/sp-aparecida/",
+  "q": "aparecida national shrine são paulo brazil aparecida national shrine aparecida brasile"
+ },
+ {
+  "title": "Avenida Paulista",
+  "place": "São Paulo",
+  "country": "Brasile",
+  "href": "/it/sp-avenida-paulista/",
+  "q": "avenida paulista são paulo brazil avenida paulista avenida paulista brasile"
+ },
+ {
+  "title": "Beco do Batman e Vila Madalena, street art",
+  "place": "São Paulo",
+  "country": "Brasile",
+  "href": "/it/sp-beco-do-batman/",
+  "q": "beco do batman and vila madalena são paulo brazil beco do batman & vila madalena beco do batman e vila madalena, street art brasile"
+ },
+ {
+  "title": "Parco Ibirapuera, San Paolo",
+  "place": "São Paulo",
+  "country": "Brasile",
+  "href": "/it/sp-ibirapuera/",
+  "q": "ibirapuera park são paulo brazil ibirapuera park, são paulo parco ibirapuera, san paolo brasile"
+ },
+ {
+  "title": "Liberdade, quartiere giapponese, São Paulo",
+  "place": "São Paulo",
+  "country": "Brasile",
+  "href": "/it/sp-liberdade/",
+  "q": "liberdade são paulo brazil liberdade, são paulo liberdade, quartiere giapponese, são paulo brasile"
+ },
+ {
+  "title": "MASP, Museo d’arte di San Paolo",
+  "place": "São Paulo",
+  "country": "Brasile",
+  "href": "/it/sp-masp/",
+  "q": "masp são paulo museum of art brazil masp, são paulo museum of art masp, museo d’arte di san paolo brasile"
+ },
+ {
+  "title": "Mercado Municipal, San Paolo",
+  "place": "São Paulo",
+  "country": "Brasile",
+  "href": "/it/sp-mercado-municipal/",
+  "q": "mercado municipal são paulo brazil mercado municipal, são paulo mercado municipal, san paolo brasile"
+ },
+ {
+  "title": "Luz, San Paolo, stazione, giardino e pinacoteca",
+  "place": "São Paulo",
+  "country": "Brasile",
+  "href": "/it/sp-pinacoteca-luz/",
+  "q": "luz and the pinacoteca são paulo brazil luz & the pinacoteca, são paulo luz, san paolo, stazione, giardino e pinacoteca brasile"
+ },
+ {
+  "title": "La Sé e Pátio do Colégio, San Paolo",
+  "place": "São Paulo",
+  "country": "Brasile",
+  "href": "/it/sp-se-patio-colegio/",
+  "q": "sé and pátio do colégio são paulo brazil sé & pátio do colégio, são paulo la sé e pátio do colégio, san paolo brasile"
+ },
+ {
+  "title": "Centro storico di San Paolo",
+  "place": "São Paulo",
+  "country": "Brasile",
+  "href": "/it/sp-triangulo-centro/",
+  "q": "são paulo historic centre brazil são paulo historic centre centro storico di san paolo brasile"
+ },
+ {
+  "title": "Giardino Botanico di Curitiba: vetro",
+  "place": "Curitiba",
+  "country": "Brasile",
+  "href": "/it/pr-curitiba-jardim-botanico/",
+  "q": "curitiba botanical garden brazil curitiba botanical garden giardino botanico di curitiba: vetro brasile"
+ },
+ {
+  "title": "Cascate dell’Iguazú, lato argentino",
+  "place": "Puerto Iguazú, Argentina",
+  "country": "Brasile",
+  "href": "/it/pr-iguacu-argentina/",
+  "q": "iguazú falls argentine side puerto argentina brazil iguazú falls, argentine side cascate dell’iguazú, lato argentino brasile"
+ },
+ {
+  "title": "Cascate dell’Iguaçu, lato brasiliano",
+  "place": "Foz do Iguaçu",
+  "country": "Brasile",
+  "href": "/it/pr-iguacu-brazil/",
+  "q": "iguaçu falls brazilian side foz do brazil iguaçu falls, brazilian side cascate dell’iguaçu, lato brasiliano brasile"
+ },
+ {
+  "title": "Gramado",
+  "place": "Gramado, Rio Grande do Sul",
+  "country": "Brasile",
+  "href": "/it/rs-gramado/",
+  "q": "gramado rio grande do sul brazil gramado gramado brasile"
+ },
+ {
+  "title": "Rovine gesuite di São Miguel das Missões",
+  "place": "São Miguel das Missões",
+  "country": "Brasile",
+  "href": "/it/rs-sao-miguel-missoes/",
+  "q": "são miguel das missões jesuit ruins brazil são miguel das missões jesuit ruins rovine gesuite di são miguel das missões brasile"
+ },
+ {
+  "title": "Chiesa del Bonfim e Itapagipe, Salvador",
+  "place": "Salvador",
+  "country": "Brasile",
+  "href": "/it/ba-bonfim/",
+  "q": "bonfim church and itapagipe salvador brazil bonfim church & itapagipe, salvador chiesa del bonfim e itapagipe, salvador brasile"
+ },
+ {
+  "title": "Chapada Diamantina: Lençóis e Pai Inácio",
+  "place": "Lençóis, Bahia",
+  "country": "Brasile",
+  "href": "/it/ba-chapada-pai-inacio/",
+  "q": "chapada diamantina lençóis and pai inácio bahia brazil chapada diamantina: lençóis & pai inácio chapada diamantina: lençóis e pai inácio brasile"
+ },
+ {
+  "title": "Salvador: Cidade Baixa",
+  "place": "Salvador",
+  "country": "Brasile",
+  "href": "/it/ba-cidade-baixa-lacerda/",
+  "q": "salvador lower city and lacerda lift brazil salvador: lower city & lacerda lift salvador: cidade baixa brasile"
+ },
+ {
+  "title": "Pelourinho e Terreiro de Jesus, Salvador",
+  "place": "Salvador",
+  "country": "Brasile",
+  "href": "/it/ba-pelourinho/",
+  "q": "pelourinho and terreiro de jesus salvador brazil pelourinho & terreiro de jesus, salvador pelourinho e terreiro de jesus, salvador brasile"
+ },
+ {
+  "title": "Jericoacoara",
+  "place": "Jericoacoara, Ceará",
+  "country": "Brasile",
+  "href": "/it/ce-jericoacoara/",
+  "q": "jericoacoara ceará brazil jericoacoara jericoacoara brasile"
+ },
+ {
+  "title": "Lençóis Maranhenses: Santo Amaro e Atins",
+  "place": "Santo Amaro do Maranhão",
+  "country": "Brasile",
+  "href": "/it/ma-lencois-atins-santo-amaro/",
+  "q": "lençóis maranhenses atins and santo amaro do maranhão brazil lençóis maranhenses: atins & santo amaro lençóis maranhenses: santo amaro e atins brasile"
+ },
+ {
+  "title": "Lençóis Maranhenses da Barreirinhas",
+  "place": "Barreirinhas, Maranhão",
+  "country": "Brasile",
+  "href": "/it/ma-lencois-barreirinhas/",
+  "q": "lençóis maranhenses from barreirinhas maranhão brazil lençóis maranhenses from barreirinhas lençóis maranhenses da barreirinhas brasile"
+ },
+ {
+  "title": "Il centro storico di São Luís",
+  "place": "São Luís",
+  "country": "Brasile",
+  "href": "/it/ma-sao-luis/",
+  "q": "são luís historic centre brazil são luís historic centre il centro storico di são luís brasile"
+ },
+ {
+  "title": "Fernando de Noronha",
+  "place": "Fernando de Noronha",
+  "country": "Brasile",
+  "href": "/it/pe-fernando-de-noronha/",
+  "q": "fernando de noronha brazil fernando de noronha fernando de noronha brasile"
+ },
+ {
+  "title": "Centro storico di Olinda",
+  "place": "Olinda",
+  "country": "Brasile",
+  "href": "/it/pe-olinda/",
+  "q": "olinda historic centre brazil olinda historic centre centro storico di olinda brasile"
+ },
+ {
+  "title": "Recife Antigo",
+  "place": "Recife",
+  "country": "Brasile",
+  "href": "/it/pe-recife-antigo/",
+  "q": "recife antigo brazil recife antigo recife antigo brasile"
+ },
+ {
+  "title": "Serra da Capivara",
+  "place": "São Raimundo Nonato, Piauí",
+  "country": "Brasile",
+  "href": "/it/pi-serra-da-capivara-circuits/",
+  "q": "serra da capivara são raimundo nonato piauí brazil serra da capivara serra da capivara brasile"
+ },
+ {
+  "title": "São Cristóvão, Sergipe",
+  "place": "São Cristóvão, Sergipe",
+  "country": "Brasile",
+  "href": "/it/se-sao-cristovao/",
+  "q": "são cristóvão sergipe brazil são cristóvão, sergipe são cristóvão, sergipe brasile"
+ },
+ {
+  "title": "Anavilhanas e Novo Airão",
+  "place": "Novo Airão, Amazonas",
+  "country": "Brasile",
+  "href": "/it/am-anavilhanas/",
+  "q": "anavilhanas and novo airão amazonas brazil anavilhanas & novo airão anavilhanas e novo airão brasile"
+ },
+ {
+  "title": "Manaus: Centro Histórico",
+  "place": "Manaus",
+  "country": "Brasile",
+  "href": "/it/am-manaus-centre/",
+  "q": "manaus historic centre brazil manaus historic centre manaus: centro histórico brasile"
+ },
+ {
+  "title": "Incontro delle acque, Manaus",
+  "place": "Manaus",
+  "country": "Brasile",
+  "href": "/it/am-meeting-of-waters/",
+  "q": "meeting of the waters manaus brazil meeting of the waters, manaus incontro delle acque, manaus brasile"
+ },
+ {
+  "title": "Teatro Amazonas, Manaus",
+  "place": "Manaus",
+  "country": "Brasile",
+  "href": "/it/am-teatro-amazonas/",
+  "q": "teatro amazonas manaus brazil teatro amazonas, manaus teatro amazonas, manaus brasile"
+ },
+ {
+  "title": "Alter do Chão e Santarém",
+  "place": "Santarém, Pará",
+  "country": "Brasile",
+  "href": "/it/pa-alter-do-chao/",
+  "q": "alter do chão and santarém pará brazil alter do chão & santarém alter do chão e santarém brasile"
+ },
+ {
+  "title": "Belém, Cidade Velha: forte",
+  "place": "Belém",
+  "country": "Brasile",
+  "href": "/it/pa-cidade-velha/",
+  "q": "belém old town (cidade velha) brazil belém old town (cidade velha) belém, cidade velha: forte brasile"
+ },
+ {
+  "title": "Theatro da Paz e Praça da República",
+  "place": "Belém",
+  "country": "Brasile",
+  "href": "/it/pa-teatro-da-paz/",
+  "q": "theatro da paz and praça república belém brazil theatro da paz & praça da república theatro da paz e praça da república brasile"
+ },
+ {
+  "title": "Ver-o-Peso, i mercati di ferro e i moli di Belém",
+  "place": "Belém",
+  "country": "Brasile",
+  "href": "/it/pa-ver-o-peso/",
+  "q": "ver-o-peso belém brazil ver-o-peso, belém ver-o-peso, i mercati di ferro e i moli di belém brasile"
+ },
+ {
+  "title": "Brasília: Alvorada, Ponte JK e lago",
+  "place": "Brasília",
+  "country": "Brasile",
+  "href": "/it/df-alvorada-jk/",
+  "q": "brasília alvorada jk bridge and lake brazil brasília: alvorada, jk bridge & lake brasília: alvorada, ponte jk e lago brasile"
+ },
+ {
+  "title": "Brasília: Cattedrale ed Esplanada",
+  "place": "Brasília",
+  "country": "Brasile",
+  "href": "/it/df-catedral-esplanada/",
+  "q": "brasília cathedral and esplanade brazil brasília: cathedral & esplanade brasília: cattedrale ed esplanada brasile"
+ },
+ {
+  "title": "Brasília: Plano Piloto",
+  "place": "Brasília",
+  "country": "Brasile",
+  "href": "/it/df-plano-piloto/",
+  "q": "brasília plano piloto and tv tower brazil brasília: plano piloto & tv tower brasília: plano piloto brasile"
+ },
+ {
+  "title": "Brasília: Praça dos Três Poderes e Congresso",
+  "place": "Brasília",
+  "country": "Brasile",
+  "href": "/it/df-tres-poderes/",
+  "q": "brasília three powers square brazil brasília: three powers square brasília: praça dos três poderes e congresso brasile"
+ },
+ {
+  "title": "Chapada dos Veadeiros",
+  "place": "Alto Paraíso de Goiás",
+  "country": "Brasile",
+  "href": "/it/go-chapada-veadeiros-saltos/",
+  "q": "chapada dos veadeiros alto paraíso de goiás brazil chapada dos veadeiros chapada dos veadeiros brasile"
+ },
+ {
+  "title": "Cidade de Goiás",
+  "place": "Goiás, Goiás",
+  "country": "Brasile",
+  "href": "/it/go-cidade-de-goias/",
+  "q": "cidade de goiás brazil cidade de goiás cidade de goiás brasile"
+ },
+ {
+  "title": "Pantanal meridionale",
+  "place": "Miranda & Corumbá, Mato Grosso do Sul",
+  "country": "Brasile",
+  "href": "/it/ms-pantanal-south/",
+  "q": "pantanal south miranda and corumbá mato grosso do sul brazil pantanal south pantanal meridionale brasile"
+ },
+ {
+  "title": "Pantanal settentrionale",
+  "place": "Poconé, Mato Grosso",
+  "country": "Brasile",
+  "href": "/it/mt-pantanal-north/",
+  "q": "pantanal north poconé mato grosso brazil pantanal north pantanal settentrionale brasile"
  }
 ];

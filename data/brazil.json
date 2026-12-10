@@ -1,0 +1,1186 @@
+[
+  {
+    "id": "mg-congonhas",
+    "title": "Congonhas: Sanctuary of Bom Jesus",
+    "place": "Congonhas, Minas Gerais",
+    "region": "brazil-southeast",
+    "stops": 8,
+    "minutes": 17,
+    "price": 3.99,
+    "priceLabel": "€3.99",
+    "prices": {
+      "EUR": 3.99,
+      "USD": 3.99,
+      "GBP": 3.49,
+      "ZAR": 79.99
+    }
+  },
+  {
+    "id": "mg-diamantina",
+    "title": "Diamantina",
+    "place": "Diamantina, Minas Gerais",
+    "region": "brazil-southeast",
+    "stops": 8,
+    "minutes": 17,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "mg-inhotim",
+    "title": "Inhotim, Brumadinho",
+    "place": "Brumadinho, Minas Gerais",
+    "region": "brazil-southeast",
+    "stops": 13,
+    "minutes": 21,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "mg-mariana",
+    "title": "Mariana",
+    "place": "Mariana, Minas Gerais",
+    "region": "brazil-southeast",
+    "stops": 7,
+    "minutes": 14,
+    "price": 3.99,
+    "priceLabel": "€3.99",
+    "prices": {
+      "EUR": 3.99,
+      "USD": 3.99,
+      "GBP": 3.49,
+      "ZAR": 79.99
+    }
+  },
+  {
+    "id": "mg-ouro-preto-centre",
+    "title": "Ouro Preto Historic Centre",
+    "place": "Ouro Preto",
+    "region": "brazil-southeast",
+    "stops": 6,
+    "minutes": 13,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "mg-ouro-preto-churches",
+    "title": "Ouro Preto Churches & Aleijadinho",
+    "place": "Ouro Preto",
+    "region": "brazil-southeast",
+    "stops": 7,
+    "minutes": 21,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "mg-pampulha",
+    "title": "Pampulha Modern Ensemble",
+    "place": "Belo Horizonte",
+    "region": "brazil-southeast",
+    "stops": 6,
+    "minutes": 16,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "mg-sao-joao-del-rei",
+    "title": "São João del-Rei Historic Centre",
+    "place": "São João del-Rei",
+    "region": "brazil-southeast",
+    "stops": 8,
+    "minutes": 21,
+    "price": 3.99,
+    "priceLabel": "€3.99",
+    "prices": {
+      "EUR": 3.99,
+      "USD": 3.99,
+      "GBP": 3.49,
+      "ZAR": 79.99
+    }
+  },
+  {
+    "id": "mg-tiradentes",
+    "title": "Tiradentes",
+    "place": "Tiradentes, Minas Gerais",
+    "region": "brazil-southeast",
+    "stops": 6,
+    "minutes": 15,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "rio-burle-marx-site",
+    "title": "Sítio Roberto Burle Marx",
+    "place": "Rio de Janeiro",
+    "region": "brazil-southeast",
+    "stops": 6,
+    "minutes": 14,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "rio-christ-redeemer-corcovado",
+    "title": "Christ the Redeemer & Corcovado",
+    "place": "Rio de Janeiro",
+    "region": "brazil-southeast",
+    "stops": 7,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "rio-confeitaria-colombo-centro",
+    "title": "Confeitaria Colombo, Rio",
+    "place": "Rio de Janeiro",
+    "region": "brazil-southeast",
+    "stops": 5,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "rio-copacabana-leme",
+    "title": "Copacabana & Leme",
+    "place": "Rio de Janeiro",
+    "region": "brazil-southeast",
+    "stops": 5,
+    "minutes": 10,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  },
+  {
+    "id": "rio-escadaria-selaron",
+    "title": "Selarón Steps",
+    "place": "Rio de Janeiro",
+    "region": "brazil-southeast",
+    "stops": 5,
+    "minutes": 11,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  },
+  {
+    "id": "rio-ipanema-arpoador-leblon",
+    "title": "Ipanema, Arpoador & Leblon",
+    "place": "Rio de Janeiro",
+    "region": "brazil-southeast",
+    "stops": 8,
+    "minutes": 17,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  },
+  {
+    "id": "rio-jardim-botanico",
+    "title": "Rio Botanical Garden",
+    "place": "Rio de Janeiro",
+    "region": "brazil-southeast",
+    "stops": 8,
+    "minutes": 12,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "rio-lapa-arcos",
+    "title": "Lapa & the Arcos da Lapa",
+    "place": "Rio de Janeiro",
+    "region": "brazil-southeast",
+    "stops": 6,
+    "minutes": 11,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "rio-maracana",
+    "title": "Maracanã Stadium",
+    "place": "Rio de Janeiro",
+    "region": "brazil-southeast",
+    "stops": 6,
+    "minutes": 11,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "rio-museu-do-amanha-porto",
+    "title": "Museu do Amanhã & Porto Maravilha",
+    "place": "Rio de Janeiro",
+    "region": "brazil-southeast",
+    "stops": 6,
+    "minutes": 12,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "rio-niteroi-mac-niemeyer",
+    "title": "Niterói: MAC & Caminho Niemeyer",
+    "place": "Niterói",
+    "region": "brazil-southeast",
+    "stops": 5,
+    "minutes": 11,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "rio-parque-lage",
+    "title": "Parque Lage",
+    "place": "Rio de Janeiro",
+    "region": "brazil-southeast",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "rio-praca-xv-imperial-centre",
+    "title": "Praça XV & Imperial Rio",
+    "place": "Rio de Janeiro",
+    "region": "brazil-southeast",
+    "stops": 8,
+    "minutes": 20,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "rio-santa-teresa",
+    "title": "Santa Teresa & the Bonde",
+    "place": "Rio de Janeiro",
+    "region": "brazil-southeast",
+    "stops": 6,
+    "minutes": 13,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "rio-sugarloaf-urca",
+    "title": "Sugarloaf Mountain & Urca",
+    "place": "Rio de Janeiro",
+    "region": "brazil-southeast",
+    "stops": 6,
+    "minutes": 10,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "rio-theatro-municipal-cinelandia",
+    "title": "Theatro Municipal & Cinelândia",
+    "place": "Rio de Janeiro",
+    "region": "brazil-southeast",
+    "stops": 8,
+    "minutes": 14,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "rio-tijuca-forest",
+    "title": "Tijuca National Park",
+    "place": "Rio de Janeiro",
+    "region": "brazil-southeast",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "rio-valongo-little-africa",
+    "title": "Valongo Wharf & Little Africa",
+    "place": "Rio de Janeiro",
+    "region": "brazil-southeast",
+    "stops": 7,
+    "minutes": 15,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "rj-ilha-grande-abraao",
+    "title": "Ilha Grande: Abraão & Lopes Mendes",
+    "place": "Ilha Grande, Rio de Janeiro",
+    "region": "brazil-southeast",
+    "stops": 7,
+    "minutes": 13,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "rj-paraty-historic-centre",
+    "title": "Paraty Historic Centre",
+    "place": "Paraty",
+    "region": "brazil-southeast",
+    "stops": 9,
+    "minutes": 16,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "rj-petropolis-imperial",
+    "title": "Petrópolis: Imperial City",
+    "place": "Petrópolis",
+    "region": "brazil-southeast",
+    "stops": 7,
+    "minutes": 18,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "sp-aparecida",
+    "title": "Aparecida National Shrine",
+    "place": "Aparecida, São Paulo",
+    "region": "brazil-southeast",
+    "stops": 11,
+    "minutes": 18,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "sp-avenida-paulista",
+    "title": "Avenida Paulista",
+    "place": "São Paulo",
+    "region": "brazil-southeast",
+    "stops": 7,
+    "minutes": 15,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  },
+  {
+    "id": "sp-beco-do-batman",
+    "title": "Beco do Batman & Vila Madalena",
+    "place": "São Paulo",
+    "region": "brazil-southeast",
+    "stops": 6,
+    "minutes": 12,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  },
+  {
+    "id": "sp-ibirapuera",
+    "title": "Ibirapuera Park, São Paulo",
+    "place": "São Paulo",
+    "region": "brazil-southeast",
+    "stops": 10,
+    "minutes": 23,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "sp-liberdade",
+    "title": "Liberdade, São Paulo",
+    "place": "São Paulo",
+    "region": "brazil-southeast",
+    "stops": 6,
+    "minutes": 12,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "sp-masp",
+    "title": "MASP, São Paulo Museum of Art",
+    "place": "São Paulo",
+    "region": "brazil-southeast",
+    "stops": 6,
+    "minutes": 13,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "sp-mercado-municipal",
+    "title": "Mercado Municipal, São Paulo",
+    "place": "São Paulo",
+    "region": "brazil-southeast",
+    "stops": 6,
+    "minutes": 14,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "sp-pinacoteca-luz",
+    "title": "Luz & the Pinacoteca, São Paulo",
+    "place": "São Paulo",
+    "region": "brazil-southeast",
+    "stops": 8,
+    "minutes": 17,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "sp-se-patio-colegio",
+    "title": "Sé & Pátio do Colégio, São Paulo",
+    "place": "São Paulo",
+    "region": "brazil-southeast",
+    "stops": 7,
+    "minutes": 22,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "sp-triangulo-centro",
+    "title": "São Paulo Historic Centre",
+    "place": "São Paulo",
+    "region": "brazil-southeast",
+    "stops": 8,
+    "minutes": 20,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "pr-curitiba-jardim-botanico",
+    "title": "Curitiba Botanical Garden",
+    "place": "Curitiba",
+    "region": "brazil-south",
+    "stops": 8,
+    "minutes": 16,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "pr-iguacu-argentina",
+    "title": "Iguazú Falls, Argentine Side",
+    "place": "Puerto Iguazú, Argentina",
+    "region": "brazil-south",
+    "stops": 6,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "pr-iguacu-brazil",
+    "title": "Iguaçu Falls, Brazilian Side",
+    "place": "Foz do Iguaçu",
+    "region": "brazil-south",
+    "stops": 8,
+    "minutes": 12,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "rs-gramado",
+    "title": "Gramado",
+    "place": "Gramado, Rio Grande do Sul",
+    "region": "brazil-south",
+    "stops": 6,
+    "minutes": 13,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "rs-sao-miguel-missoes",
+    "title": "São Miguel das Missões Jesuit Ruins",
+    "place": "São Miguel das Missões",
+    "region": "brazil-south",
+    "stops": 8,
+    "minutes": 17,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "ba-bonfim",
+    "title": "Bonfim Church & Itapagipe, Salvador",
+    "place": "Salvador",
+    "region": "brazil-northeast",
+    "stops": 9,
+    "minutes": 24,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "ba-chapada-pai-inacio",
+    "title": "Chapada Diamantina: Lençóis & Pai Inácio",
+    "place": "Lençóis, Bahia",
+    "region": "brazil-northeast",
+    "stops": 7,
+    "minutes": 15,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "ba-cidade-baixa-lacerda",
+    "title": "Salvador: Lower City & Lacerda Lift",
+    "place": "Salvador",
+    "region": "brazil-northeast",
+    "stops": 7,
+    "minutes": 17,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "ba-pelourinho",
+    "title": "Pelourinho & Terreiro de Jesus, Salvador",
+    "place": "Salvador",
+    "region": "brazil-northeast",
+    "stops": 9,
+    "minutes": 18,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "ce-jericoacoara",
+    "title": "Jericoacoara",
+    "place": "Jericoacoara, Ceará",
+    "region": "brazil-northeast",
+    "stops": 8,
+    "minutes": 13,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "ma-lencois-atins-santo-amaro",
+    "title": "Lençóis Maranhenses: Atins & Santo Amaro",
+    "place": "Santo Amaro do Maranhão",
+    "region": "brazil-northeast",
+    "stops": 5,
+    "minutes": 13,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "ma-lencois-barreirinhas",
+    "title": "Lençóis Maranhenses from Barreirinhas",
+    "place": "Barreirinhas, Maranhão",
+    "region": "brazil-northeast",
+    "stops": 6,
+    "minutes": 12,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "ma-sao-luis",
+    "title": "São Luís Historic Centre",
+    "place": "São Luís",
+    "region": "brazil-northeast",
+    "stops": 8,
+    "minutes": 18,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "pe-fernando-de-noronha",
+    "title": "Fernando de Noronha",
+    "place": "Fernando de Noronha",
+    "region": "brazil-northeast",
+    "stops": 8,
+    "minutes": 15,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "pe-olinda",
+    "title": "Olinda Historic Centre",
+    "place": "Olinda",
+    "region": "brazil-northeast",
+    "stops": 8,
+    "minutes": 23,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "pe-recife-antigo",
+    "title": "Recife Antigo",
+    "place": "Recife",
+    "region": "brazil-northeast",
+    "stops": 6,
+    "minutes": 14,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "pi-serra-da-capivara-circuits",
+    "title": "Serra da Capivara",
+    "place": "São Raimundo Nonato, Piauí",
+    "region": "brazil-northeast",
+    "stops": 6,
+    "minutes": 12,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "se-sao-cristovao",
+    "title": "São Cristóvão, Sergipe",
+    "place": "São Cristóvão, Sergipe",
+    "region": "brazil-northeast",
+    "stops": 6,
+    "minutes": 13,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "am-anavilhanas",
+    "title": "Anavilhanas & Novo Airão",
+    "place": "Novo Airão, Amazonas",
+    "region": "brazil-north",
+    "stops": 6,
+    "minutes": 16,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "am-manaus-centre",
+    "title": "Manaus Historic Centre",
+    "place": "Manaus",
+    "region": "brazil-north",
+    "stops": 6,
+    "minutes": 13,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "am-meeting-of-waters",
+    "title": "Meeting of the Waters, Manaus",
+    "place": "Manaus",
+    "region": "brazil-north",
+    "stops": 6,
+    "minutes": 11,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "am-teatro-amazonas",
+    "title": "Teatro Amazonas, Manaus",
+    "place": "Manaus",
+    "region": "brazil-north",
+    "stops": 6,
+    "minutes": 14,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "pa-alter-do-chao",
+    "title": "Alter do Chão & Santarém",
+    "place": "Santarém, Pará",
+    "region": "brazil-north",
+    "stops": 9,
+    "minutes": 21,
+    "price": 3.99,
+    "priceLabel": "€3.99",
+    "prices": {
+      "EUR": 3.99,
+      "USD": 3.99,
+      "GBP": 3.49,
+      "ZAR": 79.99
+    }
+  },
+  {
+    "id": "pa-cidade-velha",
+    "title": "Belém Old Town (Cidade Velha)",
+    "place": "Belém",
+    "region": "brazil-north",
+    "stops": 6,
+    "minutes": 14,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "pa-teatro-da-paz",
+    "title": "Theatro da Paz & Praça da República",
+    "place": "Belém",
+    "region": "brazil-north",
+    "stops": 8,
+    "minutes": 19,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "pa-ver-o-peso",
+    "title": "Ver-o-Peso, Belém",
+    "place": "Belém",
+    "region": "brazil-north",
+    "stops": 7,
+    "minutes": 11,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "df-alvorada-jk",
+    "title": "Brasília: Alvorada, JK Bridge & Lake",
+    "place": "Brasília",
+    "region": "brazil-centre-west",
+    "stops": 6,
+    "minutes": 14,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "df-catedral-esplanada",
+    "title": "Brasília: Cathedral & Esplanade",
+    "place": "Brasília",
+    "region": "brazil-centre-west",
+    "stops": 7,
+    "minutes": 16,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "df-plano-piloto",
+    "title": "Brasília: Plano Piloto & TV Tower",
+    "place": "Brasília",
+    "region": "brazil-centre-west",
+    "stops": 6,
+    "minutes": 14,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "df-tres-poderes",
+    "title": "Brasília: Three Powers Square",
+    "place": "Brasília",
+    "region": "brazil-centre-west",
+    "stops": 9,
+    "minutes": 16,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "go-chapada-veadeiros-saltos",
+    "title": "Chapada dos Veadeiros",
+    "place": "Alto Paraíso de Goiás",
+    "region": "brazil-centre-west",
+    "stops": 7,
+    "minutes": 12,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "go-cidade-de-goias",
+    "title": "Cidade de Goiás",
+    "place": "Goiás, Goiás",
+    "region": "brazil-centre-west",
+    "stops": 9,
+    "minutes": 17,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "ms-pantanal-south",
+    "title": "Pantanal South",
+    "place": "Miranda & Corumbá, Mato Grosso do Sul",
+    "region": "brazil-centre-west",
+    "stops": 6,
+    "minutes": 10,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "mt-pantanal-north",
+    "title": "Pantanal North",
+    "place": "Poconé, Mato Grosso",
+    "region": "brazil-centre-west",
+    "stops": 6,
+    "minutes": 10,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  }
+]
