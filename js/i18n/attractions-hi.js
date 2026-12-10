@@ -3275,5 +3275,523 @@ window.EARWISE_ATTRACTIONS = [
   "country": "क्रोएशिया",
   "href": "/hi/zagreb-upper-town/",
   "q": "zagreb upper town croatia zagreb upper town ज़ाग्रेब का ऊपरी शहर क्रोएशिया"
+ },
+ {
+  "title": "कोंगोन्यास: बोम जेसुस दि मातोसिन्योस का तीर्थ",
+  "place": "Congonhas, Minas Gerais",
+  "country": "ब्राज़ील",
+  "href": "/hi/mg-congonhas/",
+  "q": "congonhas sanctuary of bom jesus minas gerais brazil congonhas: sanctuary of bom jesus कोंगोन्यास: बोम जेसुस दि मातोसिन्योस का तीर्थ ब्राज़ील"
+ },
+ {
+  "title": "दियामांतीना",
+  "place": "Diamantina, Minas Gerais",
+  "country": "ब्राज़ील",
+  "href": "/hi/mg-diamantina/",
+  "q": "diamantina minas gerais brazil diamantina दियामांतीना ब्राज़ील"
+ },
+ {
+  "title": "इन्योतिम, ब्रुमादिन्यो",
+  "place": "Brumadinho, Minas Gerais",
+  "country": "ब्राज़ील",
+  "href": "/hi/mg-inhotim/",
+  "q": "inhotim brumadinho minas gerais brazil inhotim, brumadinho इन्योतिम, ब्रुमादिन्यो ब्राज़ील"
+ },
+ {
+  "title": "मारियाना",
+  "place": "Mariana, Minas Gerais",
+  "country": "ब्राज़ील",
+  "href": "/hi/mg-mariana/",
+  "q": "mariana minas gerais brazil mariana मारियाना ब्राज़ील"
+ },
+ {
+  "title": "ओरो प्रेतो का ऐतिहासिक केंद्र",
+  "place": "Ouro Preto",
+  "country": "ब्राज़ील",
+  "href": "/hi/mg-ouro-preto-centre/",
+  "q": "ouro preto historic centre brazil ouro preto historic centre ओरो प्रेतो का ऐतिहासिक केंद्र ब्राज़ील"
+ },
+ {
+  "title": "ओउरो प्रेतो के चर्च और अलेजाडिन्यो",
+  "place": "Ouro Preto",
+  "country": "ब्राज़ील",
+  "href": "/hi/mg-ouro-preto-churches/",
+  "q": "ouro preto churches and aleijadinho brazil ouro preto churches & aleijadinho ओउरो प्रेतो के चर्च और अलेजाडिन्यो ब्राज़ील"
+ },
+ {
+  "title": "पंपुल्या का आधुनिक समूह",
+  "place": "Belo Horizonte",
+  "country": "ब्राज़ील",
+  "href": "/hi/mg-pampulha/",
+  "q": "pampulha modern ensemble belo horizonte brazil pampulha modern ensemble पंपुल्या का आधुनिक समूह ब्राज़ील"
+ },
+ {
+  "title": "साओ जोआओ देल-रे का ऐतिहासिक केंद्र",
+  "place": "São João del-Rei",
+  "country": "ब्राज़ील",
+  "href": "/hi/mg-sao-joao-del-rei/",
+  "q": "são joão del-rei historic centre brazil são joão del-rei historic centre साओ जोआओ देल-रे का ऐतिहासिक केंद्र ब्राज़ील"
+ },
+ {
+  "title": "तिरादेंतिस",
+  "place": "Tiradentes, Minas Gerais",
+  "country": "ब्राज़ील",
+  "href": "/hi/mg-tiradentes/",
+  "q": "tiradentes minas gerais brazil tiradentes तिरादेंतिस ब्राज़ील"
+ },
+ {
+  "title": "सीतियो रोबेर्तो बुर्ले मार्क्स",
+  "place": "Rio de Janeiro",
+  "country": "ब्राज़ील",
+  "href": "/hi/rio-burle-marx-site/",
+  "q": "sítio roberto burle marx rio de janeiro brazil sítio roberto burle marx सीतियो रोबेर्तो बुर्ले मार्क्स ब्राज़ील"
+ },
+ {
+  "title": "क्राइस्ट द रिडीमर और कोर्कोवादो",
+  "place": "Rio de Janeiro",
+  "country": "ब्राज़ील",
+  "href": "/hi/rio-christ-redeemer-corcovado/",
+  "q": "christ the redeemer and corcovado rio de janeiro brazil christ the redeemer & corcovado क्राइस्ट द रिडीमर और कोर्कोवादो ब्राज़ील"
+ },
+ {
+  "title": "कन्फ़ेइतारिया कोलोम्बो, रियो दे जनेरो",
+  "place": "Rio de Janeiro",
+  "country": "ब्राज़ील",
+  "href": "/hi/rio-confeitaria-colombo-centro/",
+  "q": "confeitaria colombo rio de janeiro brazil confeitaria colombo, rio कन्फ़ेइतारिया कोलोम्बो, रियो दे जनेरो ब्राज़ील"
+ },
+ {
+  "title": "कोपाकाबाना और लेमी",
+  "place": "Rio de Janeiro",
+  "country": "ब्राज़ील",
+  "href": "/hi/rio-copacabana-leme/",
+  "q": "copacabana and leme rio de janeiro brazil copacabana & leme कोपाकाबाना और लेमी ब्राज़ील"
+ },
+ {
+  "title": "एस्कादारिया सेलारोन",
+  "place": "Rio de Janeiro",
+  "country": "ब्राज़ील",
+  "href": "/hi/rio-escadaria-selaron/",
+  "q": "selarón steps rio de janeiro brazil selarón steps एस्कादारिया सेलारोन ब्राज़ील"
+ },
+ {
+  "title": "इपानेमा, अर्पोआदोर और लेब्लों",
+  "place": "Rio de Janeiro",
+  "country": "ब्राज़ील",
+  "href": "/hi/rio-ipanema-arpoador-leblon/",
+  "q": "ipanema arpoador and leblon rio de janeiro brazil ipanema, arpoador & leblon इपानेमा, अर्पोआदोर और लेब्लों ब्राज़ील"
+ },
+ {
+  "title": "जार्दिम बोतानिको",
+  "place": "Rio de Janeiro",
+  "country": "ब्राज़ील",
+  "href": "/hi/rio-jardim-botanico/",
+  "q": "rio botanical garden de janeiro brazil rio botanical garden जार्दिम बोतानिको ब्राज़ील"
+ },
+ {
+  "title": "लापा और आर्कोस दा लापा",
+  "place": "Rio de Janeiro",
+  "country": "ब्राज़ील",
+  "href": "/hi/rio-lapa-arcos/",
+  "q": "lapa and the arcos da rio de janeiro brazil lapa & the arcos da lapa लापा और आर्कोस दा लापा ब्राज़ील"
+ },
+ {
+  "title": "मारकाना स्टेडियम",
+  "place": "Rio de Janeiro",
+  "country": "ब्राज़ील",
+  "href": "/hi/rio-maracana/",
+  "q": "maracanã stadium rio de janeiro brazil maracanã stadium मारकाना स्टेडियम ब्राज़ील"
+ },
+ {
+  "title": "म्यूज़ेउ दो अमान्या और पोर्तो मारावीलिया",
+  "place": "Rio de Janeiro",
+  "country": "ब्राज़ील",
+  "href": "/hi/rio-museu-do-amanha-porto/",
+  "q": "museu do amanhã and porto maravilha rio de janeiro brazil museu do amanhã & porto maravilha म्यूज़ेउ दो अमान्या और पोर्तो मारावीलिया ब्राज़ील"
+ },
+ {
+  "title": "निटेरोई, मैक और कामिन्हो नीमेयर",
+  "place": "Niterói",
+  "country": "ब्राज़ील",
+  "href": "/hi/rio-niteroi-mac-niemeyer/",
+  "q": "niterói mac and caminho niemeyer brazil niterói: mac & caminho niemeyer निटेरोई, मैक और कामिन्हो नीमेयर ब्राज़ील"
+ },
+ {
+  "title": "पार्की लाजी",
+  "place": "Rio de Janeiro",
+  "country": "ब्राज़ील",
+  "href": "/hi/rio-parque-lage/",
+  "q": "parque lage rio de janeiro brazil parque lage पार्की लाजी ब्राज़ील"
+ },
+ {
+  "title": "प्रासा पंद्रह और शाही रियो",
+  "place": "Rio de Janeiro",
+  "country": "ब्राज़ील",
+  "href": "/hi/rio-praca-xv-imperial-centre/",
+  "q": "praça xv and imperial rio de janeiro brazil praça xv & imperial rio प्रासा पंद्रह और शाही रियो ब्राज़ील"
+ },
+ {
+  "title": "सांता तेरेसा और बोंदे ट्राम",
+  "place": "Rio de Janeiro",
+  "country": "ब्राज़ील",
+  "href": "/hi/rio-santa-teresa/",
+  "q": "santa teresa and the bonde rio de janeiro brazil santa teresa & the bonde सांता तेरेसा और बोंदे ट्राम ब्राज़ील"
+ },
+ {
+  "title": "शुगरलोफ़ पर्वत और उर्का",
+  "place": "Rio de Janeiro",
+  "country": "ब्राज़ील",
+  "href": "/hi/rio-sugarloaf-urca/",
+  "q": "sugarloaf mountain and urca rio de janeiro brazil sugarloaf mountain & urca शुगरलोफ़ पर्वत और उर्का ब्राज़ील"
+ },
+ {
+  "title": "तेआत्रो म्यूनिसिपाल और सिनेलांदिया",
+  "place": "Rio de Janeiro",
+  "country": "ब्राज़ील",
+  "href": "/hi/rio-theatro-municipal-cinelandia/",
+  "q": "theatro municipal and cinelândia rio de janeiro brazil theatro municipal & cinelândia तेआत्रो म्यूनिसिपाल और सिनेलांदिया ब्राज़ील"
+ },
+ {
+  "title": "राष्ट्रीय उद्यान तिजुका",
+  "place": "Rio de Janeiro",
+  "country": "ब्राज़ील",
+  "href": "/hi/rio-tijuca-forest/",
+  "q": "tijuca national park rio de janeiro brazil tijuca national park राष्ट्रीय उद्यान तिजुका ब्राज़ील"
+ },
+ {
+  "title": "काइस दू वालोंगु",
+  "place": "Rio de Janeiro",
+  "country": "ब्राज़ील",
+  "href": "/hi/rio-valongo-little-africa/",
+  "q": "valongo wharf and little africa rio de janeiro brazil valongo wharf & little africa काइस दू वालोंगु ब्राज़ील"
+ },
+ {
+  "title": "इल्हा ग्रांदि: अब्राओ",
+  "place": "Ilha Grande, Rio de Janeiro",
+  "country": "ब्राज़ील",
+  "href": "/hi/rj-ilha-grande-abraao/",
+  "q": "ilha grande abraão and lopes mendes rio de janeiro brazil ilha grande: abraão & lopes mendes इल्हा ग्रांदि: अब्राओ ब्राज़ील"
+ },
+ {
+  "title": "पाराती ऐतिहासिक केंद्र",
+  "place": "Paraty",
+  "country": "ब्राज़ील",
+  "href": "/hi/rj-paraty-historic-centre/",
+  "q": "paraty historic centre brazil paraty historic centre पाराती ऐतिहासिक केंद्र ब्राज़ील"
+ },
+ {
+  "title": "पेत्रोपोलिस",
+  "place": "Petrópolis",
+  "country": "ब्राज़ील",
+  "href": "/hi/rj-petropolis-imperial/",
+  "q": "petrópolis imperial city brazil petrópolis: imperial city पेत्रोपोलिस ब्राज़ील"
+ },
+ {
+  "title": "अपारेसीदा",
+  "place": "Aparecida, São Paulo",
+  "country": "ब्राज़ील",
+  "href": "/hi/sp-aparecida/",
+  "q": "aparecida national shrine são paulo brazil aparecida national shrine अपारेसीदा ब्राज़ील"
+ },
+ {
+  "title": "अवेनिदा पाउलिस्ता",
+  "place": "São Paulo",
+  "country": "ब्राज़ील",
+  "href": "/hi/sp-avenida-paulista/",
+  "q": "avenida paulista são paulo brazil avenida paulista अवेनिदा पाउलिस्ता ब्राज़ील"
+ },
+ {
+  "title": "बेकु दु बात्मान और विला मादालेना, स्ट्रीट आर्ट",
+  "place": "São Paulo",
+  "country": "ब्राज़ील",
+  "href": "/hi/sp-beco-do-batman/",
+  "q": "beco do batman and vila madalena são paulo brazil beco do batman & vila madalena बेकु दु बात्मान और विला मादालेना, स्ट्रीट आर्ट ब्राज़ील"
+ },
+ {
+  "title": "इबिरापुएरा पार्क, साओ पाउलो",
+  "place": "São Paulo",
+  "country": "ब्राज़ील",
+  "href": "/hi/sp-ibirapuera/",
+  "q": "ibirapuera park são paulo brazil ibirapuera park, são paulo इबिरापुएरा पार्क, साओ पाउलो ब्राज़ील"
+ },
+ {
+  "title": "लिबेरदादे, जापानी मुहल्ला, साओ पाउलो",
+  "place": "São Paulo",
+  "country": "ब्राज़ील",
+  "href": "/hi/sp-liberdade/",
+  "q": "liberdade são paulo brazil liberdade, são paulo लिबेरदादे, जापानी मुहल्ला, साओ पाउलो ब्राज़ील"
+ },
+ {
+  "title": "मास्प, साओ पाउलो कला संग्रहालय",
+  "place": "São Paulo",
+  "country": "ब्राज़ील",
+  "href": "/hi/sp-masp/",
+  "q": "masp são paulo museum of art brazil masp, são paulo museum of art मास्प, साओ पाउलो कला संग्रहालय ब्राज़ील"
+ },
+ {
+  "title": "मर्कादो म्युनिसिपल पाउलिस्तानो, 1933 का मर्काडाओ",
+  "place": "São Paulo",
+  "country": "ब्राज़ील",
+  "href": "/hi/sp-mercado-municipal/",
+  "q": "mercado municipal são paulo brazil mercado municipal, são paulo मर्कादो म्युनिसिपल पाउलिस्तानो, 1933 का मर्काडाओ ब्राज़ील"
+ },
+ {
+  "title": "लूज़, साओ पाउलो, स्टेशन, बाग़ और पिनाकोतेका",
+  "place": "São Paulo",
+  "country": "ब्राज़ील",
+  "href": "/hi/sp-pinacoteca-luz/",
+  "q": "luz and the pinacoteca são paulo brazil luz & the pinacoteca, são paulo लूज़, साओ पाउलो, स्टेशन, बाग़ और पिनाकोतेका ब्राज़ील"
+ },
+ {
+  "title": "से और पातियो दो कोलेजियो, साओ पाउलो",
+  "place": "São Paulo",
+  "country": "ब्राज़ील",
+  "href": "/hi/sp-se-patio-colegio/",
+  "q": "sé and pátio do colégio são paulo brazil sé & pátio do colégio, são paulo से और पातियो दो कोलेजियो, साओ पाउलो ब्राज़ील"
+ },
+ {
+  "title": "साओ पाउलो का ऐतिहासिक केंद्र",
+  "place": "São Paulo",
+  "country": "ब्राज़ील",
+  "href": "/hi/sp-triangulo-centro/",
+  "q": "são paulo historic centre brazil são paulo historic centre साओ पाउलो का ऐतिहासिक केंद्र ब्राज़ील"
+ },
+ {
+  "title": "कुरितिबा का वनस्पति उद्यान: काँच",
+  "place": "Curitiba",
+  "country": "ब्राज़ील",
+  "href": "/hi/pr-curitiba-jardim-botanico/",
+  "q": "curitiba botanical garden brazil curitiba botanical garden कुरितिबा का वनस्पति उद्यान: काँच ब्राज़ील"
+ },
+ {
+  "title": "इगुआज़ू जलप्रपात, अर्जेंटीना की ओर",
+  "place": "Puerto Iguazú, Argentina",
+  "country": "ब्राज़ील",
+  "href": "/hi/pr-iguacu-argentina/",
+  "q": "iguazú falls argentine side puerto argentina brazil iguazú falls, argentine side इगुआज़ू जलप्रपात, अर्जेंटीना की ओर ब्राज़ील"
+ },
+ {
+  "title": "इगुआसू जलप्रपात, ब्राज़ीली ओर",
+  "place": "Foz do Iguaçu",
+  "country": "ब्राज़ील",
+  "href": "/hi/pr-iguacu-brazil/",
+  "q": "iguaçu falls brazilian side foz do brazil iguaçu falls, brazilian side इगुआसू जलप्रपात, ब्राज़ीली ओर ब्राज़ील"
+ },
+ {
+  "title": "ग्रामादो",
+  "place": "Gramado, Rio Grande do Sul",
+  "country": "ब्राज़ील",
+  "href": "/hi/rs-gramado/",
+  "q": "gramado rio grande do sul brazil gramado ग्रामादो ब्राज़ील"
+ },
+ {
+  "title": "साओ मिगेल दास मिसोंएस की जेसुइट खंडहर",
+  "place": "São Miguel das Missões",
+  "country": "ब्राज़ील",
+  "href": "/hi/rs-sao-miguel-missoes/",
+  "q": "são miguel das missões jesuit ruins brazil são miguel das missões jesuit ruins साओ मिगेल दास मिसोंएस की जेसुइट खंडहर ब्राज़ील"
+ },
+ {
+  "title": "सेन्योर दो बोनफिम चर्च और इतापागीपे, साल्वाडोर",
+  "place": "Salvador",
+  "country": "ब्राज़ील",
+  "href": "/hi/ba-bonfim/",
+  "q": "bonfim church and itapagipe salvador brazil bonfim church & itapagipe, salvador सेन्योर दो बोनफिम चर्च और इतापागीपे, साल्वाडोर ब्राज़ील"
+ },
+ {
+  "title": "शापादा दियामांतीना: लेंसोइस और पाई इनासियो",
+  "place": "Lençóis, Bahia",
+  "country": "ब्राज़ील",
+  "href": "/hi/ba-chapada-pai-inacio/",
+  "q": "chapada diamantina lençóis and pai inácio bahia brazil chapada diamantina: lençóis & pai inácio शापादा दियामांतीना: लेंसोइस और पाई इनासियो ब्राज़ील"
+ },
+ {
+  "title": "सल्वाडोर: निचला शहर",
+  "place": "Salvador",
+  "country": "ब्राज़ील",
+  "href": "/hi/ba-cidade-baixa-lacerda/",
+  "q": "salvador lower city and lacerda lift brazil salvador: lower city & lacerda lift सल्वाडोर: निचला शहर ब्राज़ील"
+ },
+ {
+  "title": "पेलौरिन्यो और तेरेइरो दे जेज़ुस, साल्वाडोर",
+  "place": "Salvador",
+  "country": "ब्राज़ील",
+  "href": "/hi/ba-pelourinho/",
+  "q": "pelourinho and terreiro de jesus salvador brazil pelourinho & terreiro de jesus, salvador पेलौरिन्यो और तेरेइरो दे जेज़ुस, साल्वाडोर ब्राज़ील"
+ },
+ {
+  "title": "जेरिकोआकोआरा",
+  "place": "Jericoacoara, Ceará",
+  "country": "ब्राज़ील",
+  "href": "/hi/ce-jericoacoara/",
+  "q": "jericoacoara ceará brazil jericoacoara जेरिकोआकोआरा ब्राज़ील"
+ },
+ {
+  "title": "लेंसोइस मारान्हेंसेस: सैंटो अमारो और अतिंस",
+  "place": "Santo Amaro do Maranhão",
+  "country": "ब्राज़ील",
+  "href": "/hi/ma-lencois-atins-santo-amaro/",
+  "q": "lençóis maranhenses atins and santo amaro do maranhão brazil lençóis maranhenses: atins & santo amaro लेंसोइस मारान्हेंसेस: सैंटो अमारो और अतिंस ब्राज़ील"
+ },
+ {
+  "title": "बारेइरिन्यास से लेंसोइस मारान्हेंसेस",
+  "place": "Barreirinhas, Maranhão",
+  "country": "ब्राज़ील",
+  "href": "/hi/ma-lencois-barreirinhas/",
+  "q": "lençóis maranhenses from barreirinhas maranhão brazil lençóis maranhenses from barreirinhas बारेइरिन्यास से लेंसोइस मारान्हेंसेस ब्राज़ील"
+ },
+ {
+  "title": "साओ लुईस का ऐतिहासिक केंद्र",
+  "place": "São Luís",
+  "country": "ब्राज़ील",
+  "href": "/hi/ma-sao-luis/",
+  "q": "são luís historic centre brazil são luís historic centre साओ लुईस का ऐतिहासिक केंद्र ब्राज़ील"
+ },
+ {
+  "title": "फ़र्नांडो दे नोरोन्हा",
+  "place": "Fernando de Noronha",
+  "country": "ब्राज़ील",
+  "href": "/hi/pe-fernando-de-noronha/",
+  "q": "fernando de noronha brazil fernando de noronha फ़र्नांडो दे नोरोन्हा ब्राज़ील"
+ },
+ {
+  "title": "ओलिंदा का ऐतिहासिक केंद्र",
+  "place": "Olinda",
+  "country": "ब्राज़ील",
+  "href": "/hi/pe-olinda/",
+  "q": "olinda historic centre brazil olinda historic centre ओलिंदा का ऐतिहासिक केंद्र ब्राज़ील"
+ },
+ {
+  "title": "हेसिफ़े आंतिगो",
+  "place": "Recife",
+  "country": "ब्राज़ील",
+  "href": "/hi/pe-recife-antigo/",
+  "q": "recife antigo brazil recife antigo हेसिफ़े आंतिगो ब्राज़ील"
+ },
+ {
+  "title": "सेर्रा दा कापिवारा",
+  "place": "São Raimundo Nonato, Piauí",
+  "country": "ब्राज़ील",
+  "href": "/hi/pi-serra-da-capivara-circuits/",
+  "q": "serra da capivara são raimundo nonato piauí brazil serra da capivara सेर्रा दा कापिवारा ब्राज़ील"
+ },
+ {
+  "title": "साओ क्रिस्तोवाओ, सेरजीपी",
+  "place": "São Cristóvão, Sergipe",
+  "country": "ब्राज़ील",
+  "href": "/hi/se-sao-cristovao/",
+  "q": "são cristóvão sergipe brazil são cristóvão, sergipe साओ क्रिस्तोवाओ, सेरजीपी ब्राज़ील"
+ },
+ {
+  "title": "अनाविल्हानास और नोवो एयराओ",
+  "place": "Novo Airão, Amazonas",
+  "country": "ब्राज़ील",
+  "href": "/hi/am-anavilhanas/",
+  "q": "anavilhanas and novo airão amazonas brazil anavilhanas & novo airão अनाविल्हानास और नोवो एयराओ ब्राज़ील"
+ },
+ {
+  "title": "मनौस: ऐतिहासिक केंद्र",
+  "place": "Manaus",
+  "country": "ब्राज़ील",
+  "href": "/hi/am-manaus-centre/",
+  "q": "manaus historic centre brazil manaus historic centre मनौस: ऐतिहासिक केंद्र ब्राज़ील"
+ },
+ {
+  "title": "जलों का मिलन, मनाउस",
+  "place": "Manaus",
+  "country": "ब्राज़ील",
+  "href": "/hi/am-meeting-of-waters/",
+  "q": "meeting of the waters manaus brazil meeting of the waters, manaus जलों का मिलन, मनाउस ब्राज़ील"
+ },
+ {
+  "title": "तेआत्रो अमेज़ोनास, मानाउस",
+  "place": "Manaus",
+  "country": "ब्राज़ील",
+  "href": "/hi/am-teatro-amazonas/",
+  "q": "teatro amazonas manaus brazil teatro amazonas, manaus तेआत्रो अमेज़ोनास, मानाउस ब्राज़ील"
+ },
+ {
+  "title": "आल्तेर दो शाओ और सांतारेम",
+  "place": "Santarém, Pará",
+  "country": "ब्राज़ील",
+  "href": "/hi/pa-alter-do-chao/",
+  "q": "alter do chão and santarém pará brazil alter do chão & santarém आल्तेर दो शाओ और सांतारेम ब्राज़ील"
+ },
+ {
+  "title": "बेलेम, सिदादे वेल्या: क़िला",
+  "place": "Belém",
+  "country": "ब्राज़ील",
+  "href": "/hi/pa-cidade-velha/",
+  "q": "belém old town (cidade velha) brazil belém old town (cidade velha) बेलेम, सिदादे वेल्या: क़िला ब्राज़ील"
+ },
+ {
+  "title": "तेआत्रो दा पाज़ और प्रासा दा रेपुब्लिका",
+  "place": "Belém",
+  "country": "ब्राज़ील",
+  "href": "/hi/pa-teatro-da-paz/",
+  "q": "theatro da paz and praça república belém brazil theatro da paz & praça da república तेआत्रो दा पाज़ और प्रासा दा रेपुब्लिका ब्राज़ील"
+ },
+ {
+  "title": "वेर-ओ-पेज़ो, बेलेम के लोहे के बाज़ार और गोदियाँ",
+  "place": "Belém",
+  "country": "ब्राज़ील",
+  "href": "/hi/pa-ver-o-peso/",
+  "q": "ver-o-peso belém brazil ver-o-peso, belém वेर-ओ-पेज़ो, बेलेम के लोहे के बाज़ार और गोदियाँ ब्राज़ील"
+ },
+ {
+  "title": "ब्रासीलिया: आल्वोरादा, जेके पुल और झील",
+  "place": "Brasília",
+  "country": "ब्राज़ील",
+  "href": "/hi/df-alvorada-jk/",
+  "q": "brasília alvorada jk bridge and lake brazil brasília: alvorada, jk bridge & lake ब्रासीलिया: आल्वोरादा, जेके पुल और झील ब्राज़ील"
+ },
+ {
+  "title": "ब्रासीलिया: कैथेड्रल और एस्प्लानाडा",
+  "place": "Brasília",
+  "country": "ब्राज़ील",
+  "href": "/hi/df-catedral-esplanada/",
+  "q": "brasília cathedral and esplanade brazil brasília: cathedral & esplanade ब्रासीलिया: कैथेड्रल और एस्प्लानाडा ब्राज़ील"
+ },
+ {
+  "title": "ब्रासीलिया: प्लानो पिलोतो",
+  "place": "Brasília",
+  "country": "ब्राज़ील",
+  "href": "/hi/df-plano-piloto/",
+  "q": "brasília plano piloto and tv tower brazil brasília: plano piloto & tv tower ब्रासीलिया: प्लानो पिलोतो ब्राज़ील"
+ },
+ {
+  "title": "ब्रासीलिया: तीन शक्तियों का चौक और कांग्रेस",
+  "place": "Brasília",
+  "country": "ब्राज़ील",
+  "href": "/hi/df-tres-poderes/",
+  "q": "brasília three powers square brazil brasília: three powers square ब्रासीलिया: तीन शक्तियों का चौक और कांग्रेस ब्राज़ील"
+ },
+ {
+  "title": "शापादा दोस वेदेइरोस",
+  "place": "Alto Paraíso de Goiás",
+  "country": "ब्राज़ील",
+  "href": "/hi/go-chapada-veadeiros-saltos/",
+  "q": "chapada dos veadeiros alto paraíso de goiás brazil chapada dos veadeiros शापादा दोस वेदेइरोस ब्राज़ील"
+ },
+ {
+  "title": "सिदादे दे गोयास",
+  "place": "Goiás, Goiás",
+  "country": "ब्राज़ील",
+  "href": "/hi/go-cidade-de-goias/",
+  "q": "cidade de goiás brazil cidade de goiás सिदादे दे गोयास ब्राज़ील"
+ },
+ {
+  "title": "दक्षिणी पंतानल",
+  "place": "Miranda & Corumbá, Mato Grosso do Sul",
+  "country": "ब्राज़ील",
+  "href": "/hi/ms-pantanal-south/",
+  "q": "pantanal south miranda and corumbá mato grosso do sul brazil pantanal south दक्षिणी पंतानल ब्राज़ील"
+ },
+ {
+  "title": "उत्तरी पंतानल",
+  "place": "Poconé, Mato Grosso",
+  "country": "ब्राज़ील",
+  "href": "/hi/mt-pantanal-north/",
+  "q": "pantanal north poconé mato grosso brazil pantanal north उत्तरी पंतानल ब्राज़ील"
  }
 ];

@@ -3275,5 +3275,523 @@ window.EARWISE_ATTRACTIONS = [
   "country": "クロアチア",
   "href": "/ja/zagreb-upper-town/",
   "q": "zagreb upper town croatia zagreb upper town ザグレブ上町 クロアチア"
+ },
+ {
+  "title": "コンゴーニャス",
+  "place": "Congonhas, Minas Gerais",
+  "country": "ブラジル",
+  "href": "/ja/mg-congonhas/",
+  "q": "congonhas sanctuary of bom jesus minas gerais brazil congonhas: sanctuary of bom jesus コンゴーニャス ブラジル"
+ },
+ {
+  "title": "ディアマンティーナ",
+  "place": "Diamantina, Minas Gerais",
+  "country": "ブラジル",
+  "href": "/ja/mg-diamantina/",
+  "q": "diamantina minas gerais brazil diamantina ディアマンティーナ ブラジル"
+ },
+ {
+  "title": "イノチン、植物園の中の現代アート、ブルマジーニョ",
+  "place": "Brumadinho, Minas Gerais",
+  "country": "ブラジル",
+  "href": "/ja/mg-inhotim/",
+  "q": "inhotim brumadinho minas gerais brazil inhotim, brumadinho イノチン、植物園の中の現代アート、ブルマジーニョ ブラジル"
+ },
+ {
+  "title": "マリアナ",
+  "place": "Mariana, Minas Gerais",
+  "country": "ブラジル",
+  "href": "/ja/mg-mariana/",
+  "q": "mariana minas gerais brazil mariana マリアナ ブラジル"
+ },
+ {
+  "title": "オウロ・プレット歴史地区",
+  "place": "Ouro Preto",
+  "country": "ブラジル",
+  "href": "/ja/mg-ouro-preto-centre/",
+  "q": "ouro preto historic centre brazil ouro preto historic centre オウロ・プレット歴史地区 ブラジル"
+ },
+ {
+  "title": "オウロ・プレットの教会群とアレイジャジーニョ",
+  "place": "Ouro Preto",
+  "country": "ブラジル",
+  "href": "/ja/mg-ouro-preto-churches/",
+  "q": "ouro preto churches and aleijadinho brazil ouro preto churches & aleijadinho オウロ・プレットの教会群とアレイジャジーニョ ブラジル"
+ },
+ {
+  "title": "パンプーリャ近代建築群",
+  "place": "Belo Horizonte",
+  "country": "ブラジル",
+  "href": "/ja/mg-pampulha/",
+  "q": "pampulha modern ensemble belo horizonte brazil pampulha modern ensemble パンプーリャ近代建築群 ブラジル"
+ },
+ {
+  "title": "サン・ジョアン・デル・レイ歴史地区",
+  "place": "São João del-Rei",
+  "country": "ブラジル",
+  "href": "/ja/mg-sao-joao-del-rei/",
+  "q": "são joão del-rei historic centre brazil são joão del-rei historic centre サン・ジョアン・デル・レイ歴史地区 ブラジル"
+ },
+ {
+  "title": "チラデンテス",
+  "place": "Tiradentes, Minas Gerais",
+  "country": "ブラジル",
+  "href": "/ja/mg-tiradentes/",
+  "q": "tiradentes minas gerais brazil tiradentes チラデンテス ブラジル"
+ },
+ {
+  "title": "シチオ・ロベルト・ブルレ・マルクス",
+  "place": "Rio de Janeiro",
+  "country": "ブラジル",
+  "href": "/ja/rio-burle-marx-site/",
+  "q": "sítio roberto burle marx rio de janeiro brazil sítio roberto burle marx シチオ・ロベルト・ブルレ・マルクス ブラジル"
+ },
+ {
+  "title": "コルコバードのキリスト像",
+  "place": "Rio de Janeiro",
+  "country": "ブラジル",
+  "href": "/ja/rio-christ-redeemer-corcovado/",
+  "q": "christ the redeemer and corcovado rio de janeiro brazil christ the redeemer & corcovado コルコバードのキリスト像 ブラジル"
+ },
+ {
+  "title": "コンフェイタリア・コロンボとゴンサルヴェス・ディアス通り、リオ・デ・ジャネイロ",
+  "place": "Rio de Janeiro",
+  "country": "ブラジル",
+  "href": "/ja/rio-confeitaria-colombo-centro/",
+  "q": "confeitaria colombo rio de janeiro brazil confeitaria colombo, rio コンフェイタリア・コロンボとゴンサルヴェス・ディアス通り、リオ・デ・ジャネイロ ブラジル"
+ },
+ {
+  "title": "コパカバーナとレミ",
+  "place": "Rio de Janeiro",
+  "country": "ブラジル",
+  "href": "/ja/rio-copacabana-leme/",
+  "q": "copacabana and leme rio de janeiro brazil copacabana & leme コパカバーナとレミ ブラジル"
+ },
+ {
+  "title": "エスカダリア・セラロン",
+  "place": "Rio de Janeiro",
+  "country": "ブラジル",
+  "href": "/ja/rio-escadaria-selaron/",
+  "q": "selarón steps rio de janeiro brazil selarón steps エスカダリア・セラロン ブラジル"
+ },
+ {
+  "title": "イパネマ、アルポアドール、レブロン",
+  "place": "Rio de Janeiro",
+  "country": "ブラジル",
+  "href": "/ja/rio-ipanema-arpoador-leblon/",
+  "q": "ipanema arpoador and leblon rio de janeiro brazil ipanema, arpoador & leblon イパネマ、アルポアドール、レブロン ブラジル"
+ },
+ {
+  "title": "ジャルジン・ボタニコ",
+  "place": "Rio de Janeiro",
+  "country": "ブラジル",
+  "href": "/ja/rio-jardim-botanico/",
+  "q": "rio botanical garden de janeiro brazil rio botanical garden ジャルジン・ボタニコ ブラジル"
+ },
+ {
+  "title": "ラパとラパの水道橋",
+  "place": "Rio de Janeiro",
+  "country": "ブラジル",
+  "href": "/ja/rio-lapa-arcos/",
+  "q": "lapa and the arcos da rio de janeiro brazil lapa & the arcos da lapa ラパとラパの水道橋 ブラジル"
+ },
+ {
+  "title": "マラカナン・スタジアム",
+  "place": "Rio de Janeiro",
+  "country": "ブラジル",
+  "href": "/ja/rio-maracana/",
+  "q": "maracanã stadium rio de janeiro brazil maracanã stadium マラカナン・スタジアム ブラジル"
+ },
+ {
+  "title": "明日の博物館とポルト・マラビリャ",
+  "place": "Rio de Janeiro",
+  "country": "ブラジル",
+  "href": "/ja/rio-museu-do-amanha-porto/",
+  "q": "museu do amanhã and porto maravilha rio de janeiro brazil museu do amanhã & porto maravilha 明日の博物館とポルト・マラビリャ ブラジル"
+ },
+ {
+  "title": "ニテロイ、マックとカミーニョ・ニーマイヤー",
+  "place": "Niterói",
+  "country": "ブラジル",
+  "href": "/ja/rio-niteroi-mac-niemeyer/",
+  "q": "niterói mac and caminho niemeyer brazil niterói: mac & caminho niemeyer ニテロイ、マックとカミーニョ・ニーマイヤー ブラジル"
+ },
+ {
+  "title": "パルキ・ラージ",
+  "place": "Rio de Janeiro",
+  "country": "ブラジル",
+  "href": "/ja/rio-parque-lage/",
+  "q": "parque lage rio de janeiro brazil parque lage パルキ・ラージ ブラジル"
+ },
+ {
+  "title": "プラッサ・キンゼと帝政時代のリオ",
+  "place": "Rio de Janeiro",
+  "country": "ブラジル",
+  "href": "/ja/rio-praca-xv-imperial-centre/",
+  "q": "praça xv and imperial rio de janeiro brazil praça xv & imperial rio プラッサ・キンゼと帝政時代のリオ ブラジル"
+ },
+ {
+  "title": "サンタ・テレーザとボンデ",
+  "place": "Rio de Janeiro",
+  "country": "ブラジル",
+  "href": "/ja/rio-santa-teresa/",
+  "q": "santa teresa and the bonde rio de janeiro brazil santa teresa & the bonde サンタ・テレーザとボンデ ブラジル"
+ },
+ {
+  "title": "シュガーローフ山とウルカ",
+  "place": "Rio de Janeiro",
+  "country": "ブラジル",
+  "href": "/ja/rio-sugarloaf-urca/",
+  "q": "sugarloaf mountain and urca rio de janeiro brazil sugarloaf mountain & urca シュガーローフ山とウルカ ブラジル"
+ },
+ {
+  "title": "テアトロ・ムニシパルとシネランジア",
+  "place": "Rio de Janeiro",
+  "country": "ブラジル",
+  "href": "/ja/rio-theatro-municipal-cinelandia/",
+  "q": "theatro municipal and cinelândia rio de janeiro brazil theatro municipal & cinelândia テアトロ・ムニシパルとシネランジア ブラジル"
+ },
+ {
+  "title": "チジュカ国立公園",
+  "place": "Rio de Janeiro",
+  "country": "ブラジル",
+  "href": "/ja/rio-tijuca-forest/",
+  "q": "tijuca national park rio de janeiro brazil tijuca national park チジュカ国立公園 ブラジル"
+ },
+ {
+  "title": "カイス・ド・ヴァロンゴ、ペドラ・ド・サル",
+  "place": "Rio de Janeiro",
+  "country": "ブラジル",
+  "href": "/ja/rio-valongo-little-africa/",
+  "q": "valongo wharf and little africa rio de janeiro brazil valongo wharf & little africa カイス・ド・ヴァロンゴ、ペドラ・ド・サル ブラジル"
+ },
+ {
+  "title": "イーリャ・グランジ：アブラオン",
+  "place": "Ilha Grande, Rio de Janeiro",
+  "country": "ブラジル",
+  "href": "/ja/rj-ilha-grande-abraao/",
+  "q": "ilha grande abraão and lopes mendes rio de janeiro brazil ilha grande: abraão & lopes mendes イーリャ・グランジ：アブラオン ブラジル"
+ },
+ {
+  "title": "パラチ歴史地区",
+  "place": "Paraty",
+  "country": "ブラジル",
+  "href": "/ja/rj-paraty-historic-centre/",
+  "q": "paraty historic centre brazil paraty historic centre パラチ歴史地区 ブラジル"
+ },
+ {
+  "title": "ペトロポリス",
+  "place": "Petrópolis",
+  "country": "ブラジル",
+  "href": "/ja/rj-petropolis-imperial/",
+  "q": "petrópolis imperial city brazil petrópolis: imperial city ペトロポリス ブラジル"
+ },
+ {
+  "title": "アパレシーダ",
+  "place": "Aparecida, São Paulo",
+  "country": "ブラジル",
+  "href": "/ja/sp-aparecida/",
+  "q": "aparecida national shrine são paulo brazil aparecida national shrine アパレシーダ ブラジル"
+ },
+ {
+  "title": "アベニーダ・パウリスタ",
+  "place": "São Paulo",
+  "country": "ブラジル",
+  "href": "/ja/sp-avenida-paulista/",
+  "q": "avenida paulista são paulo brazil avenida paulista アベニーダ・パウリスタ ブラジル"
+ },
+ {
+  "title": "ベコ・ド・バットマンとヴィラ・マダレナ、ストリートアート、階段",
+  "place": "São Paulo",
+  "country": "ブラジル",
+  "href": "/ja/sp-beco-do-batman/",
+  "q": "beco do batman and vila madalena são paulo brazil beco do batman & vila madalena ベコ・ド・バットマンとヴィラ・マダレナ、ストリートアート、階段 ブラジル"
+ },
+ {
+  "title": "イビラプエラ公園、1954年に生まれたサンパウロのモダニズムの公園",
+  "place": "São Paulo",
+  "country": "ブラジル",
+  "href": "/ja/sp-ibirapuera/",
+  "q": "ibirapuera park são paulo brazil ibirapuera park, são paulo イビラプエラ公園、1954年に生まれたサンパウロのモダニズムの公園 ブラジル"
+ },
+ {
+  "title": "リベルダージ、日本人街、サンパウロ",
+  "place": "São Paulo",
+  "country": "ブラジル",
+  "href": "/ja/sp-liberdade/",
+  "q": "liberdade são paulo brazil liberdade, são paulo リベルダージ、日本人街、サンパウロ ブラジル"
+ },
+ {
+  "title": "マスプ、サンパウロ美術館",
+  "place": "São Paulo",
+  "country": "ブラジル",
+  "href": "/ja/sp-masp/",
+  "q": "masp são paulo museum of art brazil masp, são paulo museum of art マスプ、サンパウロ美術館 ブラジル"
+ },
+ {
+  "title": "パウリスタ市営市場、1933年のメルカダン",
+  "place": "São Paulo",
+  "country": "ブラジル",
+  "href": "/ja/sp-mercado-municipal/",
+  "q": "mercado municipal são paulo brazil mercado municipal, são paulo パウリスタ市営市場、1933年のメルカダン ブラジル"
+ },
+ {
+  "title": "ルス、サンパウロ、駅、庭園、ピナコテーカ",
+  "place": "São Paulo",
+  "country": "ブラジル",
+  "href": "/ja/sp-pinacoteca-luz/",
+  "q": "luz and the pinacoteca são paulo brazil luz & the pinacoteca, são paulo ルス、サンパウロ、駅、庭園、ピナコテーカ ブラジル"
+ },
+ {
+  "title": "セ大聖堂とパチオ・ド・コレジオ：サンパウロの始まった場所",
+  "place": "São Paulo",
+  "country": "ブラジル",
+  "href": "/ja/sp-se-patio-colegio/",
+  "q": "sé and pátio do colégio são paulo brazil sé & pátio do colégio, são paulo セ大聖堂とパチオ・ド・コレジオ：サンパウロの始まった場所 ブラジル"
+ },
+ {
+  "title": "サンパウロ歴史地区",
+  "place": "São Paulo",
+  "country": "ブラジル",
+  "href": "/ja/sp-triangulo-centro/",
+  "q": "são paulo historic centre brazil são paulo historic centre サンパウロ歴史地区 ブラジル"
+ },
+ {
+  "title": "クリチバ植物園",
+  "place": "Curitiba",
+  "country": "ブラジル",
+  "href": "/ja/pr-curitiba-jardim-botanico/",
+  "q": "curitiba botanical garden brazil curitiba botanical garden クリチバ植物園 ブラジル"
+ },
+ {
+  "title": "イグアスの滝、アルゼンチン側、イグアス国立公園",
+  "place": "Puerto Iguazú, Argentina",
+  "country": "ブラジル",
+  "href": "/ja/pr-iguacu-argentina/",
+  "q": "iguazú falls argentine side puerto argentina brazil iguazú falls, argentine side イグアスの滝、アルゼンチン側、イグアス国立公園 ブラジル"
+ },
+ {
+  "title": "イグアスの滝、ブラジル側",
+  "place": "Foz do Iguaçu",
+  "country": "ブラジル",
+  "href": "/ja/pr-iguacu-brazil/",
+  "q": "iguaçu falls brazilian side foz do brazil iguaçu falls, brazilian side イグアスの滝、ブラジル側 ブラジル"
+ },
+ {
+  "title": "グラマード",
+  "place": "Gramado, Rio Grande do Sul",
+  "country": "ブラジル",
+  "href": "/ja/rs-gramado/",
+  "q": "gramado rio grande do sul brazil gramado グラマード ブラジル"
+ },
+ {
+  "title": "サン・ミゲル・ダス・ミソンエスのイエズス会遺跡",
+  "place": "São Miguel das Missões",
+  "country": "ブラジル",
+  "href": "/ja/rs-sao-miguel-missoes/",
+  "q": "são miguel das missões jesuit ruins brazil são miguel das missões jesuit ruins サン・ミゲル・ダス・ミソンエスのイエズス会遺跡 ブラジル"
+ },
+ {
+  "title": "ボンフィン教会とイタパジペ、サルバドール",
+  "place": "Salvador",
+  "country": "ブラジル",
+  "href": "/ja/ba-bonfim/",
+  "q": "bonfim church and itapagipe salvador brazil bonfim church & itapagipe, salvador ボンフィン教会とイタパジペ、サルバドール ブラジル"
+ },
+ {
+  "title": "シャパーダ・ジアマンチーナ：レンソイスとモーロ・ド・パイ・イナシオ",
+  "place": "Lençóis, Bahia",
+  "country": "ブラジル",
+  "href": "/ja/ba-chapada-pai-inacio/",
+  "q": "chapada diamantina lençóis and pai inácio bahia brazil chapada diamantina: lençóis & pai inácio シャパーダ・ジアマンチーナ：レンソイスとモーロ・ド・パイ・イナシオ ブラジル"
+ },
+ {
+  "title": "サルバドール：下町",
+  "place": "Salvador",
+  "country": "ブラジル",
+  "href": "/ja/ba-cidade-baixa-lacerda/",
+  "q": "salvador lower city and lacerda lift brazil salvador: lower city & lacerda lift サルバドール：下町 ブラジル"
+ },
+ {
+  "title": "ペロウリーニョとテヘイロ・ジ・ジェズス、サルヴァドール",
+  "place": "Salvador",
+  "country": "ブラジル",
+  "href": "/ja/ba-pelourinho/",
+  "q": "pelourinho and terreiro de jesus salvador brazil pelourinho & terreiro de jesus, salvador ペロウリーニョとテヘイロ・ジ・ジェズス、サルヴァドール ブラジル"
+ },
+ {
+  "title": "ジェリコアコアラ",
+  "place": "Jericoacoara, Ceará",
+  "country": "ブラジル",
+  "href": "/ja/ce-jericoacoara/",
+  "q": "jericoacoara ceará brazil jericoacoara ジェリコアコアラ ブラジル"
+ },
+ {
+  "title": "レンソイス・マラニャンセス：サントアマロとアチンス",
+  "place": "Santo Amaro do Maranhão",
+  "country": "ブラジル",
+  "href": "/ja/ma-lencois-atins-santo-amaro/",
+  "q": "lençóis maranhenses atins and santo amaro do maranhão brazil lençóis maranhenses: atins & santo amaro レンソイス・マラニャンセス：サントアマロとアチンス ブラジル"
+ },
+ {
+  "title": "バヘイリーニャスから行くレンソイス・マラニャンセス",
+  "place": "Barreirinhas, Maranhão",
+  "country": "ブラジル",
+  "href": "/ja/ma-lencois-barreirinhas/",
+  "q": "lençóis maranhenses from barreirinhas maranhão brazil lençóis maranhenses from barreirinhas バヘイリーニャスから行くレンソイス・マラニャンセス ブラジル"
+ },
+ {
+  "title": "サンルイスの歴史地区",
+  "place": "São Luís",
+  "country": "ブラジル",
+  "href": "/ja/ma-sao-luis/",
+  "q": "são luís historic centre brazil são luís historic centre サンルイスの歴史地区 ブラジル"
+ },
+ {
+  "title": "フェルナンド・デ・ノローニャ",
+  "place": "Fernando de Noronha",
+  "country": "ブラジル",
+  "href": "/ja/pe-fernando-de-noronha/",
+  "q": "fernando de noronha brazil fernando de noronha フェルナンド・デ・ノローニャ ブラジル"
+ },
+ {
+  "title": "オリンダ歴史地区",
+  "place": "Olinda",
+  "country": "ブラジル",
+  "href": "/ja/pe-olinda/",
+  "q": "olinda historic centre brazil olinda historic centre オリンダ歴史地区 ブラジル"
+ },
+ {
+  "title": "レシフェ・アンチゴ",
+  "place": "Recife",
+  "country": "ブラジル",
+  "href": "/ja/pe-recife-antigo/",
+  "q": "recife antigo brazil recife antigo レシフェ・アンチゴ ブラジル"
+ },
+ {
+  "title": "セーハ・ダ・カピバラ",
+  "place": "São Raimundo Nonato, Piauí",
+  "country": "ブラジル",
+  "href": "/ja/pi-serra-da-capivara-circuits/",
+  "q": "serra da capivara são raimundo nonato piauí brazil serra da capivara セーハ・ダ・カピバラ ブラジル"
+ },
+ {
+  "title": "サン・クリストヴァン：サン・フランシスコ広場とセルジッペの旧都",
+  "place": "São Cristóvão, Sergipe",
+  "country": "ブラジル",
+  "href": "/ja/se-sao-cristovao/",
+  "q": "são cristóvão sergipe brazil são cristóvão, sergipe サン・クリストヴァン：サン・フランシスコ広場とセルジッペの旧都 ブラジル"
+ },
+ {
+  "title": "アナヴィリャーナスとノヴォ・アイラオ",
+  "place": "Novo Airão, Amazonas",
+  "country": "ブラジル",
+  "href": "/ja/am-anavilhanas/",
+  "q": "anavilhanas and novo airão amazonas brazil anavilhanas & novo airão アナヴィリャーナスとノヴォ・アイラオ ブラジル"
+ },
+ {
+  "title": "マナウス、セントロ・イストリコ",
+  "place": "Manaus",
+  "country": "ブラジル",
+  "href": "/ja/am-manaus-centre/",
+  "q": "manaus historic centre brazil manaus historic centre マナウス、セントロ・イストリコ ブラジル"
+ },
+ {
+  "title": "水の出会い、エンコントロ・ダス・アグアス、マナウス、アマゾナス州",
+  "place": "Manaus",
+  "country": "ブラジル",
+  "href": "/ja/am-meeting-of-waters/",
+  "q": "meeting of the waters manaus brazil meeting of the waters, manaus 水の出会い、エンコントロ・ダス・アグアス、マナウス、アマゾナス州 ブラジル"
+ },
+ {
+  "title": "アマゾナス劇場、ゴムブームのオペラハウス、マナウス",
+  "place": "Manaus",
+  "country": "ブラジル",
+  "href": "/ja/am-teatro-amazonas/",
+  "q": "teatro amazonas manaus brazil teatro amazonas, manaus アマゾナス劇場、ゴムブームのオペラハウス、マナウス ブラジル"
+ },
+ {
+  "title": "アルテル・ド・シャンとサンタレン",
+  "place": "Santarém, Pará",
+  "country": "ブラジル",
+  "href": "/ja/pa-alter-do-chao/",
+  "q": "alter do chão and santarém pará brazil alter do chão & santarém アルテル・ド・シャンとサンタレン ブラジル"
+ },
+ {
+  "title": "ベレン、シダーデ・ヴェーリャ",
+  "place": "Belém",
+  "country": "ブラジル",
+  "href": "/ja/pa-cidade-velha/",
+  "q": "belém old town (cidade velha) brazil belém old town (cidade velha) ベレン、シダーデ・ヴェーリャ ブラジル"
+ },
+ {
+  "title": "テアトロ・ダ・パスと共和国広場",
+  "place": "Belém",
+  "country": "ブラジル",
+  "href": "/ja/pa-teatro-da-paz/",
+  "q": "theatro da paz and praça república belém brazil theatro da paz & praça da república テアトロ・ダ・パスと共和国広場 ブラジル"
+ },
+ {
+  "title": "ヴェロペゾ、ベレンの鉄の市場と船着き場",
+  "place": "Belém",
+  "country": "ブラジル",
+  "href": "/ja/pa-ver-o-peso/",
+  "q": "ver-o-peso belém brazil ver-o-peso, belém ヴェロペゾ、ベレンの鉄の市場と船着き場 ブラジル"
+ },
+ {
+  "title": "ブラジリア：アルヴォラーダ宮殿、ジュセリーノ・クビチェック橋とパラノア湖、連邦直轄区",
+  "place": "Brasília",
+  "country": "ブラジル",
+  "href": "/ja/df-alvorada-jk/",
+  "q": "brasília alvorada jk bridge and lake brazil brasília: alvorada, jk bridge & lake ブラジリア：アルヴォラーダ宮殿、ジュセリーノ・クビチェック橋とパラノア湖、連邦直轄区 ブラジル"
+ },
+ {
+  "title": "ブラジリア：メトロポリタン大聖堂とエスプラナーダ・ドス・ミニステリオス",
+  "place": "Brasília",
+  "country": "ブラジル",
+  "href": "/ja/df-catedral-esplanada/",
+  "q": "brasília cathedral and esplanade brazil brasília: cathedral & esplanade ブラジリア：メトロポリタン大聖堂とエスプラナーダ・ドス・ミニステリオス ブラジル"
+ },
+ {
+  "title": "ブラジリア：パイロット計画、テレビ塔",
+  "place": "Brasília",
+  "country": "ブラジル",
+  "href": "/ja/df-plano-piloto/",
+  "q": "brasília plano piloto and tv tower brazil brasília: plano piloto & tv tower ブラジリア：パイロット計画、テレビ塔 ブラジル"
+ },
+ {
+  "title": "ブラジリア：三権広場と国会議事堂",
+  "place": "Brasília",
+  "country": "ブラジル",
+  "href": "/ja/df-tres-poderes/",
+  "q": "brasília three powers square brazil brasília: three powers square ブラジリア：三権広場と国会議事堂 ブラジル"
+ },
+ {
+  "title": "シャパーダ・ドス・ヴェアデイロス",
+  "place": "Alto Paraíso de Goiás",
+  "country": "ブラジル",
+  "href": "/ja/go-chapada-veadeiros-saltos/",
+  "q": "chapada dos veadeiros alto paraíso de goiás brazil chapada dos veadeiros シャパーダ・ドス・ヴェアデイロス ブラジル"
+ },
+ {
+  "title": "シダーデ・ジ・ゴイアス",
+  "place": "Goiás, Goiás",
+  "country": "ブラジル",
+  "href": "/ja/go-cidade-de-goias/",
+  "q": "cidade de goiás brazil cidade de goiás シダーデ・ジ・ゴイアス ブラジル"
+ },
+ {
+  "title": "パンタナル南部",
+  "place": "Miranda & Corumbá, Mato Grosso do Sul",
+  "country": "ブラジル",
+  "href": "/ja/ms-pantanal-south/",
+  "q": "pantanal south miranda and corumbá mato grosso do sul brazil pantanal south パンタナル南部 ブラジル"
+ },
+ {
+  "title": "パンタナル北部",
+  "place": "Poconé, Mato Grosso",
+  "country": "ブラジル",
+  "href": "/ja/mt-pantanal-north/",
+  "q": "pantanal north poconé mato grosso brazil pantanal north パンタナル北部 ブラジル"
  }
 ];
