@@ -512,6 +512,33 @@
         "side",
         "termessos"
       ]
+    },
+    {
+      "id": "rio-de-janeiro",
+      "href": "/tips/rio-de-janeiro/",
+      "title": "Rio’s big three: Christ, Sugarloaf and Copacabana",
+      "teaser": "The rack railway up Corcovado to Christ the Redeemer, the cable car to Sugarloaf, and the wave pavement of Copacabana from Leme to the fort.",
+      "country": "Brazil",
+      "image": "/img/guides/rio-christ-redeemer-corcovado.jpg",
+      "imageAlt": "Rio de Janeiro and Corcovado seen from Sugarloaf Mountain",
+      "guides": [
+        "rio-christ-redeemer-corcovado",
+        "rio-sugarloaf-urca",
+        "rio-copacabana-leme"
+      ]
+    },
+    {
+      "id": "iguacu-falls",
+      "href": "/tips/iguacu-falls/",
+      "title": "Iguaçu Falls from both sides",
+      "teaser": "The panorama from the Brazilian side, the catwalk to the Devil’s Throat in Argentina, and the legend of how the falls were made.",
+      "country": "Brazil",
+      "image": "/img/guides/pr-iguacu-brazil.jpg",
+      "imageAlt": "Iguaçu Falls seen from above",
+      "guides": [
+        "pr-iguacu-brazil",
+        "pr-iguacu-argentina"
+      ]
     }
   ]
 }
