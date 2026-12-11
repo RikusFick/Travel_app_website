@@ -3793,5 +3793,586 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Brésil",
   "href": "/fr/mt-pantanal-north/",
   "q": "pantanal north poconé mato grosso brazil pantanal north pantanal nord brésil"
+ },
+ {
+  "title": "La Cité interdite de Pékin",
+  "place": "Beijing",
+  "country": "Chine",
+  "href": "/fr/forbidden-city/",
+  "q": "forbidden city beijing china forbidden city, beijing la cité interdite de pékin chine"
+ },
+ {
+  "title": "Place Tian'anmen",
+  "place": "Beijing",
+  "country": "Chine",
+  "href": "/fr/tiananmen-square/",
+  "q": "tiananmen square beijing china tiananmen square place tian'anmen chine"
+ },
+ {
+  "title": "Temple du Ciel, Tiantan",
+  "place": "Beijing",
+  "country": "Chine",
+  "href": "/fr/temple-of-heaven/",
+  "q": "temple of heaven beijing china temple of heaven, beijing temple du ciel, tiantan chine"
+ },
+ {
+  "title": "Palais d'Été, Yiheyuan",
+  "place": "Beijing",
+  "country": "Chine",
+  "href": "/fr/summer-palace/",
+  "q": "summer palace beijing china summer palace, beijing palais d'été, yiheyuan chine"
+ },
+ {
+  "title": "Ancien Palais d'Été, Yuanmingyuan",
+  "place": "Beijing",
+  "country": "Chine",
+  "href": "/fr/old-summer-palace/",
+  "q": "old summer palace beijing china old summer palace, beijing ancien palais d'été, yuanmingyuan chine"
+ },
+ {
+  "title": "Temple des Lamas, le temple Yonghe",
+  "place": "Beijing",
+  "country": "Chine",
+  "href": "/fr/lama-temple/",
+  "q": "lama temple beijing china lama temple, beijing temple des lamas, le temple yonghe chine"
+ },
+ {
+  "title": "Parcs Jingshan et Beihai",
+  "place": "Beijing",
+  "country": "Chine",
+  "href": "/fr/jingshan-beihai/",
+  "q": "jingshan and beihai parks beijing china jingshan and beihai parks parcs jingshan et beihai chine"
+ },
+ {
+  "title": "Hutongs de Pékin",
+  "place": "Beijing",
+  "country": "Chine",
+  "href": "/fr/beijing-hutongs-houhai/",
+  "q": "beijing hutongs china beijing hutongs hutongs de pékin chine"
+ },
+ {
+  "title": "Grande Muraille à Badaling",
+  "place": "Yanqing, Beijing",
+  "country": "Chine",
+  "href": "/fr/badaling-great-wall/",
+  "q": "great wall at badaling yanqing beijing china great wall at badaling grande muraille à badaling chine"
+ },
+ {
+  "title": "Grande Muraille à Mutianyu",
+  "place": "Huairou, Beijing",
+  "country": "Chine",
+  "href": "/fr/mutianyu-great-wall/",
+  "q": "great wall at mutianyu huairou beijing china great wall at mutianyu grande muraille à mutianyu chine"
+ },
+ {
+  "title": "Grande Muraille à Jinshanling",
+  "place": "Luanping, Hebei",
+  "country": "Chine",
+  "href": "/fr/jinshanling-great-wall/",
+  "q": "great wall at jinshanling luanping hebei china great wall at jinshanling grande muraille à jinshanling chine"
+ },
+ {
+  "title": "Grande Muraille à Jiankou",
+  "place": "Huairou, Beijing",
+  "country": "Chine",
+  "href": "/fr/jiankou-great-wall/",
+  "q": "jiankou great wall huairou beijing china jiankou great wall grande muraille à jiankou chine"
+ },
+ {
+  "title": "Grande Muraille à Simatai",
+  "place": "Miyun, Beijing",
+  "country": "Chine",
+  "href": "/fr/simatai-great-wall/",
+  "q": "great wall at simatai miyun beijing china great wall at simatai grande muraille à simatai chine"
+ },
+ {
+  "title": "Grande Muraille à Juyongguan",
+  "place": "Changping, Beijing",
+  "country": "Chine",
+  "href": "/fr/juyongguan-great-wall/",
+  "q": "juyongguan great wall changping beijing china juyongguan great wall grande muraille à juyongguan chine"
+ },
+ {
+  "title": "Tombeaux des Ming",
+  "place": "Changping, Beijing",
+  "country": "Chine",
+  "href": "/fr/ming-tombs/",
+  "q": "ming tombs changping beijing china ming tombs tombeaux des ming chine"
+ },
+ {
+  "title": "Site de l’Homme de Pékin à Zhoukoudian",
+  "place": "Fangshan, Beijing",
+  "country": "Chine",
+  "href": "/fr/peking-man-zhoukoudian/",
+  "q": "peking man site at zhoukoudian fangshan beijing china peking man site at zhoukoudian site de l’homme de pékin à zhoukoudian chine"
+ },
+ {
+  "title": "Armée de terre cuite, Xi'an",
+  "place": "Lintong, Xi'an",
+  "country": "Chine",
+  "href": "/fr/terracotta-army/",
+  "q": "terracotta army xi'an lintong china terracotta army, xi'an armée de terre cuite, xi'an chine"
+ },
+ {
+  "title": "Muraille de Xi'an",
+  "place": "Xi'an",
+  "country": "Chine",
+  "href": "/fr/xian-city-wall/",
+  "q": "xi'an city wall china xi'an city wall muraille de xi'an chine"
+ },
+ {
+  "title": "Tour de la Cloche et tour du Tambour",
+  "place": "Xi'an",
+  "country": "Chine",
+  "href": "/fr/xian-bell-drum-towers/",
+  "q": "xi'an bell tower and drum china xi'an bell tower and drum tower tour de la cloche et tour du tambour chine"
+ },
+ {
+  "title": "Quartier musulman et Grande Mosquée de Xi'an",
+  "place": "Xi'an",
+  "country": "Chine",
+  "href": "/fr/xian-muslim-quarter-great-mosque/",
+  "q": "xi'an muslim quarter and great mosque china xi'an muslim quarter and great mosque quartier musulman et grande mosquée de xi'an chine"
+ },
+ {
+  "title": "Grande Pagode de l'Oie sauvage et temple Daci'en",
+  "place": "Xi'an",
+  "country": "Chine",
+  "href": "/fr/big-wild-goose-pagoda/",
+  "q": "big wild goose pagoda and daci'en temple xi'an china big wild goose pagoda and daci'en temple grande pagode de l'oie sauvage et temple daci'en chine"
+ },
+ {
+  "title": "Musée d’histoire du Shaanxi",
+  "place": "Xi'an",
+  "country": "Chine",
+  "href": "/fr/shaanxi-history-museum/",
+  "q": "shaanxi history museum xi'an china shaanxi history museum musée d’histoire du shaanxi chine"
+ },
+ {
+  "title": "Palais de Huaqing",
+  "place": "Lintong, Xi'an",
+  "country": "Chine",
+  "href": "/fr/huaqing-palace/",
+  "q": "huaqing palace lintong xi'an china huaqing palace palais de huaqing chine"
+ },
+ {
+  "title": "Mont Hua",
+  "place": "Huayin, Shaanxi",
+  "country": "Chine",
+  "href": "/fr/mount-hua/",
+  "q": "mount hua huayin shaanxi china mount hua mont hua chine"
+ },
+ {
+  "title": "Grottes de Longmen",
+  "place": "Luoyang, Henan",
+  "country": "Chine",
+  "href": "/fr/longmen-grottoes/",
+  "q": "longmen grottoes luoyang henan china longmen grottoes grottes de longmen chine"
+ },
+ {
+  "title": "Temple de Shaolin",
+  "place": "Dengfeng, Henan",
+  "country": "Chine",
+  "href": "/fr/shaolin-temple/",
+  "q": "shaolin temple dengfeng henan china shaolin temple temple de shaolin chine"
+ },
+ {
+  "title": "Yinxu, Anyang",
+  "place": "Anyang, Henan",
+  "country": "Chine",
+  "href": "/fr/yinxu-anyang/",
+  "q": "yinxu anyang henan china yinxu, anyang yinxu, anyang chine"
+ },
+ {
+  "title": "Vieille ville de Pingyao",
+  "place": "Pingyao, Shanxi",
+  "country": "Chine",
+  "href": "/fr/pingyao-ancient-city/",
+  "q": "pingyao ancient city shanxi china pingyao ancient city vieille ville de pingyao chine"
+ },
+ {
+  "title": "Grottes de Yungang",
+  "place": "Datong, Shanxi",
+  "country": "Chine",
+  "href": "/fr/yungang-grottoes/",
+  "q": "yungang grottoes datong shanxi china yungang grottoes grottes de yungang chine"
+ },
+ {
+  "title": "Temple suspendu du mont Heng",
+  "place": "Hunyuan, Shanxi",
+  "country": "Chine",
+  "href": "/fr/hanging-temple/",
+  "q": "hanging temple of mount heng hunyuan shanxi china hanging temple of mount heng temple suspendu du mont heng chine"
+ },
+ {
+  "title": "Mont Wutai",
+  "place": "Xinzhou, Shanxi",
+  "country": "Chine",
+  "href": "/fr/mount-wutai/",
+  "q": "mount wutai xinzhou shanxi china mount wutai mont wutai chine"
+ },
+ {
+  "title": "Qufu",
+  "place": "Qufu, Shandong",
+  "country": "Chine",
+  "href": "/fr/qufu-confucius/",
+  "q": "qufu shandong china qufu qufu chine"
+ },
+ {
+  "title": "Mont Tai",
+  "place": "Tai'an, Shandong",
+  "country": "Chine",
+  "href": "/fr/mount-tai/",
+  "q": "mount tai tai'an shandong china mount tai mont tai chine"
+ },
+ {
+  "title": "Le Bund",
+  "place": "Shanghai",
+  "country": "Chine",
+  "href": "/fr/shanghai-bund/",
+  "q": "the bund shanghai china the bund le bund chine"
+ },
+ {
+  "title": "Ancienne Concession française, Shanghai",
+  "place": "Shanghai",
+  "country": "Chine",
+  "href": "/fr/shanghai-french-concession/",
+  "q": "former french concession shanghai china former french concession, shanghai ancienne concession française, shanghai chine"
+ },
+ {
+  "title": "Le jardin Yu et le temple du Dieu de la ville",
+  "place": "Shanghai",
+  "country": "Chine",
+  "href": "/fr/yu-garden/",
+  "q": "yu garden and the city god temple shanghai china yu garden and the city god temple le jardin yu et le temple du dieu de la ville chine"
+ },
+ {
+  "title": "Pudong Lujiazui",
+  "place": "Shanghai",
+  "country": "Chine",
+  "href": "/fr/pudong-lujiazui/",
+  "q": "pudong lujiazui shanghai china pudong lujiazui pudong lujiazui chine"
+ },
+ {
+  "title": "Jardins classiques de Suzhou",
+  "place": "Suzhou, Jiangsu",
+  "country": "Chine",
+  "href": "/fr/suzhou-gardens/",
+  "q": "classical gardens of suzhou jiangsu china classical gardens of suzhou jardins classiques de suzhou chine"
+ },
+ {
+  "title": "Mausolée de Sun Yat-sen et Linggu",
+  "place": "Nanjing, Jiangsu",
+  "country": "Chine",
+  "href": "/fr/nanjing-sun-yat-sen-mausoleum/",
+  "q": "sun yat-sen mausoleum and linggu nanjing jiangsu china sun yat-sen mausoleum and linggu mausolée de sun yat-sen et linggu chine"
+ },
+ {
+  "title": "Mausolée Ming Xiaoling",
+  "place": "Nanjing, Jiangsu",
+  "country": "Chine",
+  "href": "/fr/ming-xiaoling/",
+  "q": "ming xiaoling mausoleum nanjing jiangsu china ming xiaoling mausoleum mausolée ming xiaoling chine"
+ },
+ {
+  "title": "Lac de l'Ouest, Hangzhou",
+  "place": "Hangzhou, Zhejiang",
+  "country": "Chine",
+  "href": "/fr/west-lake-hangzhou/",
+  "q": "west lake hangzhou zhejiang china west lake, hangzhou lac de l'ouest, hangzhou chine"
+ },
+ {
+  "title": "Temple Lingyin et Feilai Feng",
+  "place": "Hangzhou, Zhejiang",
+  "country": "Chine",
+  "href": "/fr/lingyin-temple/",
+  "q": "lingyin temple and feilai feng hangzhou zhejiang china lingyin temple and feilai feng temple lingyin et feilai feng chine"
+ },
+ {
+  "title": "Hongcun et Xidi",
+  "place": "Yi County, Anhui",
+  "country": "Chine",
+  "href": "/fr/hongcun-xidi/",
+  "q": "hongcun and xidi yi county anhui china hongcun and xidi hongcun et xidi chine"
+ },
+ {
+  "title": "Huangshan, la Montagne Jaune",
+  "place": "Huangshan, Anhui",
+  "country": "Chine",
+  "href": "/fr/huangshan-mountain/",
+  "q": "huangshan the yellow mountain anhui china huangshan, the yellow mountain huangshan, la montagne jaune chine"
+ },
+ {
+  "title": "Base des pandas de Chengdu",
+  "place": "Chengdu, Sichuan",
+  "country": "Chine",
+  "href": "/fr/chengdu-panda-base/",
+  "q": "chengdu panda base sichuan china chengdu panda base base des pandas de chengdu chine"
+ },
+ {
+  "title": "Dujiangyan et mont Qingcheng",
+  "place": "Dujiangyan, Sichuan",
+  "country": "Chine",
+  "href": "/fr/dujiangyan/",
+  "q": "dujiangyan and mount qingcheng sichuan china dujiangyan and mount qingcheng dujiangyan et mont qingcheng chine"
+ },
+ {
+  "title": "Le mont Emei",
+  "place": "Emeishan, Sichuan",
+  "country": "Chine",
+  "href": "/fr/emei-shan/",
+  "q": "mount emei emeishan sichuan china mount emei le mont emei chine"
+ },
+ {
+  "title": "Le Grand Bouddha de Leshan",
+  "place": "Leshan, Sichuan",
+  "country": "Chine",
+  "href": "/fr/leshan-giant-buddha/",
+  "q": "leshan giant buddha sichuan china leshan giant buddha le grand bouddha de leshan chine"
+ },
+ {
+  "title": "Vallée de Jiuzhaigou",
+  "place": "Jiuzhaigou, Sichuan",
+  "country": "Chine",
+  "href": "/fr/jiuzhaigou/",
+  "q": "jiuzhaigou valley sichuan china jiuzhaigou valley vallée de jiuzhaigou chine"
+ },
+ {
+  "title": "Site pittoresque de Huanglong",
+  "place": "Songpan, Sichuan",
+  "country": "Chine",
+  "href": "/fr/huanglong/",
+  "q": "huanglong scenic area songpan sichuan china huanglong scenic area site pittoresque de huanglong chine"
+ },
+ {
+  "title": "Musée de Sanxingdui",
+  "place": "Guanghan, Sichuan",
+  "country": "Chine",
+  "href": "/fr/sanxingdui/",
+  "q": "sanxingdui museum guanghan sichuan china sanxingdui museum musée de sanxingdui chine"
+ },
+ {
+  "title": "Chongqing : Hongyadong",
+  "place": "Chongqing",
+  "country": "Chine",
+  "href": "/fr/chongqing-hongyadong/",
+  "q": "chongqing hongyadong china chongqing: hongyadong chongqing : hongyadong chine"
+ },
+ {
+  "title": "Sculptures rupestres de Dazu",
+  "place": "Dazu, Chongqing",
+  "country": "Chine",
+  "href": "/fr/dazu-rock-carvings/",
+  "q": "dazu rock carvings chongqing china dazu rock carvings sculptures rupestres de dazu chine"
+ },
+ {
+  "title": "Croisière sur les Trois Gorges du Yangtsé",
+  "place": "Yangtze River, Chongqing to Yichang",
+  "country": "Chine",
+  "href": "/fr/three-gorges-cruise/",
+  "q": "yangtze three gorges cruise river chongqing to yichang china yangtze three gorges cruise croisière sur les trois gorges du yangtsé chine"
+ },
+ {
+  "title": "Vieille ville de Lijiang",
+  "place": "Lijiang, Yunnan",
+  "country": "Chine",
+  "href": "/fr/lijiang-old-town/",
+  "q": "old town of lijiang yunnan china old town of lijiang vieille ville de lijiang chine"
+ },
+ {
+  "title": "La vieille ville de Dali et les Trois Pagodes",
+  "place": "Dali, Yunnan",
+  "country": "Chine",
+  "href": "/fr/dali-old-town-three-pagodas/",
+  "q": "dali old town and the three pagodas yunnan china dali old town and the three pagodas la vieille ville de dali et les trois pagodes chine"
+ },
+ {
+  "title": "Gorges du Saut du Tigre",
+  "place": "Yunnan",
+  "country": "Chine",
+  "href": "/fr/tiger-leaping-gorge/",
+  "q": "tiger leaping gorge yunnan china tiger leaping gorge gorges du saut du tigre chine"
+ },
+ {
+  "title": "Shangri-La",
+  "place": "Shangri-La, Yunnan",
+  "country": "Chine",
+  "href": "/fr/shangri-la-songzanlin/",
+  "q": "shangri-la yunnan china shangri-la shangri-la chine"
+ },
+ {
+  "title": "Palais du Potala, Lhassa",
+  "place": "Lhasa, Tibet",
+  "country": "Chine",
+  "href": "/fr/potala-palace/",
+  "q": "potala palace lhasa tibet china potala palace, lhasa palais du potala, lhassa chine"
+ },
+ {
+  "title": "Temple du Jokhang et rue du Barkhor",
+  "place": "Lhasa, Tibet",
+  "country": "Chine",
+  "href": "/fr/jokhang-barkhor/",
+  "q": "jokhang temple and barkhor street lhasa tibet china jokhang temple and barkhor street temple du jokhang et rue du barkhor chine"
+ },
+ {
+  "title": "Monastères de Drepung et de Sera",
+  "place": "Lhasa, Tibet",
+  "country": "Chine",
+  "href": "/fr/drepung-sera-lhasa/",
+  "q": "drepung and sera monasteries lhasa tibet china drepung and sera monasteries monastères de drepung et de sera chine"
+ },
+ {
+  "title": "Camp de base nord de l’Everest",
+  "place": "Tingri, Tibet",
+  "country": "Chine",
+  "href": "/fr/everest-rongbuk/",
+  "q": "everest north base camp tingri tibet china everest north base camp camp de base nord de l’everest chine"
+ },
+ {
+  "title": "Grottes de Mogao, Dunhuang",
+  "place": "Dunhuang, Gansu",
+  "country": "Chine",
+  "href": "/fr/mogao-caves/",
+  "q": "mogao caves dunhuang gansu china mogao caves, dunhuang grottes de mogao, dunhuang chine"
+ },
+ {
+  "title": "Mont Mingsha et source du Croissant de lune",
+  "place": "Dunhuang, Gansu",
+  "country": "Chine",
+  "href": "/fr/mingsha-crescent-dunhuang/",
+  "q": "mingsha mountain and crescent spring dunhuang gansu china mingsha mountain and crescent spring mont mingsha et source du croissant de lune chine"
+ },
+ {
+  "title": "Passe de Jiayuguan",
+  "place": "Jiayuguan, Gansu",
+  "country": "Chine",
+  "href": "/fr/jiayuguan-fort/",
+  "q": "jiayuguan pass gansu china jiayuguan pass passe de jiayuguan chine"
+ },
+ {
+  "title": "Vieille ville de Kachgar et mosquée Id Kah",
+  "place": "Kashgar, Xinjiang",
+  "country": "Chine",
+  "href": "/fr/kashgar-old-city/",
+  "q": "kashgar old city and id kah mosque xinjiang china kashgar old city and id kah mosque vieille ville de kachgar et mosquée id kah chine"
+ },
+ {
+  "title": "Tourfan",
+  "place": "Turpan, Xinjiang",
+  "country": "Chine",
+  "href": "/fr/turpan/",
+  "q": "turpan xinjiang china turpan tourfan chine"
+ },
+ {
+  "title": "Tombeaux impériaux des Xia occidentaux et mausolée 3",
+  "place": "Yinchuan, Ningxia",
+  "country": "Chine",
+  "href": "/fr/xixia-tombs/",
+  "q": "xixia imperial tombs and mausoleum 3 yinchuan ningxia china xixia imperial tombs and mausoleum 3 tombeaux impériaux des xia occidentaux et mausolée 3 chine"
+ },
+ {
+  "title": "Guilin",
+  "place": "Guilin, Guangxi",
+  "country": "Chine",
+  "href": "/fr/guilin-city/",
+  "q": "guilin city guangxi china guilin city guilin chine"
+ },
+ {
+  "title": "Croisière sur la rivière Li",
+  "place": "Guilin to Yangshuo, Guangxi",
+  "country": "Chine",
+  "href": "/fr/li-river-guilin/",
+  "q": "li river cruise guilin to yangshuo guangxi china li river cruise croisière sur la rivière li chine"
+ },
+ {
+  "title": "Yangshuo",
+  "place": "Yangshuo, Guangxi",
+  "country": "Chine",
+  "href": "/fr/yangshuo/",
+  "q": "yangshuo guangxi china yangshuo yangshuo chine"
+ },
+ {
+  "title": "Rizières en terrasses de Longji",
+  "place": "Longsheng, Guangxi",
+  "country": "Chine",
+  "href": "/fr/longji-rice-terraces/",
+  "q": "longji rice terraces longsheng guangxi china longji rice terraces rizières en terrasses de longji chine"
+ },
+ {
+  "title": "Parc forestier national de Zhangjiajie",
+  "place": "Zhangjiajie, Hunan",
+  "country": "Chine",
+  "href": "/fr/zhangjiajie-wulingyuan/",
+  "q": "zhangjiajie national forest park hunan china zhangjiajie national forest park parc forestier national de zhangjiajie chine"
+ },
+ {
+  "title": "Mont Tianmen",
+  "place": "Zhangjiajie, Hunan",
+  "country": "Chine",
+  "href": "/fr/tianmen-mountain/",
+  "q": "tianmen mountain zhangjiajie hunan china tianmen mountain mont tianmen chine"
+ },
+ {
+  "title": "La vieille ville de Fenghuang",
+  "place": "Fenghuang, Hunan",
+  "country": "Chine",
+  "href": "/fr/fenghuang-ancient-town/",
+  "q": "fenghuang ancient town hunan china fenghuang ancient town la vieille ville de fenghuang chine"
+ },
+ {
+  "title": "Fujian Tulou",
+  "place": "Yongding & Nanjing, Fujian",
+  "country": "Chine",
+  "href": "/fr/fujian-tulou/",
+  "q": "fujian tulou yongding and nanjing china fujian tulou fujian tulou chine"
+ },
+ {
+  "title": "L’île de Gulangyu",
+  "place": "Xiamen, Fujian",
+  "country": "Chine",
+  "href": "/fr/gulangyu/",
+  "q": "gulangyu island xiamen fujian china gulangyu island l’île de gulangyu chine"
+ },
+ {
+  "title": "Guangzhou",
+  "place": "Guangzhou, Guangdong",
+  "country": "Chine",
+  "href": "/fr/guangzhou-core/",
+  "q": "guangzhou guangdong china guangzhou guangzhou chine"
+ },
+ {
+  "title": "Victoria Peak, Hong Kong",
+  "place": "Hong Kong",
+  "country": "Chine",
+  "href": "/fr/victoria-peak-hk/",
+  "q": "victoria peak hong kong china victoria peak, hong kong victoria peak, hong kong chine"
+ },
+ {
+  "title": "Star Ferry et Victoria Harbour",
+  "place": "Hong Kong",
+  "country": "Chine",
+  "href": "/fr/star-ferry-victoria-harbour/",
+  "q": "star ferry and victoria harbour hong kong china star ferry & victoria harbour star ferry et victoria harbour chine"
+ },
+ {
+  "title": "Balade patrimoniale dans Central et Sheung Wan",
+  "place": "Hong Kong",
+  "country": "Chine",
+  "href": "/fr/hk-central-sheung-wan/",
+  "q": "central and sheung wan heritage walk hong kong china central & sheung wan heritage walk balade patrimoniale dans central et sheung wan chine"
+ },
+ {
+  "title": "Centre historique de Macao",
+  "place": "Macau",
+  "country": "Chine",
+  "href": "/fr/macau-historic-centre/",
+  "q": "historic centre of macau china historic centre of macau centre historique de macao chine"
+ },
+ {
+  "title": "Marchés de Kowloon",
+  "place": "Hong Kong",
+  "country": "Chine",
+  "href": "/fr/kowloon-streets/",
+  "q": "kowloon street markets hong kong china kowloon street markets marchés de kowloon chine"
  }
 ];
