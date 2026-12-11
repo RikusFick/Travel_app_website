@@ -492,6 +492,16 @@
       "free": false
     },
     {
+      "id": "badaling-great-wall",
+      "title": "Great Wall at Badaling",
+      "country": "china",
+      "place": "Yanqing, Beijing",
+      "stops": 5,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "bahia-palace",
       "title": "Bahia Palace, Marrakech",
       "country": "morocco",
@@ -562,6 +572,16 @@
       "free": false
     },
     {
+      "id": "beijing-hutongs-houhai",
+      "title": "Beijing Hutongs",
+      "country": "china",
+      "place": "Beijing",
+      "stops": 8,
+      "price": 0,
+      "currency": "EUR",
+      "free": true
+    },
+    {
       "id": "belem-riverfront",
       "title": "Belém riverfront",
       "country": "portugal",
@@ -616,6 +636,16 @@
       "title": "Bibliotheca Alexandrina",
       "country": "egypt",
       "place": "Alexandria",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "big-wild-goose-pagoda",
+      "title": "Big Wild Goose Pagoda and Daci'en Temple",
+      "country": "china",
+      "place": "Xi'an",
       "stops": 8,
       "price": 1.99,
       "currency": "EUR",
@@ -1022,6 +1052,16 @@
       "free": false
     },
     {
+      "id": "chengdu-panda-base",
+      "title": "Chengdu Panda Base",
+      "country": "china",
+      "place": "Chengdu, Sichuan",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "chenonceau",
       "title": "Château de Chenonceau",
       "country": "france",
@@ -1038,6 +1078,16 @@
       "place": "Çıralı",
       "stops": 4,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "chongqing-hongyadong",
+      "title": "Chongqing: Hongyadong",
+      "country": "china",
+      "place": "Chongqing",
+      "stops": 8,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -1262,6 +1312,26 @@
       "free": false
     },
     {
+      "id": "dali-old-town-three-pagodas",
+      "title": "Dali Old Town and the Three Pagodas",
+      "country": "china",
+      "place": "Dali, Yunnan",
+      "stops": 9,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "dazu-rock-carvings",
+      "title": "Dazu Rock Carvings",
+      "country": "china",
+      "place": "Dazu, Chongqing",
+      "stops": 16,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "dead-sea",
       "title": "The Dead Sea",
       "country": "jordan",
@@ -1442,6 +1512,16 @@
       "free": false
     },
     {
+      "id": "drepung-sera-lhasa",
+      "title": "Drepung and Sera Monasteries",
+      "country": "china",
+      "place": "Lhasa, Tibet",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "dubai-desert-conservation-reserve",
       "title": "Dubai Desert Conservation Reserve",
       "country": "uae",
@@ -1468,6 +1548,16 @@
       "place": "Dubrovnik",
       "stops": 22,
       "price": 3.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "dujiangyan",
+      "title": "Dujiangyan and Mount Qingcheng",
+      "country": "china",
+      "place": "Dujiangyan, Sichuan",
+      "stops": 10,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -1552,6 +1642,16 @@
       "free": false
     },
     {
+      "id": "emei-shan",
+      "title": "Mount Emei",
+      "country": "china",
+      "place": "Emeishan, Sichuan",
+      "stops": 10,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "ephesus",
       "title": "Ephesus",
       "country": "turkey",
@@ -1602,12 +1702,32 @@
       "free": false
     },
     {
+      "id": "everest-rongbuk",
+      "title": "Everest North Base Camp",
+      "country": "china",
+      "place": "Tingri, Tibet",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "eze-saint-paul",
       "title": "Èze & Saint-Paul-de-Vence",
       "country": "france",
       "place": "Èze",
       "stops": 6,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "fenghuang-ancient-town",
+      "title": "Fenghuang Ancient Town",
+      "country": "china",
+      "place": "Fenghuang, Hunan",
+      "stops": 6,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -1702,12 +1822,32 @@
       "free": false
     },
     {
+      "id": "forbidden-city",
+      "title": "Forbidden City, Beijing",
+      "country": "china",
+      "place": "Beijing",
+      "stops": 11,
+      "price": 3.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "fort-lovrijenac",
       "title": "Fort Lovrijenac",
       "country": "croatia",
       "place": "Dubrovnik",
       "stops": 7,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "fujian-tulou",
+      "title": "Fujian Tulou",
+      "country": "china",
+      "place": "Yongding & Nanjing, Fujian",
+      "stops": 6,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -1922,12 +2062,32 @@
       "free": false
     },
     {
+      "id": "guangzhou-core",
+      "title": "Guangzhou",
+      "country": "china",
+      "place": "Guangzhou, Guangdong",
+      "stops": 10,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "guggenheim-bilbao",
       "title": "Guggenheim Bilbao",
       "country": "spain",
       "place": "Bilbao",
       "stops": 7,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "guilin-city",
+      "title": "Guilin City",
+      "country": "china",
+      "place": "Guilin, Guangxi",
+      "stops": 7,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -1952,6 +2112,16 @@
       "free": true
     },
     {
+      "id": "gulangyu",
+      "title": "Gulangyu Island",
+      "country": "china",
+      "place": "Xiamen, Fujian",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "gulbenkian",
       "title": "Gulbenkian Museum",
       "country": "portugal",
@@ -1968,6 +2138,16 @@
       "place": "Istanbul",
       "stops": 15,
       "price": 3.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "hanging-temple",
+      "title": "Hanging Temple of Mount Heng",
+      "country": "china",
+      "place": "Hunyuan, Shanxi",
+      "stops": 5,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -2072,6 +2252,26 @@
       "free": false
     },
     {
+      "id": "hk-central-sheung-wan",
+      "title": "Central & Sheung Wan Heritage Walk",
+      "country": "china",
+      "place": "Hong Kong",
+      "stops": 11,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "hongcun-xidi",
+      "title": "Hongcun and Xidi",
+      "country": "china",
+      "place": "Yi County, Anhui",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "hospices-de-beaune",
       "title": "Hospices de Beaune",
       "country": "france",
@@ -2097,6 +2297,36 @@
       "country": "turkey",
       "place": "Selçuk",
       "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "huanglong",
+      "title": "Huanglong Scenic Area",
+      "country": "china",
+      "place": "Songpan, Sichuan",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "huangshan-mountain",
+      "title": "Huangshan, the Yellow Mountain",
+      "country": "china",
+      "place": "Huangshan, Anhui",
+      "stops": 8,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "huaqing-palace",
+      "title": "Huaqing Palace",
+      "country": "china",
+      "place": "Lintong, Xi'an",
+      "stops": 6,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -2212,11 +2442,81 @@
       "free": false
     },
     {
+      "id": "jiankou-great-wall",
+      "title": "Jiankou Great Wall",
+      "country": "china",
+      "place": "Huairou, Beijing",
+      "stops": 8,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "jiayuguan-fort",
+      "title": "Jiayuguan Pass",
+      "country": "china",
+      "place": "Jiayuguan, Gansu",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "jingshan-beihai",
+      "title": "Jingshan and Beihai Parks",
+      "country": "china",
+      "place": "Beijing",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "jinshanling-great-wall",
+      "title": "Great Wall at Jinshanling",
+      "country": "china",
+      "place": "Luanping, Hebei",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "jiuzhaigou",
+      "title": "Jiuzhaigou Valley",
+      "country": "china",
+      "place": "Jiuzhaigou, Sichuan",
+      "stops": 12,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "jokhang-barkhor",
+      "title": "Jokhang Temple and Barkhor Street",
+      "country": "china",
+      "place": "Lhasa, Tibet",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "jumeirah-mosque-coast",
       "title": "Jumeirah Mosque & coast",
       "country": "uae",
       "place": "Dubai",
       "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "juyongguan-great-wall",
+      "title": "Juyongguan Great Wall",
+      "country": "china",
+      "place": "Changping, Beijing",
+      "stops": 5,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -2228,6 +2528,16 @@
       "place": "Luxor",
       "stops": 15,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "kashgar-old-city",
+      "title": "Kashgar Old City and Id Kah Mosque",
+      "country": "china",
+      "place": "Kashgar, Xinjiang",
+      "stops": 6,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -2362,6 +2672,16 @@
       "free": false
     },
     {
+      "id": "kowloon-streets",
+      "title": "Kowloon Street Markets",
+      "country": "china",
+      "place": "Hong Kong",
+      "stops": 8,
+      "price": 0,
+      "currency": "EUR",
+      "free": true
+    },
+    {
       "id": "krka-national-park",
       "title": "Krka National Park",
       "country": "croatia",
@@ -2442,6 +2762,16 @@
       "free": false
     },
     {
+      "id": "lama-temple",
+      "title": "Lama Temple, Beijing",
+      "country": "china",
+      "place": "Beijing",
+      "stops": 8,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "lascaux-iv",
       "title": "Lascaux IV",
       "country": "france",
@@ -2472,6 +2802,16 @@
       "free": false
     },
     {
+      "id": "leshan-giant-buddha",
+      "title": "Leshan Giant Buddha",
+      "country": "china",
+      "place": "Leshan, Sichuan",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "letoon",
       "title": "Letoon",
       "country": "turkey",
@@ -2482,11 +2822,41 @@
       "free": false
     },
     {
+      "id": "li-river-guilin",
+      "title": "Li River Cruise",
+      "country": "china",
+      "place": "Guilin to Yangshuo, Guangxi",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "lijiang-old-town",
+      "title": "Old Town of Lijiang",
+      "country": "china",
+      "place": "Lijiang, Yunnan",
+      "stops": 8,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "lindos",
       "title": "Acropolis of Lindos",
       "country": "greece",
       "place": "Lindos",
       "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "lingyin-temple",
+      "title": "Lingyin Temple and Feilai Feng",
+      "country": "china",
+      "place": "Hangzhou, Zhejiang",
+      "stops": 9,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -2528,6 +2898,26 @@
       "place": "Dubrovnik",
       "stops": 7,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "longji-rice-terraces",
+      "title": "Longji Rice Terraces",
+      "country": "china",
+      "place": "Longsheng, Guangxi",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "longmen-grottoes",
+      "title": "Longmen Grottoes",
+      "country": "china",
+      "place": "Luoyang, Henan",
+      "stops": 12,
+      "price": 3.99,
       "currency": "EUR",
       "free": false
     },
@@ -2617,6 +3007,16 @@
       "country": "brazil",
       "place": "São Luís",
       "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "macau-historic-centre",
+      "title": "Historic Centre of Macau",
+      "country": "china",
+      "place": "Macau",
+      "stops": 10,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -2912,12 +3312,52 @@
       "free": false
     },
     {
+      "id": "ming-tombs",
+      "title": "Ming Tombs",
+      "country": "china",
+      "place": "Changping, Beijing",
+      "stops": 11,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "ming-xiaoling",
+      "title": "Ming Xiaoling Mausoleum",
+      "country": "china",
+      "place": "Nanjing, Jiangsu",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "mingsha-crescent-dunhuang",
+      "title": "Mingsha Mountain and Crescent Spring",
+      "country": "china",
+      "place": "Dunhuang, Gansu",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "mirogoj-cemetery",
       "title": "Mirogoj Cemetery",
       "country": "croatia",
       "place": "Zagreb",
       "stops": 10,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "mogao-caves",
+      "title": "Mogao Caves, Dunhuang",
+      "country": "china",
+      "place": "Dunhuang, Gansu",
+      "stops": 6,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -2972,6 +3412,16 @@
       "free": false
     },
     {
+      "id": "mount-hua",
+      "title": "Mount Hua",
+      "country": "china",
+      "place": "Huayin, Shaanxi",
+      "stops": 11,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "mount-nebo",
       "title": "Mount Nebo",
       "country": "jordan",
@@ -3007,6 +3457,26 @@
       "country": "croatia",
       "place": "Dubrovnik",
       "stops": 4,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "mount-tai",
+      "title": "Mount Tai",
+      "country": "china",
+      "place": "Tai'an, Shandong",
+      "stops": 12,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "mount-wutai",
+      "title": "Mount Wutai",
+      "country": "china",
+      "place": "Xinzhou, Shanxi",
+      "stops": 8,
       "price": 2.99,
       "currency": "EUR",
       "free": false
@@ -3082,6 +3552,16 @@
       "free": false
     },
     {
+      "id": "mutianyu-great-wall",
+      "title": "Great Wall at Mutianyu",
+      "country": "china",
+      "place": "Huairou, Beijing",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "mycenae",
       "title": "Mycenae",
       "country": "greece",
@@ -3118,6 +3598,16 @@
       "place": "Nafplio",
       "stops": 7,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "nanjing-sun-yat-sen-mausoleum",
+      "title": "Sun Yat-sen Mausoleum and Linggu",
+      "country": "china",
+      "place": "Nanjing, Jiangsu",
+      "stops": 9,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -3208,6 +3698,16 @@
       "place": "Aswan",
       "stops": 7,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "old-summer-palace",
+      "title": "Old Summer Palace, Beijing",
+      "country": "china",
+      "place": "Beijing",
+      "stops": 7,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -3462,6 +3962,16 @@
       "free": false
     },
     {
+      "id": "peking-man-zhoukoudian",
+      "title": "Peking Man Site at Zhoukoudian",
+      "country": "china",
+      "place": "Fangshan, Beijing",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "pella",
       "title": "Pella",
       "country": "greece",
@@ -3632,6 +4142,16 @@
       "free": true
     },
     {
+      "id": "pingyao-ancient-city",
+      "title": "Pingyao Ancient City",
+      "country": "china",
+      "place": "Pingyao, Shanxi",
+      "stops": 9,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "pisa-piazza-dei-miracoli",
       "title": "Pisa",
       "country": "italy",
@@ -3690,6 +4210,16 @@
       "price": 0.0,
       "currency": "EUR",
       "free": true
+    },
+    {
+      "id": "potala-palace",
+      "title": "Potala Palace, Lhasa",
+      "country": "china",
+      "place": "Lhasa, Tibet",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
     },
     {
       "id": "pr-curitiba-jardim-botanico",
@@ -3752,6 +4282,16 @@
       "free": false
     },
     {
+      "id": "pudong-lujiazui",
+      "title": "Pudong Lujiazui",
+      "country": "china",
+      "place": "Shanghai",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "pula-arena-roman-pula",
       "title": "Pula Arena and Roman Pula",
       "country": "croatia",
@@ -3797,6 +4337,16 @@
       "country": "france",
       "place": "Paris",
       "stops": 9,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "qufu-confucius",
+      "title": "Qufu",
+      "country": "china",
+      "place": "Qufu, Shandong",
+      "stops": 13,
       "price": 2.99,
       "currency": "EUR",
       "free": false
@@ -4302,6 +4852,16 @@
       "free": false
     },
     {
+      "id": "sanxingdui",
+      "title": "Sanxingdui Museum",
+      "country": "china",
+      "place": "Guanghan, Sichuan",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "sao-jorge-castle",
       "title": "São Jorge Castle",
       "country": "portugal",
@@ -4382,6 +4942,56 @@
       "free": false
     },
     {
+      "id": "shaanxi-history-museum",
+      "title": "Shaanxi History Museum",
+      "country": "china",
+      "place": "Xi'an",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "shanghai-bund",
+      "title": "The Bund",
+      "country": "china",
+      "place": "Shanghai",
+      "stops": 4,
+      "price": 0,
+      "currency": "EUR",
+      "free": true
+    },
+    {
+      "id": "shanghai-french-concession",
+      "title": "Former French Concession, Shanghai",
+      "country": "china",
+      "place": "Shanghai",
+      "stops": 9,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "shangri-la-songzanlin",
+      "title": "Shangri-La",
+      "country": "china",
+      "place": "Shangri-La, Yunnan",
+      "stops": 8,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "shaolin-temple",
+      "title": "Shaolin Temple",
+      "country": "china",
+      "place": "Dengfeng, Henan",
+      "stops": 9,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "sheikh-zayed-grand-mosque",
       "title": "Sheikh Zayed Grand Mosque",
       "country": "uae",
@@ -4418,6 +5028,16 @@
       "place": "Siena",
       "stops": 11,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "simatai-great-wall",
+      "title": "Great Wall at Simatai",
+      "country": "china",
+      "place": "Miyun, Beijing",
+      "stops": 7,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -4642,6 +5262,16 @@
       "free": false
     },
     {
+      "id": "star-ferry-victoria-harbour",
+      "title": "Star Ferry & Victoria Harbour",
+      "country": "china",
+      "place": "Hong Kong",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "ston-walls",
       "title": "Walls of Ston",
       "country": "croatia",
@@ -4692,6 +5322,26 @@
       "free": false
     },
     {
+      "id": "summer-palace",
+      "title": "Summer Palace, Beijing",
+      "country": "china",
+      "place": "Beijing",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "suzhou-gardens",
+      "title": "Classical Gardens of Suzhou",
+      "country": "china",
+      "place": "Suzhou, Jiangsu",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "table-mountain",
       "title": "Table Mountain",
       "country": "south-africa",
@@ -4732,6 +5382,16 @@
       "free": false
     },
     {
+      "id": "temple-of-heaven",
+      "title": "Temple of Heaven, Beijing",
+      "country": "china",
+      "place": "Beijing",
+      "stops": 4,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "termessos",
       "title": "Termessos",
       "country": "turkey",
@@ -4742,12 +5402,62 @@
       "free": false
     },
     {
+      "id": "terracotta-army",
+      "title": "Terracotta Army, Xi'an",
+      "country": "china",
+      "place": "Lintong, Xi'an",
+      "stops": 9,
+      "price": 3.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "thessaloniki",
       "title": "Thessaloniki",
       "country": "greece",
       "place": "Thessaloniki",
       "stops": 12,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "three-gorges-cruise",
+      "title": "Yangtze Three Gorges Cruise",
+      "country": "china",
+      "place": "Yangtze River, Chongqing to Yichang",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "tiananmen-square",
+      "title": "Tiananmen Square",
+      "country": "china",
+      "place": "Beijing",
+      "stops": 8,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "tianmen-mountain",
+      "title": "Tianmen Mountain",
+      "country": "china",
+      "place": "Zhangjiajie, Hunan",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "tiger-leaping-gorge",
+      "title": "Tiger Leaping Gorge",
+      "country": "china",
+      "place": "Yunnan",
+      "stops": 4,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -4837,6 +5547,16 @@
       "country": "south-africa",
       "place": "Tsitsikamma",
       "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "turpan",
+      "title": "Turpan",
+      "country": "china",
+      "place": "Turpan, Xinjiang",
+      "stops": 8,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -4972,6 +5692,16 @@
       "free": false
     },
     {
+      "id": "victoria-peak-hk",
+      "title": "Victoria Peak, Hong Kong",
+      "country": "china",
+      "place": "Hong Kong",
+      "stops": 3,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "villandry",
       "title": "Château de Villandry",
       "country": "france",
@@ -5022,6 +5752,16 @@
       "free": false
     },
     {
+      "id": "west-lake-hangzhou",
+      "title": "West Lake, Hangzhou",
+      "country": "china",
+      "place": "Hangzhou, Zhejiang",
+      "stops": 7,
+      "price": 3.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "white-desert-farafra",
       "title": "White Desert National Park (Farafra)",
       "country": "egypt",
@@ -5052,6 +5792,56 @@
       "free": false
     },
     {
+      "id": "xian-bell-drum-towers",
+      "title": "Xi'an Bell Tower and Drum Tower",
+      "country": "china",
+      "place": "Xi'an",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "xian-city-wall",
+      "title": "Xi'an City Wall",
+      "country": "china",
+      "place": "Xi'an",
+      "stops": 4,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "xian-muslim-quarter-great-mosque",
+      "title": "Xi'an Muslim Quarter and Great Mosque",
+      "country": "china",
+      "place": "Xi'an",
+      "stops": 4,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "xixia-tombs",
+      "title": "Xixia Imperial Tombs and Mausoleum 3",
+      "country": "china",
+      "place": "Yinchuan, Ningxia",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "yangshuo",
+      "title": "Yangshuo",
+      "country": "china",
+      "place": "Yangshuo, Guangxi",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "yazilikaya",
       "title": "Yazılıkaya",
       "country": "turkey",
@@ -5060,6 +5850,36 @@
       "price": 0.0,
       "currency": "EUR",
       "free": true
+    },
+    {
+      "id": "yinxu-anyang",
+      "title": "Yinxu, Anyang",
+      "country": "china",
+      "place": "Anyang, Henan",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "yu-garden",
+      "title": "Yu Garden and the City God Temple",
+      "country": "china",
+      "place": "Shanghai",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "yungang-grottoes",
+      "title": "Yungang Grottoes",
+      "country": "china",
+      "place": "Datong, Shanxi",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
     },
     {
       "id": "zadar-old-town",
@@ -5108,6 +5928,16 @@
       "place": "Gaziantep",
       "stops": 10,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "zhangjiajie-wulingyuan",
+      "title": "Zhangjiajie National Forest Park",
+      "country": "china",
+      "place": "Zhangjiajie, Hunan",
+      "stops": 10,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     }
