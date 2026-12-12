@@ -2535,11 +2535,11 @@ window.EARWISE_ATTRACTIONS = [
   "q": "meiji jingū meiji jingu tokyo tokyo japan meiji jingū meiji jingū giappone"
  },
  {
-  "title": "Sensō-ji & Asakusa",
+  "title": "Sensō-ji e Asakusa",
   "place": "Asakusa",
   "country": "Giappone",
   "href": "/it/senso-ji-asakusa/",
-  "q": "sensō ji asakusa senso ji asakusa asakusa tokyo japan sensō-ji & asakusa sensō-ji & asakusa giappone"
+  "q": "sensō ji asakusa senso ji asakusa asakusa tokyo japan sensō-ji & asakusa sensō-ji e asakusa giappone"
  },
  {
   "title": "Shibuya",
@@ -2549,25 +2549,25 @@ window.EARWISE_ATTRACTIONS = [
   "q": "shibuya shibuya shibuya tokyo japan shibuya shibuya giappone"
  },
  {
-  "title": "Shinjuku and Shinjuku Gyoen",
+  "title": "Shinjuku e Shinjuku Gyoen",
   "place": "Shinjuku",
   "country": "Giappone",
   "href": "/it/shinjuku/",
-  "q": "shinjuku and shinjuku gyoen shinjuku shinjuku tokyo japan shinjuku and shinjuku gyoen shinjuku and shinjuku gyoen giappone"
+  "q": "shinjuku and shinjuku gyoen shinjuku shinjuku tokyo japan shinjuku and shinjuku gyoen shinjuku e shinjuku gyoen giappone"
  },
  {
-  "title": "Ueno Park and the Tokyo National Museum",
+  "title": "Il parco di Ueno e il Museo nazionale di Tokyo",
   "place": "Ueno",
   "country": "Giappone",
   "href": "/it/ueno/",
-  "q": "ueno park and the tokyo national museum ueno ueno tokyo japan ueno park and the tokyo national museum ueno park and the tokyo national museum giappone"
+  "q": "ueno park and the tokyo national museum ueno ueno tokyo japan ueno park and the tokyo national museum il parco di ueno e il museo nazionale di tokyo giappone"
  },
  {
-  "title": "Imperial Palace East Gardens",
+  "title": "Giardini orientali del Palazzo imperiale e resti del castello di Edo",
   "place": "Tokyo",
   "country": "Giappone",
   "href": "/it/imperial-east-gardens/",
-  "q": "imperial palace east gardens imperial east gardens tokyo tokyo japan imperial palace east gardens imperial palace east gardens giappone"
+  "q": "imperial palace east gardens imperial east gardens tokyo tokyo japan imperial palace east gardens giardini orientali del palazzo imperiale e resti del castello di edo giappone"
  },
  {
   "title": "Kamakura",
@@ -2577,18 +2577,18 @@ window.EARWISE_ATTRACTIONS = [
   "q": "kamakura kamakura kamakura tokyo japan kamakura kamakura giappone"
  },
  {
-  "title": "Nikko: Toshogu, Futarasan and Rinno-ji",
+  "title": "Nikkō: Tōshōgū, Futarasan e Rinnō-ji",
   "place": "Nikko",
   "country": "Giappone",
   "href": "/it/nikko/",
-  "q": "nikko toshogu futarasan and rinno ji nikko nikko tokyo japan nikko: toshogu, futarasan and rinno-ji nikko: toshogu, futarasan and rinno-ji giappone"
+  "q": "nikko toshogu futarasan and rinno ji nikko nikko tokyo japan nikko: toshogu, futarasan and rinno-ji nikkō: tōshōgū, futarasan e rinnō-ji giappone"
  },
  {
-  "title": "Mount Fuji & Fuji Five Lakes",
+  "title": "Il monte Fuji e i Cinque Laghi del Fuji",
   "place": "Mount Fuji",
   "country": "Giappone",
   "href": "/it/mt-fuji-five-lakes/",
-  "q": "mount fuji fuji five lakes mt fuji five lakes mount fuji tokyo japan mount fuji & fuji five lakes mount fuji & fuji five lakes giappone"
+  "q": "mount fuji fuji five lakes mt fuji five lakes mount fuji tokyo japan mount fuji & fuji five lakes il monte fuji e i cinque laghi del fuji giappone"
  },
  {
   "title": "Fushimi Inari Taisha",
@@ -2598,74 +2598,74 @@ window.EARWISE_ATTRACTIONS = [
   "q": "fushimi inari taisha fushimi inari kyoto kyoto japan fushimi inari taisha fushimi inari taisha giappone"
  },
  {
-  "title": "Kiyomizu-dera & Higashiyama",
+  "title": "Kiyomizu-dera e Higashiyama",
   "place": "Kyoto",
   "country": "Giappone",
   "href": "/it/kiyomizu-higashiyama/",
-  "q": "kiyomizu dera higashiyama kiyomizu higashiyama kyoto kyoto japan kiyomizu-dera & higashiyama kiyomizu-dera & higashiyama giappone"
+  "q": "kiyomizu dera higashiyama kiyomizu higashiyama kyoto kyoto japan kiyomizu-dera & higashiyama kiyomizu-dera e higashiyama giappone"
  },
  {
-  "title": "Gion and Pontochō",
+  "title": "Gion e Pontochō",
   "place": "Gion",
   "country": "Giappone",
   "href": "/it/gion-pontocho/",
-  "q": "gion and pontochō gion pontocho gion kyoto japan gion and pontochō gion and pontochō giappone"
+  "q": "gion and pontochō gion pontocho gion kyoto japan gion and pontochō gion e pontochō giappone"
  },
  {
-  "title": "Kinkaku-ji (Golden Pavilion)",
+  "title": "Kinkaku-ji, il Padiglione d’oro",
   "place": "Kyoto",
   "country": "Giappone",
   "href": "/it/kinkaku-ji/",
-  "q": "kinkaku ji golden pavilion kinkaku ji kyoto kyoto japan kinkaku-ji (golden pavilion) kinkaku-ji (golden pavilion) giappone"
+  "q": "kinkaku ji golden pavilion kinkaku ji kyoto kyoto japan kinkaku-ji (golden pavilion) kinkaku-ji, il padiglione d’oro giappone"
  },
  {
-  "title": "Arashiyama",
+  "title": "Arashiyama: Togetsukyō, Tenryū-ji e il boschetto di bambù",
   "place": "Arashiyama",
   "country": "Giappone",
   "href": "/it/arashiyama/",
-  "q": "arashiyama arashiyama arashiyama kyoto japan arashiyama arashiyama giappone"
+  "q": "arashiyama arashiyama arashiyama kyoto japan arashiyama arashiyama: togetsukyō, tenryū-ji e il boschetto di bambù giappone"
  },
  {
-  "title": "Nijō Castle",
+  "title": "Castello di Nijō",
   "place": "Kyoto",
   "country": "Giappone",
   "href": "/it/nijo-castle/",
-  "q": "nijō castle nijo castle kyoto kyoto japan nijō castle nijō castle giappone"
+  "q": "nijō castle nijo castle kyoto kyoto japan nijō castle castello di nijō giappone"
  },
  {
-  "title": "Philosopher's Path",
+  "title": "Il Sentiero del filosofo",
   "place": "Kyoto",
   "country": "Giappone",
   "href": "/it/philosophers-path/",
-  "q": "philosopher s path philosophers path kyoto kyoto japan philosopher's path philosopher's path giappone"
+  "q": "philosopher s path philosophers path kyoto kyoto japan philosopher's path il sentiero del filosofo giappone"
  },
  {
-  "title": "Ryōan-ji and Ninna-ji",
+  "title": "Ryōan-ji e Ninna-ji",
   "place": "Kyoto",
   "country": "Giappone",
   "href": "/it/ryoanji-ninnaji/",
-  "q": "ryōan ji and ninna ji ryoanji ninnaji kyoto kyoto japan ryōan-ji and ninna-ji ryōan-ji and ninna-ji giappone"
+  "q": "ryōan ji and ninna ji ryoanji ninnaji kyoto kyoto japan ryōan-ji and ninna-ji ryōan-ji e ninna-ji giappone"
  },
  {
-  "title": "Dōtonbori and Hōzenji Yokochō",
+  "title": "Dōtonbori e Hōzenji Yokochō",
   "place": "Osaka",
   "country": "Giappone",
   "href": "/it/dotonbori/",
-  "q": "dōtonbori and hōzenji yokochō dotonbori osaka kansai japan dōtonbori and hōzenji yokochō dōtonbori and hōzenji yokochō giappone"
+  "q": "dōtonbori and hōzenji yokochō dotonbori osaka kansai japan dōtonbori and hōzenji yokochō dōtonbori e hōzenji yokochō giappone"
  },
  {
-  "title": "Osaka Castle",
+  "title": "Castello di Osaka",
   "place": "Osaka",
   "country": "Giappone",
   "href": "/it/osaka-castle/",
-  "q": "osaka castle osaka castle osaka kansai japan osaka castle osaka castle giappone"
+  "q": "osaka castle osaka castle osaka kansai japan osaka castle castello di osaka giappone"
  },
  {
-  "title": "Nara Park",
+  "title": "Parco di Nara: Kōfuku-ji, i cervi, Tōdai-ji e Kasuga Taisha",
   "place": "Nara",
   "country": "Giappone",
   "href": "/it/nara-park/",
-  "q": "nara park nara park nara kansai japan nara park nara park giappone"
+  "q": "nara park nara park nara kansai japan nara park parco di nara: kōfuku-ji, i cervi, tōdai-ji e kasuga taisha giappone"
  },
  {
   "title": "Horyū-ji",
@@ -2675,25 +2675,25 @@ window.EARWISE_ATTRACTIONS = [
   "q": "horyū ji horyu ji kansai kansai japan horyū-ji horyū-ji giappone"
  },
  {
-  "title": "Himeji Castle",
+  "title": "Castello di Himeji",
   "place": "Himeji",
   "country": "Giappone",
   "href": "/it/himeji-castle/",
-  "q": "himeji castle himeji castle himeji kansai japan himeji castle himeji castle giappone"
+  "q": "himeji castle himeji castle himeji kansai japan himeji castle castello di himeji giappone"
  },
  {
-  "title": "Koyasan",
+  "title": "Kōyasan",
   "place": "Koyasan",
   "country": "Giappone",
   "href": "/it/koyasan/",
-  "q": "koyasan koyasan koyasan kansai japan koyasan koyasan giappone"
+  "q": "koyasan koyasan koyasan kansai japan koyasan kōyasan giappone"
  },
  {
-  "title": "Kumano Kodo and the Three Grand Shrines",
+  "title": "Il Kumano Kodō e i tre grandi santuari",
   "place": "Kumano",
   "country": "Giappone",
   "href": "/it/kumano-kodo/",
-  "q": "kumano kodo and the three grand shrines kumano kodo kumano kansai japan kumano kodo and the three grand shrines kumano kodo and the three grand shrines giappone"
+  "q": "kumano kodo and the three grand shrines kumano kodo kumano kansai japan kumano kodo and the three grand shrines il kumano kodō e i tre grandi santuari giappone"
  },
  {
   "title": "Kanazawa",
@@ -2703,11 +2703,11 @@ window.EARWISE_ATTRACTIONS = [
   "q": "kanazawa kanazawa kanazawa japan alps japan kanazawa kanazawa giappone"
  },
  {
-  "title": "Shirakawa-go & Gokayama",
+  "title": "Shirakawa-gō e Gokayama",
   "place": "Shirakawa-go",
   "country": "Giappone",
   "href": "/it/shirakawago-gokayama/",
-  "q": "shirakawa go gokayama shirakawago gokayama shirakawa go japan alps japan shirakawa-go & gokayama shirakawa-go & gokayama giappone"
+  "q": "shirakawa go gokayama shirakawago gokayama shirakawa go japan alps japan shirakawa-go & gokayama shirakawa-gō e gokayama giappone"
  },
  {
   "title": "Takayama",
@@ -2717,18 +2717,18 @@ window.EARWISE_ATTRACTIONS = [
   "q": "takayama takayama takayama japan alps japan takayama takayama giappone"
  },
  {
-  "title": "Matsumoto Castle",
+  "title": "Il castello di Matsumoto",
   "place": "Matsumoto",
   "country": "Giappone",
   "href": "/it/matsumoto/",
-  "q": "matsumoto castle matsumoto matsumoto japan alps japan matsumoto castle matsumoto castle giappone"
+  "q": "matsumoto castle matsumoto matsumoto japan alps japan matsumoto castle il castello di matsumoto giappone"
  },
  {
-  "title": "Hiroshima Peace Memorial Park",
+  "title": "Parco della Pace di Hiroshima",
   "place": "Hiroshima",
   "country": "Giappone",
   "href": "/it/hiroshima-peace-park/",
-  "q": "hiroshima peace memorial park hiroshima peace park hiroshima west japan japan hiroshima peace memorial park hiroshima peace memorial park giappone"
+  "q": "hiroshima peace memorial park hiroshima peace park hiroshima west japan japan hiroshima peace memorial park parco della pace di hiroshima giappone"
  },
  {
   "title": "Miyajima",

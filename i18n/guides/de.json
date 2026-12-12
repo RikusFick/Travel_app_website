@@ -1783,6 +1783,39 @@
   },
   "tagline": "Stadt der Aphrodite mit Sebasteion und großem Stadion"
  },
+ "arashiyama": {
+  "stops": {
+   "1": {
+    "line": "Der bewaldete Berg jenseits des Flusses ist der Arashiyama.",
+    "paragraphs": [
+     "Der bewaldete Berg jenseits des Flusses ist der Arashiyama. Sein Name ist auf diesen ganzen Bezirk am Westrand von Kyoto übergegangen. Die Stadt Kyoto führt den Berg als nationale historische Stätte und als Ort von landschaftlicher Schönheit. Die Brücke ist ein wichtiger Teil dieses Bildes.",
+     "Das ist die Togetsukyō, die Mondüberquerungsbrücke. Das Tourismusbüro der Stadt Kyoto erzählt, wie sie zu ihrem Namen kam. Der abgedankte Kaiser Kameyama lebte im dreizehnten Jahrhundert hier in der Nähe. Eines Nachts sah er zu, wie der Mond über der Brücke über den Himmel zog. Es kam ihm vor, als ginge der Mond über die Brücke. Der Name blieb.",
+     "Die erste Brücke soll im neunten Jahrhundert ein Mönch namens Dōshō gebaut haben. Eine spätere Brücke soll der Kaufmann Suminokura Ryōi an dieser Stelle errichtet haben. Die Brücke, die du siehst, wurde im Juni 1934 fertig. Sie ist 155 Meter lang. Ihre fünfzehn Felder bestehen aus Stahlbeton. Ab 1995 wurde sie sechs Jahre lang instand gesetzt, und ihre Geländer wurden erneuert.",
+     "Schau an den Pfeilern entlang auf die Seite flussaufwärts. Die Stadt Kyoto zählt 21 Schutzblöcke aus Beton flussaufwärts und 14 flussabwärts. Sie fangen Baumstämme und Felsbrocken ab, die bei Hochwasser angeschwemmt werden. Bei den schweren Regenfällen von 2018 wurden einige Schutzblöcke beschädigt. Die Brücke selbst kam ohne größere Schäden davon.",
+     "Der Fluss trägt seit Jahrhunderten Handel. Flussaufwärts fließt er als Hozu durch eine Schlucht. Im Jahr 784 flößten Flößer Holz auf ihm herab, um eine neue Hauptstadt zu bauen. Im Jahr 1606 bezahlte Suminokura Ryōi dafür, das Flussbett auszubaggern, damit Boote durchkamen. Die Boote dieses Handels fahren heute Fahrgäste auf dem Fluss."
+    ],
+    "title": "Die Mondüberquerungsbrücke"
+   },
+   "2": {
+    "line": "Das ist der Tenryū-ji, der Haupttempel der Tenryū-ji-Linie des Rinzai-Zen.",
+    "title": "Die Dharma-Halle und der Wolkendrache"
+   },
+   "3": {
+    "line": "Vor dir liegt der Sōgenchi-Garten.",
+    "title": "Der Sōgenchi-Garten"
+   },
+   "4": {
+    "line": "Am oberen Ende des langen überdachten Gangs steht das Tahōden.",
+    "title": "Das Tahōden und der Wiederaufbau"
+   },
+   "5": {
+    "line": "Hinter dem Nordtor betrittst du den Bambushain von Sagano.",
+    "title": "Der Bambushain"
+   }
+  },
+  "tagline": "Mondüberquerungsbrücke, ein Zen-Garten und ein Bambushain",
+  "title": "Arashiyama: Togetsukyō, Tenryū-ji und der Bambushain"
+ },
  "arc-de-triomphe": {
   "stops": {
    "1": {
@@ -6411,6 +6444,94 @@
   "tagline": "Der prunkvolle Uferpalast der Osmanen am Bosporus",
   "title": "Dolmabahçe-Palast"
  },
+ "dotonbori": {
+  "stops": {
+   "1": {
+    "line": "Du stehst auf der Ebisubashi, der Brücke im Herzen von Dōtonbori.",
+    "paragraphs": [
+     "Du stehst auf der Ebisubashi, der Brücke im Herzen von Dōtonbori. Die Tourismusbehörde nennt Dōtonbori eines der berühmtesten Viertel Osakas zum Essen und Ausgehen.",
+     "Laut der Stadt wurde diese Brücke wohl fast zur selben Zeit wie der Kanal gebaut, im frühen siebzehnten Jahrhundert. Der Name wird meist mit dem Imamiya-Ebisu-Schrein verbunden, aber die Stadt sagt, diese Verbindung sei nicht sicher.",
+     "Jahrhundertelang kümmerten sich die Straßen rund um die Brücke selbst um sie. Städtische Unterlagen nennen dreizehn Reparaturen und Neubauten zwischen 1694 und 1878, als eine Eisenbrücke die hölzerne ersetzte. Eine Betonbrücke folgte 1925.",
+     "Die Brücke unter deinen Füßen wurde 2007 fertig, nach einem offenen Entwurfswettbewerb. Ihr runder Platz in der Mitte sollte wie eine Bühne wirken. Die Behörde nennt ein Detail, das du selbst prüfen kannst: Die Geländer haben die Form von Okonomiyaki-Spateln.",
+     "Schau über das Wasser zum Nordufer. Seit 1935 ist dieses Ufer die Heimat des Glico-Läufers, der mit erhobenen Armen durchs Ziel läuft. Der Süßwarenhersteller Ezaki Glico stellte in jenem Jahr hier sein erstes Schild auf. Das sechste Schild kam 2014. Es war zwanzig Meter hoch und wurde von etwa 140.000 LEDs beleuchtet. Im Oktober 2026 gab Glico bekannt, dass das sechste Schild Ende November 2026 abgeschaltet wird und ein siebtes für das Frühjahr 2027 geplant ist."
+    ],
+    "title": "Ebisubashi und das Glico-Schild"
+   },
+   "2": {
+    "line": "Der Kanal neben dir ist der Grund, warum es dieses Viertel gibt.",
+    "paragraphs": [
+     "Der Kanal neben dir ist der Grund, warum es dieses Viertel gibt. Das Tourismusbüro von Osaka sagt, ein Mann namens Yasui Dōton habe 1612 mit eigenem Geld begonnen, ihn zu graben. Die Behörde sagt, mehrere Geschäftsleute aus Osaka hätten ihr Geld zusammengelegt, und die Quellen seien dünn.",
+     "Laut der Behörde starb Dōton 1615 bei der Belagerung von Osaka, im Jahr, in dem der Kanal fertig wurde. Kanal und Viertel erhielten seinen Namen.",
+     "Lange Zeit kam man hier nicht ans Wasser. Laut der Stadt trennten hohe Hochwassermauern und schmutziges Wasser den Fluss von der Stadt.",
+     "Die Stadt stellte im Jahr 2000 neue Fluttore am Kanal fertig. Ein Jahr später startete sie eine Kampagne, um Osakas Wasserwege wiederzubeleben. Dieser Uferweg wurde im Dezember 2004 zwischen der Ebisubashi und der Tazaemonbashi eröffnet. Er hat zwei Ebenen, eine dicht am Wasser und eine weiter oben.",
+     "Der Name Tombori River Walk wurde aus 1.004 Vorschlägen aus der Bevölkerung ausgewählt. Laut der Stadt wurden bei denselben Arbeiten auch die Ufermauern gegen Erdbeben verstärkt.",
+     "Schau von hier hinauf zu den Schildern, die sich an den Gebäuden über dir stapeln. Dann achte auf die Ausflugsboote, wie sie unter den Brücken hindurchgleiten."
+    ],
+    "title": "Der Tombori River Walk"
+   },
+   "3": {
+    "line": "Schau hinauf zu der riesigen roten Krabbe über dem Eingang.",
+    "paragraphs": [
+     "Schau hinauf zu der riesigen roten Krabbe über dem Eingang. Sieh, wie ihre Scheren zuschnappen. Das ist Kani Dōraku, eine Kette von Krabbenrestaurants.",
+     "Laut dem Unternehmen wurde es im Februar 1960 hier in Dōtonbori gegründet. Sein Motto lautet nach eigenen Worten guter Geschmack, faire Preise und Freundlichkeit.",
+     "Die Behörde erklärt, warum diese Straße voller solcher Schilder ist. In einer Stadt, die auf Kunst und Handel gebaut ist, zählt vor allem, aufzufallen. Darum wetteifern die Restaurants mit Neon und mit riesigen dreidimensionalen Schildern.",
+     "Die Behörde nennt drei Schilder, die in ganz Japan und im Ausland bekannt sind. Da ist der Glico-Läufer, diese schnappende Krabbe und der finster blickende Koch von Kushikatsu Daruma. Sein Blick erinnert an eine örtliche Regel. Tauch deinen Spieß nur einmal in die Soße, bevor du abbeißt.",
+     "Das Tourismusbüro von Osaka weist auf eine neuere Sehenswürdigkeit hin. Auf dem Dach des Kushikatsu-Daruma-Gebäudes steht eine Figur namens Daruma Daijin, die sich drehen kann. Das Büro nennt sie ein neues Wahrzeichen.",
+     "Geh langsam an diesen Schildern vorbei. Bei Nacht, sagt die Behörde, sind sie überwältigend. Bei Tag bringen sie einen fröhlichen Ton in eine belebte, aber freundliche Straße."
+    ],
+    "title": "Die Krabbe von Kani Dōraku"
+   },
+   "4": {
+    "line": "Lange vor dem Neon war Dōtonbori eine Theaterstraße.",
+    "paragraphs": [
+     "Lange vor dem Neon war Dōtonbori eine Theaterstraße. Laut der Behörde erhielt 1626 einer von Dōtons Partnern, Yasui Kyūbei, die Erlaubnis, ein Theaterviertel hierher zu verlegen. Der Bezirk Chūō nennt dasselbe Jahr für die amtliche Zulassung von Theatern an der Südseite.",
+     "Bald säumten Theater, Teehäuser und Restaurants den Kanal. Die größten Theater hießen die Fünf Schauspielhäuser. Laut der Behörde spielten zwei nur Kabuki, und zwei waren Puppentheater. Ihr Wettstreit brachte Chikamatsus Liebesselbstmord in Sonezaki hervor, das 1703 erstmals aufgeführt wurde.",
+     "Das ist das Osaka Shōchikuza, ein Theater, das für seine hohe, gewölbte Fassade bekannt ist. Sein Eigentümer Shōchiku sagt, es sei im Mai 1923 als erstes voll westliches Theater der Kansai-Region eröffnet worden. Es begann als Kino, das auch Bühnenshows zeigte.",
+     "Laut Shōchiku überstand das Gebäude den Luftangriff im Krieg, der die Türme der Fünf Schauspielhäuser niederbrannte. Ab 1994 wurde es hinter seiner alten Neorenaissance-Fassade neu gebaut. Die Leute nannten diese Fassade den Triumphbogen von Dōtonbori. Das neue Theater öffnete 1997.",
+     "Shōchiku schloss das Theater, weil die Haustechnik veraltet war. Die letzte Vorstellung, ein Kabuki-Abschiedsprogramm, endete am sechsundzwanzigsten Mai 2026. Damit fiel der Vorhang nach 103 Jahren. Im April 2026 beschloss Shōchiku, das Gebäude abzureißen."
+    ],
+    "title": "Osaka Shōchikuza"
+   },
+   "5": {
+    "line": "Das ist Kuidaore Tarō, die trommelnde Puppe in rot-weißen Streifen, mit Clownshut und runder schwarzer Brille.",
+    "paragraphs": [
+     "Das ist Kuidaore Tarō, die trommelnde Puppe in rot-weißen Streifen, mit Clownshut und runder schwarzer Brille.",
+     "Die Eigentümer des Gebäudes sagen, das Wort Kuidaore gehe auf die Edo-Zeit zurück. Es beschreibt, dass die Leute in Osaka mehr für Essen ausgeben als für alles andere. Die Behörde übersetzt es mit essen, bis man umfällt.",
+     "Tarō war die Aushängepuppe eines Restaurants namens Osaka Meibutsu Kuidaore. Yamada Rokurō eröffnete es 1949 in Dōtonbori. Tarō nahm 1950 seinen Platz an der Tür ein.",
+     "Tarōs Leben hatte Dramatik. Die Eigentümer des Gebäudes sagen, er habe 1959 eine Umstrukturierungskrise überstanden.",
+     "Im Jahr 1992, während eines spannenden Rennens um die Baseball-Meisterschaft, hätten aufgeregte Fans der Hanshin Tigers ihn in den Kanal werfen können. Darum bekam Tarō einen Rettungsring, mit einer Sprechblase: „Ich kann nicht schwimmen.“",
+     "Das Restaurant schloss 2008, auch weil sein Gebäude alt war. Im Jahr 2009 zog Tarō in dieses Gebäude um."
+    ],
+    "title": "Kuidaore Tarō"
+   },
+   "6": {
+    "line": "Du bist aus den hellen Lichtern in den Hōzen-ji getreten, einen Tempel der Jōdo-Schule des Buddhismus.",
+    "paragraphs": [
+     "Du bist aus den hellen Lichtern in den Hōzen-ji getreten, einen Tempel der Jōdo-Schule des Buddhismus. Laut dem Bezirksamt stand der Tempel zuerst in Uji, nahe Kyoto. Im Jahr 1637 verlegte ihn sein Priester Chūyo Sennen hierher.",
+     "In der Edo-Zeit lagen an diesem Stadtrand ein großer Friedhof, eine Hinrichtungsstätte und Verbrennungsplätze. Laut dem Bezirksamt sprach Sennen tausend Tage lang Gebete für die Menschen, die hier hingerichtet und begraben wurden.",
+     "Deshalb bekam der Tempel den Spitznamen Sennichi-dera, der Tempel der tausend Tage. Das Viertel davor erhielt den Namen Sennichimae, das heißt vor den tausend Tagen.",
+     "Beim großen Luftangriff auf Osaka 1945 brannten alle Tempelgebäude nieder. Nur diese Figur des Fudō Myōō überstand ihn.",
+     "Sieh sie dir genau an. Ihr ganzer Körper ist von einer dicken Schicht grünem Moos bedeckt. Das Moos wächst, weil die Menschen beim Beten Wasser über die Figur gießen.",
+     "Der Bezirk Chūō überliefert eine Geschichte, wie das begann. Ein Besucher, der keine Opfergabe hatte, goss stattdessen Wasser über die Figur. Laut der Behörde beten viele Gläubige um Erfolg im Geschäft.",
+     "Wenn du mitmachen möchtest, schöpf ein wenig Wasser und gieß es sanft über die Figur. Dann leg für einen Moment die Hände zusammen."
+    ],
+    "title": "Hōzen-ji und Mizukake Fudō"
+   },
+   "7": {
+    "line": "Das ist Hōzenji Yokochō.",
+    "paragraphs": [
+     "Das ist Hōzenji Yokochō. Das Tourismusbüro von Osaka beschreibt zwei steingepflasterte Gassen, jede etwa 80 Meter lang und 3 Meter breit. Laut dem Büro war dieses Land einst Tempelgrund, und Stände für die Gläubigen wuchsen nach und nach zu den Gassen zusammen.",
+     "Laut der Behörde wurden Friedhof und Hinrichtungsstätte um 1870 verlegt. Kinos, Erzählhallen und billige Restaurants füllten den Platz. Diese Gasse wurde zu einem ruhigeren Rückzugsort, mit zwei Sälen für das komische Erzählen Rakugo.",
+     "Achte auf die großen Holzschilder an beiden Enden der Gasse. Das östliche Schild schrieb der Rakugo-Meister Katsura Harudanji der Dritte. Das westliche stammt vom Komiker Fujiyama Kanbi. Laut der Behörde fehlt auf seinem Schild ein Strich im Schriftzeichen zen, das gut bedeutet. Niemand weiß, warum.",
+     "Die Gassen sind als Schauplatz in Oda Sakunosukes Roman Meoto Zenzai bekannt.",
+     "Im September 2002 löste eine Gasexplosion beim Abriss des alten Nakaza-Theaters nebenan einen Brand aus. Neunzehn Läden auf der Nordseite wurden beschädigt. Der Bezirk Chūō verzeichnet einen zweiten Brand im April 2003. Erzähler und Musiker gaben Vorstellungen, um beim Wiederaufbau zu helfen. Bis März 2004 hatte jeder beschädigte Laden wieder geöffnet."
+    ],
+    "title": "Hōzenji Yokochō"
+   }
+  },
+  "tagline": "Leuchtreklamen, ein Kanalweg und eine moosbedeckte Tempelfigur",
+  "title": "Dōtonbori und Hōzenji Yokochō"
+ },
  "douro-valley": {
   "stops": {
    "1": {
@@ -8072,6 +8193,41 @@
   },
   "tagline": "Ummauerte Sippenhäuser in den Hakka-Bergen von Fujian"
  },
+ "fushimi-inari": {
+  "stops": {
+   "1": {
+    "line": "Du stehst vor dem Rōmon, dem großen Turmtor des Fushimi Inari Taisha.",
+    "paragraphs": [
+     "Du stehst vor dem Rōmon, dem großen Turmtor des Fushimi Inari Taisha. Das ist der Hauptschrein von Inari. Der Schrein sagt, es gebe in ganz Japan etwa dreißigtausend Inari-Schreine. Inari ist ein Kami der guten Ernte und des Geschäfts, aber auch von Haus und Familie. Der Schrein datiert die Ankunft des Kami auf diesem Berg auf das Jahr 711.",
+     "Der Schrein erzählt auch, wie er zu seinem Namen kam. Eine alte Provinzchronik, das Yamashiro Fudoki, berichtet von einem Mann aus dem Hata-Klan namens Irogu. Er schoss einen Pfeil auf einen Reiskuchen. Der Kuchen verwandelte sich in einen weißen Vogel und flog davon. Er landete auf einem Gipfel dieses Berges, und dort wuchs Reis. „Ina“ bedeutet Reis, und der Name Inari ist mit diesem Wunder verbunden. Der Schrein fügt hinzu, dass es auch andere Erklärungen gibt. Seine eigene Geschichte vermerkt, dass der Hata-Klan wohl von der koreanischen Halbinsel kam, vermutlich aus dem alten Königreich Silla.",
+     "Das Tor vor dir soll Toyotomi Hideyoshi 1589 gebaut haben. Als seine Mutter krank wurde, betete Hideyoshi zu Inari. Er versprach zehntausend Koku Reis, falls sie gesund würde. Sie wurde es, und das Tor wurde mit seiner Spende gebaut. Lange zweifelte man an der Geschichte. Die schriftlichen Berichte und das Gebäude passten nicht ganz zusammen. Dann wurde das Tor zur Reparatur zerlegt. Im Inneren fand man eine Tuscheinschrift mit dem Datum 1589, dem Jahr des Versprechens. Der Schrein sieht darin den Beweis, dass das Versprechen echt war.",
+     "Zu beiden Seiten stehen Steinfüchse. Füchse sind die Boten von Inari, nicht der Kami selbst. Laut dem Schrein sind die wahren Boten unsichtbar, und er nennt sie weiße Füchse. In der japanischen Volkskunde lieben Füchse frittierten Tofu. Deshalb verkaufen die Teestände am Zugangsweg Kitsune-Udon, Nudeln mit frittiertem Tofu, und Inari-Sushi, Reis in Taschen aus Tofu. Manche Süßwarenläden verkaufen auch Tsujiura Senbei, knusprige Kekse mit einem Orakelspruch darin. Die nationale Tourismusorganisation sagt, sie sollen bis ins neunzehnte Jahrhundert zurückgehen. Manche halten sie für den Ursprung des Glückskekses, den man aus Amerika kennt."
+    ],
+    "title": "Das Rōmon-Tor und die Füchse"
+   },
+   "2": {
+    "line": "Hinter dem Tor steht der Hauptschrein, das Honden.",
+    "title": "Das Honden, der Hauptschrein"
+   },
+   "3": {
+    "line": "Senbon Torii bedeutet tausend Torii.",
+    "title": "Senbon Torii, die Tausend Tore"
+   },
+   "4": {
+    "line": "Die Tunnel enden hier, am Okusha Hohaisho, oft Okunoin genannt, der inneren Gebetshalle.",
+    "title": "Okusha Hohaisho, die innere Gebetshalle"
+   },
+   "5": {
+    "line": "Du bist an der Yotsutsuji, der Kreuzung von vier Wegen, etwa auf halber Höhe.",
+    "title": "Die Kreuzung Yotsutsuji und die heiligen Zedern"
+   },
+   "6": {
+    "line": "Du bist auf dem Ichinomine, dem Ersten Gipfel, dem höchsten Punkt des Inariyama mit 233 Metern.",
+    "title": "Der Gipfel Ichinomine und die Otsuka-Steine"
+   }
+  },
+  "tagline": "Zehntausend zinnoberrote Tore auf einen heiligen Berg"
+ },
  "gaia-serra-pilar": {
   "stops": {
    "1": {
@@ -8475,6 +8631,90 @@
   },
   "tagline": "Gold, Götter und ein Kindkönig: Tutanchamun im GEM",
   "title": "Grand Egyptian Museum: Tutanchamun-Galerien"
+ },
+ "gion-pontocho": {
+  "stops": {
+   "1": {
+    "line": "Gion ist rund um diesen Schrein gewachsen.",
+    "paragraphs": [
+     "Gion ist rund um diesen Schrein gewachsen. Bis 1868 hieß er Gion-Schrein oder Gion Kanshin-in. Die Einheimischen nennen ihn nach diesem alten Namen Gion-san. Die Stadt unterhalb dieser Treppe entstand als Torstadt des Schreins.",
+     "Der Schrein erzählt zwei Geschichten über seine Gründung. In der einen verehrte ein Gesandter aus dem koreanischen Königreich Goguryeo hier im Jahr 656 den Gott Susanoo. In der anderen baute ein Mönch aus Nara hier 876 eine Halle. Im Jahr 877 sollen Gebete hier eine Seuche beendet haben. Danach gewann der Schrein an Bedeutung.",
+     "Das Gion Matsuri ist das Fest des Schreins. Der Schrein führt es auf 869 zurück, als eine Seuche das Land heimsuchte. Sechsundsechzig Hellebarden wurden aufgestellt, eine für jede Provinz, und tragbare Schreine wurden zu einem heiligen Garten getragen. Das Fest dauert den ganzen Juli. Sein Umzug der Festwagen steht bei der UNESCO auf der Liste des immateriellen Kulturerbes.",
+     "Das Tor vor dir wurde 1497 nach dem Ōnin-Krieg neu gebaut. 1913 wurde es versetzt, als die Shijō-dōri verbreitert wurde. Damals kamen auch seine Seitenflügel dazu. Es ist ein wichtiges Kulturgut. Oben an der Treppe wurde die Haupthalle 1654 vom Shōgun Tokugawa Ietsuna neu errichtet. 2020 wurde sie zum Nationalschatz erklärt. Der Schrein sagt, sie habe die größte Grundfläche aller Schreinhallen."
+    ],
+    "title": "Westtor des Yasaka-Schreins"
+   },
+   "2": {
+    "line": "Diese Ecke führt nach Gion Kōbu.",
+    "paragraphs": [
+     "Diese Ecke führt nach Gion Kōbu. Die Tourismusbehörde nennt es das größte der fünf traditionellen Unterhaltungsviertel Kyotos. In Kyoto heißen diese Viertel Kagai, Blumenstädte.",
+     "Die Frauen, die hier arbeiten, sind Geiko, wie man Geishas in Kyoto nennt. Die Tourismusbehörde beschreibt sie als traditionelle Bühnenkünstlerinnen. Sie unterhalten Gäste mit Tanz, Gesang, Musik und Spielen. Eine Maiko ist eine Lernende, die sich zur Geiko ausbilden lässt.",
+     "Zu den Gebäuden um dich herum gehören Ochaya, also Teehäuser. Ein Ochaya ist kein Ort, um Tee zu kaufen. Gäste geben dort Abendessen und Feste, und Geiko und Maiko kommen, um aufzutreten. Über Kamishichiken, ein anderes Viertel, schreibt die Tourismusbehörde, dass seine Geiko-Häuser nur Gästen offenstehen, die von Stammkunden eingeladen werden.",
+     "Der Tanz von Gion Kōbu ist das Kyomai der Inoue-Schule. Die Tourismusbehörde sagt, er sei von den Gesten des Nō geprägt. Er griff auch Tänze auf, die beim Adel beliebt waren. Er wurde für kleine Tatami-Räume geschaffen, in denen Gäste speisten und sich unterhielten, nicht für große Bühnen.",
+     "Der örtliche Landschaftsrat bittet Besucher, Geiko und Maiko bei der Arbeit zu respektieren. In seinen Worten ist Maiko ein echter Beruf. Wenn du eine auf dem Weg zu einem Termin siehst, lass sie bitte vorbei."
+    ],
+    "title": "Die Teehaus-Ecke"
+   },
+   "3": {
+    "line": "Das ist die Hanamikōji, die Hauptstraße von Gion Kōbu.",
+    "paragraphs": [
+     "Das ist die Hanamikōji, die Hauptstraße von Gion Kōbu. Südlich der Shijō-dōri ist sie von Teehäusern und Restaurants gesäumt.",
+     "Nahe dem Südende liegt Gion Corner. Es wurde 1962 eingerichtet, um Besuchern am Abend traditionelle Künste zu zeigen. Die Tourismusbehörde sagt, die Vorstellung sei im Frühjahr 2023 in ein ganz neues Theater umgezogen. Das Theater hat 165 Plätze.",
+     "Das einstündige Programm umfasst sieben Künste. Es gibt Teezeremonie, Koto-Musik, Blumenstecken, höfischen Tanz, Kyōgen-Komödie und Kyomai-Tanz. Je nach Jahreszeit kommt eine Szene mit Bunraku-Puppen oder Nō hinzu. Den Kyomai-Teil tanzen Maiko aus Gion Kōbu.",
+     "Ganz am Südende der Straße steht der Zen-Tempel Kennin-ji. Die Tourismusbehörde vermerkt, dass seine Decke ein großes Doppeldrachen-Gemälde des Künstlers Koizumi Junsaku trägt.",
+     "Schau dir beim Gehen die Fassaden der Teehäuser an. Viele haben im Erdgeschoss Gitter aus dünnen Holzleisten. Darüber hängen Bambusrollos und schützen die Räume, in denen Gäste unterhalten werden, vor Blicken. Derselbe Stil prägt die Gassen von Gion Shinbashi im Norden."
+    ],
+    "title": "Die Hanamikōji-Straße"
+   },
+   "4": {
+    "line": "Dieser flache, schnelle Bach ist der Shirakawa.",
+    "paragraphs": [
+     "Dieser flache, schnelle Bach ist der Shirakawa. Die Teehäuser jenseits des Wassers gehören zu Gion Shinbashi.",
+     "Das Tourismusbüro der Stadt Kyoto erzählt seine Geschichte. Gion begann als Torstadt des Gion-Schreins. In der Edo-Zeit säumten Theater und Puppenbühnen seine Straßen. Dieses Gebiet wurde als Teehausviertel angelegt. Es wuchs vom Ende der Edo-Zeit bis in die frühe Meiji-Zeit, eng mit den darstellenden Künsten verbunden.",
+     "1865 zerstörte ein Großbrand fast jedes Gebäude hier. Die Häuser, die du siehst, wurden vom Ende der Edo-Zeit bis in die Meiji-Zeit wieder aufgebaut. Die meisten sind volle zweistöckige Stadthäuser im Teehausstil. Im Erdgeschoss sind feine Gitter mit rotem Ocker gestrichen. Oben hängen Bambusrollos, und die Traufen der Nachbarhäuser liegen auf gleicher Höhe.",
+     "Am vierten September 1976 wurde Gion Shinbashi eines der ersten sieben Schutzgebiete Japans für historische Gebäude.",
+     "Der Weg, auf dem du stehst, ist anders. Der örtliche Landschaftsrat sagt, seine Gebäude wurden bei einer Räumung im Krieg abgerissen. Der Bach, die Kirschbäume und das Steinpflaster sind geblieben.",
+     "Achte auf die kleine Tatsumi-Brücke. Eine Holzbrücke wurde hier zuerst 1829 gebaut, bezahlt von den Anwohnern. 1957 wurde daraus eine Stahlbrücke mit hölzernem Geländer."
+    ],
+    "title": "Der Shirakawa-Kanal"
+   },
+   "5": {
+    "line": "Das ist das Minami-za, Kyotos großes Kabuki-Theater.",
+    "paragraphs": [
+     "Das ist das Minami-za, Kyotos großes Kabuki-Theater. Die Stadt Kyoto nennt es das Theater mit der ältesten Geschichte Japans, am Geburtsort des Kabuki.",
+     "1603 zog eine Darstellerin namens Izumo no Okuni in Kyoto mit einem neuen Kabuki-Tanz die Massen an. Das Flussbett des Kamo bei Shijō wuchs zu einem Theaterviertel. In der Genna-Ära, ab 1615, erhielten sieben Theater hier eine amtliche Lizenz. Die Stadt Kyoto sagt, das Minami-za sei das einzige, das diese Tradition fortführt.",
+     "Schau hinauf zum Turm über dem Eingang, behängt mit weißen Vorhängen. Sein Besitzer, Shochiku, sagt, dieser Turm stehe für die in der Genna-Ära erteilte Lizenz. Er ist das Wahrzeichen des Minami-za.",
+     "Das Gebäude, das du siehst, wurde 1929 fertiggestellt. Es ist im Stil der Momoyama-Zeit gehalten, mit großen Ziegelgiebeln. Das Innere wurde 1991 erneuert, das Äußere blieb, wie es war. 1996 wurde es als eingetragenes Kulturgut registriert. Das nationale Register sagt, es biete mehr als 1.500 Menschen Platz.",
+     "Jeden Dezember zeigt das Theater seine Jahresendvorstellungen, das Kaomise. Shochiku sagt, sie seien nie ein einziges Mal ausgefallen, nicht einmal im Krieg. Ab 2016 war das Theater über zwei Jahre lang für eine Erdbebenverstärkung geschlossen. Im November 2018 öffnete es wieder mit dem Kaomise."
+    ],
+    "title": "Das Minami-za-Theater"
+   },
+   "6": {
+    "line": "Das ist Pontochō, ein weiteres der fünf Geiko-Viertel Kyotos, gegenüber von Gion auf der anderen Seite des Kamo-Flusses.",
+    "paragraphs": [
+     "Das ist Pontochō, ein weiteres der fünf Geiko-Viertel Kyotos, gegenüber von Gion auf der anderen Seite des Kamo-Flusses. Das Viertel ist diese lange, schmale Straße. Sie verläuft am Fluss entlang von knapp südlich der Sanjō-dōri bis hinunter zur Shijō-dōri.",
+     "Sein eigener Tanzverband erzählt, wie es begann. Das Land war einst eine Sandbank im Kamo-Fluss. 1670 wurde sie bei Arbeiten an den Ufern des Kamo und des Takase-Flusses aufgeschüttet. Auf dem neuen Land nahm die Straße Gestalt an.",
+     "Pontochō hat einen eigenen Frühlingstanz, das Kamogawa Odori, die Tänze am Kamo-Fluss. Der Verband sagt, es sei zum ersten Mal 1872 aufgeführt worden. In der Meiji-Zeit und im Zweiten Weltkrieg pausierte es eine Zeit lang. Bald nach dem Krieg begann es wieder.",
+     "Von 1951 bis 1998 wurde es zweimal im Jahr gezeigt, im Frühjahr und im Herbst. Bis 2023 zählte der Verband 184 Spielzeiten. Er sagt, das seien die meisten aller fünf Viertel Kyotos. Sein Ruhm verbreitete sich im Ausland. Der Verband nennt Jean Cocteau und Charlie Chaplin unter seinen Bewunderern.",
+     "In der frühen Shōwa-Zeit nutzte der Tanz sogar westliche Musik und Mädchenrevuen. Jeden Herbst geben die Geiko von Pontochō außerdem einen Vortragsabend namens Suimeikai. Er findet seit 1930 statt."
+    ],
+    "title": "Die Gasse Pontochō"
+   },
+   "7": {
+    "line": "Das ist das Pontochō Kaburenjo, das Theater der Geiko und Maiko von Pontochō.",
+    "paragraphs": [
+     "Das ist das Pontochō Kaburenjo, das Theater der Geiko und Maiko von Pontochō. Das Kamogawa Odori und das Suimeikai werden beide hier aufgeführt.",
+     "Der Bau begann 1925 und war 1927 fertig. Der Architekt war Kimura Tokusaburō, ein Ingenieur der Baufirma Ōbayashi. Der Verband sagt, er galt als Meister des Theaterbaus. Er entwarf auch das Osaka Shōchikuza und das Tokyo Gekijō.",
+     "Es ist aus Stahlbeton gebaut, mit vier Geschossen über der Erde und einem darunter. Damals lobte man es als moderne Architektur mit östlichem Flair. Die Stadt Kyoto sagt, es habe sich dieses Aussehen bewahrt.",
+     "Schau hinauf zum Dach. Ein Firstziegel hat die Form der Maske von Ranryō-ō, einem chinesischen Prinzen aus dem Hoftanz. Der Verband sagt, er wurde dort als Wächter angebracht, um für den Wohlstand von Pontochō zu beten.",
+     "Im dritten und vierten Stock liegen große Säle für Übungen und Proben. Das Theater wird auch für Konzerte, Vorträge und Vortragsabende vermietet.",
+     "Von hier führt die Gasse am Fluss entlang zurück nach Süden zur Shijō-dōri. Am Abend leuchten ihre Laternen den Weg."
+    ],
+    "title": "Das Theater Pontochō Kaburenjo"
+   }
+  },
+  "tagline": "Kyotos Geiko-Viertel, von Yasaka bis Pontochō",
+  "title": "Gion und Pontochō"
  },
  "giverny": {
   "stops": {
@@ -9905,6 +10145,78 @@
   },
   "tagline": "Bronzezeitliche Gräber und die ersten Bauernhöfe Arabiens"
  },
+ "himeji-castle": {
+  "stops": {
+   "1": {
+    "line": "Über dir erhebt sich die Burg Himeji.",
+    "paragraphs": [
+     "Über dir erhebt sich die Burg Himeji. Ihre weißen Putzwände und der aufragende Hauptturm brachten ihr den Namen Burg des Weißen Reihers ein. Die Tourismusbehörde nennt sie die meistbesuchte Burg Japans. 1993 wurde sie in die Liste des UNESCO-Welterbes aufgenommen.",
+     "Du bist gerade durch das Hishi-no-mon gegangen, das Wassernuss-Tor. Es war der Haupteingang der Burg, genutzt von ihren Herren und deren ranghohen Gästen. Schau über dem Eingang nach der Schnitzerei einer Wassernuss, die dem Tor seinen Namen gab.",
+     "Die Tourismusbehörde lässt die Geschichte der Burg 1333 beginnen. Ein örtlicher Krieger, Akamatsu Norimura, baute eine Festung auf diesem Hügel. 1346 baute sein Sohn Sadanori hier eine größere Burg. 1580 übernahm Toyotomi Hideyoshi die Kontrolle über Himeji. 1581 ließ er einen dreistöckigen Hauptturm errichten.",
+     "1600 gewann Tokugawa Ieyasu die Schlacht von Sekigahara. Er machte seinen Schwiegersohn Ikeda Terumasa zum Herrn von Himeji. Von 1601 bis 1609 baute Terumasa die Burg in weit größerem Maßstab neu. Er errichtete einen neuen, größeren Hauptturm mit fünf Dächern, verbunden mit drei kleineren Türmen.",
+     "Vor dir winden sich die Wege hin und her. Himeji lag an der Straße zwischen Osaka, Kyoto und Westjapan. Die Burg wurde gebaut, um sie zu halten. Die Tourismusbehörde zählt einundzwanzig erhaltene Tore. Manche sind kaum breit genug für zwei Menschen. Angreifer wären in tödliche Engstellen gezwängt worden."
+    ],
+    "title": "Das Hishi-Tor und das Labyrinth"
+   },
+   "2": {
+    "line": "1617 übernahm die Familie Honda die Burg.",
+    "title": "Die Westvorburg und Prinzessin Sen"
+   },
+   "3": {
+    "line": "Schau dir die Mauern um dich herum an.",
+    "title": "Verteidigung auf dem Weg nach oben"
+   },
+   "4": {
+    "line": "Das ist der Hauptturm.",
+    "title": "Im Hauptturm"
+   },
+   "5": {
+    "line": "Von hier oben breitet sich Himeji unter dir aus.",
+    "title": "Eine Burg, die überlebte"
+   }
+  },
+  "tagline": "Der Weiße Reiher: Japans große erhaltene Burg",
+  "title": "Burg Himeji"
+ },
+ "hiroshima-peace-park": {
+  "stops": {
+   "1": {
+    "line": "Das ist die Atombombenkuppel.",
+    "paragraphs": [
+     "Das ist die Atombombenkuppel. Sie wurde 1915 als Handelsausstellungshalle der Präfektur Hiroshima eröffnet, ein Ort zur Förderung örtlicher Waren. Der tschechische Architekt Jan Letzel entwarf sie. Ihr europäischer Stil machte sie zu einem Wahrzeichen der Stadt. Ihre Kuppel spiegelte sich im Motoyasu-Fluss, so wie von hier aus. Später wurde sie in Halle zur Förderung der Industrie umbenannt. Im März 1944, als der Krieg sich verschärfte, endete die Handelsnutzung, und Behörden zogen ein.",
+     "Am Morgen des sechsten August 1945 explodierte eine Atombombe fast direkt über dem Gebäude. Die Tourismusbehörde gibt die Entfernung vom Hypozentrum mit 160 Metern an. Hitze und Druckwelle trafen von oben. Alle, die drinnen waren, kamen ums Leben. Weil die Druckwelle fast senkrecht von oben kam, stürzten einige Mauern nicht ganz ein. Zusammen mit dem Stahlgerüst der Kuppel ergaben sie die Form, die du siehst.",
+     "Nach dem Krieg nannten die Menschen die Ruine Atombombenkuppel. 1966 beschloss die Stadt Hiroshima, sie dauerhaft zu erhalten. Sie sammelte Geld in Japan und im Ausland. Die Friedensstiftung der Stadt Hiroshima zählt seitdem drei Erhaltungsprojekte. Im Dezember 1996 wurde die Kuppel in die Liste des UNESCO-Welterbes aufgenommen."
+    ],
+    "title": "Die Atombombenkuppel"
+   },
+   "2": {
+    "line": "Diese ruhige Straßenecke ist das Hypozentrum, der Punkt am Boden direkt unter der Explosion.",
+    "title": "Das Hypozentrum"
+   },
+   "3": {
+    "line": "Das ist das Friedensdenkmal der Kinder.",
+    "title": "Das Friedensdenkmal der Kinder"
+   },
+   "4": {
+    "line": "Dieser schlichte Hügel ist ein Grab.",
+    "title": "Der Gedenkhügel für die Atombombenopfer"
+   },
+   "5": {
+    "line": "Das ist die Flamme des Friedens.",
+    "title": "Die Flamme des Friedens"
+   },
+   "6": {
+    "line": "Das ist das Kenotaph für die Atombombenopfer.",
+    "title": "Das Kenotaph für die Atombombenopfer"
+   },
+   "7": {
+    "line": "Dieses lange, auf Pfeilern erhöhte Gebäude ist das Hauptgebäude des Friedensmuseums Hiroshima.",
+    "title": "Das Friedensmuseum Hiroshima"
+   }
+  },
+  "tagline": "Die Kuppel, das Kenotaph und der Ruf der Stadt nach Frieden",
+  "title": "Friedenspark Hiroshima"
+ },
  "hk-central-sheung-wan": {
   "stops": {
    "1": {
@@ -9994,6 +10306,50 @@
   },
   "tagline": "Zwei UNESCO-Dörfer: Wasserplan in Ochsenform, Hallen des Hu-Clans",
   "title": "Hongcun und Xidi"
+ },
+ "horyu-ji": {
+  "stops": {
+   "1": {
+    "line": "Du stehst am Eingang des Horyū-ji, eines Tempels, der mit Prinz Shōtoku verbunden ist.",
+    "paragraphs": [
+     "Du stehst am Eingang des Horyū-ji, eines Tempels, der mit Prinz Shōtoku verbunden ist. Er lebte von 574 bis 622, und spätere Generationen verehrten ihn als buddhistischen Heiligen.",
+     "Die Tourismusbehörde erzählt die Gründungsgeschichte so. Shōtokus Vater, Kaiser Yōmei, erkrankte und wünschte sich, eine Statue des Yakushi zu verehren, des Buddhas der Heilung. Der Kaiser starb, bevor das Werk vollendet war. Um 607 vollendeten Shōtoku und Kaiserin Suiko den Tempel zu seinem Gedenken.",
+     "Die Behörde fügt hinzu, dass die ersten Gebäude vermutlich 670 einem Brand zum Opfer fielen. Die Hallen, die du sehen wirst, wurden nach diesem Brand neu gebaut.",
+     "Das Tor vor dir ist ein Tor mit acht Pfeilern. Es stand einst näher am Mitteltor und wurde hierher versetzt, als der Tempel wuchs. Das erste Tor brannte 1435 ab, das heutige wurde 1438 neu gebaut. Die Behörde vermerkt, dass einige Dachziegel aus der Zeit des Brandes stammen.",
+     "Die UNESCO zählt achtundvierzig alte Holzbauten im Horyū-ji und im nahen Hokki-ji. Sie sagt, elf davon stammen aus dem späten siebten oder dem achten Jahrhundert. Damit gehören sie zu den ältesten erhaltenen Holzgebäuden überhaupt. Die Behörde vermerkt, dass der Horyū-ji 1993 zu den ersten Stätten Japans gehörte, die Welterbe wurden."
+    ],
+    "title": "Der Zugang und das Nandaimon"
+   },
+   "2": {
+    "line": "Das ist das Chūmon, das Mitteltor.",
+    "title": "Das Chūmon"
+   },
+   "3": {
+    "line": "Das ist die älteste Pagode Japans.",
+    "title": "Die fünfstöckige Pagode"
+   },
+   "4": {
+    "line": "Das ist das Kondō, die Haupthalle.",
+    "title": "Das Kondō"
+   },
+   "5": {
+    "line": "Du bist in der Großen Schatzgalerie.",
+    "title": "Daihōzōin: Der Kudara-Kannon"
+   },
+   "6": {
+    "line": "Das ist der Tamamushi-Schrein, ein Miniaturschrein für ein buddhistisches Bild aus dem siebten Jahrhundert.",
+    "title": "Daihōzōin: Der Tamamushi-Schrein"
+   },
+   "7": {
+    "line": "Das ist das Yumedono, die Halle der Träume.",
+    "title": "Das Yumedono"
+   },
+   "8": {
+    "line": "Das ist Chūgū-ji, ein Nonnenkloster, das mit Prinz Shōtoku und seiner Mutter verbunden ist.",
+    "title": "Chūgū-ji"
+   }
+  },
+  "tagline": "Shōtokus Tempel, ein verborgener Kannon und das Lächeln eines Nonnenklosters"
  },
  "hospices-de-beaune": {
   "stops": {
@@ -10298,6 +10654,51 @@
   },
   "tagline": "Grüne Flussschlucht mit bemalten Felsenkirchen und Selime",
   "title": "Ihlara-Tal und Kloster Selime"
+ },
+ "imperial-east-gardens": {
+  "stops": {
+   "1": {
+    "line": "Du bist gerade durch das Haupttor der Burg Edo gegangen.",
+    "paragraphs": [
+     "Du bist gerade durch das Haupttor der Burg Edo gegangen. Zur Zeit der Tokugawa-Shōgune, von 1603 bis 1867, war dies das Tor, das der Shōgun und die Feudalfürsten benutzten. Die erste Burg an dieser Stelle baute im fünfzehnten Jahrhundert ein Kriegsherr namens Ōta Dōkan.",
+     "Schau dir an, wie das Tor funktioniert. Es sind zwei Tore, ein kleines und ein großes, im rechten Winkel zueinander. Angreifer, die das erste durchbrachen, mussten abbiegen. Dann saßen sie in einem umschlossenen Geviert fest, unter Beschuss aus dem Obergeschoss des großen Tors. Das große Tor wurde im Zweiten Weltkrieg bei einem Luftangriff zerstört. Es wurde 1967 wieder aufgebaut.",
+     "Such neben der Infotafel nach einem großen Schmuckstück in Gestalt eines sagenhaften Meereswesens. Es stammt vom Dach des alten Tors, wo es als Schutzzauber gegen Feuer diente. Auf seinem Kopf ist die Jahreszahl 1657 eingraviert.",
+     "Nach dem Sturz des Shōgunats wurde die Burg zum Palast des Kaisers. 1960 beschloss das Kabinett, den östlichen Teil in einen Garten des Palasts umzuwandeln. Die Arbeiten begannen 1961. Am ersten Oktober 1968 öffneten die Östlichen Gärten für die Öffentlichkeit. Sie umfassen etwa 21 Hektar der innersten Ringe der alten Burg, das Honmaru, das Ninomaru und einen Teil des Sannomaru. Die Palasthallen sind längst verschwunden. Die Gräben, die Steinmauern und einige Holzbauten sind geblieben.",
+     "Bevor die Gärten öffneten, standen hier Wohnhäuser für die Schwestern des emeritierten Kaisers, Lagerhäuser, Werkstätten und ein großer Reitplatz. Der Eintritt in die Gärten ist frei."
+    ],
+    "title": "Das Ōte-mon-Tor"
+   },
+   "2": {
+    "line": "Du gehst auf dem alten Zugang zum Palast des Shōguns.",
+    "title": "Die Wachhäuser"
+   },
+   "3": {
+    "line": "Dieser weiße Turm ist der Fujimi-yagura.",
+    "title": "Fujimi-yagura"
+   },
+   "4": {
+    "line": "In der Edo-Zeit bedeckte ein riesiger Palast den größten Teil des Honmaru.",
+    "title": "Die Gedenktafel des Kiefernkorridors"
+   },
+   "5": {
+    "line": "Das lange, niedrige weiße Gebäude auf der Mauer ist der Fujimi-tamon.",
+    "title": "Fujimi-tamon und das Ishimuro"
+   },
+   "6": {
+    "line": "Dieser Rasen war das Honmaru, der innerste Ring der Burg.",
+    "title": "Das Honmaru und das Fundament des Burgturms"
+   },
+   "7": {
+    "line": "Zwei Hänge führen von hier hinunter zum Ninomaru.",
+    "title": "Shiomizaka und Bairinzaka"
+   },
+   "8": {
+    "line": "Du bist im Ninomaru, dem zweiten Ring der Burg.",
+    "title": "Der Ninomaru-Garten"
+   }
+  },
+  "tagline": "Geh durch das Herz der verschwundenen Burg der Shōgune",
+  "title": "Östliche Gärten des Kaiserpalasts und die Reste der Burg Edo"
  },
  "invalides": {
   "stops": {
@@ -10965,6 +11366,92 @@
   "tagline": "Bergpass: Ming-Tore, ein Steinbogen der Yuan, Tempel",
   "title": "Große Mauer am Juyongguan"
  },
+ "kamakura": {
+  "stops": {
+   "1": {
+    "line": "Willkommen in Kamakura.",
+    "paragraphs": [
+     "Willkommen in Kamakura. Von 1185 bis 1333 war diese Stadt am Meer der Sitz der ersten Kriegerregierung Japans.",
+     "Der Engaku-ji wurde 1282 gegründet. Sein Stifter war Hojo Tokimune, Regent dieser Regierung. Er hatte das Amt schon als Jugendlicher übernommen. Erster Abt war der Zen-Meister Mugaku Sogen, den Tokimune aus dem China der Song-Dynastie einlud.",
+     "Der Tempel nennt drei Gründe für seine Gründung. Tokimune wollte das Land schützen und den Zen verbreiten. Außerdem wollte er die Toten der Mongoleneinfälle ehren, Freund wie Feind.",
+     "Der Name hat eine Geschichte. Der Tempel sagt, beim Bau sei eine buddhistische Schrift ausgegraben worden, das Engaku-Sutra. Sein Bergname, Zuirokusan, bedeutet Berg des glückverheißenden Hirsches. Der Überlieferung nach versammelten sich weiße Hirsche, um den Gründer predigen zu hören.",
+     "Schau dir die Anlage an. Die Hallen stehen entlang eines engen Tals, eines Typs, den man hier Yato nennt. Du trittst durch das Sanmon ein und steigst dann sanft zur Buddhahalle und zu den Räumen des Abts hinauf.",
+     "Der Tempel sagt, dieses Tor stehe für drei Arten der Befreiung von weltlichen Begierden. Das heutige Sanmon wurde 1785 wieder aufgebaut, zum fünfhundertsten Todestag des Gründers.",
+     "Die Buddhahalle stürzte beim großen Kanto-Erdbeben von 1923 ein. Sie wurde 1964 wieder aufgebaut. Schau drinnen nach oben, zum Bild eines weißen Drachen an der Decke.",
+     "Dann gibt es die große Glocke des Tempels. Mit 259,5 Zentimetern nennt der Tempel sie die größte der Kanto-Region. Tokimunes Sohn Sadatoki stiftete sie 1301, um für den Frieden des Landes zu beten. Sie ist ein Nationalschatz.",
+     "Auch das Shariden, eine Reliquienhalle, ist ein Nationalschatz. Der Tempel sagt, es bewahre einen Zahn des Buddha, den der Shōgun Minamoto no Sanetomo aus China holte."
+    ],
+    "title": "Engaku-ji"
+   },
+   "2": {
+    "line": "Der Kencho-ji wurde 1253 geweiht.",
+    "title": "Kencho-ji"
+   },
+   "3": {
+    "line": "Das ist der Tsurugaoka Hachimangu, das geistige Zentrum des Kamakura der Samurai.",
+    "title": "Die große Treppe und der Hauptschrein"
+   },
+   "4": {
+    "line": "Vor der Treppe steht das Maiden, die Tanzhalle.",
+    "title": "Die Genpei-Teiche und das Maiden"
+   },
+   "5": {
+    "line": "Du bist auf dem Dankazura, einem erhöhten Weg von etwa 450 Metern Länge.",
+    "title": "Dankazura und Wakamiya Oji"
+   },
+   "6": {
+    "line": "Der Hase-dera liegt am Hang eines Hügels namens Kannon-zan.",
+    "title": "Hase-dera"
+   },
+   "7": {
+    "line": "Hier ist er, der Große Buddha von Kamakura, das Hauptbild des Tempels Kotoku-in.",
+    "title": "Der Große Buddha von Kamakura"
+   }
+  },
+  "tagline": "Die Samuraihauptstadt zwischen Hügeln und Meer"
+ },
+ "kanazawa": {
+  "stops": {
+   "1": {
+    "line": "Willkommen in Kanazawa.",
+    "paragraphs": [
+     "Willkommen in Kanazawa. Hier kauft die Stadt für ihr Abendessen ein.",
+     "Schau dich in den engen, überdachten Gassen um. Der Marktverband nennt den Ōmichō die Küche der Menschen von Kanazawa. Er sagt, der Markt versorge die Stadt seit etwa dreihundert Jahren, seit den Tagen des Feudalfürstentums. Die Tourismusbehörde nennt ihn den größten Markt der Stadt.",
+     "Der Verband zählt rund hundertsiebzig Läden. Frischer Fisch, Gemüse und Obst liegen neben Fleisch, Süßigkeiten, Blumen und sogar Kleidung.",
+     "Ein großer Teil der Meeresfrüchte stammt aus dem Japanischen Meer. Die Behörde erklärt, warum der Fang so gut ist. Vor dieser Küste treffen warme und kalte Meeresströmungen aufeinander.",
+     "Der Winter ist die große Saison. Schneekrabbe, Süßgarnele und Bernsteinmakrele gehören zu den berühmtesten Winterfängen. Der Tourismusverband der Stadt sagt, Krabbe, Gelbschwanz und Garnelen lockten ab etwa November große Menschenmengen an. Im Herbst halte Ausschau nach dem Rosenbarsch mit dem schwarzen Schlund, genannt Nodoguro.",
+     "Sushi hat hier tiefe Wurzeln. In Kanazawa begann Sushi mit gepresstem Oshizushi, das bei Festen serviert wurde. Die Behörde sagt, Nigiri-Sushi werde in dieser Gegend seit etwa hundert Jahren serviert.",
+     "Diese Esskultur wuchs aus dem Reichtum des alten Fürstentums. Die Behörde sagt, die herrschende Familie Maeda habe die Teezeremonie geliebt. Diese Hingabe brachte sie dazu, Gastfreundschaft zu schätzen und die örtliche Küche zu fördern."
+    ],
+    "title": "Der Ōmichō-Markt"
+   },
+   "2": {
+    "line": "Du bist in Higashi Chaya, dem östlichen Teehausviertel.",
+    "title": "Das Teehausviertel Higashi Chaya"
+   },
+   "3": {
+    "line": "Du bist in der Burg Kanazawa, dem Sitz der Maeda-Fürsten.",
+    "title": "Gojikken Nagaya und die Türme"
+   },
+   "4": {
+    "line": "Du stehst im Ishikawa-Tor, dem hinteren Tor der Burg.",
+    "title": "Das Ishikawa-Tor"
+   },
+   "5": {
+    "line": "Du bist im Kenroku-en, am Kasumigaike-Teich.",
+    "title": "Kenroku-en: Der Kasumigaike-Teich"
+   },
+   "6": {
+    "line": "Kenroku-en heißt Garten der vereinten sechs.",
+    "title": "Kenroku-en: Die sechs Eigenschaften"
+   },
+   "7": {
+    "line": "Du bist in Nagamachi, wo die Samuraifamilien lebten.",
+    "title": "Das Samuraiviertel Nagamachi"
+   }
+  },
+  "tagline": "Die Stadt der Maeda-Fürsten, mit Gärten, Samurai und Teehäusern"
+ },
  "karnak-amun-ra": {
   "stops": {
    "1": {
@@ -11216,6 +11703,99 @@
   },
   "tagline": "Kairos großer Basar, seine Cafés und der Husain-Schrein",
   "title": "Khan el-Khalili und al-Husain"
+ },
+ "kinkaku-ji": {
+  "stops": {
+   "1": {
+    "line": "Jenseits des Wassers steht der Goldene Pavillon.",
+    "paragraphs": [
+     "Jenseits des Wassers steht der Goldene Pavillon. Der offizielle Name des Tempels ist Rokuon-ji. Kinkaku, der Goldene Pavillon, ist der Name dieses einen Gebäudes. Es wurde so berühmt, dass die Leute den ganzen Tempel Kinkaku-ji nennen.",
+     "Das Gebäude ist ein Shariden, eine Halle für Reliquien des Buddha. Der Tempel gehört zur Rinzai-Schule des Zen. Er ist ein Zweigtempel des Shōkoku-ji, eines großen Zen-Tempels im Zentrum Kyotos. Der Abt des Shōkoku-ji betreut auch den Silbernen Pavillon auf der anderen Seite der Stadt.",
+     "Der Name Rokuon bedeutet Hirschpark. Er erinnert an den Hirschpark, in dem der Buddha seine erste Predigt hielt. Er stammt auch vom buddhistischen Namen des Mannes, der diesen Ort erbaute, des Shōgun Ashikaga Yoshimitsu.",
+     "Der Teich vor dir ist der Kyōko-chi, der Spiegelteich. Er misst etwa 6.600 Quadratmeter. Inseln verschiedener Größe liegen im Wasser. Die größte ist Ashihara-jima, die Schilfinsel. Achte auf die Felsen mit eigenen Namen, die dazwischen gesetzt sind, etwa den Hatakeyama-Stein.",
+     "Der ganze Tempel umfasst etwa 132.000 Quadratmeter. Rund 92.400 davon bilden den Garten des Rokuon-ji. Japan schützt ihn als Besondere Historische Stätte und als Ort von Besonderer Landschaftlicher Schönheit. Schau hinter den Pavillon. Der Garten leiht sich die Hänge des Bergs Kinugasa als Kulisse. Im Dezember 1994 wurde der Tempel Teil des Welterbes der historischen Denkmäler Kyotos."
+    ],
+    "title": "Über den Spiegelteich hinweg"
+   },
+   "2": {
+    "line": "Betrachte den Pavillon Stockwerk für Stockwerk.",
+    "title": "Drei Stockwerke, drei Stile"
+   },
+   "3": {
+    "line": "Lange vor dem Pavillon gehörte dieser Hang den Saionji, einer mächtigen Familie des Hofadels.",
+    "title": "Yoshimitsus Bergvilla"
+   },
+   "4": {
+    "line": "Die Zen-Tempel stiegen und fielen mit den Shōgun.",
+    "title": "Feuer und Wiederaufbau"
+   },
+   "5": {
+    "line": "Neben der Abtswohnung wächst eine berühmte Kiefer, die Rikushū no Matsu.",
+    "title": "Die Bootskiefer und die Quellen"
+   },
+   "6": {
+    "line": "Diese kleine Kaskade ist Ryūmon-taki, der Drachentor-Wasserfall.",
+    "title": "Ryūmon-taki, der Drachentor-Wasserfall"
+   },
+   "7": {
+    "line": "Dieser stille Teich ist Anmintaku.",
+    "title": "Anmintaku, der Teich, der nie austrocknet"
+   },
+   "8": {
+    "line": "Dieses kleine Teehaus ist Sekkatei.",
+    "title": "Sekkatei und die Fudō-Halle"
+   }
+  },
+  "tagline": "Der goldene Pavillon eines Shōgun, gespiegelt in einem Zen-Teich",
+  "title": "Kinkaku-ji, der Goldene Pavillon"
+ },
+ "kiyomizu-higashiyama": {
+  "stops": {
+   "1": {
+    "line": "Schau hinauf zur fünfstöckigen Pagode über den Dächern.",
+    "paragraphs": [
+     "Schau hinauf zur fünfstöckigen Pagode über den Dächern. Das ist die Yasaka-Pagode. Sie gehört zu einem kleinen Zen-Tempel namens Hōkan-ji. Der Tempel gehört zur Rinzai-Schule, zum Zweig des Kennin-ji.",
+     "Der Hōkan-ji ist weit älter als Kyoto als Hauptstadt. Laut Tempelüberlieferung gründete ihn Prinz Shōtoku, nachdem ihm der Bodhisattva Kannon im Traum erschienen war. Die historische Tafel der Stadt nennt das Jahr 589. In späteren Jahrhunderten zählte er zu den sieben großen Tempeln der Hauptstadt. Mit der Zeit verlor er fast alles. Nur die Pagode und zwei kleine Hallen sind geblieben, eine für Prinz Shōtoku und eine für den heilenden Buddha Yakushi.",
+     "Die Pagode ist 46 Meter hoch und an der Basis etwa 6 Meter im Quadrat. Sie ist im rein japanischen Stil gebaut, mit einem Ziegeldach auf jeder ihrer fünf Ebenen. Mehr als einmal zerstörte sie ein Feuer. Jedes Mal entstand sie an derselben Stelle neu. Das letzte Feuer kam 1436. Der Shōgun Ashikaga Yoshinori baute sie 1440 wieder auf, und das ist der Turm, den du siehst. Sie ist ein Wichtiges Kulturgut. 1240 wurde der Tempel ein Zen-Tempel und nahm den Namen Hōkan-ji an. Davor hieß er Yasaka-dera.",
+     "Im Inneren sitzen fünf Buddhas der Weisheit, darunter der kosmische Buddha Dainichi. Unter dem Altar liegt ein großer alter Grundstein mit einer Mulde für einen Reliquienbehälter in der Mitte. An Tagen, an denen der Tempel öffnet, kann man über steile Treppen in die zweite Ebene steigen. Kinder im Grundschulalter und jünger werden nicht eingelassen."
+    ],
+    "title": "Die Yasaka-Pagode"
+   },
+   "2": {
+    "line": "Diese Steinstufen sind die Sannenzaka.",
+    "title": "Sannenzaka und Ninenzaka"
+   },
+   "3": {
+    "line": "Dieses leuchtend zinnoberrote Tor ist das Niōmon, der Haupteingang des Kiyomizu-dera.",
+    "title": "Das Niōmon und das Westtor"
+   },
+   "4": {
+    "line": "Das ist die dreistöckige Pagode.",
+    "title": "Die dreistöckige Pagode und die Sutrenhalle"
+   },
+   "5": {
+    "line": "Diese kleine Halle ist die Zuigudō.",
+    "title": "Zuigudō und der Gang durch den Mutterleib"
+   },
+   "6": {
+    "line": "Der Tempel erzählt seine eigene Gründungsgeschichte.",
+    "title": "Die Haupthalle"
+   },
+   "7": {
+    "line": "Du stehst auf einem der berühmtesten Holzbauwerke Japans.",
+    "title": "Die Bühne von Kiyomizu"
+   },
+   "8": {
+    "line": "Von hier hast du den klassischen Blick auf die Haupthalle auf ihrem Wald aus Pfeilern.",
+    "title": "Okunoin und der Blick zurück"
+   },
+   "9": {
+    "line": "Direkt unter der Okunoin liegt die Quelle, mit der alles begann.",
+    "title": "Der Otowa-Wasserfall"
+   }
+  },
+  "tagline": "Ein Tempel des reinen Wassers am Felshang über dem alten Kyoto",
+  "title": "Kiyomizu-dera und Higashiyama"
  },
  "klis-fortress": {
   "stops": {
@@ -11661,6 +12241,48 @@
   "tagline": "Uhrturm, Moschee, Jade, Nachtmarkt und die Straßen von Mong Kok",
   "title": "Märkte von Kowloon"
  },
+ "koyasan": {
+  "stops": {
+   "1": {
+    "line": "Willkommen auf dem Kōyasan.",
+    "paragraphs": [
+     "Willkommen auf dem Kōyasan. Du stehst an der Ichi-no-hashi, der ersten Brücke.",
+     "Laut dem Tempel beginnt hier der förmliche Weg, Okunoin zu besuchen. Das Tourismusamt von Wakayama nennt diese Brücke den offiziellen Eingang. Von hier führt ein Weg von etwa zwei Kilometern zum Mausoleum von Kōbō Daishi.",
+     "Kōbō Daishi lebte von 774 bis 835. Zu Lebzeiten kannte man ihn als Kūkai. Den esoterischen Buddhismus lernte er während seines Studiums in China. Im Jahr 806 kehrte er nach Japan zurück und gründete die Schule, aus der der Kōyasan-Shingon-Buddhismus wurde.",
+     "Er brauchte einen Rückzugsort in den Bergen für Übung und Meditation. Im Jahr 816 erlaubte ihm Kaiser Saga, den Kōyasan zu gründen. Die Tourismusbehörde beschreibt ihn als heilige Hochebene, mehr als achthundert Meter über dem Meer.",
+     "Im Jahr 2004 wurde der Kōyasan Teil einer Welterbestätte, der heiligen Stätten und Pilgerwege im Kii-Gebirge. Auf dem Berg gibt es 117 Shingon-Tempel.",
+     "Okunoin ist das Herz des Glaubens hier. Der Tempel bittet Besucher um angemessene Kleidung. Am Eingang zu einem heiligen Bereich bittet er dich, den Hut abzunehmen, die Hände vor der Brust zusammenzulegen und dich einmal zu verbeugen. Viele Besucher verbeugen sich hier, bevor sie hinübergehen."
+    ],
+    "title": "Die Brücke Ichi-no-hashi"
+   },
+   "2": {
+    "line": "Schau hinauf zu den Zedern und zu den Steinen zwischen ihren Wurzeln.",
+    "title": "Der Friedhof von Okunoin"
+   },
+   "3": {
+    "line": "Schau auf die Reihe der Statuen am Bach, viele davon nass vom Wasser.",
+    "title": "Gobyō-bashi und der Wasser-Jizō"
+   },
+   "4": {
+    "line": "Du bist am Tōrōdō, der Halle der Lampen.",
+    "title": "Die Halle der Lampen"
+   },
+   "5": {
+    "line": "Du bist im Danjō Garan, der heiligen Tempelanlage.",
+    "title": "Der Danjō Garan und die Sanko-Kiefer"
+   },
+   "6": {
+    "line": "Du stehst vor dem Konpon Daitō, der grundlegenden großen Pagode.",
+    "title": "Der Konpon Daitō"
+   },
+   "7": {
+    "line": "Du bist am Kongōbu-ji, dem Haupttempel des Kōyasan-Shingon-Buddhismus.",
+    "title": "Kongōbu-ji"
+   }
+  },
+  "tagline": "Der Berg von Kōbō Daishi, von Okunoin bis zur Großen Pagode",
+  "title": "Kōyasan"
+ },
  "krka-national-park": {
   "stops": {
    "1": {
@@ -11866,6 +12488,54 @@
   },
   "tagline": "Das älteste Camp des Kruger, uralter Granit und Jocks Wagenweg",
   "title": "Kruger Südwest: Albasini-Ruinen, Pretoriuskop"
+ },
+ "kumano-kodo": {
+  "stops": {
+   "1": {
+    "line": "Du stehst am Anfang eines Pilgerwegs, der mehr als tausend Jahre alt ist.",
+    "paragraphs": [
+     "Du stehst am Anfang eines Pilgerwegs, der mehr als tausend Jahre alt ist. Das ist der Takijiri-ōji, ein kleiner Schrein am Fluss Tonda.",
+     "Der Kumano Kodō ist ein Netz von Pilgerwegen zu drei großen Schreinen im Süden der Kii-Halbinsel. Zusammen heißen die Schreine Kumano Sanzan.",
+     "Die Präfektur Wakayama erklärt, dass sich der Weg aus Kyoto an dieser Küste in zwei Wege teilte. Der Nakahechi führte landeinwärts durch die Berge, der Ōhechi folgte der Küste.",
+     "Das hier ist der Nakahechi, auch Kaiserweg genannt. Die Japanische Tourismusbehörde beschreibt ihn als Wanderung von etwa achtunddreißig Kilometern von hier in die Berge, bis zum Kumano Hongū Taisha.",
+     "Im Jahr 2004 nahm die UNESCO die heiligen Stätten und Pilgerwege des Kii-Gebirges in das Welterbe auf. Sie hält fest, dass sie eine Verschmelzung von shintoistischer Naturverehrung und Buddhismus zeigen.",
+     "Schreine wie dieser heißen Ōji. Laut der Tourismusbehörde bedeutet das Wort Prinz, und die Gottheiten hier galten als Kinder der Kumano-Gottheiten.",
+     "Man sprach von den neunundneunzig Ōji, doch die Behörde merkt an, dass das nie eine genaue Zahl war. Ein Mönch im zehnten Jahrhundert beschrieb kleine Wegschreine am Fuß jedes Baumes. Im zwölften Jahrhundert nannten Pilgerberichte Dutzende von Ōji.",
+     "Das Tourismusbüro der Stadt Tanabe weist auf ein Pilgerzentrum hier hin, mit einer kleinen Ausstellung über den Weg."
+    ],
+    "title": "Takijiri-ōji"
+   },
+   "2": {
+    "line": "Das ist der Hosshinmon-ōji.",
+    "title": "Hosshinmon-ōji"
+   },
+   "3": {
+    "line": "Du hast den Kumano Hongū Taisha erreicht, den ersten der drei großen Schreine von Kumano.",
+    "title": "Kumano Hongū Taisha"
+   },
+   "4": {
+    "line": "Schau hinauf.",
+    "title": "Das Ōtorii von Ōyunohara"
+   },
+   "5": {
+    "line": "Das ist der Kumano Hayatama Taisha, der zweite der drei großen Schreine, in der Stadt Shingū nahe der Mündung des Kumano.",
+    "title": "Kumano Hayatama Taisha"
+   },
+   "6": {
+    "line": "Das ist der Kumano Nachi Taisha, der dritte der drei großen Schreine.",
+    "title": "Kumano Nachi Taisha"
+   },
+   "7": {
+    "line": "Das ist der Seiganto-ji, ein Tempel der buddhistischen Tendai-Schule.",
+    "title": "Seiganto-ji"
+   },
+   "8": {
+    "line": "Das ist der Nachi-Wasserfall.",
+    "title": "Der Nachi-Wasserfall"
+   }
+  },
+  "tagline": "Pilgerwege, drei große Schreine und der mächtige Wasserfall von Nachi",
+  "title": "Kumano Kodō und die drei großen Schreine"
  },
  "kv17": {
   "stops": {
@@ -13644,6 +14314,49 @@
   },
   "tagline": "Der Alte Hafen, Fort Saint-Jean und die goldene Bonne Mère"
  },
+ "matsumoto": {
+  "stops": {
+   "1": {
+    "line": "Willkommen auf der Burg Matsumoto.",
+    "paragraphs": [
+     "Willkommen auf der Burg Matsumoto. Schau über den inneren Graben zum dunklen Burgturm und zu seinem Spiegelbild.",
+     "Die Japanische Tourismusbehörde nennt Matsumoto eine der ältesten Burgen Japans. Sie ist eine von nur zwölf erhaltenen Burgen, deren Hauptturm in oder vor der Edo-Zeit gebaut wurde.",
+     "Ungewöhnlich für eine frühe Burg steht sie nicht auf einem Hügel. Sowohl die Behörde als auch die Burg verorten sie auf ebenem Grund, fünfhundertneunzig Meter über dem Meer. Im Westen erheben sich die Nördlichen Alpen.",
+     "Eine Burg in der Ebene brauchte künstliche Verteidigungsanlagen. Einst umgaben sie drei Gräben, mit Erdwällen und Toreingängen. Samurai wohnten innerhalb dieser Ringe, damit sie schnell auf einen Angriff reagieren konnten.",
+     "Laut der Burg wurde der innere Graben etwa sechzig Meter breit angelegt. Das lag nahe an der Grenze, bis zu der eine Luntenschlossmuskete zuverlässig traf.",
+     "Schau auf die Mauern. Die Behörde beschreibt die Verkleidung als schwarz lackiert. Fünf Gebäude bilden die Gruppe: der Große Burgturm, der kleinere Nordwestturm, der überdachte Gang, der beide verbindet, der Südostflügel und der Mondschauturm.",
+     "Zwei davon sind durch einen Gang verbunden, und zwei hängen direkt am Burgturm. Laut der Behörde zeigt keine andere Burg in Japan beide Anordnungen zusammen."
+    ],
+    "title": "Der innere Burggraben"
+   },
+   "2": {
+    "line": "Du stehst im Hauptbezirk, dem Herzen der Burg.",
+    "title": "Der Rasen des Honmaru"
+   },
+   "3": {
+    "line": "Du bist im Großen Burgturm, dem Hauptturm der Burg.",
+    "title": "Im Burgturm"
+   },
+   "4": {
+    "line": "Du bist im obersten Stockwerk.",
+    "title": "Oben im Burgturm"
+   },
+   "5": {
+    "line": "Dieser Raum erzählt eine andere Geschichte als der Burgturm.",
+    "title": "Der Mondschauturm"
+   },
+   "6": {
+    "line": "Du bist in der Nawate-Straße, zwischen den Läden und dem Fluss Metoba.",
+    "title": "Die Nawate-Straße"
+   },
+   "7": {
+    "line": "Dieses weiße Gebäude mit dem achteckigen Turm ist die ehemalige Kaichi-Schule.",
+    "title": "Die ehemalige Kaichi-Schule"
+   }
+  },
+  "tagline": "Ein schwarzer Burgturm in der Ebene, eine Meiji-Schule und Nawate",
+  "title": "Burg Matsumoto"
+ },
  "medina-azahara": {
   "stops": {
    "1": {
@@ -13724,6 +14437,41 @@
    }
   },
   "tagline": "Der Festungstempel von Ramses dem Dritten und seine Kriegsreliefs"
+ },
+ "meiji-jingu": {
+  "stops": {
+   "1": {
+    "line": "Tritt durch dieses Tor, und der Lärm von Harajuku beginnt zu verblassen.",
+    "paragraphs": [
+     "Tritt durch dieses Tor, und der Lärm von Harajuku beginnt zu verblassen. Ein Torii markiert die Grenze zwischen alltäglichem und heiligem Boden. Dieses ist im Myōjin-Stil gebaut, mit einem sanft geschwungenen oberen Balken. Schau hinauf. Drei Chrysanthemenwappen schmücken den oberen Balken. Die Chrysantheme ist das Wappen der kaiserlichen Familie, und sie zeigt die Verbindung dieses Schreins mit dem Thron.",
+     "Von hier an bist du im Meiji Jingū. Es ist ein Shintō-Schrein für die Seelen von Kaiser Meiji und Kaiserin Shōken. Kaiser Meiji wurde 1852 geboren. Er war der hundertzweiundzwanzigste Kaiser und bestieg 1867 den Thron. Im Jahr darauf ging die Macht vom Shōgun zurück an den Kaiser, und Japans rasche Modernisierung begann. Er starb 1912, die Kaiserin 1914. Menschen im ganzen Land baten um einen Schrein zu ihren Ehren. Er wurde 1920 fertiggestellt.",
+     "Der Wald um dich herum gehört zu diesem Denkmal. Er ist kein uralter Wald. Vor dem Schrein bestand dieses Land größtenteils aus Feldern und Ödland. Etwa 100.000 Bäume wurden aus ganz Japan gespendet. Junge Freiwillige pflanzten sie und legten die Wege an. Nach der Zählung des Schreins kommt ihre Arbeit auf etwa 110.000 Menschen, Tag für Tag gezählt.",
+     "Die Planer waren Forstexperten, darunter Honda Seiroku, Hongō Takanori und Uehara Keiji. Tokios Luft war schon damals verschmutzt, und große alte Bäume in der ganzen Stadt starben. Deshalb wählten sie immergrüne Laubbäume wie Pasania, Eiche und Kampfer. Diese, so urteilten sie, würden zu einem Wald heranwachsen, der sich selbst erneuert. Der Premierminister Ōkuma Shigenobu wollte stattdessen hohe Zedern, wie die Alleen von Ise oder Nikkō. Die Förster blieben standhaft. Zedern brauchen feuchte Täler, argumentierten sie, und würden hier nicht gedeihen. Am Ende stimmte er zu."
+    ],
+    "title": "Der Südeingang und der Wald"
+   },
+   "2": {
+    "line": "Auf einer Seite des Weges steht eine Wand aus strohumwickelten Sakefässern, bemalt mit den Namen von Brauereien.",
+    "title": "Die Sake- und Weinfässer"
+   },
+   "3": {
+    "line": "Das ist das Ōtorii, das Große Torii.",
+    "title": "Ōtorii, das Große Torii"
+   },
+   "4": {
+    "line": "Der Wald entlang des Zugangs wurde für den Schrein gepflanzt.",
+    "title": "Der Innere Garten und Kiyomasas Brunnen"
+   },
+   "5": {
+    "line": "Auf dem Weg hierher ist die letzte Rechtskurve vor dem Tor kein ganz rechter Winkel.",
+    "title": "Der Hauptschrein"
+   },
+   "6": {
+    "line": "Hier stehen zwei große Kampferbäume.",
+    "title": "Meoto Kusu, die Kampferbäume von Mann und Frau"
+   }
+  },
+  "tagline": "Ein Waldschrein, von einer ganzen Nation für ihren Kaiser gepflanzt"
  },
  "meknes": {
   "stops": {
@@ -14602,6 +15350,49 @@
   "tagline": "Bollés Arkaden und die Gräber einer Nation",
   "title": "Friedhof Mirogoj"
  },
+ "miyajima": {
+  "stops": {
+   "1": {
+    "line": "Schau hinaus übers Wasser auf das große zinnoberrote Tor.",
+    "paragraphs": [
+     "Schau hinaus übers Wasser auf das große zinnoberrote Tor. Das ist das Große Torii des Itsukushima-Schreins.",
+     "Der offizielle Name der Insel ist Itsukushima, oft gedeutet als Insel der Verehrung. Laut der Tourismusbehörde wird die ganze Insel seit Jahrhunderten als Wohnort der Götter verehrt. Der Tourismusverband der Insel ergänzt, die Menschen hielten das Land für zu heilig, um darauf zu bauen. Deshalb steht der Schrein dort, wo die Flut kommt und geht.",
+     "Der Überlieferung nach wurde der Schrein 593 gegründet. Laut der Tourismusbehörde steht seit 1168 ein Torii am Eingang der Insel. Es markiert die Grenze zwischen dem Heiligen und dem Alltäglichen.",
+     "Das heutige Tor wurde 1875 errichtet. Der Tourismusverband gibt seine Höhe mit 16,6 Metern an und verortet es etwa 160 Meter vor dem Schrein.",
+     "Sieh dir die beiden Hauptpfeiler an. Laut der Behörde wurden sie aus Kampferbäumen geschnitten, die über fünfhundert Jahre alt waren. Kampfer widersteht Fäulnis und Insekten.",
+     "Jetzt kommt das Überraschende. Das Tor ist nicht im Meeresboden verankert. Behörde und Verband sagen beide, es steht durch sein eigenes Gewicht, etwa sechzig Tonnen.",
+     "Halte Ausschau nach Sonne und Mond. Laut dem Verband schmückt eine vergoldete Sonne das Ostende des oberen Balkens und eine Mondsichel das Westende.",
+     "Bei Flut scheint das Tor zu schweben. Bei Ebbe kannst du über den Sand bis zu seinen Füßen gehen."
+    ],
+    "title": "Das Große Torii vom Ufer aus"
+   },
+   "2": {
+    "line": "Du bist im Itsukushima-Schrein.",
+    "title": "Die Schreinkorridore und die Hirabutai"
+   },
+   "3": {
+    "line": "Das ist die Nō-Bühne des Itsukushima-Schreins.",
+    "title": "Die Nō-Bühne"
+   },
+   "4": {
+    "line": "Das ist Senjōkaku, die Halle der tausend Matten.",
+    "title": "Senjōkaku und die fünfstöckige Pagode"
+   },
+   "5": {
+    "line": "Das ist Daishōin, ein Tempel des Shingon-Buddhismus am Fuß des Berges Misen.",
+    "title": "Daishōin"
+   },
+   "6": {
+    "line": "Du bist auf dem Gipfel des Misen, 535 Meter über dem Meer.",
+    "title": "Der Gipfel des Misen"
+   },
+   "7": {
+    "line": "Das war die Reikadō, die Halle der ewigen Flamme.",
+    "title": "Die Stätte der Reikadō"
+   }
+  },
+  "tagline": "Der Schrein im Meer, eine Halle der tausend Matten und der Berg Misen"
+ },
  "mogao-caves": {
   "stops": {
    "1": {
@@ -15247,6 +16038,43 @@
   "tagline": "Eine Pforte zum Sumpf, eine Erdstraße auf Stelzen und ein Flussfort",
   "title": "Südliches Pantanal"
  },
+ "mt-fuji-five-lakes": {
+  "stops": {
+   "1": {
+    "line": "Du bist 398 Stufen hinaufgestiegen, um hierherzukommen.",
+    "paragraphs": [
+     "Du bist 398 Stufen hinaufgestiegen, um hierherzukommen. Sie führen vom Arakura-Fuji-Sengen-Schrein am unteren Hang des Arakura-Bergs herauf. Der Arakura-Berg ist etwa 850 Meter hoch, und der Park um dich herum liegt auf halber Höhe seines Hangs.",
+     "Die rote fünfstöckige Pagode sieht aus wie ein Teil eines buddhistischen Tempels. Das ist sie nicht. Sie ist ein Kriegsdenkmal. Ihr offizieller Name lautet Gedenkturm der Stadt Fujiyoshida für die Kriegstoten. Die meisten kennen sie als Chūreitō.",
+     "Die stadteigene Tafel, 2026 erneuert, erzählt ihre Geschichte. Im August 1958 bildete sich ein Baukomitee unter Vorsitz des Bürgermeisters. Die Arbeiten begannen im April 1959. Nach drei Jahren war der Turm im April 1962 fertig. Ein großer Teil des Geldes kam aus Spenden von Bürgern, Veteranen und örtlichen Firmen.",
+     "Im Inneren liegen Gedenktafeln für 1.055 Menschen aus Fujiyoshida. Sie starben in den Kriegen, die Japan seit der Meiji-Zeit führte. Dazu gehören der Erste Japanisch-Chinesische Krieg, der Russisch-Japanische Krieg, der Erste Weltkrieg und der Pazifikkrieg. Laut der Tafel wurde der Turm gebaut, um an sie zu erinnern. Er sollte auch die Hoffnung weitergeben, dass sich das Leid des Krieges nie wiederholt.",
+     "Der Blick von hier ist berühmt. Pagode, Kirschbäume und Berg passen in ein einziges Bild. Die Stadt merkt an, dass Fotos von hier im Ausland in Schulbüchern als Symbol Japans erschienen sind. Laut der Tourismusbehörde war die Szene bis vor einigen Jahren kaum bekannt. Seitdem kommen Fotografen aus aller Welt. Viele erfahren nie, wofür der Turm steht."
+    ],
+    "title": "Die Chūreitō-Pagode"
+   },
+   "2": {
+    "line": "Vor dir liegt der Fuji.",
+    "title": "Der Fuji"
+   },
+   "3": {
+    "line": "Dieser lange Zugangsweg führt zum Kitaguchi Hongū Fuji Sengen Jinja.",
+    "title": "Kitaguchi Hongū Fuji Sengen Jinja, der Zugangsweg"
+   },
+   "4": {
+    "line": "Die Gebetshalle vor dir wurde 1739 gebaut.",
+    "title": "Kitaguchi Hongū, die Hallen und der Yoshida-Weg"
+   },
+   "5": {
+    "line": "Oshino Hakkai bedeutet die acht Meere von Oshino.",
+    "title": "Oshino Hakkai"
+   },
+   "6": {
+    "line": "Für Fuji-kō-Pilger kam ein großer Moment am Misaka-Pass, in den Hügeln hinter dir.",
+    "title": "Der Kawaguchi-See"
+   }
+  },
+  "tagline": "Japans heiliger Berg, gesehen von seinen Schreinen und Seen",
+  "title": "Fuji und die Fuji-Fünf-Seen"
+ },
  "mt-pantanal-north": {
   "stops": {
    "1": {
@@ -15664,6 +16492,51 @@
   },
   "tagline": "Die erste Hauptstadt des modernen Griechenland und die Festung Palamidi"
  },
+ "nagasaki": {
+  "stops": {
+   "1": {
+    "line": "Die Stadt Nagasaki hält fest, dass am neunten August 1945 um 11.02 Uhr am Vormittag eine Atombombe etwa 500 Meter über diesem Park explodierte.",
+    "paragraphs": [
+     "Die Stadt Nagasaki hält fest, dass am neunten August 1945 um 11.02 Uhr am Vormittag eine Atombombe etwa 500 Meter über diesem Park explodierte.",
+     "Die schwarze Säule vor dir markiert den Punkt direkt unter der Explosion, das Hypozentrum. Die Stadt beschreibt sie als schwarzen Granit, etwa 6,5 Meter hoch. Sie fügt hinzu, dass der genaue Punkt geschätzt ist und innerhalb dieses Gebetsbereichs des Parks liegt.",
+     "Der Kasten vor der Säule enthält die Namen von Menschen, die starben. Laut der Stadt gehören dazu die durch die Bombe Getöteten und Überlebende, die später starben.",
+     "Der Denkmaltext der Stadt nennt 73.800 Tote und 76.700 Verletzte. Die Stadt führt auch ein Register mit den Namen der Verstorbenen. Es enthält mehr als 200.000 Namen. Die Stadt trägt jedes Jahr vor der Zeremonie am neunten August neue Namen ein.",
+     "Such in der Nähe nach einem Stück Mauer aus Ziegeln und Stein. Laut der Stadt ist es ein Teil der Südseite der alten Urakami-Kathedrale, hierher versetzt. Achte darauf, wie die Steinpfeiler durch die Druckwelle verschoben wurden.",
+     "In einer Ecke des Parks wurde der Boden abgetragen, um verschüttete Schichten zu zeigen. Laut der Stadt enthalten sie Dachziegel, Backsteine, verbrannte Erde und geschmolzenes Glas aus zerstörten Häusern. 2016 wurde das Hypozentrum Teil einer nationalen historischen Stätte, der Atombombenruinen von Nagasaki."
+    ],
+    "title": "Das Hypozentrum"
+   },
+   "2": {
+    "line": "Das ist das Atombombenmuseum Nagasaki, ein Museum der Stadt Nagasaki.",
+    "title": "Das Atombombenmuseum"
+   },
+   "3": {
+    "line": "Das ist die Friedensstatue des Bildhauers Kitamura Seibō, der aus der Präfektur Nagasaki stammte.",
+    "title": "Die Friedensstatue"
+   },
+   "4": {
+    "line": "Das ist die Urakami-Kathedrale, die Kathedrale des katholischen Erzbistums Nagasaki.",
+    "title": "Die Urakami-Kathedrale"
+   },
+   "5": {
+    "line": "Das ist die Meganebashi, die Brillenbrücke.",
+    "title": "Meganebashi"
+   },
+   "6": {
+    "line": "Du bist auf Dejima, einst eine kleine fächerförmige künstliche Insel im Hafen von Nagasaki.",
+    "title": "Dejima"
+   },
+   "7": {
+    "line": "Das ist die Ōura-Kirche, Ende 1864 für die Ausländer der neuen Siedlung fertiggestellt.",
+    "title": "Die Ōura-Kirche"
+   },
+   "8": {
+    "line": "Das ist der Glover-Garten am Hang von Minamiyamate über dem Hafen.",
+    "title": "Der Glover-Garten"
+   }
+  },
+  "tagline": "Das Hypozentrum, verborgener Glaube, Dejima und Glovers Haus"
+ },
  "nanjing-sun-yat-sen-mausoleum": {
   "stops": {
    "1": {
@@ -15753,6 +16626,40 @@
    }
   },
   "tagline": "Die Kirchen der Altstadt Neapels und der Verschleierte Christus, dann Pompejis Schätze im Archäologischen Museum"
+ },
+ "nara-park": {
+  "stops": {
+   "1": {
+    "line": "Dieser Tempel ist der Kōfuku-ji.",
+    "paragraphs": [
+     "Dieser Tempel ist der Kōfuku-ji. Seine Geschichte beginnt weit von hier. Im Jahr 669 gründete eine Adlige namens Kagami no Ōkimi einen kleinen Tempel im heutigen Gebiet der Präfektur Kyoto. Dort betete sie für ihren kranken Mann, Fujiwara no Kamatari.",
+     "Der Tempel zog zweimal um. Im Jahr 710 wurde hier in Nara die Hauptstadt eingerichtet, und der Tempel folgte. Kamataris Sohn, Fujiwara no Fuhito, förderte ihn. Er wurde in Kōfuku-ji umbenannt, „der Tempel, der Segen hervorbringt“. Er war einer der Sieben Großen Tempel von Nara.",
+     "Unter dem Hof und den Fujiwara wuchs der Tempel. Er verband sich mit dem Kasuga Taisha, dem Familienschrein der Fujiwara, am anderen Ende dieses Parks. Er wurde zur stärksten politischen Kraft der Region. In der Kamakura- und der Muromachi-Zeit hatte er von den Shōgunen den Auftrag, die Provinz Yamato zu verwalten.",
+     "Die Pagode vor dir wurde zuerst im Jahr 730 errichtet. Erbaut hat sie Kaiserin Kōmyō, Fuhitos Tochter. Sie brannte fünfmal nieder. Die heutige Pagode stammt aus dem Jahr 1426. Die Tourismusbehörde gibt ihre Höhe mit 50,1 Metern an. Damit ist sie die zweithöchste Holzpagode Japans. Im Inneren sitzen vier Buddhas, einer für jede Himmelsrichtung.",
+     "Daneben steht die Östliche Goldene Halle. Kaiser Shōmu baute die erste Halle im Jahr 726, um für seine kranke Tante zu beten, die zurückgetretene Kaiserin Genshō. Auch sie brannte fünfmal ab. Die heutige Halle wurde im Jahr 1415 geweiht.",
+     "Im Jahr 1717 zerstörte ein großer Brand den größten Teil des Tempels. In der frühen Meiji-Zeit trennte ihn die Regierungspolitik zwangsweise vom Kasuga Taisha, und seine Mönche gingen fort. Später gründete sich der Tempel neu. Die Zentrale Goldene Halle, die siebenmal abgebrannt war, wurde in ihrer ursprünglichen Größe wieder aufgebaut. Sie wurde im Oktober 2018 geweiht."
+    ],
+    "title": "Kōfuku-ji und seine fünfstöckige Pagode"
+   },
+   "2": {
+    "line": "Der Nara-Park wurde am vierzehnten Februar 1880 eröffnet.",
+    "title": "Der Park und seine Hirsche"
+   },
+   "3": {
+    "line": "Dieses gewaltige hölzerne Tor ist der Nandaimon, das Große Südtor des Tōdai-ji.",
+    "title": "Das Große Südtor und seine Wächter"
+   },
+   "4": {
+    "line": "Die Nara-Zeit war nicht friedlich.",
+    "title": "Die Halle des Großen Buddha"
+   },
+   "5": {
+    "line": "Das ist der Kasuga Taisha.",
+    "title": "Der Laternenweg zum Kasuga Taisha"
+   }
+  },
+  "tagline": "Tempel, ein Großer Buddha und heilige Hirsche in Nara",
+  "title": "Nara-Park: Kōfuku-ji, die Hirsche, Tōdai-ji und Kasuga Taisha"
  },
  "national-archaeological-museum": {
   "stops": {
@@ -15861,6 +16768,93 @@
   },
   "tagline": "Die Promenade des Anglais, die Altstadt und der Schlossberg",
   "title": "Nizza: Promenade und Altstadt"
+ },
+ "nijo-castle": {
+  "stops": {
+   "1": {
+    "line": "Willkommen auf der Burg Nijō.",
+    "paragraphs": [
+     "Willkommen auf der Burg Nijō. Vor dir liegt das Osttor, der Haupteingang der Burg.",
+     "Die Geschichte der Burg beginnt im Jahr 1601. In diesem Jahr befahl Tokugawa Ieyasu den Fürsten Westjapans, hier eine Burg zu bauen. Sie wurde im Jahr 1603 fertig, in dem Jahr, in dem Ieyasu Shōgun wurde.",
+     "Nijō hatte zwei Aufgaben. Sie schützte den Kaiserpalast, in dem der Kaiser lebte. Außerdem beherbergte sie den Shōgun, wann immer er nach Kyoto kam. War der Shōgun fort, hielten aus Edo entsandte Wachen die Burg.",
+     "Blick hinauf zum Tor. Als die Burg gebaut wurde, hatte das Tor zwei Stockwerke, genau wie das, das du siehst. Laut der Burg wurde es offenbar für einen kaiserlichen Besuch im Jahr 1626 auf ein Stockwerk gekürzt. So sollte niemand von oben auf den Kaiser herabblicken. Das heutige Tor wurde im Jahr 1662 gebaut.",
+     "Sieh nun am Graben entlang bis zu den Ecken. Einst standen neun Wachtürme an den Ecken der Gräben und an der Nordseite. Sie dienten als Ausguck und als Waffenkammern. Der große Brand von 1788 zerstörte die beiden an den Nordecken. Nur der südöstliche und der südwestliche Turm sind erhalten.",
+     "Die Burg umfasst etwa 275.000 Quadratmeter. Im Jahr 1994 wurde sie Teil einer UNESCO-Welterbestätte, der historischen Denkmäler des alten Kyoto. Die UNESCO hält fest, dass sie der einzige Teil dieser Eintragung ist, der keine religiöse Stätte ist."
+    ],
+    "title": "Osttor und Burggraben"
+   },
+   "2": {
+    "line": "Das ist das Karamon, das offizielle Tor zum Ninomaru-Palast.",
+    "title": "Das Karamon-Tor"
+   },
+   "3": {
+    "line": "Du bist im Ninomaru-Palast.",
+    "title": "Die Gänge des Ninomaru-Palasts und die Nachtigallenböden"
+   },
+   "4": {
+    "line": "Das ist der Ōhiroma, die Große Halle.",
+    "title": "Die Große Halle"
+   },
+   "5": {
+    "line": "Das ist der Ninomaru-Garten.",
+    "title": "Der Ninomaru-Garten"
+   },
+   "6": {
+    "line": "Du bist im Honmaru, dem Herzen der Burg.",
+    "title": "Der Honmaru-Palast"
+   },
+   "7": {
+    "line": "Du stehst dort, wo sich einst der Burgturm erhob.",
+    "title": "Das Fundament des Burgturms"
+   }
+  },
+  "tagline": "Wo das Tokugawa-Shōgunat begann und endete",
+  "title": "Burg Nijō"
+ },
+ "nikko": {
+  "stops": {
+   "1": {
+    "line": "Diese rote Bogenbrücke ist die Shinkyō, die heilige Brücke.",
+    "paragraphs": [
+     "Diese rote Bogenbrücke ist die Shinkyō, die heilige Brücke. Sie markiert den Eingang zum heiligen Bezirk von Nikkō. Sie gehört zum Futarasan-Schrein, der den Berg Nantai als seinen heiligen Leib verehrt.",
+     "Die Stadt Nikkō erzählt ihre Legende. Am Ende der Nara-Zeit brach der Mönch Shōdō Shōnin auf, um diese Berge zu erschließen. Der reißende Fluss Daiya versperrte ihm den Weg. Er betete um Hilfe, und eine Gottheit namens Jinja-ō erschien. Der Gott ließ zwei Schlangen frei. Auf ihren Rücken wuchs Riedgras und wurde zu einer Brücke. Deshalb heißt sie auch Riedgrasbrücke oder Schlangenbrücke.",
+     "Die Brücke hat auch eine belegte Geschichte. Reiseberichte aus der Muromachi-Zeit erwähnen sie bereits. Ihre heutige Form stammt aus dem Jahr 1636, aus der Zeit des großen Neubaus des Tōshōgū. An beiden Ufern wurden steinerne Pfeiler gesetzt, und die Brücke wurde rot lackiert.",
+     "Im Jahr 1902 riss eine Flut die Brücke fort. Im Jahr 1904 wurde sie getreu ihrer ursprünglichen Form wieder aufgebaut. Die Stadt Nikkō verzeichnet allein in der Edo-Zeit vierzehn Reparaturen oder Neubauten.",
+     "Die Brücke gehört zur Welterbestätte Schreine und Tempel von Nikkō, eingetragen im Jahr 1999. Die Stätte umfasst zwei Schreine und einen Tempel."
+    ],
+    "title": "Die heilige Brücke Shinkyō"
+   },
+   "2": {
+    "line": "Das ist der Rinnō-ji, der buddhistische Tempel von Nikkō.",
+    "title": "Rinnō-ji: die Halle der drei Buddhas"
+   },
+   "3": {
+    "line": "Du bist auf dem Weg zum Nikkō Tōshōgū.",
+    "title": "Die fünfstöckige Pagode des Tōshōgū"
+   },
+   "4": {
+    "line": "Dieses Holzgebäude ist der heilige Stall, in dem das heilige Pferd des Schreins angebunden wird.",
+    "title": "Der heilige Stall und die drei Affen"
+   },
+   "5": {
+    "line": "Das ist das Yōmeimon.",
+    "title": "Das Yōmeimon-Tor"
+   },
+   "6": {
+    "line": "Blick über dem Durchgang hinauf zu einer kleinen Schnitzerei einer Katze.",
+    "title": "Die schlafende Katze und der Weg zum Grab"
+   },
+   "7": {
+    "line": "Das ist der Futarasan-Schrein.",
+    "title": "Der Futarasan-Schrein"
+   },
+   "8": {
+    "line": "Das ist das Taiyūin, das Mausoleum von Tokugawa Iemitsu, dem dritten Shōgun.",
+    "title": "Das Mausoleum Taiyūin"
+   }
+  },
+  "tagline": "Gold, Schnitzwerk und Zedern an den Tokugawa-Schreinen von Nikkō",
+  "title": "Nikkō: Tōshōgū, Futarasan und Rinnō-ji"
  },
  "nimes": {
   "stops": {
@@ -16472,6 +17466,49 @@
    }
   },
   "tagline": "Kappadokisches Dorf unter einer hohen Felsenburg"
+ },
+ "osaka-castle": {
+  "stops": {
+   "1": {
+    "line": "Willkommen auf der Burg Osaka.",
+    "paragraphs": [
+     "Willkommen auf der Burg Osaka. Schau über den Graben auf diese Mauern.",
+     "Dieser Ort hat eine lange Geschichte. Vor der Burg stand hier Osaka Honganji, ein befestigter buddhistischer Tempel. Seine Anhänger führten Krieg gegen den Kriegsherrn Oda Nobunaga.",
+     "1583 begann Toyotomi Hideyoshi, hier seine Burg zu bauen. Später einte er Japan und beendete damit etwa anderthalb Jahrhunderte Bürgerkrieg. Laut dem Museum wurde seine Burg als die stärkste Japans gerühmt.",
+     "Hideyoshi starb 1598. Sein Sohn Hideyori war noch ein Kind. Tokugawa Ieyasu, einst ein enger Verbündeter seines Vaters, riss die Macht an sich. 1615, bei der Sommerbelagerung von Osaka, fiel die Burg und brannte nieder.",
+     "Jetzt kommt die Überraschung. Keine der Steinmauern, die du siehst, stammt von Hideyoshi. 1620 begann das Tokugawa-Shōgunat, die Burg neu zu bauen. Laut dem Museum begrub es Hideyoshis Burg unter gewaltigen Mengen Erde, als wollte es den Namen Toyotomi auslöschen. Jede Mauer und jeder Graben, den du siehst, stammt aus diesem Neubau.",
+     "Manche dieser Mauern sind sehr hoch. Rund um den innersten Bereich erwähnt die Tourismusbehörde eine Stützmauer von dreißig Metern Höhe.",
+     "Das ganze Gelände ist eine Besondere Historische Stätte. Der Park rund um die Burg umfasst etwa 105,6 Hektar."
+    ],
+    "title": "Der äußere Graben und die Steinmauern"
+   },
+   "2": {
+    "line": "Du bist gerade durch das Ōtemon gekommen, das Haupttor der Burg.",
+    "title": "Das Ōtemon-Tor und der Sengan-Wachturm"
+   },
+   "3": {
+    "line": "Um in den inneren Bereich zu gelangen, musste jeder Besucher, oder Angreifer, zuerst durch diesen ummauerten Hof.",
+    "title": "Das Sakuramon-Tor und der Oktopusstein"
+   },
+   "4": {
+    "line": "Unter deinen Füßen liegt Hideyoshis Burg.",
+    "title": "Das Museum der Toyotomi-Steinmauer"
+   },
+   "5": {
+    "line": "Hier ist es, das Wahrzeichen Osakas.",
+    "title": "Der Hauptturm"
+   },
+   "6": {
+    "line": "Seit seinem Wiederaufbau ist der Turm ein Museum.",
+    "title": "Das Turmmuseum und die Aussichtsplattform"
+   },
+   "7": {
+    "line": "Du bist im Nishinomaru-Garten.",
+    "title": "Der Nishinomaru-Garten"
+   }
+  },
+  "tagline": "Hideyoshis Burg, die Mauern der Tokugawa und ein moderner Turm",
+  "title": "Burg Osaka"
  },
  "pa-alter-do-chao": {
   "stops": {
@@ -17838,6 +18875,54 @@
    }
   },
   "tagline": "Philipps Stadt, die Via Egnatia und die Spuren des Apostels Paulus"
+ },
+ "philosophers-path": {
+  "stops": {
+   "1": {
+    "line": "Der offizielle Name des Tempels lautet Jishō-ji.",
+    "paragraphs": [
+     "Der offizielle Name des Tempels lautet Jishō-ji. Das Gebäude vor dir ist seine Kannon-den, besser bekannt als der Silberne Pavillon.",
+     "Es begann als Rückzugsort für Ashikaga Yoshimasa, den achten Shōgun der Ashikaga. Er wurde 1436 geboren und starb 1490.",
+     "Nach dem Ōnin-Krieg wählte Yoshimasa hier das zerstörte Gelände eines älteren Tempels. 1482 begann er, in den östlichen Hügeln eine Bergvilla zu bauen.",
+     "Fünf Jahre vor seinem Tod wurde Yoshimasa Zen-Mönch. Nach seinem Tod wurde die Villa zu einem Zen-Tempel, benannt nach seinem buddhistischen Namen Jishō-ji.",
+     "Laut dem Tempel wurde das Gerüst der Kannon-den im Frühjahr 1489 aufgerichtet. Die japanische Tourismusbehörde ergänzt, dass die Halle erst nach Yoshimasas Tod fertig wurde.",
+     "Laut dem Tempel nahm er sich den Goldenen Pavillon zum Vorbild, den sein Großvater Yoshimitsu gebaut hatte.",
+     "Warum ist er also nicht silbern? Niemand weiß es genau. Laut dem Tempel kam der Name in der Edo-Zeit auf, als Gegenstück zum Goldenen Pavillon. Die Tourismusbehörde verzeichnet auch eine Theorie, nach der sein schwarzer Lack langsam zu einem blassen, weißlichen Ton verwitterte.",
+     "Das Erdgeschoss ist in einem schlichten Wohnstil gehalten. Im Obergeschoss steht eine Statue der Kannon, des Bodhisattvas des Mitgefühls. Auf dem Dach steht ein bronzener Phönix, nach Osten gewandt."
+    ],
+    "title": "Ginkaku-ji: Die Kannon-den"
+   },
+   "2": {
+    "line": "Die breite Terrasse aus geharktem Sand ist das Ginshadan, das Meer aus Silbersand.",
+    "title": "Ginkaku-ji: Der Sandgarten"
+   },
+   "3": {
+    "line": "Dieser Weg folgt etwa zwei Kilometer lang einem schmalen Kanal, von hier bis zum Nyakuōji-Schrein nahe dem Nanzen-ji.",
+    "title": "Der Philosophenweg"
+   },
+   "4": {
+    "line": "Der Hōnen-in liegt gleich abseits des Kanalwegs.",
+    "title": "Hōnen-in"
+   },
+   "5": {
+    "line": "Der offizielle Name dieses Tempels ist Zenrin-ji.",
+    "title": "Eikan-dō"
+   },
+   "6": {
+    "line": "Der Nanzen-ji ist der Haupttempel der Nanzen-ji-Richtung des Rinzai-Zen.",
+    "title": "Nanzen-ji: Das Sanmon"
+   },
+   "7": {
+    "line": "Du bist im Hōjō, den Räumen des Abts.",
+    "title": "Nanzen-ji: Der Hōjō-Garten"
+   },
+   "8": {
+    "line": "Die Ziegelbögen über dir gehören zum Suirokaku, einem Aquädukt, das einen Zweig des Biwa-See-Kanals trägt.",
+    "title": "Das Aquädukt Suirokaku"
+   }
+  },
+  "tagline": "Silberner Pavillon, ein Kanalweg und das große Tor des Nanzen-ji",
+  "title": "Der Philosophenweg"
  },
  "pi-serra-da-capivara-circuits": {
   "stops": {
@@ -20481,6 +21566,47 @@
   "tagline": "Sandsteinruinen einer Kirchenmission der Jesuiten und Guaraní",
   "title": "Ruinen der Jesuitenmission São Miguel das Missões"
  },
+ "ryoanji-ninnaji": {
+  "stops": {
+   "1": {
+    "line": "Du bist im Ryōan-ji.",
+    "paragraphs": [
+     "Du bist im Ryōan-ji. Die Stadt Kyoto führt ihn als Zen-Tempel der Rinzai-Schule, in der Myōshin-ji-Richtung. Die meisten kommen wegen seines Steingartens. Die Geschichte des Tempels beginnt mit diesem Teich.",
+     "Dieses Land war einst ein Landsitz der Tokudaiji, einer Familie von Hofadligen. 1450 übernahm der Samurai-Fürst Hosokawa Katsumoto die Villa und machte daraus einen Zen-Tempel.",
+     "Laut der japanischen Tourismusbehörde erinnert man sich an Katsumoto vor allem wegen seiner Rolle beim Ausbruch des Ōnin-Kriegs. Dieser Bürgerkrieg verwüstete den größten Teil Kyotos. Der Tempel brannte in diesem Krieg ab. Sein Sohn Hosokawa Masamoto baute ihn wieder auf.",
+     "Laut der Stadt Kyoto ist dieser Teich aus der Zeit des adligen Landsitzes erhalten. Er heißt Kyōyōchi und ist ein national ausgewiesener Ort von landschaftlicher Schönheit. Die Stadt ergänzt, dass der Teich auch Mandarinententeich genannt wurde, weil sich die Enten hier einst in Scharen sammelten.",
+     "Ein weiteres Unglück kam 1797, als ein Feuer die Abtshalle und andere Hauptgebäude zerstörte. Die Abtshalle, die du gleich siehst, wurde aus dem Seigen-in hierher versetzt, einem der Untertempel. Laut der Stadt wurde diese Halle 1606 gebaut."
+    ],
+    "title": "Ryōan-ji: Der Kyōyōchi-Teich"
+   },
+   "2": {
+    "line": "Das ist der Steingarten des Ryōan-ji, ein Trockenlandschaftsgarten, auf Japanisch karesansui.",
+    "title": "Der Steingarten"
+   },
+   "3": {
+    "line": "Die Mauer um den Garten lohnt einen genaueren Blick.",
+    "title": "Die Mauer, die Halle und das Tsukubai"
+   },
+   "4": {
+    "line": "Du bist am Ninna-ji.",
+    "title": "Ninna-ji: Das Niō-mon-Tor"
+   },
+   "5": {
+    "line": "Du bist im Goten, den Palastgebäuden des Ninna-ji.",
+    "title": "Das Goten und das Shinden"
+   },
+   "6": {
+    "line": "Laut dem Tempel wurde diese Pagode 1644 gebaut und ist 36,18 Meter hoch.",
+    "title": "Die fünfstöckige Pagode und die Omuro-Kirschen"
+   },
+   "7": {
+    "line": "Das ist die Kondō, die Haupthalle des Ninna-ji.",
+    "title": "Die Kondō"
+   }
+  },
+  "tagline": "Fünfzehn Steine, Palasthallen und Kyotos späteste Kirschblüten",
+  "title": "Ryōan-ji und Ninna-ji"
+ },
  "saadian-tombs": {
   "stops": {
    "1": {
@@ -21209,6 +22335,51 @@
   },
   "tagline": "Artemistempel, Johannesbasilika und Ayasuluk-Hügel"
  },
+ "senso-ji-asakusa": {
+  "stops": {
+   "1": {
+    "line": "Über dir hängt eines der großen Wahrzeichen Tokios.",
+    "paragraphs": [
+     "Über dir hängt eines der großen Wahrzeichen Tokios. Die rote Papierlaterne ist 3,9 Meter hoch und 3,3 Meter breit. Sie wiegt etwa 700 Kilogramm. Die großen schwarzen Schriftzeichen auf der Vorderseite lauten Kaminarimon, Donnertor. Auf der Rückseite steht der offizielle Name des Tores, Fūraijinmon, das Tor der Götter von Wind und Donner. Wenn du darunter trittst und nach oben schaust, siehst du einen geschnitzten Drachen am Boden der Laterne.",
+     "Die beiden Figuren in den Nischen zu beiden Seiten geben dem Tor seinen Namen. Fūjin herrscht über den Wind, Raijin über den Donner. Laut dem Tempel wurden sie hier aufgestellt, um Stürme und Überschwemmungen von seinen Hallen fernzuhalten. Die Menschen beteten zu ihnen auch um gutes Wetter und eine reiche Ernte. Auf der anderen Seite des Tores, dem Tempel zugewandt, stehen zwei Drachengötter, Tenryū und Kinryū. Sie wurden aus Zypressenholz geschnitzt und dem Tempel 1978 geschenkt.",
+     "Der Überlieferung nach errichtete der Provinzgouverneur Taira no Kinmasa das erste Tor im Jahr 942. Seitdem ist es viele Male abgebrannt und wieder aufgebaut worden. Nach einem großen Brand im Winter 1865 auf 1866 hatte Asakusa fast ein Jahrhundert lang kein dauerhaftes Tor. Nur die Köpfe der alten Götter von Wind und Donner wurden gerettet.",
+     "Das Tor, das du siehst, wurde 1960 aus Stahlbeton gebaut. Bezahlt hat es Matsushita Kōnosuke, der Gründer von Matsushita Electric, der Firma, die später in Panasonic umbenannt wurde. Der Tempel erzählt die Geschichte hinter dem Geschenk. Matsushita litt an schmerzenden Gelenken. Der Oberpriester betete für ihn, er wurde gesund, und aus Dankbarkeit stiftete er das Tor.",
+     "Beim Sanja-Fest im Mai wird die Laterne wie eine Ziehharmonika zusammengefaltet. So können die tragbaren Schreine, die auf Schultern getragen werden, unter ihr hindurch."
+    ],
+    "title": "Kaminarimon, das Donnertor"
+   },
+   "2": {
+    "line": "Diese Gasse verläuft etwa 250 Meter vom Donnertor bis zum inneren Tor des Tempels.",
+    "title": "Nakamise-dōri"
+   },
+   "3": {
+    "line": "Das zweite Tor ist noch höher als das erste.",
+    "title": "Hōzōmon, das Tor des Schatzhauses"
+   },
+   "4": {
+    "line": "Dreh dich zur Rückwand des Hōzōmon um.",
+    "title": "Die riesigen Strohsandalen"
+   },
+   "5": {
+    "line": "Die Pagode ist aus dem indischen Stupa entstanden, einem Hügel, der Reliquien des Buddha aufnehmen sollte.",
+    "title": "Die fünfstöckige Pagode"
+   },
+   "6": {
+    "line": "Dies ist das Herz des Sensō-ji: die Halle der Kannon, der Bodhisattva des Mitgefühls.",
+    "title": "Die Haupthalle, Kannon-dō"
+   },
+   "7": {
+    "line": "Japans zwei große religiöse Traditionen sind oft gemeinsam gewachsen, und hier stehen sie Seite an Seite.",
+    "title": "Der Asakusa-Schrein"
+   },
+   "8": {
+    "line": "Dieses rote Tor ist eines der wenigen Gebäude aus der frühen Edo-Zeit, die auf dem Gelände erhalten sind.",
+    "title": "Nitenmon, das Osttor"
+   }
+  },
+  "tagline": "Tokios ältester Tempel, vom Donnertor bis zu Kannon",
+  "title": "Sensō-ji und Asakusa"
+ },
  "seville-alcazar": {
   "stops": {
    "1": {
@@ -21555,6 +22726,137 @@
   },
   "tagline": "Weißer Marmor, Gold und Licht in der großen Moschee von Abu Dhabi",
   "title": "Scheich-Zayed-Moschee"
+ },
+ "shibuya": {
+  "stops": {
+   "1": {
+    "line": "Willkommen in Shibuya.",
+    "paragraphs": [
+     "Willkommen in Shibuya. Der Bronzehund vor dir ist Hachikō, der berühmteste Treffpunkt von Shibuya.",
+     "Hachi war ein Akita-Hund, geboren im November 1923 in Ōdate in der Präfektur Akita. Als Welpe kam er zu Ueno Hidesaburō, einem Professor für Landwirtschaft an der Kaiserlichen Universität Tokio.",
+     "Der Professor wohnte in Shibuya. Jeden Tag begleitete Hachi ihn zum Bahnhof Shibuya und holte ihn dort wieder ab.",
+     "Im Mai 1925 starb der Professor plötzlich. Hachi kam immer wieder zum Bahnhof, um zu warten. Laut dem Bezirksamt wartete er etwa zehn Jahre. Die Bezirksbibliothek spricht unter Berufung auf die offizielle Bezirkschronik von sieben.",
+     "1932 erzählte eine Tokioter Zeitung seine Geschichte. Er wurde in ganz Japan als Chūken Hachikō berühmt, der treue Hachi.",
+     "Örtliche Unterstützer stellten 1934 die erste Statue auf. Sowohl der Bezirk als auch eine nationale Nachrichtenagentur berichten, dass Hachi selbst bei der Enthüllung dabei war.",
+     "Hachi starb am achten März 1935. Ein Gedenkstein steht neben Professor Ueno auf dem Friedhof Aoyama. Laut der Bezirksbibliothek kam sein präparierter Körper ins Nationalmuseum für Natur und Wissenschaft.",
+     "Die erste Statue wurde im Krieg für Metall eingeschmolzen. Die Statue, die du siehst, ist die zweite und wurde 1948 enthüllt. Geschaffen hat sie Andō Takeshi, der Sohn des ursprünglichen Bildhauers."
+    ],
+    "title": "Die Hachikō-Statue"
+   },
+   "2": {
+    "line": "Das ist die Scramble-Kreuzung von Shibuya.",
+    "title": "Die Scramble-Kreuzung"
+   },
+   "3": {
+    "line": "Das ist Center Gai.",
+    "title": "Center Gai"
+   },
+   "4": {
+    "line": "Dieses riesige Wandbild ist Der Mythos von morgen des Künstlers Okamoto Tarō.",
+    "title": "Der Mythos von morgen"
+   },
+   "5": {
+    "line": "Dieses lange steinerne Gesicht ist die Moyai-Statue, der andere Treffpunkt von Shibuya.",
+    "title": "Die Moyai-Statue"
+   },
+   "6": {
+    "line": "Du bist auf dem Dach des Shibuya Scramble Square, eines Hochhauses, das direkt über dem Bahnhof Shibuya gebaut wurde.",
+    "title": "Shibuya Sky"
+   },
+   "7": {
+    "line": "Du stehst in einem Park, der auf einem Gebäude angelegt wurde.",
+    "title": "Miyashita Park"
+   }
+  },
+  "tagline": "Hachikō, die Kreuzung, ein verschollenes Wandbild und ein Park auf dem Dach"
+ },
+ "shinjuku": {
+  "stops": {
+   "1": {
+    "line": "Du bist im Shinjuku Gyoen, einem Nationalgarten von knapp sechzig Hektar.",
+    "paragraphs": [
+     "Du bist im Shinjuku Gyoen, einem Nationalgarten von knapp sechzig Hektar.",
+     "Seine Geschichte beginnt mit Tokugawa Ieyasu, kurz nachdem er Edo unter seine Kontrolle gebracht hatte. Er schenkte Naitō Kiyonari, einem seiner treuesten Gefolgsleute, hier ein riesiges Anwesen. Der Betreiber des Gartens überliefert eine Geschichte über das Geschenk. Ieyasu versprach Kiyonari alles Land, das er zu Pferd umreiten könne.",
+     "Die Familie Naitō behielt das Land über Jahrhunderte. 1698 wurde ein Teil davon zu einer neuen Poststation an der Kōshū-Fernstraße. Sie hieß Naitō Shinjuku, die neuen Herbergen beim Anwesen der Naitō.",
+     "Nach der Meiji-Restauration kaufte die Regierung das Anwesen. 1872 eröffnete sie hier eine Versuchsstation, um westliche Anbaumethoden nach Japan zu bringen. 1879 ging das Land an das Kaiserhaus über und wurde ein kaiserlicher botanischer Garten.",
+     "Der Mann, der daraus einen großen Garten machte, war Fukuba Hayato, der Direktor des Gartens. In Paris bat er Henri Martinet von der Gartenbauschule in Versailles um einen Entwurf. Der neue Garten wurde 1906 fertig, und Kaiser Meiji kam zur Eröffnung.",
+     "1945 zerstörten Luftangriffe den größten Teil des Gartens. Nach dem Krieg ging er vom Kaiserhaus an den Staat über. Am einundzwanzigsten Mai 1949 öffnete er als Nationalgarten Shinjuku Gyoen für die Öffentlichkeit."
+    ],
+    "title": "Shinjuku Gyoen: Das Shinjuku-Tor"
+   },
+   "2": {
+    "line": "Du bist im japanischen Garten.",
+    "title": "Der Taiwan-Pavillon"
+   },
+   "3": {
+    "line": "Du hast den Landschaftsgarten durchquert und den formalen Garten erreicht.",
+    "title": "Der formale Garten"
+   },
+   "4": {
+    "line": "Gewächshäuser haben in diesem Garten eine lange Geschichte.",
+    "title": "Das Gewächshaus"
+   },
+   "5": {
+    "line": "Das ist der Hanazono-Schrein, seit den Tagen der Poststation Naitō Shinjuku der Schutzschrein von Shinjuku.",
+    "title": "Der Hanazono-Schrein"
+   },
+   "6": {
+    "line": "Das ist Shinjuku Golden Gai.",
+    "title": "Golden Gai"
+   },
+   "7": {
+    "line": "Das ist Omoide Yokochō, die Gasse der Erinnerungen.",
+    "title": "Omoide Yokochō"
+   },
+   "8": {
+    "line": "Du bist im Rathaus der Präfektur Tokio, dem Sitz der Tokioter Regierung.",
+    "title": "Das Rathaus der Präfektur Tokio"
+   }
+  },
+  "tagline": "Ein Garten in drei Stilen, Gassen der Nachkriegszeit und Zwillingstürme",
+  "title": "Shinjuku und Shinjuku Gyoen"
+ },
+ "shirakawago-gokayama": {
+  "stops": {
+   "1": {
+    "line": "Unter dir liegt Ogimachi.",
+    "paragraphs": [
+     "Unter dir liegt Ogimachi. Es ist die größte Siedlung im Gebiet von Shirakawa-gō, Heimat von mehr als hundert Familien. Es liegt auf einer sichelförmigen Terrasse am Ostufer des Flusses Shō. Der Fluss fließt nach Norden, durch ein langes, enges Tal, bis zum Japanischen Meer.",
+     "Die Häuser unter dir sind im Gasshō-Stil gebaut. Gasshō bedeutet betende Hände. Die steilen, dreieckigen Dächer sehen aus wie zwei zum Gebet aneinandergelegte Hände.",
+     "1995 wurde Ogimachi Welterbe, zusammen mit Ainokura und Suganuma in Gokayama. Die UNESCO nennt die großen Häuser mit ihren steilen Strohdächern die einzigen Beispiele ihrer Art in Japan.",
+     "Achte darauf, dass die meisten Häuser in dieselbe Richtung zeigen. Die Tourismusbehörde erklärt, dass sie auf einer Nord-Süd-Linie gebaut sind. So bekommen ihre Dächer am meisten Sonne. Außerdem schützt es sie vor dem starken Wind, der das Tal hinauf und hinab weht.",
+     "Du siehst auch, wie wenig flaches Ackerland es gibt. Da die Dorfbewohner nicht allein von der Landwirtschaft leben konnten, begannen sie in der mittleren Edo-Zeit mit der Seidenraupenzucht. Die großen, hellen Dachböden der Gasshō-Häuser eigneten sich gut dafür.",
+     "Auf diesem Hügel stand einst eine Burg. Im fünfzehnten und sechzehnten Jahrhundert beherrschte die Familie Uchigashima dieses Tal. Ihr General Yamashita Ujikatsu befehligte die Festung hier. Laut der Tourismusbehörde hat ein Erdbeben im Jahr 1585 wohl die Hauptburg der Familie zerstört. Danach wurde die Festung nicht mehr genutzt."
+    ],
+    "title": "Aussichtspunkt Shiroyama über Ogimachi"
+   },
+   "2": {
+    "line": "Das ist das Haus Wada.",
+    "title": "Das Haus Wada"
+   },
+   "3": {
+    "line": "Das ist der Myōzen-ji, seit 1748 der wichtigste buddhistische Tempel von Ogimachi.",
+    "title": "Der Tempel Myōzen-ji"
+   },
+   "4": {
+    "line": "Das ist der Schrein Shirakawa Hachiman, der wichtigste Shintō-Schrein von Ogimachi.",
+    "title": "Der Schrein Shirakawa Hachiman"
+   },
+   "5": {
+    "line": "Schau an diesem Haus in seiner ganzen Höhe hinauf.",
+    "title": "Ein Gasshō-Bauernhaus und die Tradition des Yui"
+   },
+   "6": {
+    "line": "Du bist in Gokayama, in der Präfektur Toyama.",
+    "title": "Das Dorf Suganuma"
+   },
+   "7": {
+    "line": "Das ist Ainokura, das größere der beiden Welterbedörfer von Gokayama.",
+    "title": "Das Dorf Ainokura"
+   }
+  },
+  "tagline": "Strohgedeckte Bauernhäuser, gebaut wie betende Hände",
+  "title": "Shirakawa-gō und Gokayama"
  },
  "sibenik-cathedral-old-town": {
   "stops": {
@@ -23045,6 +24347,52 @@
   "tagline": "Seilbahn, flacher Gipfel und die Tischtuchwolke",
   "title": "Tafelberg"
  },
+ "takayama": {
+  "stops": {
+   "1": {
+    "line": "Willkommen in Takayama, in den Bergen von Hida.",
+    "paragraphs": [
+     "Willkommen in Takayama, in den Bergen von Hida. Vor dir liegt das Takayama Jinya, das alte Regierungsamt.",
+     "Takayamas Geschichte als Stadt beginnt mit einer Burg. 1588 baute der Kriegsherr Kanamori Nagachika die Burg Takayama, um seine Herrschaft über Hida zu sichern. Er diente allen drei großen Einigern Japans. Nach der Schlacht von Sekigahara im Jahr 1600 behielt er Hida als Belohnung.",
+     "Seine Familie herrschte sechs Generationen lang. Dann, 1692, versetzte das Shōgunat die Kanamori-Fürsten nach Kaminoyama in der Provinz Dewa. Es stellte Hida unter seine eigene, direkte Kontrolle. Die Burg wurde abgetragen.",
+     "Warum wollte das Shōgunat Hida? Laut der eigenen Geschichte des Jinya ist der Grund nicht klar. Sie verweist aber auf die reichen Berge und Wälder der Region. Das Tourismusbüro der Stadt nennt außerdem Gold, Silber, Kupfer und Blei aus den Minen.",
+     "Dieses Gebäude wurde zum Sitz dieser Kontrolle. Vom Shōgunat entsandte Statthalter regierten Hida von hier aus 176 Jahre lang, bis 1868. Es waren fünfundzwanzig. Sie kümmerten sich um Verwaltung, Polizei und Justiz.",
+     "Einst gab es in ganz Japan etwa sechzig solcher Ämter. Das Takayama Jinya ist das einzige, dessen Hauptgebäude erhalten ist. 1929 wurde es eine nationale historische Stätte.",
+     "Bis 1969 diente das Gebäude als örtliches Verwaltungsamt. Danach wurde es in sein Aussehen aus der Edo-Zeit zurückversetzt. Die Arbeiten dauerten sechsundzwanzig Jahre und wurden 1996 abgeschlossen."
+    ],
+    "title": "Das Tor des Takayama Jinya"
+   },
+   "2": {
+    "line": "Das Jinya hat drei Teile.",
+    "title": "Im Jinya: Amtsräume und Speicher"
+   },
+   "3": {
+    "line": "Du bist in Sanmachi, dem Herzen der alten Kaufmannsstadt.",
+    "title": "Die Altstadt Sanmachi"
+   },
+   "4": {
+    "line": "Das ist der Morgenmarkt am Miyagawa.",
+    "title": "Der Morgenmarkt am Miyagawa"
+   },
+   "5": {
+    "line": "Das ist das Haus Yoshijima, ein altes Kaufmannshaus.",
+    "title": "Das Haus Yoshijima"
+   },
+   "6": {
+    "line": "Das ist der Sakurayama Hachimangū, der Schrein der nördlichen Stadthälfte.",
+    "title": "Der Schrein Sakurayama Hachiman"
+   },
+   "7": {
+    "line": "Diese Halle beherbergt Wagen des Herbstfests.",
+    "title": "Die Takayama Matsuri Yatai Kaikan"
+   },
+   "8": {
+    "line": "Das ist das Volkskundedorf Hida.",
+    "title": "Das Volkskundedorf Hida"
+   }
+  },
+  "tagline": "Eine Kaufmannsstadt in den Bergen von Hida"
+ },
  "taormina": {
   "stops": {
    "1": {
@@ -24041,6 +25389,49 @@
   },
   "tagline": "Rabats blau-weiße Zitadelle über der Flussmündung",
   "title": "Die Kasbah der Udayas"
+ },
+ "ueno": {
+  "stops": {
+   "1": {
+    "line": "Der Ueno-Park gehörte zu den ersten Orten in Japan, die zu öffentlichen Parks erklärt wurden.",
+    "paragraphs": [
+     "Der Ueno-Park gehörte zu den ersten Orten in Japan, die zu öffentlichen Parks erklärt wurden. Laut der Tokioter Stadtregierung geschah dies 1873 durch eine Regierungsbekanntmachung.",
+     "Davor war dieser ganze Hügel das Gelände eines großen Tempels, des Kan’ei-ji. Laut dem Tempel gründete ihn der Priester Tenkai im Jahr 1625. Er legte ihn auf den Hügel nordöstlich der Burg Edo, in die Unglücksrichtung, um die Stadt zu schützen.",
+     "Der größte Teil des Tempels brannte 1868 in der Schlacht von Ueno nieder, als hier die letzten Anhänger des Shōgun besiegt wurden. Das Land ging später, 1924, als kaiserliches Geschenk an die Stadt Tokio. Deshalb lautet sein voller Name Ueno Onshi-Park, der vom Kaiser geschenkte Park.",
+     "Die Statue vor dir zeigt Saigō Takamori. Die Nationale Parlamentsbibliothek nennt ihn einen Anführer der Meiji-Restauration.",
+     "Später führte Saigō einen bewaffneten Aufstand gegen die neue Regierung an. Laut der Präfektur Kagoshima starb er 1877, am Ende dieses Krieges.",
+     "Laut dem Bezirk Taitō errichteten seine alten Freunde diese Statue 1898, um seine Rolle in der Restauration zu würdigen. Sie ist 3,7 Meter hoch und stammt vom Bildhauer Takamura Kōun.",
+     "Der Bezirk erklärt die Szene. Saigō bricht mit seinem Hund Tsun zur Hasenjagd auf."
+    ],
+    "title": "Die Statue von Saigō Takamori"
+   },
+   "2": {
+    "line": "Diese rote Halle ist die Kiyomizu Kannon-dō.",
+    "title": "Kiyomizu Kannon-dō"
+   },
+   "3": {
+    "line": "Das ist der Shinobazu-Teich.",
+    "title": "Der Shinobazu-Teich und die Benten-dō"
+   },
+   "4": {
+    "line": "Der Ueno Tōshōgū ist ein Shintō-Schrein für Tokugawa Ieyasu, den ersten Tokugawa-Shōgun.",
+    "title": "Ueno Tōshōgū"
+   },
+   "5": {
+    "line": "Das ist das Nationalmuseum Tokio.",
+    "title": "Nationalmuseum Tokio: Das Honkan"
+   },
+   "6": {
+    "line": "Diese Galerie birgt Schätze, die einst dem Hōryū-ji gehörten, dem alten Tempel bei Nara.",
+    "title": "Die Galerie der Hōryū-ji-Schätze"
+   },
+   "7": {
+    "line": "Diese belebte Straße ist Ameyoko.",
+    "title": "Ameyoko"
+   }
+  },
+  "tagline": "Ein Tempelhügel, der zum Park wurde, ein goldener Schrein und ein Museum",
+  "title": "Der Ueno-Park und das Nationalmuseum Tokio"
  },
  "uffizi": {
   "stops": {

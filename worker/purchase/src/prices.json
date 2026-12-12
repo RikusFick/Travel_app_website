@@ -352,6 +352,16 @@
       "free": false
     },
     {
+      "id": "arashiyama",
+      "title": "Arashiyama",
+      "country": "japan",
+      "place": "Arashiyama",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "arc-de-triomphe",
       "title": "Arc de Triomphe",
       "country": "france",
@@ -1492,6 +1502,16 @@
       "free": false
     },
     {
+      "id": "dotonbori",
+      "title": "Dōtonbori and Hōzenji Yokochō",
+      "country": "japan",
+      "place": "Osaka",
+      "stops": 7,
+      "price": 0,
+      "currency": "EUR",
+      "free": true
+    },
+    {
       "id": "douro-valley",
       "title": "Douro Valley",
       "country": "portugal",
@@ -1852,6 +1872,16 @@
       "free": false
     },
     {
+      "id": "fushimi-inari",
+      "title": "Fushimi Inari Taisha",
+      "country": "japan",
+      "place": "Kyoto",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "gaia-serra-pilar",
       "title": "Gaia port lodges",
       "country": "portugal",
@@ -1920,6 +1950,16 @@
       "price": 2.99,
       "currency": "EUR",
       "free": false
+    },
+    {
+      "id": "gion-pontocho",
+      "title": "Gion and Pontochō",
+      "country": "japan",
+      "place": "Gion",
+      "stops": 7,
+      "price": 0,
+      "currency": "EUR",
+      "free": true
     },
     {
       "id": "giverny",
@@ -2252,6 +2292,26 @@
       "free": false
     },
     {
+      "id": "himeji-castle",
+      "title": "Himeji Castle",
+      "country": "japan",
+      "place": "Himeji",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "hiroshima-peace-park",
+      "title": "Hiroshima Peace Memorial Park",
+      "country": "japan",
+      "place": "Hiroshima",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "hk-central-sheung-wan",
       "title": "Central & Sheung Wan Heritage Walk",
       "country": "china",
@@ -2267,6 +2327,16 @@
       "country": "china",
       "place": "Yi County, Anhui",
       "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "horyu-ji",
+      "title": "Horyū-ji",
+      "country": "japan",
+      "place": "Kansai",
+      "stops": 8,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -2357,6 +2427,16 @@
       "country": "turkey",
       "place": "Güzelyurt",
       "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "imperial-east-gardens",
+      "title": "Imperial Palace East Gardens",
+      "country": "japan",
+      "place": "Tokyo",
+      "stops": 8,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -2522,6 +2602,26 @@
       "free": false
     },
     {
+      "id": "kamakura",
+      "title": "Kamakura",
+      "country": "japan",
+      "place": "Kamakura",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "kanazawa",
+      "title": "Kanazawa",
+      "country": "japan",
+      "place": "Kanazawa",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "karnak-amun-ra",
       "title": "Karnak: Precinct of Amun-Ra",
       "country": "egypt",
@@ -2577,6 +2677,26 @@
       "country": "egypt",
       "place": "Cairo",
       "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "kinkaku-ji",
+      "title": "Kinkaku-ji (Golden Pavilion)",
+      "country": "japan",
+      "place": "Kyoto",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "kiyomizu-higashiyama",
+      "title": "Kiyomizu-dera & Higashiyama",
+      "country": "japan",
+      "place": "Kyoto",
+      "stops": 9,
       "price": 2.99,
       "currency": "EUR",
       "free": false
@@ -2682,6 +2802,16 @@
       "free": true
     },
     {
+      "id": "koyasan",
+      "title": "Koyasan",
+      "country": "japan",
+      "place": "Koyasan",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "krka-national-park",
       "title": "Krka National Park",
       "country": "croatia",
@@ -2727,6 +2857,16 @@
       "country": "south-africa",
       "place": "Kruger National Park",
       "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "kumano-kodo",
+      "title": "Kumano Kodo and the Three Grand Shrines",
+      "country": "japan",
+      "place": "Kumano",
+      "stops": 8,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -3122,6 +3262,16 @@
       "free": false
     },
     {
+      "id": "matsumoto",
+      "title": "Matsumoto Castle",
+      "country": "japan",
+      "place": "Matsumoto",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "medina-azahara",
       "title": "Medina Azahara",
       "country": "spain",
@@ -3138,6 +3288,16 @@
       "place": "Luxor",
       "stops": 9,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "meiji-jingu",
+      "title": "Meiji Jingū",
+      "country": "japan",
+      "place": "Tokyo",
+      "stops": 6,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -3352,6 +3512,16 @@
       "free": false
     },
     {
+      "id": "miyajima",
+      "title": "Miyajima",
+      "country": "japan",
+      "place": "Miyajima",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "mogao-caves",
       "title": "Mogao Caves, Dunhuang",
       "country": "china",
@@ -3492,6 +3662,16 @@
       "free": false
     },
     {
+      "id": "mt-fuji-five-lakes",
+      "title": "Mount Fuji & Fuji Five Lakes",
+      "country": "japan",
+      "place": "Mount Fuji",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "mt-pantanal-north",
       "title": "Pantanal North",
       "country": "brazil",
@@ -3602,6 +3782,16 @@
       "free": false
     },
     {
+      "id": "nagasaki",
+      "title": "Nagasaki",
+      "country": "japan",
+      "place": "Nagasaki",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "nanjing-sun-yat-sen-mausoleum",
       "title": "Sun Yat-sen Mausoleum and Linggu",
       "country": "china",
@@ -3622,6 +3812,16 @@
       "free": false
     },
     {
+      "id": "nara-park",
+      "title": "Nara Park",
+      "country": "japan",
+      "place": "Nara",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "national-archaeological-museum",
       "title": "National Archaeological Museum",
       "country": "greece",
@@ -3638,6 +3838,26 @@
       "place": "Nice",
       "stops": 8,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "nijo-castle",
+      "title": "Nijō Castle",
+      "country": "japan",
+      "place": "Kyoto",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "nikko",
+      "title": "Nikko: Toshogu, Futarasan and Rinno-ji",
+      "country": "japan",
+      "place": "Nikko",
+      "stops": 8,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -3777,6 +3997,16 @@
       "country": "turkey",
       "place": "Ortahisar",
       "stops": 3,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "osaka-castle",
+      "title": "Osaka Castle",
+      "country": "japan",
+      "place": "Osaka",
+      "stops": 7,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -4096,6 +4326,16 @@
       "title": "Philippi",
       "country": "greece",
       "place": "Kavala",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "philosophers-path",
+      "title": "Philosopher's Path",
+      "country": "japan",
+      "place": "Kyoto",
       "stops": 8,
       "price": 1.99,
       "currency": "EUR",
@@ -4722,6 +4962,16 @@
       "free": false
     },
     {
+      "id": "ryoanji-ninnaji",
+      "title": "Ryōan-ji and Ninna-ji",
+      "country": "japan",
+      "place": "Kyoto",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "saadian-tombs",
       "title": "Saadian Tombs, Marrakech",
       "country": "morocco",
@@ -4922,6 +5172,16 @@
       "free": false
     },
     {
+      "id": "senso-ji-asakusa",
+      "title": "Sensō-ji & Asakusa",
+      "country": "japan",
+      "place": "Asakusa",
+      "stops": 8,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "seville-alcazar",
       "title": "Real Alcázar of Seville",
       "country": "spain",
@@ -4998,6 +5258,36 @@
       "place": "Abu Dhabi",
       "stops": 9,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "shibuya",
+      "title": "Shibuya",
+      "country": "japan",
+      "place": "Shibuya",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "shinjuku",
+      "title": "Shinjuku and Shinjuku Gyoen",
+      "country": "japan",
+      "place": "Shinjuku",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "shirakawago-gokayama",
+      "title": "Shirakawa-go & Gokayama",
+      "country": "japan",
+      "place": "Shirakawa-go",
+      "stops": 7,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -5352,6 +5642,16 @@
       "free": false
     },
     {
+      "id": "takayama",
+      "title": "Takayama",
+      "country": "japan",
+      "place": "Takayama",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "taormina",
       "title": "Taormina",
       "country": "italy",
@@ -5570,6 +5870,16 @@
       "price": 0.0,
       "currency": "EUR",
       "free": true
+    },
+    {
+      "id": "ueno",
+      "title": "Ueno Park and the Tokyo National Museum",
+      "country": "japan",
+      "place": "Ueno",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
     },
     {
       "id": "uffizi",
