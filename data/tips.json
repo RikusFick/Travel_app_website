@@ -539,6 +539,42 @@
         "pr-iguacu-brazil",
         "pr-iguacu-argentina"
       ]
+    },
+    {
+      "id": "beijing",
+      "href": "/tips/beijing/",
+      "title": "Beijing on its north-south line",
+      "teaser": "The Forbidden City on the city’s axis, Tiananmen and the Temple of Heaven, the Summer Palace, the hutong lanes, and the Great Wall at Mutianyu and Badaling.",
+      "country": "China",
+      "image": "/img/guides/forbidden-city.jpg",
+      "imageAlt": "The Gate of Supreme Harmony in the Forbidden City",
+      "guides": [
+        "forbidden-city",
+        "tiananmen-square",
+        "temple-of-heaven",
+        "summer-palace",
+        "beijing-hutongs-houhai",
+        "mutianyu-great-wall",
+        "badaling-great-wall"
+      ]
+    },
+    {
+      "id": "xian",
+      "href": "/tips/xian/",
+      "title": "Clay soldiers outside a walled city",
+      "teaser": "The terracotta pits at Lintong, the Ming wall around the old city, the Bell and Drum Towers, the Muslim Quarter, the Big Wild Goose Pagoda and Huaqing Palace.",
+      "country": "China",
+      "image": "/img/guides/terracotta-army.jpg",
+      "imageAlt": "Rows of terracotta warriors in Pit 1 near Xi’an",
+      "guides": [
+        "terracotta-army",
+        "xian-city-wall",
+        "xian-bell-drum-towers",
+        "xian-muslim-quarter-great-mosque",
+        "big-wild-goose-pagoda",
+        "shaanxi-history-museum",
+        "huaqing-palace"
+      ]
     }
   ]
 }
