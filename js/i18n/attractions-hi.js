@@ -2528,221 +2528,221 @@ window.EARWISE_ATTRACTIONS = [
   "q": "wadi el hitan valley of the whales fayoum egypt wadi el-hitan (valley of the whales), fayoum वादी अल-हितान, व्हेलों की घाटी, फ़य्यूम मिस्र"
  },
  {
-  "title": "Meiji Jingū",
+  "title": "मेइजी जिंगू",
   "place": "Tokyo",
   "country": "जापान",
   "href": "/hi/meiji-jingu/",
-  "q": "meiji jingū meiji jingu tokyo tokyo japan meiji jingū meiji jingū जापान"
+  "q": "meiji jingū meiji jingu tokyo tokyo japan meiji jingū मेइजी जिंगू जापान"
  },
  {
-  "title": "Sensō-ji & Asakusa",
+  "title": "सेन्सो-जी और असाकुसा",
   "place": "Asakusa",
   "country": "जापान",
   "href": "/hi/senso-ji-asakusa/",
-  "q": "sensō ji asakusa senso ji asakusa asakusa tokyo japan sensō-ji & asakusa sensō-ji & asakusa जापान"
+  "q": "sensō ji asakusa senso ji asakusa asakusa tokyo japan sensō-ji & asakusa सेन्सो-जी और असाकुसा जापान"
  },
  {
-  "title": "Shibuya",
+  "title": "शिबुया",
   "place": "Shibuya",
   "country": "जापान",
   "href": "/hi/shibuya/",
-  "q": "shibuya shibuya shibuya tokyo japan shibuya shibuya जापान"
+  "q": "shibuya shibuya shibuya tokyo japan shibuya शिबुया जापान"
  },
  {
-  "title": "Shinjuku and Shinjuku Gyoen",
+  "title": "शिंजुकु और शिंजुकु ग्योएन",
   "place": "Shinjuku",
   "country": "जापान",
   "href": "/hi/shinjuku/",
-  "q": "shinjuku and shinjuku gyoen shinjuku shinjuku tokyo japan shinjuku and shinjuku gyoen shinjuku and shinjuku gyoen जापान"
+  "q": "shinjuku and shinjuku gyoen shinjuku shinjuku tokyo japan shinjuku and shinjuku gyoen शिंजुकु और शिंजुकु ग्योएन जापान"
  },
  {
-  "title": "Ueno Park and the Tokyo National Museum",
+  "title": "उएनो पार्क और टोक्यो राष्ट्रीय संग्रहालय",
   "place": "Ueno",
   "country": "जापान",
   "href": "/hi/ueno/",
-  "q": "ueno park and the tokyo national museum ueno ueno tokyo japan ueno park and the tokyo national museum ueno park and the tokyo national museum जापान"
+  "q": "ueno park and the tokyo national museum ueno ueno tokyo japan ueno park and the tokyo national museum उएनो पार्क और टोक्यो राष्ट्रीय संग्रहालय जापान"
  },
  {
-  "title": "Imperial Palace East Gardens",
+  "title": "शाही महल के पूर्वी बाग़ और एदो क़िले के अवशेष",
   "place": "Tokyo",
   "country": "जापान",
   "href": "/hi/imperial-east-gardens/",
-  "q": "imperial palace east gardens imperial east gardens tokyo tokyo japan imperial palace east gardens imperial palace east gardens जापान"
+  "q": "imperial palace east gardens imperial east gardens tokyo tokyo japan imperial palace east gardens शाही महल के पूर्वी बाग़ और एदो क़िले के अवशेष जापान"
  },
  {
-  "title": "Kamakura",
+  "title": "कामाकुरा",
   "place": "Kamakura",
   "country": "जापान",
   "href": "/hi/kamakura/",
-  "q": "kamakura kamakura kamakura tokyo japan kamakura kamakura जापान"
+  "q": "kamakura kamakura kamakura tokyo japan kamakura कामाकुरा जापान"
  },
  {
-  "title": "Nikko: Toshogu, Futarasan and Rinno-ji",
+  "title": "निक्को: तोशोगू, फ़ुतारासान और रिन्नो-जी",
   "place": "Nikko",
   "country": "जापान",
   "href": "/hi/nikko/",
-  "q": "nikko toshogu futarasan and rinno ji nikko nikko tokyo japan nikko: toshogu, futarasan and rinno-ji nikko: toshogu, futarasan and rinno-ji जापान"
+  "q": "nikko toshogu futarasan and rinno ji nikko nikko tokyo japan nikko: toshogu, futarasan and rinno-ji निक्को: तोशोगू, फ़ुतारासान और रिन्नो-जी जापान"
  },
  {
-  "title": "Mount Fuji & Fuji Five Lakes",
+  "title": "फ़ूजी पर्वत और फ़ूजी पाँच झीलें",
   "place": "Mount Fuji",
   "country": "जापान",
   "href": "/hi/mt-fuji-five-lakes/",
-  "q": "mount fuji fuji five lakes mt fuji five lakes mount fuji tokyo japan mount fuji & fuji five lakes mount fuji & fuji five lakes जापान"
+  "q": "mount fuji fuji five lakes mt fuji five lakes mount fuji tokyo japan mount fuji & fuji five lakes फ़ूजी पर्वत और फ़ूजी पाँच झीलें जापान"
  },
  {
-  "title": "Fushimi Inari Taisha",
+  "title": "फ़ुशिमी इनारी ताइशा",
   "place": "Kyoto",
   "country": "जापान",
   "href": "/hi/fushimi-inari/",
-  "q": "fushimi inari taisha fushimi inari kyoto kyoto japan fushimi inari taisha fushimi inari taisha जापान"
+  "q": "fushimi inari taisha fushimi inari kyoto kyoto japan fushimi inari taisha फ़ुशिमी इनारी ताइशा जापान"
  },
  {
-  "title": "Kiyomizu-dera & Higashiyama",
+  "title": "कियोमिज़ु-देरा और हिगाशियामा",
   "place": "Kyoto",
   "country": "जापान",
   "href": "/hi/kiyomizu-higashiyama/",
-  "q": "kiyomizu dera higashiyama kiyomizu higashiyama kyoto kyoto japan kiyomizu-dera & higashiyama kiyomizu-dera & higashiyama जापान"
+  "q": "kiyomizu dera higashiyama kiyomizu higashiyama kyoto kyoto japan kiyomizu-dera & higashiyama कियोमिज़ु-देरा और हिगाशियामा जापान"
  },
  {
-  "title": "Gion and Pontochō",
+  "title": "गिओन और पोंतोचो",
   "place": "Gion",
   "country": "जापान",
   "href": "/hi/gion-pontocho/",
-  "q": "gion and pontochō gion pontocho gion kyoto japan gion and pontochō gion and pontochō जापान"
+  "q": "gion and pontochō gion pontocho gion kyoto japan gion and pontochō गिओन और पोंतोचो जापान"
  },
  {
-  "title": "Kinkaku-ji (Golden Pavilion)",
+  "title": "किंकाकु-जी, स्वर्ण मंडप",
   "place": "Kyoto",
   "country": "जापान",
   "href": "/hi/kinkaku-ji/",
-  "q": "kinkaku ji golden pavilion kinkaku ji kyoto kyoto japan kinkaku-ji (golden pavilion) kinkaku-ji (golden pavilion) जापान"
+  "q": "kinkaku ji golden pavilion kinkaku ji kyoto kyoto japan kinkaku-ji (golden pavilion) किंकाकु-जी, स्वर्ण मंडप जापान"
  },
  {
-  "title": "Arashiyama",
+  "title": "अराशियामा: तोगेत्सुक्यो, तेनर्यू-जी और बाँस का वन",
   "place": "Arashiyama",
   "country": "जापान",
   "href": "/hi/arashiyama/",
-  "q": "arashiyama arashiyama arashiyama kyoto japan arashiyama arashiyama जापान"
+  "q": "arashiyama arashiyama arashiyama kyoto japan arashiyama अराशियामा: तोगेत्सुक्यो, तेनर्यू-जी और बाँस का वन जापान"
  },
  {
-  "title": "Nijō Castle",
+  "title": "निजो क़िला",
   "place": "Kyoto",
   "country": "जापान",
   "href": "/hi/nijo-castle/",
-  "q": "nijō castle nijo castle kyoto kyoto japan nijō castle nijō castle जापान"
+  "q": "nijō castle nijo castle kyoto kyoto japan nijō castle निजो क़िला जापान"
  },
  {
-  "title": "Philosopher's Path",
+  "title": "दार्शनिक पथ",
   "place": "Kyoto",
   "country": "जापान",
   "href": "/hi/philosophers-path/",
-  "q": "philosopher s path philosophers path kyoto kyoto japan philosopher's path philosopher's path जापान"
+  "q": "philosopher s path philosophers path kyoto kyoto japan philosopher's path दार्शनिक पथ जापान"
  },
  {
-  "title": "Ryōan-ji and Ninna-ji",
+  "title": "र्योआन-जी और निन्ना-जी",
   "place": "Kyoto",
   "country": "जापान",
   "href": "/hi/ryoanji-ninnaji/",
-  "q": "ryōan ji and ninna ji ryoanji ninnaji kyoto kyoto japan ryōan-ji and ninna-ji ryōan-ji and ninna-ji जापान"
+  "q": "ryōan ji and ninna ji ryoanji ninnaji kyoto kyoto japan ryōan-ji and ninna-ji र्योआन-जी और निन्ना-जी जापान"
  },
  {
-  "title": "Dōtonbori and Hōzenji Yokochō",
+  "title": "दोतोनबोरी और होज़ेनजी योकोचो",
   "place": "Osaka",
   "country": "जापान",
   "href": "/hi/dotonbori/",
-  "q": "dōtonbori and hōzenji yokochō dotonbori osaka kansai japan dōtonbori and hōzenji yokochō dōtonbori and hōzenji yokochō जापान"
+  "q": "dōtonbori and hōzenji yokochō dotonbori osaka kansai japan dōtonbori and hōzenji yokochō दोतोनबोरी और होज़ेनजी योकोचो जापान"
  },
  {
-  "title": "Osaka Castle",
+  "title": "ओसाका क़िला",
   "place": "Osaka",
   "country": "जापान",
   "href": "/hi/osaka-castle/",
-  "q": "osaka castle osaka castle osaka kansai japan osaka castle osaka castle जापान"
+  "q": "osaka castle osaka castle osaka kansai japan osaka castle ओसाका क़िला जापान"
  },
  {
-  "title": "Nara Park",
+  "title": "नारा पार्क: कोफ़ुकु-जी, हिरण, तोदाइ-जी और कासुगा ताइशा",
   "place": "Nara",
   "country": "जापान",
   "href": "/hi/nara-park/",
-  "q": "nara park nara park nara kansai japan nara park nara park जापान"
+  "q": "nara park nara park nara kansai japan nara park नारा पार्क: कोफ़ुकु-जी, हिरण, तोदाइ-जी और कासुगा ताइशा जापान"
  },
  {
-  "title": "Horyū-ji",
+  "title": "होर्यू-जी",
   "place": "Kansai",
   "country": "जापान",
   "href": "/hi/horyu-ji/",
-  "q": "horyū ji horyu ji kansai kansai japan horyū-ji horyū-ji जापान"
+  "q": "horyū ji horyu ji kansai kansai japan horyū-ji होर्यू-जी जापान"
  },
  {
-  "title": "Himeji Castle",
+  "title": "हिमेइजी क़िला",
   "place": "Himeji",
   "country": "जापान",
   "href": "/hi/himeji-castle/",
-  "q": "himeji castle himeji castle himeji kansai japan himeji castle himeji castle जापान"
+  "q": "himeji castle himeji castle himeji kansai japan himeji castle हिमेइजी क़िला जापान"
  },
  {
-  "title": "Koyasan",
+  "title": "कोयासान",
   "place": "Koyasan",
   "country": "जापान",
   "href": "/hi/koyasan/",
-  "q": "koyasan koyasan koyasan kansai japan koyasan koyasan जापान"
+  "q": "koyasan koyasan koyasan kansai japan koyasan कोयासान जापान"
  },
  {
-  "title": "Kumano Kodo and the Three Grand Shrines",
+  "title": "कुमानो कोदो और तीन महान तीर्थ",
   "place": "Kumano",
   "country": "जापान",
   "href": "/hi/kumano-kodo/",
-  "q": "kumano kodo and the three grand shrines kumano kodo kumano kansai japan kumano kodo and the three grand shrines kumano kodo and the three grand shrines जापान"
+  "q": "kumano kodo and the three grand shrines kumano kodo kumano kansai japan kumano kodo and the three grand shrines कुमानो कोदो और तीन महान तीर्थ जापान"
  },
  {
-  "title": "Kanazawa",
+  "title": "कानाज़ावा",
   "place": "Kanazawa",
   "country": "जापान",
   "href": "/hi/kanazawa/",
-  "q": "kanazawa kanazawa kanazawa japan alps japan kanazawa kanazawa जापान"
+  "q": "kanazawa kanazawa kanazawa japan alps japan kanazawa कानाज़ावा जापान"
  },
  {
-  "title": "Shirakawa-go & Gokayama",
+  "title": "शिराकावा-गो और गोकायामा",
   "place": "Shirakawa-go",
   "country": "जापान",
   "href": "/hi/shirakawago-gokayama/",
-  "q": "shirakawa go gokayama shirakawago gokayama shirakawa go japan alps japan shirakawa-go & gokayama shirakawa-go & gokayama जापान"
+  "q": "shirakawa go gokayama shirakawago gokayama shirakawa go japan alps japan shirakawa-go & gokayama शिराकावा-गो और गोकायामा जापान"
  },
  {
-  "title": "Takayama",
+  "title": "ताकायामा",
   "place": "Takayama",
   "country": "जापान",
   "href": "/hi/takayama/",
-  "q": "takayama takayama takayama japan alps japan takayama takayama जापान"
+  "q": "takayama takayama takayama japan alps japan takayama ताकायामा जापान"
  },
  {
-  "title": "Matsumoto Castle",
+  "title": "मात्सुमोतो क़िला",
   "place": "Matsumoto",
   "country": "जापान",
   "href": "/hi/matsumoto/",
-  "q": "matsumoto castle matsumoto matsumoto japan alps japan matsumoto castle matsumoto castle जापान"
+  "q": "matsumoto castle matsumoto matsumoto japan alps japan matsumoto castle मात्सुमोतो क़िला जापान"
  },
  {
-  "title": "Hiroshima Peace Memorial Park",
+  "title": "हिरोशिमा शांति स्मारक उद्यान",
   "place": "Hiroshima",
   "country": "जापान",
   "href": "/hi/hiroshima-peace-park/",
-  "q": "hiroshima peace memorial park hiroshima peace park hiroshima west japan japan hiroshima peace memorial park hiroshima peace memorial park जापान"
+  "q": "hiroshima peace memorial park hiroshima peace park hiroshima west japan japan hiroshima peace memorial park हिरोशिमा शांति स्मारक उद्यान जापान"
  },
  {
-  "title": "Miyajima",
+  "title": "मियाजिमा",
   "place": "Miyajima",
   "country": "जापान",
   "href": "/hi/miyajima/",
-  "q": "miyajima miyajima miyajima west japan japan miyajima miyajima जापान"
+  "q": "miyajima miyajima miyajima west japan japan miyajima मियाजिमा जापान"
  },
  {
-  "title": "Nagasaki",
+  "title": "नागासाकी",
   "place": "Nagasaki",
   "country": "जापान",
   "href": "/hi/nagasaki/",
-  "q": "nagasaki nagasaki nagasaki west japan japan nagasaki nagasaki जापान"
+  "q": "nagasaki nagasaki nagasaki west japan japan nagasaki नागासाकी जापान"
  },
  {
   "title": "बोल्डर्स बीच और साइमन्स टाउन",

@@ -2528,221 +2528,221 @@ window.EARWISE_ATTRACTIONS = [
   "q": "wadi el hitan valley of the whales fayoum egypt wadi el-hitan (valley of the whales), fayoum ワディ・エル・ヒータン、クジラの谷、ファイユーム エジプト"
  },
  {
-  "title": "Meiji Jingū",
+  "title": "明治神宮",
   "place": "Tokyo",
   "country": "日本",
   "href": "/ja/meiji-jingu/",
-  "q": "meiji jingū meiji jingu tokyo tokyo japan meiji jingū meiji jingū 日本"
+  "q": "meiji jingū meiji jingu tokyo tokyo japan meiji jingū 明治神宮 日本"
  },
  {
-  "title": "Sensō-ji & Asakusa",
+  "title": "浅草寺と浅草",
   "place": "Asakusa",
   "country": "日本",
   "href": "/ja/senso-ji-asakusa/",
-  "q": "sensō ji asakusa senso ji asakusa asakusa tokyo japan sensō-ji & asakusa sensō-ji & asakusa 日本"
+  "q": "sensō ji asakusa senso ji asakusa asakusa tokyo japan sensō-ji & asakusa 浅草寺と浅草 日本"
  },
  {
-  "title": "Shibuya",
+  "title": "渋谷",
   "place": "Shibuya",
   "country": "日本",
   "href": "/ja/shibuya/",
-  "q": "shibuya shibuya shibuya tokyo japan shibuya shibuya 日本"
+  "q": "shibuya shibuya shibuya tokyo japan shibuya 渋谷 日本"
  },
  {
-  "title": "Shinjuku and Shinjuku Gyoen",
+  "title": "新宿と新宿御苑",
   "place": "Shinjuku",
   "country": "日本",
   "href": "/ja/shinjuku/",
-  "q": "shinjuku and shinjuku gyoen shinjuku shinjuku tokyo japan shinjuku and shinjuku gyoen shinjuku and shinjuku gyoen 日本"
+  "q": "shinjuku and shinjuku gyoen shinjuku shinjuku tokyo japan shinjuku and shinjuku gyoen 新宿と新宿御苑 日本"
  },
  {
-  "title": "Ueno Park and the Tokyo National Museum",
+  "title": "上野公園と東京国立博物館",
   "place": "Ueno",
   "country": "日本",
   "href": "/ja/ueno/",
-  "q": "ueno park and the tokyo national museum ueno ueno tokyo japan ueno park and the tokyo national museum ueno park and the tokyo national museum 日本"
+  "q": "ueno park and the tokyo national museum ueno ueno tokyo japan ueno park and the tokyo national museum 上野公園と東京国立博物館 日本"
  },
  {
-  "title": "Imperial Palace East Gardens",
+  "title": "皇居東御苑と江戸城跡",
   "place": "Tokyo",
   "country": "日本",
   "href": "/ja/imperial-east-gardens/",
-  "q": "imperial palace east gardens imperial east gardens tokyo tokyo japan imperial palace east gardens imperial palace east gardens 日本"
+  "q": "imperial palace east gardens imperial east gardens tokyo tokyo japan imperial palace east gardens 皇居東御苑と江戸城跡 日本"
  },
  {
-  "title": "Kamakura",
+  "title": "鎌倉",
   "place": "Kamakura",
   "country": "日本",
   "href": "/ja/kamakura/",
-  "q": "kamakura kamakura kamakura tokyo japan kamakura kamakura 日本"
+  "q": "kamakura kamakura kamakura tokyo japan kamakura 鎌倉 日本"
  },
  {
-  "title": "Nikko: Toshogu, Futarasan and Rinno-ji",
+  "title": "日光：東照宮、二荒山神社、輪王寺",
   "place": "Nikko",
   "country": "日本",
   "href": "/ja/nikko/",
-  "q": "nikko toshogu futarasan and rinno ji nikko nikko tokyo japan nikko: toshogu, futarasan and rinno-ji nikko: toshogu, futarasan and rinno-ji 日本"
+  "q": "nikko toshogu futarasan and rinno ji nikko nikko tokyo japan nikko: toshogu, futarasan and rinno-ji 日光：東照宮、二荒山神社、輪王寺 日本"
  },
  {
-  "title": "Mount Fuji & Fuji Five Lakes",
+  "title": "富士山と富士五湖",
   "place": "Mount Fuji",
   "country": "日本",
   "href": "/ja/mt-fuji-five-lakes/",
-  "q": "mount fuji fuji five lakes mt fuji five lakes mount fuji tokyo japan mount fuji & fuji five lakes mount fuji & fuji five lakes 日本"
+  "q": "mount fuji fuji five lakes mt fuji five lakes mount fuji tokyo japan mount fuji & fuji five lakes 富士山と富士五湖 日本"
  },
  {
-  "title": "Fushimi Inari Taisha",
+  "title": "伏見稲荷大社",
   "place": "Kyoto",
   "country": "日本",
   "href": "/ja/fushimi-inari/",
-  "q": "fushimi inari taisha fushimi inari kyoto kyoto japan fushimi inari taisha fushimi inari taisha 日本"
+  "q": "fushimi inari taisha fushimi inari kyoto kyoto japan fushimi inari taisha 伏見稲荷大社 日本"
  },
  {
-  "title": "Kiyomizu-dera & Higashiyama",
+  "title": "清水寺と東山",
   "place": "Kyoto",
   "country": "日本",
   "href": "/ja/kiyomizu-higashiyama/",
-  "q": "kiyomizu dera higashiyama kiyomizu higashiyama kyoto kyoto japan kiyomizu-dera & higashiyama kiyomizu-dera & higashiyama 日本"
+  "q": "kiyomizu dera higashiyama kiyomizu higashiyama kyoto kyoto japan kiyomizu-dera & higashiyama 清水寺と東山 日本"
  },
  {
-  "title": "Gion and Pontochō",
+  "title": "祇園と先斗町",
   "place": "Gion",
   "country": "日本",
   "href": "/ja/gion-pontocho/",
-  "q": "gion and pontochō gion pontocho gion kyoto japan gion and pontochō gion and pontochō 日本"
+  "q": "gion and pontochō gion pontocho gion kyoto japan gion and pontochō 祇園と先斗町 日本"
  },
  {
-  "title": "Kinkaku-ji (Golden Pavilion)",
+  "title": "金閣寺",
   "place": "Kyoto",
   "country": "日本",
   "href": "/ja/kinkaku-ji/",
-  "q": "kinkaku ji golden pavilion kinkaku ji kyoto kyoto japan kinkaku-ji (golden pavilion) kinkaku-ji (golden pavilion) 日本"
+  "q": "kinkaku ji golden pavilion kinkaku ji kyoto kyoto japan kinkaku-ji (golden pavilion) 金閣寺 日本"
  },
  {
-  "title": "Arashiyama",
+  "title": "嵐山 渡月橋、天龍寺、竹林",
   "place": "Arashiyama",
   "country": "日本",
   "href": "/ja/arashiyama/",
-  "q": "arashiyama arashiyama arashiyama kyoto japan arashiyama arashiyama 日本"
+  "q": "arashiyama arashiyama arashiyama kyoto japan arashiyama 嵐山 渡月橋、天龍寺、竹林 日本"
  },
  {
-  "title": "Nijō Castle",
+  "title": "二条城",
   "place": "Kyoto",
   "country": "日本",
   "href": "/ja/nijo-castle/",
-  "q": "nijō castle nijo castle kyoto kyoto japan nijō castle nijō castle 日本"
+  "q": "nijō castle nijo castle kyoto kyoto japan nijō castle 二条城 日本"
  },
  {
-  "title": "Philosopher's Path",
+  "title": "哲学の道",
   "place": "Kyoto",
   "country": "日本",
   "href": "/ja/philosophers-path/",
-  "q": "philosopher s path philosophers path kyoto kyoto japan philosopher's path philosopher's path 日本"
+  "q": "philosopher s path philosophers path kyoto kyoto japan philosopher's path 哲学の道 日本"
  },
  {
-  "title": "Ryōan-ji and Ninna-ji",
+  "title": "龍安寺と仁和寺",
   "place": "Kyoto",
   "country": "日本",
   "href": "/ja/ryoanji-ninnaji/",
-  "q": "ryōan ji and ninna ji ryoanji ninnaji kyoto kyoto japan ryōan-ji and ninna-ji ryōan-ji and ninna-ji 日本"
+  "q": "ryōan ji and ninna ji ryoanji ninnaji kyoto kyoto japan ryōan-ji and ninna-ji 龍安寺と仁和寺 日本"
  },
  {
-  "title": "Dōtonbori and Hōzenji Yokochō",
+  "title": "道頓堀と法善寺横丁",
   "place": "Osaka",
   "country": "日本",
   "href": "/ja/dotonbori/",
-  "q": "dōtonbori and hōzenji yokochō dotonbori osaka kansai japan dōtonbori and hōzenji yokochō dōtonbori and hōzenji yokochō 日本"
+  "q": "dōtonbori and hōzenji yokochō dotonbori osaka kansai japan dōtonbori and hōzenji yokochō 道頓堀と法善寺横丁 日本"
  },
  {
-  "title": "Osaka Castle",
+  "title": "大阪城",
   "place": "Osaka",
   "country": "日本",
   "href": "/ja/osaka-castle/",
-  "q": "osaka castle osaka castle osaka kansai japan osaka castle osaka castle 日本"
+  "q": "osaka castle osaka castle osaka kansai japan osaka castle 大阪城 日本"
  },
  {
-  "title": "Nara Park",
+  "title": "奈良公園：興福寺、鹿、東大寺、春日大社",
   "place": "Nara",
   "country": "日本",
   "href": "/ja/nara-park/",
-  "q": "nara park nara park nara kansai japan nara park nara park 日本"
+  "q": "nara park nara park nara kansai japan nara park 奈良公園：興福寺、鹿、東大寺、春日大社 日本"
  },
  {
-  "title": "Horyū-ji",
+  "title": "法隆寺",
   "place": "Kansai",
   "country": "日本",
   "href": "/ja/horyu-ji/",
-  "q": "horyū ji horyu ji kansai kansai japan horyū-ji horyū-ji 日本"
+  "q": "horyū ji horyu ji kansai kansai japan horyū-ji 法隆寺 日本"
  },
  {
-  "title": "Himeji Castle",
+  "title": "姫路城",
   "place": "Himeji",
   "country": "日本",
   "href": "/ja/himeji-castle/",
-  "q": "himeji castle himeji castle himeji kansai japan himeji castle himeji castle 日本"
+  "q": "himeji castle himeji castle himeji kansai japan himeji castle 姫路城 日本"
  },
  {
-  "title": "Koyasan",
+  "title": "高野山",
   "place": "Koyasan",
   "country": "日本",
   "href": "/ja/koyasan/",
-  "q": "koyasan koyasan koyasan kansai japan koyasan koyasan 日本"
+  "q": "koyasan koyasan koyasan kansai japan koyasan 高野山 日本"
  },
  {
-  "title": "Kumano Kodo and the Three Grand Shrines",
+  "title": "熊野古道と熊野三山",
   "place": "Kumano",
   "country": "日本",
   "href": "/ja/kumano-kodo/",
-  "q": "kumano kodo and the three grand shrines kumano kodo kumano kansai japan kumano kodo and the three grand shrines kumano kodo and the three grand shrines 日本"
+  "q": "kumano kodo and the three grand shrines kumano kodo kumano kansai japan kumano kodo and the three grand shrines 熊野古道と熊野三山 日本"
  },
  {
-  "title": "Kanazawa",
+  "title": "金沢",
   "place": "Kanazawa",
   "country": "日本",
   "href": "/ja/kanazawa/",
-  "q": "kanazawa kanazawa kanazawa japan alps japan kanazawa kanazawa 日本"
+  "q": "kanazawa kanazawa kanazawa japan alps japan kanazawa 金沢 日本"
  },
  {
-  "title": "Shirakawa-go & Gokayama",
+  "title": "白川郷と五箇山",
   "place": "Shirakawa-go",
   "country": "日本",
   "href": "/ja/shirakawago-gokayama/",
-  "q": "shirakawa go gokayama shirakawago gokayama shirakawa go japan alps japan shirakawa-go & gokayama shirakawa-go & gokayama 日本"
+  "q": "shirakawa go gokayama shirakawago gokayama shirakawa go japan alps japan shirakawa-go & gokayama 白川郷と五箇山 日本"
  },
  {
-  "title": "Takayama",
+  "title": "高山",
   "place": "Takayama",
   "country": "日本",
   "href": "/ja/takayama/",
-  "q": "takayama takayama takayama japan alps japan takayama takayama 日本"
+  "q": "takayama takayama takayama japan alps japan takayama 高山 日本"
  },
  {
-  "title": "Matsumoto Castle",
+  "title": "松本城",
   "place": "Matsumoto",
   "country": "日本",
   "href": "/ja/matsumoto/",
-  "q": "matsumoto castle matsumoto matsumoto japan alps japan matsumoto castle matsumoto castle 日本"
+  "q": "matsumoto castle matsumoto matsumoto japan alps japan matsumoto castle 松本城 日本"
  },
  {
-  "title": "Hiroshima Peace Memorial Park",
+  "title": "広島平和記念公園",
   "place": "Hiroshima",
   "country": "日本",
   "href": "/ja/hiroshima-peace-park/",
-  "q": "hiroshima peace memorial park hiroshima peace park hiroshima west japan japan hiroshima peace memorial park hiroshima peace memorial park 日本"
+  "q": "hiroshima peace memorial park hiroshima peace park hiroshima west japan japan hiroshima peace memorial park 広島平和記念公園 日本"
  },
  {
-  "title": "Miyajima",
+  "title": "宮島",
   "place": "Miyajima",
   "country": "日本",
   "href": "/ja/miyajima/",
-  "q": "miyajima miyajima miyajima west japan japan miyajima miyajima 日本"
+  "q": "miyajima miyajima miyajima west japan japan miyajima 宮島 日本"
  },
  {
-  "title": "Nagasaki",
+  "title": "長崎",
   "place": "Nagasaki",
   "country": "日本",
   "href": "/ja/nagasaki/",
-  "q": "nagasaki nagasaki nagasaki west japan japan nagasaki nagasaki 日本"
+  "q": "nagasaki nagasaki nagasaki west japan japan nagasaki 長崎 日本"
  },
  {
   "title": "ボルダーズ・ビーチとサイモンズタウン",
