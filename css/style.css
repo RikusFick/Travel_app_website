@@ -1432,7 +1432,10 @@ html:not(.has-audio-js) .player-ui { display: none; }
 .app-perks .icon { flex: none; width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; background: rgba(255,255,255,.14); color: #99f6e4; }
 .app-perks .icon svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .app-stores { margin-top: 28px; }
-.app-stores .store.is-soon { width: 200px; height: 56px; padding: 0 14px; background: #0b0f12; border: 1px solid rgba(255,255,255,.28); cursor: default; line-height: 1; }
+.app-stores .store { width: 200px; height: 56px; padding: 0 14px; line-height: 1; box-sizing: border-box; }
+.app-stores a.store { background: #111; border: 1px solid rgba(255,255,255,.72); cursor: pointer; box-shadow: 0 8px 22px rgba(0,0,0,.28); }
+.app-stores a.store:hover { color: #fff; filter: brightness(1.18); border-color: #fff; }
+.app-stores .store.is-soon { background: #0b0f12; border: 1px solid rgba(255,255,255,.28); cursor: default; opacity: .62; }
 .app-stores .store.is-soon:hover { filter: none; }
 .app-stores .store small { margin-bottom: 3px; color: #99f6e4; opacity: 1; font-weight: 700; }
 .app-stores .store-name { display: block; font-size: 16px; }
@@ -1465,7 +1468,7 @@ html:not(.has-audio-js) .player-ui { display: none; }
   .phones { max-width: 460px; }
 }
 @media (max-width: 420px) {
-  .app-stores .store.is-soon { width: calc(50% - 6px); min-width: 0; padding: 0 10px; gap: 8px; }
+  .app-stores .store { width: calc(50% - 6px); min-width: 0; padding: 0 10px; gap: 8px; }
   .app-stores .store-name { font-size: 15px; }
 }
 
