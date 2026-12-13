@@ -575,6 +575,38 @@
         "shaanxi-history-museum",
         "huaqing-palace"
       ]
+    },
+    {
+      "id": "osaka-nara",
+      "href": "/tips/osaka-nara/",
+      "title": "Osaka by night, Nara by day",
+      "teaser": "Dōtonbori’s canal and giant signs, Hōzenji Yokochō, Osaka Castle, the temples and deer of Nara Park, Horyū-ji and Himeji Castle.",
+      "country": "Japan",
+      "image": "/img/guides/dotonbori.jpg",
+      "imageAlt": "The Dōtonbori canal in Osaka at sunset, lined with signs",
+      "guides": [
+        "dotonbori",
+        "osaka-castle",
+        "nara-park",
+        "horyu-ji",
+        "himeji-castle"
+      ]
+    },
+    {
+      "id": "shanghai",
+      "href": "/tips/shanghai/",
+      "title": "Shanghai on both banks of the Huangpu",
+      "teaser": "The banks and hotels of the Bund, Yu Garden and the City God Temple, the former French Concession, the towers of Lujiazui, and the gardens of Suzhou.",
+      "country": "China",
+      "image": "/img/guides/shanghai-bund.jpg",
+      "imageAlt": "Historic bank buildings on the Bund in Shanghai",
+      "guides": [
+        "shanghai-bund",
+        "yu-garden",
+        "shanghai-french-concession",
+        "pudong-lujiazui",
+        "suzhou-gardens"
+      ]
     }
   ]
 }
