@@ -1,0 +1,58 @@
+{
+ "/es/alhambra/": {
+  "title": "Audioguía Alhambra y Generalife: 9 paradas, la 1.ª gratis | Earwise",
+  "description": "Audioguía de la Alhambra en español: de la Puerta de la Justicia y la Alcazaba a los Palacios Nazaríes y el Generalife. Escuche gratis la primera parada."
+ },
+ "/es/mezquita-cordoba/": {
+  "title": "Audioguía Mezquita-Catedral de Córdoba: 8 paradas | Earwise",
+  "description": "Audioguía de la Mezquita de Córdoba en español: del Patio de los Naranjos al mihrab dorado y el coro. Ocho paradas; la primera se escucha gratis."
+ },
+ "/fr/mezquita-cordoba/": {
+  "title": "Audioguide Mosquée-cathédrale de Cordoue (Mezquita) : 8 arrêts | Earwise",
+  "description": "Audioguide de la Mezquita de Cordoue en français : de la cour des Orangers au mihrab doré et au chœur. Huit arrêts, le premier à écouter gratuitement."
+ },
+ "/pt/mezquita-cordoba/": {
+  "title": "Audioguia Mesquita-Catedral de Córdova (Mezquita): 8 paragens | Earwise",
+  "description": "Audioguia da Mezquita de Córdova em português: do Pátio das Laranjeiras ao mihrab dourado e ao coro. Oito paragens, a primeira para ouvir grátis."
+ },
+ "/it/dahshur-bent-pyramid/": {
+  "title": "Piramide romboidale di Snefru a Dahshur: audioguida | Earwise",
+  "description": "Audioguida in italiano della piramide romboidale di Dahshur, la piramide che cambiò pendenza a metà. Otto tappe, la prima da ascoltare gratis."
+ },
+ "/it/ramesseum/": {
+  "title": "Ramesseum, Luxor: audioguida del tempio di Ramesse II | Earwise",
+  "description": "Audioguida in italiano del Ramesseum a Luxor: Ozymandias, la battaglia di Qadesh e i magazzini del tempio. Otto tappe, la prima da ascoltare gratis."
+ },
+ "/it/uffizi/": {
+  "title": "Audioguida Galleria degli Uffizi, Firenze: 15 tappe | Earwise",
+  "description": "Audioguida degli Uffizi in italiano: Botticelli, Leonardo, Michelangelo e Caravaggio, sala per sala. Quindici tappe, la prima da ascoltare gratis."
+ },
+ "/it/abydos-seti-i/": {
+  "title": "Tempio di Abydos (Abido): audioguida di Seti I e Osireion | Earwise",
+  "description": "Audioguida in italiano del tempio di Seti I ad Abydos: sette cappelle, la lista dei re e l'Osireion. Dieci tappe, la prima da ascoltare gratis."
+ },
+ "/it/djoser-saqqara/": {
+  "title": "Piramide di Djoser a Saqqara: audioguida in italiano | Earwise",
+  "description": "La piramide a gradoni di Djoser e il suo complesso a Saqqara, dove l'Egitto costruì per la prima volta in pietra. Dieci tappe, la prima da ascoltare gratis."
+ },
+ "/es/gorges-du-verdon/": {
+  "title": "Gargantas del Verdon (Verdon Gorge): audioguía en español | Earwise",
+  "description": "Audioguía de las Gargantas del Verdon: el cañón calizo, el río turquesa, los miradores y la carretera de las crestas. Seis paradas."
+ },
+ "/ja/al-jahili-fort-al-ain-palace-museum/": {
+  "title": "アル・ジャヒリ砦とアル・アイン宮殿博物館 日本語オーディオガイド | Earwise",
+  "description": "アル・アインのアル・ジャヒリ砦と、ザーイド首長一家の旧邸アル・アイン宮殿博物館を日本語の音声で案内します。全8スポット。"
+ },
+ "/zh/reina-sofia/": {
+  "title": "索菲亚王后艺术中心语音导览：毕加索《格尔尼卡》 | Earwise",
+  "description": "马德里索菲亚王后国家艺术中心博物馆中文语音导览：毕加索《格尔尼卡》的创作与归乡，以及达利和米罗的作品。共6站，第1站可免费收听。"
+ },
+ "/zh/musee-orangerie/": {
+  "title": "巴黎橘园美术馆语音导览：莫奈《睡莲》 | Earwise",
+  "description": "巴黎橘园美术馆中文语音导览：在两间自然光椭圆展厅中欣赏莫奈《睡莲》。共5站，第1站可免费收听。"
+ },
+ "/de/acropolis/": {
+  "title": "Akropolis Audioguide auf Deutsch: 18 Stationen | Earwise",
+  "description": "Audioguide für die Akropolis von Athen auf Deutsch: Propyläen, Athena-Nike-Tempel, Erechtheion und Parthenon. 18 Stationen, die erste kostenlos."
+ }
+}

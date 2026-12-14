@@ -37,6 +37,8 @@ from bs4 import BeautifulSoup, Comment, Doctype, NavigableString, Tag
 
 ROOT = Path(__file__).resolve().parents[2]
 SITE = "https://getearwise.com"
+_SEO_FILE = ROOT / "i18n" / "seo-overrides.json"
+SEO_OVERRIDES = json.loads(_SEO_FILE.read_text(encoding="utf-8")) if _SEO_FILE.exists() else {}
 SKIP_DIRS = {".git", "worker", "tools", "i18n", "node_modules", ".github"}
 SKIP_FILES = {"404.html"}
 # Legal and credits pages keep their English body; only the page frame is translated.
@@ -618,6 +620,16 @@ def build_page(rel: str, code: str, en_text: str, strings: Strings, gdata: dict,
     if can is not None and is_tips_article(rel):
         can["href"] = SITE + url_of(rel)  # set after rewrite_urls, which would localize it again
     translate_jsonld(soup, t, code)
+    # Search titles: hand-written <title> and description for chosen pages (i18n/seo-overrides.json).
+    seo = SEO_OVERRIDES.get(localized(url_of(rel), code))
+    if seo:
+        if soup.title is not None:
+            soup.title.string = seo["title"]
+        for meta in soup.find_all("meta"):
+            if meta.get("name") == "description" or meta.get("property") == "og:description":
+                meta["content"] = seo["description"]
+            elif meta.get("property") == "og:title":
+                meta["content"] = seo["title"].replace(" | Earwise", "")
     # Search: the localized attraction list.
     for sc in soup.find_all("script", src=True):
         if re.search(r"(^|/)js/attractions\.js", sc["src"]):
