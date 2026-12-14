@@ -607,6 +607,32 @@
         "pudong-lujiazui",
         "suzhou-gardens"
       ]
+    },
+    {
+      "id": "hiroshima-miyajima",
+      "href": "/tips/hiroshima-miyajima/",
+      "title": "Hiroshima’s peace park and the island of the gods",
+      "teaser": "The A-Bomb Dome, Sadako’s paper cranes and the Cenotaph in Hiroshima, then the gate in the sea, the shrine on the tide and Mount Misen on Miyajima.",
+      "country": "Japan",
+      "image": "/img/guides/hiroshima-peace-park.jpg",
+      "imageAlt": "Hiroshima Peace Memorial Park",
+      "guides": [
+        "hiroshima-peace-park",
+        "miyajima"
+      ]
+    },
+    {
+      "id": "hong-kong",
+      "href": "/tips/hong-kong/",
+      "title": "Hong Kong by tram and ferry",
+      "teaser": "The Peak Tram up to Victoria Peak and the view from Lugard Road, the Tsim Sha Tsui waterfront, and the Star Ferry across the harbour.",
+      "country": "China",
+      "image": "/img/guides/victoria-peak-hk.jpg",
+      "imageAlt": "The Hong Kong skyline from Victoria Peak",
+      "guides": [
+        "victoria-peak-hk",
+        "star-ferry-victoria-harbour"
+      ]
     }
   ]
 }
