@@ -633,6 +633,34 @@
         "victoria-peak-hk",
         "star-ferry-victoria-harbour"
       ]
+    },
+    {
+      "id": "milan",
+      "href": "/tips/milan/",
+      "title": "Milan’s Duomo and The Last Supper",
+      "teaser": "Nearly six centuries of marble, a walk among the rooftop spires, the Galleria next door, and Leonardo’s fragile masterpiece at Santa Maria delle Grazie.",
+      "country": "Italy",
+      "image": "/img/guides/milan-duomo.jpg",
+      "imageAlt": "Milan Cathedral’s Gothic Candoglia marble façade and busy piazza",
+      "guides": [
+        "milan-duomo",
+        "last-supper"
+      ]
+    },
+    {
+      "id": "kruger",
+      "href": "/tips/kruger/",
+      "title": "Kruger National Park, from south to north",
+      "teaser": "Between the game drives: the first warden at Skukuza, Kruger’s oldest camp, the elephants of Letaba, Thulamela’s gold and Crooks’ Corner.",
+      "country": "South Africa",
+      "image": "/img/guides/kruger-south.jpg",
+      "imageAlt": "Selati railway bridge and train at Skukuza",
+      "guides": [
+        "kruger-south",
+        "kruger-southwest",
+        "kruger-central",
+        "kruger-north"
+      ]
     }
   ]
 }
