@@ -661,6 +661,39 @@
         "kruger-central",
         "kruger-north"
       ]
+    },
+    {
+      "id": "sao-paulo",
+      "href": "/tips/sao-paulo/",
+      "title": "Paulista, Ibirapuera and the first square",
+      "teaser": "The avenue of 1891 and the museum on its free span, Niemeyer’s park of 1954, the square of the 1554 founding, then Vila Madalena, Liberdade, Luz and the municipal market.",
+      "country": "Brazil",
+      "image": "/img/guides/sp-avenida-paulista.jpg",
+      "imageAlt": "Avenida Paulista and its cycle lane",
+      "guides": [
+        "sp-avenida-paulista",
+        "sp-masp",
+        "sp-beco-do-batman",
+        "sp-ibirapuera",
+        "sp-se-patio-colegio",
+        "sp-triangulo-centro",
+        "sp-mercado-municipal",
+        "sp-pinacoteca-luz",
+        "sp-liberdade"
+      ]
+    },
+    {
+      "id": "valencia",
+      "href": "/tips/valencia/",
+      "title": "Valencia’s Lonja and the drained Turia",
+      "teaser": "Gothic river gates, a weekly water court and the Holy Chalice, the silk hall of La Lonja, and the white buildings Calatrava and Candela set in the drained Turia.",
+      "country": "Spain",
+      "image": "/img/guides/valencia-old-town.jpg",
+      "imageAlt": "Medieval stone twin towers of Puerta de los Serranos in Valencia",
+      "guides": [
+        "valencia-old-town",
+        "city-arts-sciences"
+      ]
     }
   ]
 }
