@@ -694,6 +694,35 @@
         "valencia-old-town",
         "city-arts-sciences"
       ]
+    },
+    {
+      "id": "plitvice-krka",
+      "href": "/tips/plitvice-krka/",
+      "title": "Croatia’s waterfall parks: Plitvice and Krka",
+      "teaser": "Two Croatian national parks of lakes and falls: the stepped lakes of Plitvice, and the travertine falls and island monastery of the river Krka.",
+      "country": "Croatia",
+      "image": "/img/guides/plitvice-lakes.jpg",
+      "imageAlt": "Lakes and waterfalls in Plitvice Lakes National Park",
+      "guides": [
+        "plitvice-lakes",
+        "krka-national-park"
+      ]
+    },
+    {
+      "id": "provence",
+      "href": "/tips/provence/",
+      "title": "Popes and Romans in Provence",
+      "teaser": "The popes’ palace and broken bridge in Avignon, then the Roman aqueduct, arenas, temple and theatre of Nîmes, Arles and Orange.",
+      "country": "France",
+      "image": "/img/guides/palais-des-papes.jpg",
+      "imageAlt": "The Palais des Papes rising above Avignon and the Rhône",
+      "guides": [
+        "palais-des-papes",
+        "pont-du-gard",
+        "nimes",
+        "arles",
+        "orange-theatre"
+      ]
     }
   ]
 }
