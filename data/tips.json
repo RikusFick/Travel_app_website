@@ -723,6 +723,38 @@
         "arles",
         "orange-theatre"
       ]
+    },
+    {
+      "id": "aswan",
+      "href": "/tips/aswan/",
+      "title": "Aswan’s river temples and Abu Simbel",
+      "teaser": "Philae’s temple of Isis, moved to Agilkia, Elephantine and its nilometers, the Unfinished Obelisk and the Nubian Museum, and the rock-cut temples of Abu Simbel.",
+      "country": "Egypt",
+      "image": "/img/guides/philae.jpg",
+      "imageAlt": "The pylons of the Temple of Isis on Philae",
+      "guides": [
+        "philae",
+        "unfinished-obelisk",
+        "elephantine-island",
+        "nubian-museum",
+        "abu-simbel",
+        "abu-simbel-small-temple"
+      ]
+    },
+    {
+      "id": "fes",
+      "href": "/tips/fes/",
+      "title": "Fes, Meknes and Roman Volubilis",
+      "teaser": "The medina of Fes el-Bali from Bab Bou Jeloud to the Chouara tannery, the madrasas of Bou Inania and Al-Attarine, then Meknes and Roman Volubilis.",
+      "country": "Morocco",
+      "image": "/img/guides/fes-el-bali.jpg",
+      "imageAlt": "Blue-tiled gateway of Bab Bou Jeloud entering the medina of Fes el-Bali",
+      "guides": [
+        "fes-el-bali",
+        "fes-madrasas",
+        "meknes",
+        "volubilis"
+      ]
     }
   ]
 }
