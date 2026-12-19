@@ -800,23 +800,28 @@ section[hidden] { display: none !important; }
 }
 .foot nav a:hover { color: var(--teal); }
 
-.foot-social {
+.foot .foot-social,
+.social-links {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  align-items: center;
+  gap: 10px 12px;
+  width: 100%;
+  max-width: 100%;
+}
+.foot .foot-social {
   margin-top: 6px;
   padding-top: 14px;
   border-top: 1px solid var(--line);
 }
 .social-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
   margin: 12px 0 0;
 }
-.social-link {
+.social-link,
+.foot .foot-social a.social-link {
   display: inline-flex;
   align-items: center;
+  flex: 0 0 auto;
   gap: 8px;
   min-height: 44px;
   padding: 8px 14px 8px 12px;
@@ -828,24 +833,21 @@ section[hidden] { display: none !important; }
   font-weight: 700;
   font-size: 15px;
   line-height: 1;
+  white-space: nowrap;
 }
-.social-link svg {
+.social-link svg,
+.foot .foot-social a.social-link svg {
   width: 18px;
   height: 18px;
   flex: none;
   display: block;
 }
-.social-link:hover {
+.social-link:hover,
+.foot .foot-social a.social-link:hover {
   border-color: var(--teal);
   background: var(--soft);
   color: var(--teal);
 }
-.foot-social .social-link {
-  color: var(--text);
-  font-size: 15px;
-  min-height: 44px;
-}
-.foot-social .social-link:hover { color: var(--teal); }
 
 .foot-legal {
   margin: 8px 0 0;
