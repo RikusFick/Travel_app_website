@@ -458,7 +458,9 @@ def translate_jsonld(soup, t, code: str):
                         if k in ("name", "description", "category"):
                             o[k] = t(v, record=False)
                         elif k in ("item", "url") and v.startswith(SITE):
-                            o[k] = fix_url(v, "index.html", code)
+                            # Keep the Organization brand URL on the canonical homepage.
+                            if not (k == "url" and o.get("@type") == "Organization"):
+                                o[k] = fix_url(v, "index.html", code)
                     else:
                         walk(v)
                 if o.get("@type") == "AudioObject" and isinstance(o.get("contentUrl"), str):
