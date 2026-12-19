@@ -755,6 +755,40 @@
         "meknes",
         "volubilis"
       ]
+    },
+    {
+      "id": "normandy",
+      "href": "/tips/normandy/",
+      "title": "D-Day beaches, Bayeux and Mont-Saint-Michel",
+      "teaser": "The D-Day landing beaches and Bayeux, Mont-Saint-Michel in its bay, the chalk cliffs of Étretat, and Monet’s gardens at Giverny.",
+      "country": "France",
+      "image": "/img/guides/mont-saint-michel.jpg",
+      "imageAlt": "Mont-Saint-Michel abbey rising from the tidal bay in Normandy",
+      "guides": [
+        "mont-saint-michel",
+        "d-day-beaches",
+        "bayeux",
+        "etretat",
+        "giverny"
+      ]
+    },
+    {
+      "id": "amman",
+      "href": "/tips/amman/",
+      "title": "Amman, Roman Jerash and the Dead Sea",
+      "teaser": "The Citadel and downtown Amman, Roman Jerash, the mosaic map of Madaba, Mount Nebo, the Baptism Site on the Jordan, and a float on the Dead Sea.",
+      "country": "Jordan",
+      "image": "/img/guides/amman-citadel.jpg",
+      "imageAlt": "The Roman temple of Hercules on the Amman Citadel hill",
+      "guides": [
+        "amman-citadel",
+        "amman-downtown",
+        "jerash",
+        "madaba",
+        "mount-nebo",
+        "baptism-site",
+        "dead-sea"
+      ]
     }
   ]
 }
