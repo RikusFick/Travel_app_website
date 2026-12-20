@@ -292,6 +292,16 @@
       "free": false
     },
     {
+      "id": "ang-thong-marine-park-viewpoint",
+      "title": "Ang Thong National Marine Park, the Pha Jun viewpoint and Emerald Lake",
+      "country": "thailand",
+      "place": "Koh Samui",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "ani",
       "title": "Ani",
       "country": "turkey",
@@ -442,6 +452,56 @@
       "free": false
     },
     {
+      "id": "ayutthaya-wat-chaiwatthanaram",
+      "title": "Wat Chaiwatthanaram",
+      "country": "thailand",
+      "place": "Ayutthaya",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "ayutthaya-wat-mahathat",
+      "title": "Wat Mahathat, Ayutthaya",
+      "country": "thailand",
+      "place": "Ayutthaya",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "ayutthaya-wat-phra-si-sanphet",
+      "title": "Wat Phra Si Sanphet and the old royal palace grounds",
+      "country": "thailand",
+      "place": "Ayutthaya",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "ayutthaya-wat-ratchaburana-wat-phra-ram",
+      "title": "Wat Ratchaburana and Wat Phra Ram",
+      "country": "thailand",
+      "place": "Ayutthaya",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "ayutthaya-wat-yai-chai-mongkhon",
+      "title": "Wat Yai Chai Mongkhon",
+      "country": "thailand",
+      "place": "Ayutthaya",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "azay-le-rideau",
       "title": "Château d'Azay-le-Rideau",
       "country": "france",
@@ -502,6 +562,16 @@
       "free": false
     },
     {
+      "id": "baan-dam-museum",
+      "title": "Baan Dam Museum, the Black House",
+      "country": "thailand",
+      "place": "Chiang Rai",
+      "stops": 3,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "badaling-great-wall",
       "title": "Great Wall at Badaling",
       "country": "china",
@@ -530,6 +600,26 @@
       "price": 0.0,
       "currency": "EUR",
       "free": true
+    },
+    {
+      "id": "ban-chiang-national-museum",
+      "title": "Ban Chiang National Museum and archaeological site",
+      "country": "thailand",
+      "place": "Udon Thani",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "bang-pa-in-palace",
+      "title": "Bang Pa-In Royal Palace",
+      "country": "thailand",
+      "place": "Bang Pa-In",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
     },
     {
       "id": "baptism-site",
@@ -652,6 +742,16 @@
       "free": false
     },
     {
+      "id": "big-buddha-phuket",
+      "title": "Big Buddha Phuket",
+      "country": "thailand",
+      "place": "Phuket",
+      "stops": 3,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "big-wild-goose-pagoda",
       "title": "Big Wild Goose Pagoda and Daci'en Temple",
       "country": "china",
@@ -747,6 +847,16 @@
       "country": "portugal",
       "place": "Braga",
       "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "bridge-river-kwai-death-railway",
+      "title": "Bridge over the River Kwai and the Death Railway",
+      "country": "thailand",
+      "place": "Kanchanaburi",
+      "stops": 7,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -1080,6 +1190,16 @@
       "price": 2.99,
       "currency": "EUR",
       "free": false
+    },
+    {
+      "id": "chiang-mai-old-city-walk",
+      "title": "Chiang Mai old city walk",
+      "country": "thailand",
+      "place": "Chiang Mai",
+      "stops": 7,
+      "price": 0.0,
+      "currency": "EUR",
+      "free": true
     },
     {
       "id": "chimaera",
@@ -1692,6 +1812,16 @@
       "free": false
     },
     {
+      "id": "erawan-national-park-falls",
+      "title": "Erawan National Park and falls",
+      "country": "thailand",
+      "place": "Kanchanaburi",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "essaouira",
       "title": "Essaouira medina and Skala",
       "country": "morocco",
@@ -2062,6 +2192,16 @@
       "free": false
     },
     {
+      "id": "grand-palace-wat-phra-kaew",
+      "title": "The Grand Palace and Wat Phra Kaew",
+      "country": "thailand",
+      "place": "Bangkok",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "graskop-panorama-waterfalls",
       "title": "Graskop & the waterfalls",
       "country": "south-africa",
@@ -2250,6 +2390,16 @@
       "price": 2.99,
       "currency": "EUR",
       "free": false
+    },
+    {
+      "id": "hellfire-pass",
+      "title": "Hellfire Pass",
+      "country": "thailand",
+      "place": "Kanchanaburi",
+      "stops": 7,
+      "price": 0.0,
+      "currency": "EUR",
+      "free": true
     },
     {
       "id": "heraklion-museum",
@@ -2542,6 +2692,16 @@
       "free": false
     },
     {
+      "id": "jim-thompson-house",
+      "title": "Jim Thompson House",
+      "country": "thailand",
+      "place": "Bangkok",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "jingshan-beihai",
       "title": "Jingshan and Beihai Parks",
       "country": "china",
@@ -2612,6 +2772,16 @@
       "free": false
     },
     {
+      "id": "kamphaeng-phet-historical-park",
+      "title": "Kamphaeng Phet Historical Park",
+      "country": "thailand",
+      "place": "Kamphaeng Phet",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "kanazawa",
       "title": "Kanazawa",
       "country": "japan",
@@ -2620,6 +2790,16 @@
       "price": 1.99,
       "currency": "EUR",
       "free": false
+    },
+    {
+      "id": "kanchanaburi-war-cemetery",
+      "title": "Kanchanaburi War Cemetery",
+      "country": "thailand",
+      "place": "Kanchanaburi",
+      "stops": 7,
+      "price": 0.0,
+      "currency": "EUR",
+      "free": true
     },
     {
       "id": "karnak-amun-ra",
@@ -2857,6 +3037,16 @@
       "country": "south-africa",
       "place": "Kruger National Park",
       "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "kudeejeen-santa-cruz-walk",
+      "title": "Kudeejeen and Santa Cruz walk, Thonburi",
+      "country": "thailand",
+      "place": "Thonburi, Bangkok",
+      "stops": 5,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -3267,6 +3457,16 @@
       "country": "japan",
       "place": "Matsumoto",
       "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "maya-bay-phi-phi-leh",
+      "title": "Maya Bay, Phi Phi Leh",
+      "country": "thailand",
+      "place": "Phi Phi Leh",
+      "stops": 5,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -3832,6 +4032,16 @@
       "free": false
     },
     {
+      "id": "national-museum-bangkok",
+      "title": "National Museum Bangkok",
+      "country": "thailand",
+      "place": "Bangkok",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "nice",
       "title": "Nice",
       "country": "france",
@@ -4302,6 +4512,26 @@
       "free": false
     },
     {
+      "id": "phang-nga-bay-james-bond-island",
+      "title": "Phang Nga Bay and Khao Phing Kan (James Bond Island)",
+      "country": "thailand",
+      "place": "Phang Nga Bay",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "phanom-rung-historical-park",
+      "title": "Phanom Rung Historical Park",
+      "country": "thailand",
+      "place": "Buriram",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "phaselis",
       "title": "Phaselis",
       "country": "turkey",
@@ -4340,6 +4570,56 @@
       "price": 1.99,
       "currency": "EUR",
       "free": false
+    },
+    {
+      "id": "phimai-historical-park",
+      "title": "Phimai Historical Park",
+      "country": "thailand",
+      "place": "Phimai",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "phra-nakhon-khiri-phetchaburi",
+      "title": "Phra Nakhon Khiri, the Khao Wang hilltop palace",
+      "country": "thailand",
+      "place": "Phetchaburi",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "phra-prang-sam-yot-lopburi",
+      "title": "Phra Prang Sam Yot and the old town of Lopburi",
+      "country": "thailand",
+      "place": "Lopburi",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "phraya-nakhon-cave",
+      "title": "Phraya Nakhon Cave and the Kuha Karuhat Pavilion",
+      "country": "thailand",
+      "place": "Khao Sam Roi Yot",
+      "stops": 4,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "phuket-old-town-walk",
+      "title": "Phuket Old Town walk",
+      "country": "thailand",
+      "place": "Phuket",
+      "stops": 4,
+      "price": 0.0,
+      "currency": "EUR",
+      "free": true
     },
     {
       "id": "pi-serra-da-capivara-circuits",
@@ -4590,6 +4870,16 @@
       "price": 2.99,
       "currency": "EUR",
       "free": false
+    },
+    {
+      "id": "railay-phra-nang-walk",
+      "title": "Railay and Phra Nang Cave Beach walk",
+      "country": "thailand",
+      "place": "Railay, Krabi",
+      "stops": 3,
+      "price": 0.0,
+      "currency": "EUR",
+      "free": true
     },
     {
       "id": "ramesseum",
@@ -5082,6 +5372,16 @@
       "free": false
     },
     {
+      "id": "sanctuary-of-truth-pattaya",
+      "title": "Sanctuary of Truth, Pattaya",
+      "country": "thailand",
+      "place": "Pattaya",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "santiago-cathedral",
       "title": "Santiago Cathedral",
       "country": "spain",
@@ -5286,6 +5586,16 @@
       "title": "Shirakawa-go & Gokayama",
       "country": "japan",
       "place": "Shirakawa-go",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "si-satchanalai-historical-park",
+      "title": "Si Satchanalai Historical Park",
+      "country": "thailand",
+      "place": "Si Satchanalai",
       "stops": 7,
       "price": 1.99,
       "currency": "EUR",
@@ -5582,6 +5892,16 @@
       "free": false
     },
     {
+      "id": "sukhothai-historical-park",
+      "title": "Sukhothai Historical Park, the central zone",
+      "country": "thailand",
+      "place": "Sukhothai",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "suleymaniye-mosque",
       "title": "Süleymaniye Mosque",
       "country": "turkey",
@@ -5750,6 +6070,16 @@
       "price": 1.99,
       "currency": "EUR",
       "free": false
+    },
+    {
+      "id": "tiger-cave-temple-krabi",
+      "title": "Tiger Cave Temple (Wat Tham Suea)",
+      "country": "thailand",
+      "place": "Krabi",
+      "stops": 3,
+      "price": 0.0,
+      "currency": "EUR",
+      "free": true
     },
     {
       "id": "tiger-leaping-gorge",
@@ -6062,6 +6392,156 @@
       "free": false
     },
     {
+      "id": "wat-arun",
+      "title": "Wat Arun, the Temple of Dawn",
+      "country": "thailand",
+      "place": "Bangkok",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "wat-benchamabophit",
+      "title": "Wat Benchamabophit, the Marble Temple",
+      "country": "thailand",
+      "place": "Bangkok",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "wat-chalong",
+      "title": "Wat Chalong",
+      "country": "thailand",
+      "place": "Phuket",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "wat-chedi-luang",
+      "title": "Wat Chedi Luang",
+      "country": "thailand",
+      "place": "Chiang Mai",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "wat-pho",
+      "title": "Wat Pho, the Temple of the Reclining Buddha",
+      "country": "thailand",
+      "place": "Bangkok",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "wat-phra-mahathat-nakhon-si-thammarat",
+      "title": "Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat",
+      "country": "thailand",
+      "place": "Nakhon Si Thammarat",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "wat-phra-singh",
+      "title": "Wat Phra Singh",
+      "country": "thailand",
+      "place": "Chiang Mai",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "wat-phra-that-doi-suthep",
+      "title": "Wat Phra That Doi Suthep",
+      "country": "thailand",
+      "place": "Chiang Mai",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "wat-phra-that-lampang-luang",
+      "title": "Wat Phra That Lampang Luang",
+      "country": "thailand",
+      "place": "Lampang",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "wat-phra-yai-big-buddha-koh-samui",
+      "title": "Wat Phra Yai, the Big Buddha, Koh Samui",
+      "country": "thailand",
+      "place": "Koh Samui",
+      "stops": 2,
+      "price": 0.0,
+      "currency": "EUR",
+      "free": true
+    },
+    {
+      "id": "wat-rong-khun-white-temple",
+      "title": "Wat Rong Khun, the White Temple",
+      "country": "thailand",
+      "place": "Chiang Rai",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "wat-rong-suea-ten-blue-temple",
+      "title": "Wat Rong Suea Ten, the Blue Temple",
+      "country": "thailand",
+      "place": "Chiang Rai",
+      "stops": 2,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "wat-saket-golden-mount",
+      "title": "Wat Saket and the Golden Mount",
+      "country": "thailand",
+      "place": "Bangkok",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "wat-suthat-giant-swing",
+      "title": "Wat Suthat and the Giant Swing",
+      "country": "thailand",
+      "place": "Bangkok",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "wat-traimit-golden-buddha",
+      "title": "Wat Traimit and the Golden Buddha",
+      "country": "thailand",
+      "place": "Bangkok",
+      "stops": 4,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "west-lake-hangzhou",
       "title": "West Lake, Hangzhou",
       "country": "china",
@@ -6150,6 +6630,16 @@
       "price": 1.99,
       "currency": "EUR",
       "free": false
+    },
+    {
+      "id": "yaowarat-chinatown-walk",
+      "title": "Yaowarat Chinatown walk",
+      "country": "thailand",
+      "place": "Bangkok",
+      "stops": 7,
+      "price": 0.0,
+      "currency": "EUR",
+      "free": true
     },
     {
       "id": "yazilikaya",

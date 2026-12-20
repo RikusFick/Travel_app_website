@@ -4374,5 +4374,348 @@ window.EARWISE_ATTRACTIONS = [
   "country": "चीन",
   "href": "/hi/kowloon-streets/",
   "q": "kowloon street markets hong kong china kowloon street markets कॉव्लून के बाज़ार चीन"
+ },
+ {
+  "title": "भव्य महल और वाट फ्रा केओ",
+  "place": "Bangkok",
+  "country": "थाईलैंड",
+  "href": "/hi/grand-palace-wat-phra-kaew/",
+  "q": "the grand palace and wat phra kaew bangkok thailand the grand palace and wat phra kaew भव्य महल और वाट फ्रा केओ थाईलैंड"
+ },
+ {
+  "title": "वाट फो, लेटा हुआ बुद्ध का मंदिर",
+  "place": "Bangkok",
+  "country": "थाईलैंड",
+  "href": "/hi/wat-pho/",
+  "q": "wat pho the temple of the reclining buddha bangkok thailand wat pho, the temple of the reclining buddha वाट फो, लेटा हुआ बुद्ध का मंदिर थाईलैंड"
+ },
+ {
+  "title": "वाट अरुण, भोर का मंदिर",
+  "place": "Bangkok",
+  "country": "थाईलैंड",
+  "href": "/hi/wat-arun/",
+  "q": "wat arun the temple of dawn bangkok thailand wat arun, the temple of dawn वाट अरुण, भोर का मंदिर थाईलैंड"
+ },
+ {
+  "title": "वाट बेंचामाबोफित",
+  "place": "Bangkok",
+  "country": "थाईलैंड",
+  "href": "/hi/wat-benchamabophit/",
+  "q": "wat benchamabophit the marble temple bangkok thailand wat benchamabophit, the marble temple वाट बेंचामाबोफित थाईलैंड"
+ },
+ {
+  "title": "वाट त्राइमित्र और स्वर्ण बुद्ध",
+  "place": "Bangkok",
+  "country": "थाईलैंड",
+  "href": "/hi/wat-traimit-golden-buddha/",
+  "q": "wat traimit and the golden buddha bangkok thailand wat traimit and the golden buddha वाट त्राइमित्र और स्वर्ण बुद्ध थाईलैंड"
+ },
+ {
+  "title": "याओवारात और चाइनाटाउन की सैर",
+  "place": "Bangkok",
+  "country": "थाईलैंड",
+  "href": "/hi/yaowarat-chinatown-walk/",
+  "q": "yaowarat chinatown walk bangkok thailand yaowarat chinatown walk याओवारात और चाइनाटाउन की सैर थाईलैंड"
+ },
+ {
+  "title": "वाट साकेत और स्वर्ण पर्वत",
+  "place": "Bangkok",
+  "country": "थाईलैंड",
+  "href": "/hi/wat-saket-golden-mount/",
+  "q": "wat saket and the golden mount bangkok thailand wat saket and the golden mount वाट साकेत और स्वर्ण पर्वत थाईलैंड"
+ },
+ {
+  "title": "जिम थॉम्पसन हाउस",
+  "place": "Bangkok",
+  "country": "थाईलैंड",
+  "href": "/hi/jim-thompson-house/",
+  "q": "jim thompson house bangkok thailand jim thompson house जिम थॉम्पसन हाउस थाईलैंड"
+ },
+ {
+  "title": "बैंकॉक राष्ट्रीय संग्रहालय",
+  "place": "Bangkok",
+  "country": "थाईलैंड",
+  "href": "/hi/national-museum-bangkok/",
+  "q": "national museum bangkok bangkok thailand national museum bangkok बैंकॉक राष्ट्रीय संग्रहालय थाईलैंड"
+ },
+ {
+  "title": "वाट सुथात और विशाल झूला",
+  "place": "Bangkok",
+  "country": "थाईलैंड",
+  "href": "/hi/wat-suthat-giant-swing/",
+  "q": "wat suthat and the giant swing bangkok thailand wat suthat and the giant swing वाट सुथात और विशाल झूला थाईलैंड"
+ },
+ {
+  "title": "कुदीजीन और सांता क्रूज़ की सैर",
+  "place": "Thonburi, Bangkok",
+  "country": "थाईलैंड",
+  "href": "/hi/kudeejeen-santa-cruz-walk/",
+  "q": "kudeejeen and santa cruz walk thonburi thonburi bangkok thailand kudeejeen and santa cruz walk, thonburi कुदीजीन और सांता क्रूज़ की सैर थाईलैंड"
+ },
+ {
+  "title": "वाट महाथात, अयुत्थाया",
+  "place": "Ayutthaya",
+  "country": "थाईलैंड",
+  "href": "/hi/ayutthaya-wat-mahathat/",
+  "q": "wat mahathat ayutthaya ayutthaya thailand wat mahathat, ayutthaya वाट महाथात, अयुत्थाया थाईलैंड"
+ },
+ {
+  "title": "वाट फ्रा सी सानफेत",
+  "place": "Ayutthaya",
+  "country": "थाईलैंड",
+  "href": "/hi/ayutthaya-wat-phra-si-sanphet/",
+  "q": "wat phra si sanphet and the old royal palace grounds ayutthaya thailand wat phra si sanphet and the old royal palace grounds वाट फ्रा सी सानफेत थाईलैंड"
+ },
+ {
+  "title": "वाट चायवत्थानाराम",
+  "place": "Ayutthaya",
+  "country": "थाईलैंड",
+  "href": "/hi/ayutthaya-wat-chaiwatthanaram/",
+  "q": "wat chaiwatthanaram ayutthaya thailand wat chaiwatthanaram वाट चायवत्थानाराम थाईलैंड"
+ },
+ {
+  "title": "वाट याई चाय मोंगखोन",
+  "place": "Ayutthaya",
+  "country": "थाईलैंड",
+  "href": "/hi/ayutthaya-wat-yai-chai-mongkhon/",
+  "q": "wat yai chai mongkhon ayutthaya thailand wat yai chai mongkhon वाट याई चाय मोंगखोन थाईलैंड"
+ },
+ {
+  "title": "वाट रातचाबुराना और वाट फ्रा राम",
+  "place": "Ayutthaya",
+  "country": "थाईलैंड",
+  "href": "/hi/ayutthaya-wat-ratchaburana-wat-phra-ram/",
+  "q": "wat ratchaburana and wat phra ram ayutthaya thailand wat ratchaburana and wat phra ram वाट रातचाबुराना और वाट फ्रा राम थाईलैंड"
+ },
+ {
+  "title": "बांग पा-इन महल",
+  "place": "Bang Pa-In",
+  "country": "थाईलैंड",
+  "href": "/hi/bang-pa-in-palace/",
+  "q": "bang pa in royal palace bang pa in thailand bang pa-in royal palace बांग पा-इन महल थाईलैंड"
+ },
+ {
+  "title": "सुकोथाई ऐतिहासिक उद्यान, मध्य क्षेत्र",
+  "place": "Sukhothai",
+  "country": "थाईलैंड",
+  "href": "/hi/sukhothai-historical-park/",
+  "q": "sukhothai historical park the central zone sukhothai thailand sukhothai historical park, the central zone सुकोथाई ऐतिहासिक उद्यान, मध्य क्षेत्र थाईलैंड"
+ },
+ {
+  "title": "सी सत्चनालाई ऐतिहासिक उद्यान",
+  "place": "Si Satchanalai",
+  "country": "थाईलैंड",
+  "href": "/hi/si-satchanalai-historical-park/",
+  "q": "si satchanalai historical park si satchanalai thailand si satchanalai historical park सी सत्चनालाई ऐतिहासिक उद्यान थाईलैंड"
+ },
+ {
+  "title": "कमफेंग फेत ऐतिहासिक उद्यान",
+  "place": "Kamphaeng Phet",
+  "country": "थाईलैंड",
+  "href": "/hi/kamphaeng-phet-historical-park/",
+  "q": "kamphaeng phet historical park kamphaeng phet thailand kamphaeng phet historical park कमफेंग फेत ऐतिहासिक उद्यान थाईलैंड"
+ },
+ {
+  "title": "फ्रा प्रांग सम योत और लोपबुरी का पुराना शहर",
+  "place": "Lopburi",
+  "country": "थाईलैंड",
+  "href": "/hi/phra-prang-sam-yot-lopburi/",
+  "q": "phra prang sam yot and the old town of lopburi lopburi thailand phra prang sam yot and the old town of lopburi फ्रा प्रांग सम योत और लोपबुरी का पुराना शहर थाईलैंड"
+ },
+ {
+  "title": "फ्रा नाखोन खिरी, खाओ वांग की चोटी का महल",
+  "place": "Phetchaburi",
+  "country": "थाईलैंड",
+  "href": "/hi/phra-nakhon-khiri-phetchaburi/",
+  "q": "phra nakhon khiri the khao wang hilltop palace phetchaburi thailand phra nakhon khiri, the khao wang hilltop palace फ्रा नाखोन खिरी, खाओ वांग की चोटी का महल थाईलैंड"
+ },
+ {
+  "title": "फ्रया नाखोन गुफा और कूहा करुहात मंडप",
+  "place": "Khao Sam Roi Yot",
+  "country": "थाईलैंड",
+  "href": "/hi/phraya-nakhon-cave/",
+  "q": "phraya nakhon cave and the kuha karuhat pavilion khao sam roi yot thailand phraya nakhon cave and the kuha karuhat pavilion फ्रया नाखोन गुफा और कूहा करुहात मंडप थाईलैंड"
+ },
+ {
+  "title": "सत्य का मंदिर, पटटाया",
+  "place": "Pattaya",
+  "country": "थाईलैंड",
+  "href": "/hi/sanctuary-of-truth-pattaya/",
+  "q": "sanctuary of truth pattaya pattaya thailand sanctuary of truth, pattaya सत्य का मंदिर, पटटाया थाईलैंड"
+ },
+ {
+  "title": "वाट फ्रा थात दोई सुथेप",
+  "place": "Chiang Mai",
+  "country": "थाईलैंड",
+  "href": "/hi/wat-phra-that-doi-suthep/",
+  "q": "wat phra that doi suthep chiang mai thailand wat phra that doi suthep वाट फ्रा थात दोई सुथेप थाईलैंड"
+ },
+ {
+  "title": "वाट चेदी लुआंग",
+  "place": "Chiang Mai",
+  "country": "थाईलैंड",
+  "href": "/hi/wat-chedi-luang/",
+  "q": "wat chedi luang chiang mai thailand wat chedi luang वाट चेदी लुआंग थाईलैंड"
+ },
+ {
+  "title": "वाट फ्रा सिंह",
+  "place": "Chiang Mai",
+  "country": "थाईलैंड",
+  "href": "/hi/wat-phra-singh/",
+  "q": "wat phra singh chiang mai thailand wat phra singh वाट फ्रा सिंह थाईलैंड"
+ },
+ {
+  "title": "चियांग माई के पुराने शहर की सैर",
+  "place": "Chiang Mai",
+  "country": "थाईलैंड",
+  "href": "/hi/chiang-mai-old-city-walk/",
+  "q": "chiang mai old city walk chiang mai thailand chiang mai old city walk चियांग माई के पुराने शहर की सैर थाईलैंड"
+ },
+ {
+  "title": "वाट रोंग खुन, श्वेत मंदिर",
+  "place": "Chiang Rai",
+  "country": "थाईलैंड",
+  "href": "/hi/wat-rong-khun-white-temple/",
+  "q": "wat rong khun the white temple chiang rai thailand wat rong khun, the white temple वाट रोंग खुन, श्वेत मंदिर थाईलैंड"
+ },
+ {
+  "title": "वाट रोंग सुआ तेन, नीला मंदिर",
+  "place": "Chiang Rai",
+  "country": "थाईलैंड",
+  "href": "/hi/wat-rong-suea-ten-blue-temple/",
+  "q": "wat rong suea ten the blue temple chiang rai thailand wat rong suea ten, the blue temple वाट रोंग सुआ तेन, नीला मंदिर थाईलैंड"
+ },
+ {
+  "title": "बान दाम संग्रहालय, काला घर",
+  "place": "Chiang Rai",
+  "country": "थाईलैंड",
+  "href": "/hi/baan-dam-museum/",
+  "q": "baan dam museum the black house chiang rai thailand baan dam museum, the black house बान दाम संग्रहालय, काला घर थाईलैंड"
+ },
+ {
+  "title": "वाट फ्रा थात लमपांग लुआंग",
+  "place": "Lampang",
+  "country": "थाईलैंड",
+  "href": "/hi/wat-phra-that-lampang-luang/",
+  "q": "wat phra that lampang luang lampang thailand wat phra that lampang luang वाट फ्रा थात लमपांग लुआंग थाईलैंड"
+ },
+ {
+  "title": "क्वाई नदी का पुल और मृत्यु रेलवे",
+  "place": "Kanchanaburi",
+  "country": "थाईलैंड",
+  "href": "/hi/bridge-river-kwai-death-railway/",
+  "q": "bridge over the river kwai and the death railway kanchanaburi thailand bridge over the river kwai and the death railway क्वाई नदी का पुल और मृत्यु रेलवे थाईलैंड"
+ },
+ {
+  "title": "हेलफ़ायर पास",
+  "place": "Kanchanaburi",
+  "country": "थाईलैंड",
+  "href": "/hi/hellfire-pass/",
+  "q": "hellfire pass kanchanaburi thailand hellfire pass हेलफ़ायर पास थाईलैंड"
+ },
+ {
+  "title": "कंचनाबुरी युद्ध कब्रिस्तान",
+  "place": "Kanchanaburi",
+  "country": "थाईलैंड",
+  "href": "/hi/kanchanaburi-war-cemetery/",
+  "q": "kanchanaburi war cemetery kanchanaburi thailand kanchanaburi war cemetery कंचनाबुरी युद्ध कब्रिस्तान थाईलैंड"
+ },
+ {
+  "title": "एरावन राष्ट्रीय उद्यान और झरना",
+  "place": "Kanchanaburi",
+  "country": "थाईलैंड",
+  "href": "/hi/erawan-national-park-falls/",
+  "q": "erawan national park and falls kanchanaburi thailand erawan national park and falls एरावन राष्ट्रीय उद्यान और झरना थाईलैंड"
+ },
+ {
+  "title": "फानोम रुंग ऐतिहासिक उद्यान",
+  "place": "Buriram",
+  "country": "थाईलैंड",
+  "href": "/hi/phanom-rung-historical-park/",
+  "q": "phanom rung historical park buriram thailand phanom rung historical park फानोम रुंग ऐतिहासिक उद्यान थाईलैंड"
+ },
+ {
+  "title": "फिमाई ऐतिहासिक उद्यान",
+  "place": "Phimai",
+  "country": "थाईलैंड",
+  "href": "/hi/phimai-historical-park/",
+  "q": "phimai historical park phimai thailand phimai historical park फिमाई ऐतिहासिक उद्यान थाईलैंड"
+ },
+ {
+  "title": "बान चियांग राष्ट्रीय संग्रहालय और पुरातात्विक स्थल",
+  "place": "Udon Thani",
+  "country": "थाईलैंड",
+  "href": "/hi/ban-chiang-national-museum/",
+  "q": "ban chiang national museum and archaeological site udon thani thailand ban chiang national museum and archaeological site बान चियांग राष्ट्रीय संग्रहालय और पुरातात्विक स्थल थाईलैंड"
+ },
+ {
+  "title": "फांग न्गा की खाड़ी और खाओ फिंग कान (जेम्स बॉन्ड द्वीप)",
+  "place": "Phang Nga Bay",
+  "country": "थाईलैंड",
+  "href": "/hi/phang-nga-bay-james-bond-island/",
+  "q": "phang nga bay and khao phing kan james bond island phang nga bay thailand phang nga bay and khao phing kan (james bond island) फांग न्गा की खाड़ी और खाओ फिंग कान (जेम्स बॉन्ड द्वीप) थाईलैंड"
+ },
+ {
+  "title": "फुकेत के बड़े बुद्ध",
+  "place": "Phuket",
+  "country": "थाईलैंड",
+  "href": "/hi/big-buddha-phuket/",
+  "q": "big buddha phuket phuket thailand big buddha phuket फुकेत के बड़े बुद्ध थाईलैंड"
+ },
+ {
+  "title": "फुकेत पुराने शहर की सैर",
+  "place": "Phuket",
+  "country": "थाईलैंड",
+  "href": "/hi/phuket-old-town-walk/",
+  "q": "phuket old town walk phuket thailand phuket old town walk फुकेत पुराने शहर की सैर थाईलैंड"
+ },
+ {
+  "title": "वाट चालोंग",
+  "place": "Phuket",
+  "country": "थाईलैंड",
+  "href": "/hi/wat-chalong/",
+  "q": "wat chalong phuket thailand wat chalong वाट चालोंग थाईलैंड"
+ },
+ {
+  "title": "क्राबी का बाघ गुफा मंदिर",
+  "place": "Krabi",
+  "country": "थाईलैंड",
+  "href": "/hi/tiger-cave-temple-krabi/",
+  "q": "tiger cave temple wat tham suea krabi thailand tiger cave temple (wat tham suea) क्राबी का बाघ गुफा मंदिर थाईलैंड"
+ },
+ {
+  "title": "राइले और फ्रा नांग गुफा वाले समुद्र तट की सैर",
+  "place": "Railay, Krabi",
+  "country": "थाईलैंड",
+  "href": "/hi/railay-phra-nang-walk/",
+  "q": "railay and phra nang cave beach walk railay krabi thailand railay and phra nang cave beach walk राइले और फ्रा नांग गुफा वाले समुद्र तट की सैर थाईलैंड"
+ },
+ {
+  "title": "माया बे, फी फी लेह",
+  "place": "Phi Phi Leh",
+  "country": "थाईलैंड",
+  "href": "/hi/maya-bay-phi-phi-leh/",
+  "q": "maya bay phi phi leh phi phi leh thailand maya bay, phi phi leh माया बे, फी फी लेह थाईलैंड"
+ },
+ {
+  "title": "वाट फ्रा याई और बड़ा बुद्ध",
+  "place": "Koh Samui",
+  "country": "थाईलैंड",
+  "href": "/hi/wat-phra-yai-big-buddha-koh-samui/",
+  "q": "wat phra yai the big buddha koh samui koh samui thailand wat phra yai, the big buddha, koh samui वाट फ्रा याई और बड़ा बुद्ध थाईलैंड"
+ },
+ {
+  "title": "मू को आंग थोंग समुद्री उद्यान का दृश्य स्थल",
+  "place": "Koh Samui",
+  "country": "थाईलैंड",
+  "href": "/hi/ang-thong-marine-park-viewpoint/",
+  "q": "ang thong national marine park the pha jun viewpoint and emerald lake koh samui thailand ang thong national marine park, the pha jun viewpoint and emerald lake मू को आंग थोंग समुद्री उद्यान का दृश्य स्थल थाईलैंड"
+ },
+ {
+  "title": "वाट फ्रा महाथात वोरामहाविहान",
+  "place": "Nakhon Si Thammarat",
+  "country": "थाईलैंड",
+  "href": "/hi/wat-phra-mahathat-nakhon-si-thammarat/",
+  "q": "wat phra mahathat woramahawihan nakhon si thammarat nakhon si thammarat thailand wat phra mahathat woramahawihan, nakhon si thammarat वाट फ्रा महाथात वोरामहाविहान थाईलैंड"
  }
 ];

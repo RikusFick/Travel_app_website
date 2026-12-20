@@ -4374,5 +4374,348 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Chine",
   "href": "/fr/kowloon-streets/",
   "q": "kowloon street markets hong kong china kowloon street markets marchés de kowloon chine"
+ },
+ {
+  "title": "Le Grand Palais et Wat Phra Kaew",
+  "place": "Bangkok",
+  "country": "Thaïlande",
+  "href": "/fr/grand-palace-wat-phra-kaew/",
+  "q": "the grand palace and wat phra kaew bangkok thailand the grand palace and wat phra kaew le grand palais et wat phra kaew thaïlande"
+ },
+ {
+  "title": "Wat Pho, le temple du Bouddha couché",
+  "place": "Bangkok",
+  "country": "Thaïlande",
+  "href": "/fr/wat-pho/",
+  "q": "wat pho the temple of the reclining buddha bangkok thailand wat pho, the temple of the reclining buddha wat pho, le temple du bouddha couché thaïlande"
+ },
+ {
+  "title": "Wat Arun, le temple de l'Aube",
+  "place": "Bangkok",
+  "country": "Thaïlande",
+  "href": "/fr/wat-arun/",
+  "q": "wat arun the temple of dawn bangkok thailand wat arun, the temple of dawn wat arun, le temple de l'aube thaïlande"
+ },
+ {
+  "title": "Wat Benchamabophit",
+  "place": "Bangkok",
+  "country": "Thaïlande",
+  "href": "/fr/wat-benchamabophit/",
+  "q": "wat benchamabophit the marble temple bangkok thailand wat benchamabophit, the marble temple wat benchamabophit thaïlande"
+ },
+ {
+  "title": "Wat Traimit et le Bouddha d’or",
+  "place": "Bangkok",
+  "country": "Thaïlande",
+  "href": "/fr/wat-traimit-golden-buddha/",
+  "q": "wat traimit and the golden buddha bangkok thailand wat traimit and the golden buddha wat traimit et le bouddha d’or thaïlande"
+ },
+ {
+  "title": "Promenade à Yaowarat, dans le quartier chinois",
+  "place": "Bangkok",
+  "country": "Thaïlande",
+  "href": "/fr/yaowarat-chinatown-walk/",
+  "q": "yaowarat chinatown walk bangkok thailand yaowarat chinatown walk promenade à yaowarat, dans le quartier chinois thaïlande"
+ },
+ {
+  "title": "Wat Saket et la Montagne d'Or",
+  "place": "Bangkok",
+  "country": "Thaïlande",
+  "href": "/fr/wat-saket-golden-mount/",
+  "q": "wat saket and the golden mount bangkok thailand wat saket and the golden mount wat saket et la montagne d'or thaïlande"
+ },
+ {
+  "title": "Jim Thompson House",
+  "place": "Bangkok",
+  "country": "Thaïlande",
+  "href": "/fr/jim-thompson-house/",
+  "q": "jim thompson house bangkok thailand jim thompson house jim thompson house thaïlande"
+ },
+ {
+  "title": "Musée national de Bangkok",
+  "place": "Bangkok",
+  "country": "Thaïlande",
+  "href": "/fr/national-museum-bangkok/",
+  "q": "national museum bangkok bangkok thailand national museum bangkok musée national de bangkok thaïlande"
+ },
+ {
+  "title": "Wat Suthat et la Grande Balançoire",
+  "place": "Bangkok",
+  "country": "Thaïlande",
+  "href": "/fr/wat-suthat-giant-swing/",
+  "q": "wat suthat and the giant swing bangkok thailand wat suthat and the giant swing wat suthat et la grande balançoire thaïlande"
+ },
+ {
+  "title": "Promenade à Kudeejeen et à Santa Cruz",
+  "place": "Thonburi, Bangkok",
+  "country": "Thaïlande",
+  "href": "/fr/kudeejeen-santa-cruz-walk/",
+  "q": "kudeejeen and santa cruz walk thonburi thonburi bangkok thailand kudeejeen and santa cruz walk, thonburi promenade à kudeejeen et à santa cruz thaïlande"
+ },
+ {
+  "title": "Wat Mahathat, Ayutthaya",
+  "place": "Ayutthaya",
+  "country": "Thaïlande",
+  "href": "/fr/ayutthaya-wat-mahathat/",
+  "q": "wat mahathat ayutthaya ayutthaya thailand wat mahathat, ayutthaya wat mahathat, ayutthaya thaïlande"
+ },
+ {
+  "title": "Wat Phra Si Sanphet",
+  "place": "Ayutthaya",
+  "country": "Thaïlande",
+  "href": "/fr/ayutthaya-wat-phra-si-sanphet/",
+  "q": "wat phra si sanphet and the old royal palace grounds ayutthaya thailand wat phra si sanphet and the old royal palace grounds wat phra si sanphet thaïlande"
+ },
+ {
+  "title": "Wat Chaiwatthanaram",
+  "place": "Ayutthaya",
+  "country": "Thaïlande",
+  "href": "/fr/ayutthaya-wat-chaiwatthanaram/",
+  "q": "wat chaiwatthanaram ayutthaya thailand wat chaiwatthanaram wat chaiwatthanaram thaïlande"
+ },
+ {
+  "title": "Wat Yai Chai Mongkhon",
+  "place": "Ayutthaya",
+  "country": "Thaïlande",
+  "href": "/fr/ayutthaya-wat-yai-chai-mongkhon/",
+  "q": "wat yai chai mongkhon ayutthaya thailand wat yai chai mongkhon wat yai chai mongkhon thaïlande"
+ },
+ {
+  "title": "Wat Ratchaburana et Wat Phra Ram",
+  "place": "Ayutthaya",
+  "country": "Thaïlande",
+  "href": "/fr/ayutthaya-wat-ratchaburana-wat-phra-ram/",
+  "q": "wat ratchaburana and wat phra ram ayutthaya thailand wat ratchaburana and wat phra ram wat ratchaburana et wat phra ram thaïlande"
+ },
+ {
+  "title": "Bang Pa-In Palace",
+  "place": "Bang Pa-In",
+  "country": "Thaïlande",
+  "href": "/fr/bang-pa-in-palace/",
+  "q": "bang pa in royal palace bang pa in thailand bang pa-in royal palace bang pa-in palace thaïlande"
+ },
+ {
+  "title": "Parc historique de Sukhothai, zone centrale",
+  "place": "Sukhothai",
+  "country": "Thaïlande",
+  "href": "/fr/sukhothai-historical-park/",
+  "q": "sukhothai historical park the central zone sukhothai thailand sukhothai historical park, the central zone parc historique de sukhothai, zone centrale thaïlande"
+ },
+ {
+  "title": "Parc historique de Si Satchanalai",
+  "place": "Si Satchanalai",
+  "country": "Thaïlande",
+  "href": "/fr/si-satchanalai-historical-park/",
+  "q": "si satchanalai historical park si satchanalai thailand si satchanalai historical park parc historique de si satchanalai thaïlande"
+ },
+ {
+  "title": "Parc historique de Kamphaeng Phet",
+  "place": "Kamphaeng Phet",
+  "country": "Thaïlande",
+  "href": "/fr/kamphaeng-phet-historical-park/",
+  "q": "kamphaeng phet historical park kamphaeng phet thailand kamphaeng phet historical park parc historique de kamphaeng phet thaïlande"
+ },
+ {
+  "title": "Phra Prang Sam Yot et la vieille ville de Lopburi",
+  "place": "Lopburi",
+  "country": "Thaïlande",
+  "href": "/fr/phra-prang-sam-yot-lopburi/",
+  "q": "phra prang sam yot and the old town of lopburi lopburi thailand phra prang sam yot and the old town of lopburi phra prang sam yot et la vieille ville de lopburi thaïlande"
+ },
+ {
+  "title": "Phra Nakhon Khiri, le palais perché de Khao Wang",
+  "place": "Phetchaburi",
+  "country": "Thaïlande",
+  "href": "/fr/phra-nakhon-khiri-phetchaburi/",
+  "q": "phra nakhon khiri the khao wang hilltop palace phetchaburi thailand phra nakhon khiri, the khao wang hilltop palace phra nakhon khiri, le palais perché de khao wang thaïlande"
+ },
+ {
+  "title": "Phraya Nakhon Cave et le pavillon Kuha Karuhat",
+  "place": "Khao Sam Roi Yot",
+  "country": "Thaïlande",
+  "href": "/fr/phraya-nakhon-cave/",
+  "q": "phraya nakhon cave and the kuha karuhat pavilion khao sam roi yot thailand phraya nakhon cave and the kuha karuhat pavilion phraya nakhon cave et le pavillon kuha karuhat thaïlande"
+ },
+ {
+  "title": "Sanctuaire de la Vérité, Pattaya",
+  "place": "Pattaya",
+  "country": "Thaïlande",
+  "href": "/fr/sanctuary-of-truth-pattaya/",
+  "q": "sanctuary of truth pattaya pattaya thailand sanctuary of truth, pattaya sanctuaire de la vérité, pattaya thaïlande"
+ },
+ {
+  "title": "Wat Phra That Doi Suthep",
+  "place": "Chiang Mai",
+  "country": "Thaïlande",
+  "href": "/fr/wat-phra-that-doi-suthep/",
+  "q": "wat phra that doi suthep chiang mai thailand wat phra that doi suthep wat phra that doi suthep thaïlande"
+ },
+ {
+  "title": "Wat Chedi Luang",
+  "place": "Chiang Mai",
+  "country": "Thaïlande",
+  "href": "/fr/wat-chedi-luang/",
+  "q": "wat chedi luang chiang mai thailand wat chedi luang wat chedi luang thaïlande"
+ },
+ {
+  "title": "Wat Phra Singh",
+  "place": "Chiang Mai",
+  "country": "Thaïlande",
+  "href": "/fr/wat-phra-singh/",
+  "q": "wat phra singh chiang mai thailand wat phra singh wat phra singh thaïlande"
+ },
+ {
+  "title": "Promenade dans la vieille ville de Chiang Mai",
+  "place": "Chiang Mai",
+  "country": "Thaïlande",
+  "href": "/fr/chiang-mai-old-city-walk/",
+  "q": "chiang mai old city walk chiang mai thailand chiang mai old city walk promenade dans la vieille ville de chiang mai thaïlande"
+ },
+ {
+  "title": "Wat Rong Khun, le Temple Blanc",
+  "place": "Chiang Rai",
+  "country": "Thaïlande",
+  "href": "/fr/wat-rong-khun-white-temple/",
+  "q": "wat rong khun the white temple chiang rai thailand wat rong khun, the white temple wat rong khun, le temple blanc thaïlande"
+ },
+ {
+  "title": "Wat Rong Suea Ten, le Temple Bleu",
+  "place": "Chiang Rai",
+  "country": "Thaïlande",
+  "href": "/fr/wat-rong-suea-ten-blue-temple/",
+  "q": "wat rong suea ten the blue temple chiang rai thailand wat rong suea ten, the blue temple wat rong suea ten, le temple bleu thaïlande"
+ },
+ {
+  "title": "Baan Dam Museum, la Maison Noire",
+  "place": "Chiang Rai",
+  "country": "Thaïlande",
+  "href": "/fr/baan-dam-museum/",
+  "q": "baan dam museum the black house chiang rai thailand baan dam museum, the black house baan dam museum, la maison noire thaïlande"
+ },
+ {
+  "title": "Wat Phra That Lampang Luang",
+  "place": "Lampang",
+  "country": "Thaïlande",
+  "href": "/fr/wat-phra-that-lampang-luang/",
+  "q": "wat phra that lampang luang lampang thailand wat phra that lampang luang wat phra that lampang luang thaïlande"
+ },
+ {
+  "title": "Le pont de la rivière Kwaï et le chemin de fer de la Mort",
+  "place": "Kanchanaburi",
+  "country": "Thaïlande",
+  "href": "/fr/bridge-river-kwai-death-railway/",
+  "q": "bridge over the river kwai and the death railway kanchanaburi thailand bridge over the river kwai and the death railway le pont de la rivière kwaï et le chemin de fer de la mort thaïlande"
+ },
+ {
+  "title": "Hellfire Pass",
+  "place": "Kanchanaburi",
+  "country": "Thaïlande",
+  "href": "/fr/hellfire-pass/",
+  "q": "hellfire pass kanchanaburi thailand hellfire pass hellfire pass thaïlande"
+ },
+ {
+  "title": "Cimetière militaire de Kanchanaburi",
+  "place": "Kanchanaburi",
+  "country": "Thaïlande",
+  "href": "/fr/kanchanaburi-war-cemetery/",
+  "q": "kanchanaburi war cemetery kanchanaburi thailand kanchanaburi war cemetery cimetière militaire de kanchanaburi thaïlande"
+ },
+ {
+  "title": "Parc national d’Erawan et cascades",
+  "place": "Kanchanaburi",
+  "country": "Thaïlande",
+  "href": "/fr/erawan-national-park-falls/",
+  "q": "erawan national park and falls kanchanaburi thailand erawan national park and falls parc national d’erawan et cascades thaïlande"
+ },
+ {
+  "title": "Parc historique de Phanom Rung",
+  "place": "Buriram",
+  "country": "Thaïlande",
+  "href": "/fr/phanom-rung-historical-park/",
+  "q": "phanom rung historical park buriram thailand phanom rung historical park parc historique de phanom rung thaïlande"
+ },
+ {
+  "title": "Parc historique de Phimai",
+  "place": "Phimai",
+  "country": "Thaïlande",
+  "href": "/fr/phimai-historical-park/",
+  "q": "phimai historical park phimai thailand phimai historical park parc historique de phimai thaïlande"
+ },
+ {
+  "title": "Ban Chiang National Museum et site archéologique",
+  "place": "Udon Thani",
+  "country": "Thaïlande",
+  "href": "/fr/ban-chiang-national-museum/",
+  "q": "ban chiang national museum and archaeological site udon thani thailand ban chiang national museum and archaeological site ban chiang national museum et site archéologique thaïlande"
+ },
+ {
+  "title": "Baie de Phang Nga et Khao Phing Kan (James Bond Island)",
+  "place": "Phang Nga Bay",
+  "country": "Thaïlande",
+  "href": "/fr/phang-nga-bay-james-bond-island/",
+  "q": "phang nga bay and khao phing kan james bond island phang nga bay thailand phang nga bay and khao phing kan (james bond island) baie de phang nga et khao phing kan (james bond island) thaïlande"
+ },
+ {
+  "title": "Le Grand Bouddha de Phuket",
+  "place": "Phuket",
+  "country": "Thaïlande",
+  "href": "/fr/big-buddha-phuket/",
+  "q": "big buddha phuket phuket thailand big buddha phuket le grand bouddha de phuket thaïlande"
+ },
+ {
+  "title": "Promenade dans le vieux Phuket",
+  "place": "Phuket",
+  "country": "Thaïlande",
+  "href": "/fr/phuket-old-town-walk/",
+  "q": "phuket old town walk phuket thailand phuket old town walk promenade dans le vieux phuket thaïlande"
+ },
+ {
+  "title": "Wat Chalong",
+  "place": "Phuket",
+  "country": "Thaïlande",
+  "href": "/fr/wat-chalong/",
+  "q": "wat chalong phuket thailand wat chalong wat chalong thaïlande"
+ },
+ {
+  "title": "Temple de la grotte du Tigre à Krabi",
+  "place": "Krabi",
+  "country": "Thaïlande",
+  "href": "/fr/tiger-cave-temple-krabi/",
+  "q": "tiger cave temple wat tham suea krabi thailand tiger cave temple (wat tham suea) temple de la grotte du tigre à krabi thaïlande"
+ },
+ {
+  "title": "Promenade à Railay et à Phra Nang Cave Beach",
+  "place": "Railay, Krabi",
+  "country": "Thaïlande",
+  "href": "/fr/railay-phra-nang-walk/",
+  "q": "railay and phra nang cave beach walk railay krabi thailand railay and phra nang cave beach walk promenade à railay et à phra nang cave beach thaïlande"
+ },
+ {
+  "title": "Baie de Maya, Phi Phi Leh",
+  "place": "Phi Phi Leh",
+  "country": "Thaïlande",
+  "href": "/fr/maya-bay-phi-phi-leh/",
+  "q": "maya bay phi phi leh phi phi leh thailand maya bay, phi phi leh baie de maya, phi phi leh thaïlande"
+ },
+ {
+  "title": "Wat Phra Yai et le Grand Bouddha",
+  "place": "Koh Samui",
+  "country": "Thaïlande",
+  "href": "/fr/wat-phra-yai-big-buddha-koh-samui/",
+  "q": "wat phra yai the big buddha koh samui koh samui thailand wat phra yai, the big buddha, koh samui wat phra yai et le grand bouddha thaïlande"
+ },
+ {
+  "title": "Au belvédère du parc national marin Mu Ko Ang Thong",
+  "place": "Koh Samui",
+  "country": "Thaïlande",
+  "href": "/fr/ang-thong-marine-park-viewpoint/",
+  "q": "ang thong national marine park the pha jun viewpoint and emerald lake koh samui thailand ang thong national marine park, the pha jun viewpoint and emerald lake au belvédère du parc national marin mu ko ang thong thaïlande"
+ },
+ {
+  "title": "Wat Phra Mahathat Woramahawihan",
+  "place": "Nakhon Si Thammarat",
+  "country": "Thaïlande",
+  "href": "/fr/wat-phra-mahathat-nakhon-si-thammarat/",
+  "q": "wat phra mahathat woramahawihan nakhon si thammarat nakhon si thammarat thailand wat phra mahathat woramahawihan, nakhon si thammarat wat phra mahathat woramahawihan thaïlande"
  }
 ];

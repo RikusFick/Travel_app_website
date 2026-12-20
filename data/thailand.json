@@ -1,0 +1,786 @@
+[
+  {
+    "id": "grand-palace-wat-phra-kaew",
+    "title": "The Grand Palace and Wat Phra Kaew",
+    "place": "Bangkok",
+    "region": "thailand-bangkok",
+    "stops": 7,
+    "minutes": 13,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "wat-pho",
+    "title": "Wat Pho, the Temple of the Reclining Buddha",
+    "place": "Bangkok",
+    "region": "thailand-bangkok",
+    "stops": 7,
+    "minutes": 10,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "wat-arun",
+    "title": "Wat Arun, the Temple of Dawn",
+    "place": "Bangkok",
+    "region": "thailand-bangkok",
+    "stops": 7,
+    "minutes": 14,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "wat-benchamabophit",
+    "title": "Wat Benchamabophit, the Marble Temple",
+    "place": "Bangkok",
+    "region": "thailand-bangkok",
+    "stops": 7,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "wat-traimit-golden-buddha",
+    "title": "Wat Traimit and the Golden Buddha",
+    "place": "Bangkok",
+    "region": "thailand-bangkok",
+    "stops": 4,
+    "minutes": 4,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "yaowarat-chinatown-walk",
+    "title": "Yaowarat Chinatown walk",
+    "place": "Bangkok",
+    "region": "thailand-bangkok",
+    "stops": 7,
+    "minutes": 6,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  },
+  {
+    "id": "wat-saket-golden-mount",
+    "title": "Wat Saket and the Golden Mount",
+    "place": "Bangkok",
+    "region": "thailand-bangkok",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "jim-thompson-house",
+    "title": "Jim Thompson House",
+    "place": "Bangkok",
+    "region": "thailand-bangkok",
+    "stops": 7,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "national-museum-bangkok",
+    "title": "National Museum Bangkok",
+    "place": "Bangkok",
+    "region": "thailand-bangkok",
+    "stops": 7,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "wat-suthat-giant-swing",
+    "title": "Wat Suthat and the Giant Swing",
+    "place": "Bangkok",
+    "region": "thailand-bangkok",
+    "stops": 7,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "kudeejeen-santa-cruz-walk",
+    "title": "Kudeejeen and Santa Cruz walk, Thonburi",
+    "place": "Thonburi, Bangkok",
+    "region": "thailand-bangkok",
+    "stops": 5,
+    "minutes": 4,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "ayutthaya-wat-mahathat",
+    "title": "Wat Mahathat, Ayutthaya",
+    "place": "Ayutthaya",
+    "region": "thailand-ayutthaya",
+    "stops": 6,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "ayutthaya-wat-phra-si-sanphet",
+    "title": "Wat Phra Si Sanphet and the old royal palace grounds",
+    "place": "Ayutthaya",
+    "region": "thailand-ayutthaya",
+    "stops": 7,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "ayutthaya-wat-chaiwatthanaram",
+    "title": "Wat Chaiwatthanaram",
+    "place": "Ayutthaya",
+    "region": "thailand-ayutthaya",
+    "stops": 7,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "ayutthaya-wat-yai-chai-mongkhon",
+    "title": "Wat Yai Chai Mongkhon",
+    "place": "Ayutthaya",
+    "region": "thailand-ayutthaya",
+    "stops": 7,
+    "minutes": 6,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "ayutthaya-wat-ratchaburana-wat-phra-ram",
+    "title": "Wat Ratchaburana and Wat Phra Ram",
+    "place": "Ayutthaya",
+    "region": "thailand-ayutthaya",
+    "stops": 7,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "bang-pa-in-palace",
+    "title": "Bang Pa-In Royal Palace",
+    "place": "Bang Pa-In",
+    "region": "thailand-ayutthaya",
+    "stops": 7,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "sukhothai-historical-park",
+    "title": "Sukhothai Historical Park, the central zone",
+    "place": "Sukhothai",
+    "region": "thailand-central",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "si-satchanalai-historical-park",
+    "title": "Si Satchanalai Historical Park",
+    "place": "Si Satchanalai",
+    "region": "thailand-central",
+    "stops": 7,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "kamphaeng-phet-historical-park",
+    "title": "Kamphaeng Phet Historical Park",
+    "place": "Kamphaeng Phet",
+    "region": "thailand-central",
+    "stops": 7,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "phra-prang-sam-yot-lopburi",
+    "title": "Phra Prang Sam Yot and the old town of Lopburi",
+    "place": "Lopburi",
+    "region": "thailand-central",
+    "stops": 5,
+    "minutes": 4,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "phra-nakhon-khiri-phetchaburi",
+    "title": "Phra Nakhon Khiri, the Khao Wang hilltop palace",
+    "place": "Phetchaburi",
+    "region": "thailand-central",
+    "stops": 5,
+    "minutes": 4,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "phraya-nakhon-cave",
+    "title": "Phraya Nakhon Cave and the Kuha Karuhat Pavilion",
+    "place": "Khao Sam Roi Yot",
+    "region": "thailand-central",
+    "stops": 4,
+    "minutes": 4,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "sanctuary-of-truth-pattaya",
+    "title": "Sanctuary of Truth, Pattaya",
+    "place": "Pattaya",
+    "region": "thailand-central",
+    "stops": 7,
+    "minutes": 5,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "wat-phra-that-doi-suthep",
+    "title": "Wat Phra That Doi Suthep",
+    "place": "Chiang Mai",
+    "region": "thailand-north",
+    "stops": 7,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "wat-chedi-luang",
+    "title": "Wat Chedi Luang",
+    "place": "Chiang Mai",
+    "region": "thailand-north",
+    "stops": 7,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "wat-phra-singh",
+    "title": "Wat Phra Singh",
+    "place": "Chiang Mai",
+    "region": "thailand-north",
+    "stops": 7,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "chiang-mai-old-city-walk",
+    "title": "Chiang Mai old city walk",
+    "place": "Chiang Mai",
+    "region": "thailand-north",
+    "stops": 7,
+    "minutes": 9,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  },
+  {
+    "id": "wat-rong-khun-white-temple",
+    "title": "Wat Rong Khun, the White Temple",
+    "place": "Chiang Rai",
+    "region": "thailand-north",
+    "stops": 6,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "wat-rong-suea-ten-blue-temple",
+    "title": "Wat Rong Suea Ten, the Blue Temple",
+    "place": "Chiang Rai",
+    "region": "thailand-north",
+    "stops": 2,
+    "minutes": 3,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "baan-dam-museum",
+    "title": "Baan Dam Museum, the Black House",
+    "place": "Chiang Rai",
+    "region": "thailand-north",
+    "stops": 3,
+    "minutes": 2,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "wat-phra-that-lampang-luang",
+    "title": "Wat Phra That Lampang Luang",
+    "place": "Lampang",
+    "region": "thailand-north",
+    "stops": 7,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "bridge-river-kwai-death-railway",
+    "title": "Bridge over the River Kwai and the Death Railway",
+    "place": "Kanchanaburi",
+    "region": "thailand-kanchanaburi",
+    "stops": 7,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "hellfire-pass",
+    "title": "Hellfire Pass",
+    "place": "Kanchanaburi",
+    "region": "thailand-kanchanaburi",
+    "stops": 7,
+    "minutes": 9,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  },
+  {
+    "id": "kanchanaburi-war-cemetery",
+    "title": "Kanchanaburi War Cemetery",
+    "place": "Kanchanaburi",
+    "region": "thailand-kanchanaburi",
+    "stops": 7,
+    "minutes": 8,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  },
+  {
+    "id": "erawan-national-park-falls",
+    "title": "Erawan National Park and falls",
+    "place": "Kanchanaburi",
+    "region": "thailand-kanchanaburi",
+    "stops": 6,
+    "minutes": 5,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "phanom-rung-historical-park",
+    "title": "Phanom Rung Historical Park",
+    "place": "Buriram",
+    "region": "thailand-northeast",
+    "stops": 7,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "phimai-historical-park",
+    "title": "Phimai Historical Park",
+    "place": "Phimai",
+    "region": "thailand-northeast",
+    "stops": 7,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "ban-chiang-national-museum",
+    "title": "Ban Chiang National Museum and archaeological site",
+    "place": "Udon Thani",
+    "region": "thailand-northeast",
+    "stops": 7,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "phang-nga-bay-james-bond-island",
+    "title": "Phang Nga Bay and Khao Phing Kan (James Bond Island)",
+    "place": "Phang Nga Bay",
+    "region": "thailand-south",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "big-buddha-phuket",
+    "title": "Big Buddha Phuket",
+    "place": "Phuket",
+    "region": "thailand-south",
+    "stops": 3,
+    "minutes": 2,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "phuket-old-town-walk",
+    "title": "Phuket Old Town walk",
+    "place": "Phuket",
+    "region": "thailand-south",
+    "stops": 4,
+    "minutes": 3,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  },
+  {
+    "id": "wat-chalong",
+    "title": "Wat Chalong",
+    "place": "Phuket",
+    "region": "thailand-south",
+    "stops": 7,
+    "minutes": 12,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "tiger-cave-temple-krabi",
+    "title": "Tiger Cave Temple (Wat Tham Suea)",
+    "place": "Krabi",
+    "region": "thailand-south",
+    "stops": 3,
+    "minutes": 2,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  },
+  {
+    "id": "railay-phra-nang-walk",
+    "title": "Railay and Phra Nang Cave Beach walk",
+    "place": "Railay, Krabi",
+    "region": "thailand-south",
+    "stops": 3,
+    "minutes": 2,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  },
+  {
+    "id": "maya-bay-phi-phi-leh",
+    "title": "Maya Bay, Phi Phi Leh",
+    "place": "Phi Phi Leh",
+    "region": "thailand-south",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "wat-phra-yai-big-buddha-koh-samui",
+    "title": "Wat Phra Yai, the Big Buddha, Koh Samui",
+    "place": "Koh Samui",
+    "region": "thailand-south",
+    "stops": 2,
+    "minutes": 2,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  },
+  {
+    "id": "ang-thong-marine-park-viewpoint",
+    "title": "Ang Thong National Marine Park, the Pha Jun viewpoint and Emerald Lake",
+    "place": "Koh Samui",
+    "region": "thailand-south",
+    "stops": 6,
+    "minutes": 5,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "wat-phra-mahathat-nakhon-si-thammarat",
+    "title": "Wat Phra Mahathat Woramahawihan, Nakhon Si Thammarat",
+    "place": "Nakhon Si Thammarat",
+    "region": "thailand-south",
+    "stops": 7,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  }
+]
