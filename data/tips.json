@@ -789,6 +789,37 @@
         "baptism-site",
         "dead-sea"
       ]
+    },
+    {
+      "id": "garden-route",
+      "href": "/tips/garden-route/",
+      "title": "The Garden Route: Knysna, Tsitsikamma and Addo",
+      "teaser": "The Knysna Heads and lagoon, the forest coast of Tsitsikamma, Addo Elephant National Park, and the Cango Caves near Oudtshoorn.",
+      "country": "South Africa",
+      "image": "/img/guides/knysna.jpg",
+      "imageAlt": "Knysna Heads at the mouth of the lagoon",
+      "guides": [
+        "knysna",
+        "tsitsikamma-storms-river",
+        "addo-elephant-park",
+        "cango-caves-oudtshoorn"
+      ]
+    },
+    {
+      "id": "chengdu",
+      "href": "/tips/chengdu/",
+      "title": "Pandas, a giant Buddha and old canals around Chengdu",
+      "teaser": "Giant pandas at the Chengdu Panda Base, the Leshan Giant Buddha, Dujiangyan’s irrigation works, Mount Emei and the Sanxingdui Museum.",
+      "country": "China",
+      "image": "/img/guides/chengdu-panda-base.jpg",
+      "imageAlt": "A giant panda at the Chengdu research base",
+      "guides": [
+        "chengdu-panda-base",
+        "leshan-giant-buddha",
+        "dujiangyan",
+        "emei-shan",
+        "sanxingdui"
+      ]
     }
   ]
 }
