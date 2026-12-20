@@ -4374,5 +4374,348 @@ window.EARWISE_ATTRACTIONS = [
   "country": "中国",
   "href": "/ja/kowloon-streets/",
   "q": "kowloon street markets hong kong china kowloon street markets 九龍の市場 中国"
+ },
+ {
+  "title": "王宮とワット・プラケオ",
+  "place": "Bangkok",
+  "country": "タイ",
+  "href": "/ja/grand-palace-wat-phra-kaew/",
+  "q": "the grand palace and wat phra kaew bangkok thailand the grand palace and wat phra kaew 王宮とワット・プラケオ タイ"
+ },
+ {
+  "title": "涅槃仏の寺ワット・ポー",
+  "place": "Bangkok",
+  "country": "タイ",
+  "href": "/ja/wat-pho/",
+  "q": "wat pho the temple of the reclining buddha bangkok thailand wat pho, the temple of the reclining buddha 涅槃仏の寺ワット・ポー タイ"
+ },
+ {
+  "title": "暁の寺ワット・アルン",
+  "place": "Bangkok",
+  "country": "タイ",
+  "href": "/ja/wat-arun/",
+  "q": "wat arun the temple of dawn bangkok thailand wat arun, the temple of dawn 暁の寺ワット・アルン タイ"
+ },
+ {
+  "title": "ワット・ベンチャマーボピット",
+  "place": "Bangkok",
+  "country": "タイ",
+  "href": "/ja/wat-benchamabophit/",
+  "q": "wat benchamabophit the marble temple bangkok thailand wat benchamabophit, the marble temple ワット・ベンチャマーボピット タイ"
+ },
+ {
+  "title": "ワット・トライミットと黄金仏",
+  "place": "Bangkok",
+  "country": "タイ",
+  "href": "/ja/wat-traimit-golden-buddha/",
+  "q": "wat traimit and the golden buddha bangkok thailand wat traimit and the golden buddha ワット・トライミットと黄金仏 タイ"
+ },
+ {
+  "title": "ヤワラート中華街さんぽ",
+  "place": "Bangkok",
+  "country": "タイ",
+  "href": "/ja/yaowarat-chinatown-walk/",
+  "q": "yaowarat chinatown walk bangkok thailand yaowarat chinatown walk ヤワラート中華街さんぽ タイ"
+ },
+ {
+  "title": "ワット・サケートと黄金の丘",
+  "place": "Bangkok",
+  "country": "タイ",
+  "href": "/ja/wat-saket-golden-mount/",
+  "q": "wat saket and the golden mount bangkok thailand wat saket and the golden mount ワット・サケートと黄金の丘 タイ"
+ },
+ {
+  "title": "ジム・トンプソンの家",
+  "place": "Bangkok",
+  "country": "タイ",
+  "href": "/ja/jim-thompson-house/",
+  "q": "jim thompson house bangkok thailand jim thompson house ジム・トンプソンの家 タイ"
+ },
+ {
+  "title": "バンコク国立博物館",
+  "place": "Bangkok",
+  "country": "タイ",
+  "href": "/ja/national-museum-bangkok/",
+  "q": "national museum bangkok bangkok thailand national museum bangkok バンコク国立博物館 タイ"
+ },
+ {
+  "title": "ワット・スタットと巨大ブランコ",
+  "place": "Bangkok",
+  "country": "タイ",
+  "href": "/ja/wat-suthat-giant-swing/",
+  "q": "wat suthat and the giant swing bangkok thailand wat suthat and the giant swing ワット・スタットと巨大ブランコ タイ"
+ },
+ {
+  "title": "クディーチーンとサンタ・クルス教会散策",
+  "place": "Thonburi, Bangkok",
+  "country": "タイ",
+  "href": "/ja/kudeejeen-santa-cruz-walk/",
+  "q": "kudeejeen and santa cruz walk thonburi thonburi bangkok thailand kudeejeen and santa cruz walk, thonburi クディーチーンとサンタ・クルス教会散策 タイ"
+ },
+ {
+  "title": "アユタヤのワット・マハタート",
+  "place": "Ayutthaya",
+  "country": "タイ",
+  "href": "/ja/ayutthaya-wat-mahathat/",
+  "q": "wat mahathat ayutthaya ayutthaya thailand wat mahathat, ayutthaya アユタヤのワット・マハタート タイ"
+ },
+ {
+  "title": "ワット・プラシーサンペット",
+  "place": "Ayutthaya",
+  "country": "タイ",
+  "href": "/ja/ayutthaya-wat-phra-si-sanphet/",
+  "q": "wat phra si sanphet and the old royal palace grounds ayutthaya thailand wat phra si sanphet and the old royal palace grounds ワット・プラシーサンペット タイ"
+ },
+ {
+  "title": "ワット・チャイワッタナーラーム",
+  "place": "Ayutthaya",
+  "country": "タイ",
+  "href": "/ja/ayutthaya-wat-chaiwatthanaram/",
+  "q": "wat chaiwatthanaram ayutthaya thailand wat chaiwatthanaram ワット・チャイワッタナーラーム タイ"
+ },
+ {
+  "title": "ワット・ヤイ・チャイモンコン",
+  "place": "Ayutthaya",
+  "country": "タイ",
+  "href": "/ja/ayutthaya-wat-yai-chai-mongkhon/",
+  "q": "wat yai chai mongkhon ayutthaya thailand wat yai chai mongkhon ワット・ヤイ・チャイモンコン タイ"
+ },
+ {
+  "title": "ワット・ラーチャブラナとワット・プララーム",
+  "place": "Ayutthaya",
+  "country": "タイ",
+  "href": "/ja/ayutthaya-wat-ratchaburana-wat-phra-ram/",
+  "q": "wat ratchaburana and wat phra ram ayutthaya thailand wat ratchaburana and wat phra ram ワット・ラーチャブラナとワット・プララーム タイ"
+ },
+ {
+  "title": "バンパイン宮殿",
+  "place": "Bang Pa-In",
+  "country": "タイ",
+  "href": "/ja/bang-pa-in-palace/",
+  "q": "bang pa in royal palace bang pa in thailand bang pa-in royal palace バンパイン宮殿 タイ"
+ },
+ {
+  "title": "スコータイ歴史公園中央地区",
+  "place": "Sukhothai",
+  "country": "タイ",
+  "href": "/ja/sukhothai-historical-park/",
+  "q": "sukhothai historical park the central zone sukhothai thailand sukhothai historical park, the central zone スコータイ歴史公園中央地区 タイ"
+ },
+ {
+  "title": "シーサッチャナーライ歴史公園",
+  "place": "Si Satchanalai",
+  "country": "タイ",
+  "href": "/ja/si-satchanalai-historical-park/",
+  "q": "si satchanalai historical park si satchanalai thailand si satchanalai historical park シーサッチャナーライ歴史公園 タイ"
+ },
+ {
+  "title": "カムペーンペット歴史公園",
+  "place": "Kamphaeng Phet",
+  "country": "タイ",
+  "href": "/ja/kamphaeng-phet-historical-park/",
+  "q": "kamphaeng phet historical park kamphaeng phet thailand kamphaeng phet historical park カムペーンペット歴史公園 タイ"
+ },
+ {
+  "title": "プラ・プラン・サム・ヨートとロッブリー旧市街",
+  "place": "Lopburi",
+  "country": "タイ",
+  "href": "/ja/phra-prang-sam-yot-lopburi/",
+  "q": "phra prang sam yot and the old town of lopburi lopburi thailand phra prang sam yot and the old town of lopburi プラ・プラン・サム・ヨートとロッブリー旧市街 タイ"
+ },
+ {
+  "title": "プラナコーンキーリー、カオワンの丘の宮殿",
+  "place": "Phetchaburi",
+  "country": "タイ",
+  "href": "/ja/phra-nakhon-khiri-phetchaburi/",
+  "q": "phra nakhon khiri the khao wang hilltop palace phetchaburi thailand phra nakhon khiri, the khao wang hilltop palace プラナコーンキーリー、カオワンの丘の宮殿 タイ"
+ },
+ {
+  "title": "プラヤーナコーン洞窟とクーハーカルハットの東屋",
+  "place": "Khao Sam Roi Yot",
+  "country": "タイ",
+  "href": "/ja/phraya-nakhon-cave/",
+  "q": "phraya nakhon cave and the kuha karuhat pavilion khao sam roi yot thailand phraya nakhon cave and the kuha karuhat pavilion プラヤーナコーン洞窟とクーハーカルハットの東屋 タイ"
+ },
+ {
+  "title": "サンクチュアリー・オブ・トゥルース、パタヤ",
+  "place": "Pattaya",
+  "country": "タイ",
+  "href": "/ja/sanctuary-of-truth-pattaya/",
+  "q": "sanctuary of truth pattaya pattaya thailand sanctuary of truth, pattaya サンクチュアリー・オブ・トゥルース、パタヤ タイ"
+ },
+ {
+  "title": "ワット・プラタート・ドイステープ",
+  "place": "Chiang Mai",
+  "country": "タイ",
+  "href": "/ja/wat-phra-that-doi-suthep/",
+  "q": "wat phra that doi suthep chiang mai thailand wat phra that doi suthep ワット・プラタート・ドイステープ タイ"
+ },
+ {
+  "title": "ワット・チェーディー・ルアン",
+  "place": "Chiang Mai",
+  "country": "タイ",
+  "href": "/ja/wat-chedi-luang/",
+  "q": "wat chedi luang chiang mai thailand wat chedi luang ワット・チェーディー・ルアン タイ"
+ },
+ {
+  "title": "ワット・プラシン",
+  "place": "Chiang Mai",
+  "country": "タイ",
+  "href": "/ja/wat-phra-singh/",
+  "q": "wat phra singh chiang mai thailand wat phra singh ワット・プラシン タイ"
+ },
+ {
+  "title": "チェンマイ旧市街さんぽ",
+  "place": "Chiang Mai",
+  "country": "タイ",
+  "href": "/ja/chiang-mai-old-city-walk/",
+  "q": "chiang mai old city walk chiang mai thailand chiang mai old city walk チェンマイ旧市街さんぽ タイ"
+ },
+ {
+  "title": "ホワイトテンプル、ワット・ロンクン",
+  "place": "Chiang Rai",
+  "country": "タイ",
+  "href": "/ja/wat-rong-khun-white-temple/",
+  "q": "wat rong khun the white temple chiang rai thailand wat rong khun, the white temple ホワイトテンプル、ワット・ロンクン タイ"
+ },
+ {
+  "title": "ワット・ローン・スア・テン、ブルーテンプル",
+  "place": "Chiang Rai",
+  "country": "タイ",
+  "href": "/ja/wat-rong-suea-ten-blue-temple/",
+  "q": "wat rong suea ten the blue temple chiang rai thailand wat rong suea ten, the blue temple ワット・ローン・スア・テン、ブルーテンプル タイ"
+ },
+ {
+  "title": "バーンダム博物館、黒い家",
+  "place": "Chiang Rai",
+  "country": "タイ",
+  "href": "/ja/baan-dam-museum/",
+  "q": "baan dam museum the black house chiang rai thailand baan dam museum, the black house バーンダム博物館、黒い家 タイ"
+ },
+ {
+  "title": "ワット・プラタート・ラムパーンルアン",
+  "place": "Lampang",
+  "country": "タイ",
+  "href": "/ja/wat-phra-that-lampang-luang/",
+  "q": "wat phra that lampang luang lampang thailand wat phra that lampang luang ワット・プラタート・ラムパーンルアン タイ"
+ },
+ {
+  "title": "クワイ川鉄橋と泰緬鉄道",
+  "place": "Kanchanaburi",
+  "country": "タイ",
+  "href": "/ja/bridge-river-kwai-death-railway/",
+  "q": "bridge over the river kwai and the death railway kanchanaburi thailand bridge over the river kwai and the death railway クワイ川鉄橋と泰緬鉄道 タイ"
+ },
+ {
+  "title": "ヘルファイア・パス",
+  "place": "Kanchanaburi",
+  "country": "タイ",
+  "href": "/ja/hellfire-pass/",
+  "q": "hellfire pass kanchanaburi thailand hellfire pass ヘルファイア・パス タイ"
+ },
+ {
+  "title": "カンチャナブリー戦争墓地",
+  "place": "Kanchanaburi",
+  "country": "タイ",
+  "href": "/ja/kanchanaburi-war-cemetery/",
+  "q": "kanchanaburi war cemetery kanchanaburi thailand kanchanaburi war cemetery カンチャナブリー戦争墓地 タイ"
+ },
+ {
+  "title": "エラワン国立公園と滝",
+  "place": "Kanchanaburi",
+  "country": "タイ",
+  "href": "/ja/erawan-national-park-falls/",
+  "q": "erawan national park and falls kanchanaburi thailand erawan national park and falls エラワン国立公園と滝 タイ"
+ },
+ {
+  "title": "パノムルン歴史公園",
+  "place": "Buriram",
+  "country": "タイ",
+  "href": "/ja/phanom-rung-historical-park/",
+  "q": "phanom rung historical park buriram thailand phanom rung historical park パノムルン歴史公園 タイ"
+ },
+ {
+  "title": "ピマーイ歴史公園",
+  "place": "Phimai",
+  "country": "タイ",
+  "href": "/ja/phimai-historical-park/",
+  "q": "phimai historical park phimai thailand phimai historical park ピマーイ歴史公園 タイ"
+ },
+ {
+  "title": "バーンチエン国立博物館と遺跡",
+  "place": "Udon Thani",
+  "country": "タイ",
+  "href": "/ja/ban-chiang-national-museum/",
+  "q": "ban chiang national museum and archaeological site udon thani thailand ban chiang national museum and archaeological site バーンチエン国立博物館と遺跡 タイ"
+ },
+ {
+  "title": "パンガー湾とカオ・ピンガン（ジェームズ・ボンド島）",
+  "place": "Phang Nga Bay",
+  "country": "タイ",
+  "href": "/ja/phang-nga-bay-james-bond-island/",
+  "q": "phang nga bay and khao phing kan james bond island phang nga bay thailand phang nga bay and khao phing kan (james bond island) パンガー湾とカオ・ピンガン（ジェームズ・ボンド島） タイ"
+ },
+ {
+  "title": "プーケットのビッグブッダ",
+  "place": "Phuket",
+  "country": "タイ",
+  "href": "/ja/big-buddha-phuket/",
+  "q": "big buddha phuket phuket thailand big buddha phuket プーケットのビッグブッダ タイ"
+ },
+ {
+  "title": "プーケット旧市街さんぽ",
+  "place": "Phuket",
+  "country": "タイ",
+  "href": "/ja/phuket-old-town-walk/",
+  "q": "phuket old town walk phuket thailand phuket old town walk プーケット旧市街さんぽ タイ"
+ },
+ {
+  "title": "ワット・チャロン",
+  "place": "Phuket",
+  "country": "タイ",
+  "href": "/ja/wat-chalong/",
+  "q": "wat chalong phuket thailand wat chalong ワット・チャロン タイ"
+ },
+ {
+  "title": "クラビのタイガーケーブ寺院",
+  "place": "Krabi",
+  "country": "タイ",
+  "href": "/ja/tiger-cave-temple-krabi/",
+  "q": "tiger cave temple wat tham suea krabi thailand tiger cave temple (wat tham suea) クラビのタイガーケーブ寺院 タイ"
+ },
+ {
+  "title": "ライレイとプラナン洞窟ビーチ散策",
+  "place": "Railay, Krabi",
+  "country": "タイ",
+  "href": "/ja/railay-phra-nang-walk/",
+  "q": "railay and phra nang cave beach walk railay krabi thailand railay and phra nang cave beach walk ライレイとプラナン洞窟ビーチ散策 タイ"
+ },
+ {
+  "title": "ピーピーレーのマヤ湾",
+  "place": "Phi Phi Leh",
+  "country": "タイ",
+  "href": "/ja/maya-bay-phi-phi-leh/",
+  "q": "maya bay phi phi leh phi phi leh thailand maya bay, phi phi leh ピーピーレーのマヤ湾 タイ"
+ },
+ {
+  "title": "ワット・プラヤイとビッグブッダ",
+  "place": "Koh Samui",
+  "country": "タイ",
+  "href": "/ja/wat-phra-yai-big-buddha-koh-samui/",
+  "q": "wat phra yai the big buddha koh samui koh samui thailand wat phra yai, the big buddha, koh samui ワット・プラヤイとビッグブッダ タイ"
+ },
+ {
+  "title": "ムーコ・アンートン海洋国立公園の展望台",
+  "place": "Koh Samui",
+  "country": "タイ",
+  "href": "/ja/ang-thong-marine-park-viewpoint/",
+  "q": "ang thong national marine park the pha jun viewpoint and emerald lake koh samui thailand ang thong national marine park, the pha jun viewpoint and emerald lake ムーコ・アンートン海洋国立公園の展望台 タイ"
+ },
+ {
+  "title": "ワット・プラマハタート・ウォラマハーウィハーン",
+  "place": "Nakhon Si Thammarat",
+  "country": "タイ",
+  "href": "/ja/wat-phra-mahathat-nakhon-si-thammarat/",
+  "q": "wat phra mahathat woramahawihan nakhon si thammarat nakhon si thammarat thailand wat phra mahathat woramahawihan, nakhon si thammarat ワット・プラマハタート・ウォラマハーウィハーン タイ"
  }
 ];

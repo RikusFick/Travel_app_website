@@ -1528,6 +1528,44 @@
   "tagline": "O coração da Atenas democrática e o seu templo mais bem conservado",
   "title": "Ágora Antiga de Atenas"
  },
+ "ang-thong-marine-park-viewpoint": {
+  "stops": {
+   "1": {
+    "line": "Você está no Parque Nacional Marinho Mu Ko Ang Thong, um grupo de ilhas do golfo da Tailândia que pertence ao distrito de Koh Samui, na província de Surat Thani.",
+    "paragraphs": [
+     "Você está no Parque Nacional Marinho Mu Ko Ang Thong, um grupo de ilhas do golfo da Tailândia que pertence ao distrito de Koh Samui, na província de Surat Thani.",
+     "Mu Ko significa grupo de ilhas, e Ang Thong, tigela de ouro.",
+     "As ilhas ficam a uns vinte a trinta quilômetros a oeste de Koh Samui, dependendo de onde se mede.",
+     "A área se tornou parque nacional marinho em doze de novembro de 1980.",
+     "São cerca de cento e dois quilômetros quadrados, mas só uns dezoito são terra.",
+     "O restante é mar raso. O parque é um sítio Ramsar, uma área úmida de importância mundial."
+    ],
+    "title": "Chegada ao parque"
+   },
+   "2": {
+    "line": "O parque tem quarenta e duas ilhas.",
+    "title": "As ilhas e seu calcário"
+   },
+   "3": {
+    "line": "A sede do parque fica na ilha de Ko Wua Ta Lap.",
+    "title": "Ko Wua Ta Lap e o mirante"
+   },
+   "4": {
+    "line": "Em Ko Mae Ko fica Thale Nai, nome que significa mar interior.",
+    "title": "Thale Nai, o lago verde-esmeralda"
+   },
+   "5": {
+    "line": "A orquídea sapatinho de Ang Thong cresce neste parque.",
+    "title": "Plantas e animais"
+   },
+   "6": {
+    "line": "Os melhores recifes para mergulho ficam ao largo de Ko Hin Dap, Ko Wua Kan Tang, Ko Thai Phlao e Ko Sam Sao.",
+    "title": "O mar e as estações"
+   }
+  },
+  "tagline": "Ilhas de calcário e um lago verde-esmeralda",
+  "title": "Mirante do Parque Nacional Marinho Mu Ko Ang Thong"
+ },
  "ani": {
   "stops": {
    "1": {
@@ -2156,6 +2194,201 @@
   "tagline": "Uma cidade cercada por muralhas medievais completas",
   "title": "Muralhas de Ávila"
  },
+ "ayutthaya-wat-chaiwatthanaram": {
+  "stops": {
+   "1": {
+    "line": "Você está em Wat Chaiwatthanaram, parte do Parque Histórico de Ayutthaya.",
+    "paragraphs": [
+     "Você está em Wat Chaiwatthanaram, parte do Parque Histórico de Ayutthaya.",
+     "O templo fica na margem oeste do Chao Phraya, no distrito de Ban Pom, do outro lado da água em relação à ilha da cidade antiga. É do fim do período de Ayutthaya e já teve outros nomes: Wat Chaiyaram e Wat Chaichanatharam.",
+     "Nos tempos do reino, era um templo real. Hoje as pessoas vêm sentar na beira do rio no fim da tarde e ver o sol baixando atrás das torres.",
+     "O parque histórico de que faz parte tornou-se patrimônio cultural mundial em 1991."
+    ],
+    "title": "O templo à beira do rio"
+   },
+   "2": {
+    "line": "Prasat Thong foi o vigésimo quarto rei de Ayutthaya e reinou de 1630 a 1655.",
+    "title": "O rei Prasat Thong e a construção do templo"
+   },
+   "3": {
+    "line": "Olhe para a grande torre no meio.",
+    "title": "O prang central"
+   },
+   "4": {
+    "line": "Olhe para os cantos da base.",
+    "title": "Os prangs menores e o desenho do universo"
+   },
+   "5": {
+    "line": "Ao longo da galeria estão sentadas imagens de Buda em estuque, cada uma com uma mão para baixo, tomando a terra por testemunha.",
+    "title": "A galeria e suas imagens de Buda"
+   },
+   "6": {
+    "line": "Você está na sala de ordenação, na frente do templo, voltada para o rio.",
+    "title": "A sala de ordenação e os chedis à frente"
+   },
+   "7": {
+    "line": "Wat Chaiwatthanaram se tornou um templo real onde os reis de Ayutthaya vinham acumular mérito.",
+    "title": "Os funerais reais e o cuidado posterior do templo"
+   }
+  },
+  "tagline": "Um templo real à beira do rio e o universo das suas torres"
+ },
+ "ayutthaya-wat-mahathat": {
+  "stops": {
+   "1": {
+    "line": "Você está em Wat Mahathat, na antiga cidade de Ayutthaya.",
+    "paragraphs": [
+     "Você está em Wat Mahathat, na antiga cidade de Ayutthaya. O nome significa templo da grande relíquia. Ele fica no Parque Histórico de Ayutthaya, incluído na Lista do Patrimônio Mundial em 1991.",
+     "Ayutthaya foi fundada em 1350 e se tornou a segunda capital do Siam. Ao longo de quatro séculos, ficou rica e populosa. Foi um porto onde emissários e comerciantes da Ásia e da Europa se encontravam, e uma das grandes cidades da época. A cidade antiga fica numa ilha cercada pelos rios Chao Phraya e Pa Sak e por canais. Em 1767, um exército birmanês a saqueou. A capital nunca foi reconstruída aqui.",
+     "Ninguém sabe ao certo quando o templo foi construído, e as crônicas antigas divergem. Algumas situam o início no reinado do rei Borommaracha Primeiro. Uma crônica menciona 1374, quando o rei e um monge de alto escalão lançaram as fundações do grande santuário da relíquia, a leste do palácio.",
+     "O trabalho continuou depois do reinado dele e terminou sob o rei Ramesuan. Em 1384, relíquias de Buda foram depositadas sob a base do prang principal. Dizia-se que ali o rei tinha visto relíquias brilhar e subir ao céu.",
+     "No período de Ayutthaya, Wat Mahathat ficava no coração da cidade. Relíquias de Buda eram guardadas aqui, onde morava o patriarca supremo, líder dos monges que viviam na cidade. Seu equivalente, que liderava os monges da floresta, tinha sede em Wat Pa Kaeo, hoje conhecido como Wat Yai Chai Mongkhon.",
+     "Também havia cerimônias reais aqui, como a oferta anual das vestes do Kathin aos monges.",
+     "O templo fica perto da ponte Pa Than, a leste de Wat Phra Si Sanphet. Do outro lado da rua se erguem as torres de tijolo do vizinho Wat Ratchaburana."
+    ],
+    "title": "A área do templo e a fundação de Wat Mahathat"
+   },
+   "2": {
+    "line": "O salão de reuniões real, ou viharn real, ficava no lado leste do prang principal, de frente para ele.",
+    "title": "O salão de reuniões real"
+   },
+   "3": {
+    "line": "O prang principal se erguia bem acima do templo.",
+    "title": "O prang principal e os tesouros das relíquias"
+   },
+   "4": {
+    "line": "Este é o chedi octogonal.",
+    "title": "O chedi octogonal"
+   },
+   "5": {
+    "line": "Atrás do prang principal ficava o salão de ordenação, o ubosot.",
+    "title": "O salão de ordenação"
+   },
+   "6": {
+    "line": "A cabeça de uma imagem de Buda está presa entre as raízes de uma árvore bodhi.",
+    "title": "A cabeça de Buda entre as raízes"
+   }
+  },
+  "tagline": "O templo das relíquias da antiga Ayutthaya e a cabeça de Buda"
+ },
+ "ayutthaya-wat-phra-si-sanphet": {
+  "stops": {
+   "1": {
+    "line": "Você está em Wat Phra Si Sanphet, no parque histórico de Ayutthaya.",
+    "paragraphs": [
+     "Você está em Wat Phra Si Sanphet, no parque histórico de Ayutthaya.",
+     "O templo fica logo ao norte do vihara de Phra Mongkhon Bophit, no distrito de Pratu Chai. Seu terreno era o antigo palácio real, bem no centro da antiga capital.",
+     "Era o templo do próprio palácio, reservado só ao rei. Autores tailandeses o comparam ao Templo do Buda de Esmeralda em Bangkok e a Wat Mahathat em Sukhothai. Por pertencer ao rei, nunca teve monges morando aqui.",
+     "Não havia nenhum alojamento de monges. Todo o recinto era sagrado, dedicado ao culto e às cerimônias da corte."
+    ],
+    "title": "O templo real do antigo palácio"
+   },
+   "2": {
+    "line": "O terreno sob seus pés já foi o palácio real.",
+    "title": "O primeiro palácio e sua mudança para o norte"
+   },
+   "3": {
+    "line": "Veja a fileira de três grandes chedis.",
+    "title": "Os três grandes chedis"
+   },
+   "4": {
+    "line": "A leste do primeiro chedi ficava o vihara real, o salão de Phra Si Sanphet propriamente dito.",
+    "title": "O vihara real e o grande Buda em pé"
+   },
+   "5": {
+    "line": "Olhe ao redor de onde ficava o vihara real.",
+    "title": "Os salões ao redor do vihara real"
+   },
+   "6": {
+    "line": "O templo ocupava um lugar especial na vida da corte.",
+    "title": "As cerimônias e as cinzas reais"
+   },
+   "7": {
+    "line": "Em 1767, o exército birmanês tomou Ayutthaya.",
+    "title": "A queda da cidade e a conservação das ruínas"
+   }
+  },
+  "tagline": "O templo real e os três grandes chedis",
+  "title": "Wat Phra Si Sanphet"
+ },
+ "ayutthaya-wat-ratchaburana-wat-phra-ram": {
+  "stops": {
+   "1": {
+    "line": "Você está no Wat Ratchaburana, no subdistrito de Tha Wasukri, na ilha de Ayutthaya.",
+    "paragraphs": [
+     "Você está no Wat Ratchaburana, no subdistrito de Tha Wasukri, na ilha de Ayutthaya.",
+     "O templo fica perto do pé da ponte Pa Than, ao lado leste de Wat Mahathat e não muito longe do antigo palácio real.",
+     "É um dos maiores e mais antigos templos da velha capital. Era um templo real.",
+     "Wat Ratchaburana ficou famoso em todo o país pelos tesouros escondidos nas criptas do seu prang principal."
+    ],
+    "title": "Chegada a Wat Ratchaburana"
+   },
+   "2": {
+    "line": "O templo foi construído em 1424 pelo rei Borommaracha Segundo, também conhecido como Chao Sam Phraya.",
+    "title": "Os dois príncipes e a fundação"
+   },
+   "3": {
+    "line": "Ao se tornar rei, Chao Sam Phraya mandou cremar juntos os dois irmãos mais velhos.",
+    "title": "Os chedis em memória dos dois príncipes"
+   },
+   "4": {
+    "line": "O coração do templo é o prang principal, rodeado por uma galeria.",
+    "title": "O prang principal"
+   },
+   "5": {
+    "line": "Dentro do prang principal há criptas, uma em cima da outra.",
+    "title": "As criptas e seus tesouros"
+   },
+   "6": {
+    "line": "Você está agora em Wat Phra Ram, no subdistrito de Pratu Chai, na ilha de Ayutthaya.",
+    "title": "Wat Phra Ram e o lago"
+   },
+   "7": {
+    "line": "Wat Phra Ram pertence à arte do início de Ayutthaya.",
+    "title": "O prang e os viharns de Wat Phra Ram"
+   }
+  },
+  "tagline": "Dois templos reais do início de Ayutthaya e seus prangs",
+  "title": "Wat Ratchaburana e Wat Phra Ram"
+ },
+ "ayutthaya-wat-yai-chai-mongkhon": {
+  "stops": {
+   "1": {
+    "line": "Você está no Wat Yai Chai Mongkhon, no subdistrito de Khlong Suan Phlu, Phra Nakhon Si Ayutthaya.",
+    "paragraphs": [
+     "Você está no Wat Yai Chai Mongkhon, no subdistrito de Khlong Suan Phlu, Phra Nakhon Si Ayutthaya. O templo fica a sudeste da ilha da antiga cidade.",
+     "É um dos templos mais antigos de Ayutthaya. Ao contrário do que ocorre na maioria das ruínas, aqui ainda vivem e rezam monges. As antigas construções de tijolo ficam lado a lado com os prédios de um mosteiro ativo.",
+     "O nome significa grande templo da vitória auspiciosa. Todos vêm ver o grande chedi. Nenhum outro chedi da província é maior ou mais alto."
+    ],
+    "title": "Chegada a Wat Yai Chai Mongkhon"
+   },
+   "2": {
+    "line": "O templo remonta ao reinado de Ramathibodi Primeiro, mais conhecido como rei U Thong, que fundou Ayutthaya.",
+    "title": "A fundação como Wat Pa Kaeo"
+   },
+   "3": {
+    "line": "Diz a tradição que o mosteiro foi construído para monges ordenados e formados com o mestre Rattana Mahathera no Sri Lanka.",
+    "title": "Os monges da floresta e o patriarca supremo"
+   },
+   "4": {
+    "line": "A história mais contada aqui vem de uma guerra com a Birmânia no fim do século dezesseis.",
+    "title": "O duelo sobre elefantes"
+   },
+   "5": {
+    "line": "De volta à capital, o rei queria punir os soldados que não tinham conseguido acompanhá-lo.",
+    "title": "O perdão e o grande chedi"
+   },
+   "6": {
+    "line": "O templo também tem um viharn do Buda reclinado, o Wihan Phra Phutthasaiyat.",
+    "title": "O Buda reclinado"
+   },
+   "7": {
+    "line": "Quando Ayutthaya caiu pela última vez, os monges partiram e o templo ficou vazio.",
+    "title": "O santuário de Naresuan e os anos posteriores do templo"
+   }
+  },
+  "tagline": "O templo do grande chedi da vitória, em Ayutthaya"
+ },
  "azay-le-rideau": {
   "stops": {
    "1": {
@@ -2410,6 +2643,29 @@
   "tagline": "A primeira capital do Brasil, do pelourinho à folha de ouro",
   "title": "Pelourinho e Terreiro de Jesus, Salvador"
  },
+ "baan-dam-museum": {
+  "stops": {
+   "1": {
+    "line": "Você está em Baan Dam, a Casa Negra, em Nang Lae, logo ao norte da cidade de Chiang Rai.",
+    "paragraphs": [
+     "Você está em Baan Dam, a Casa Negra, em Nang Lae, logo ao norte da cidade de Chiang Rai.",
+     "Muita gente acha que é um templo, mas nunca foi. Era a casa, o ateliê e o museu particular de um único artista, Thawan Duchanee.",
+     "Os visitantes costumam vê-la como a irmã gêmea sombria de Wat Rong Khun, o Templo Branco de outro artista de Chiang Rai, Chalermchai Kositpipat. Essa associação é dos visitantes, não um plano conjunto dos dois artistas."
+    ],
+    "title": "Chegada a Baan Dam"
+   },
+   "2": {
+    "line": "Thawan Duchanee nasceu em Chiang Rai em 27 de setembro de 1939.",
+    "title": "O artista e suas casas negras"
+   },
+   "3": {
+    "line": "Este é o maior prédio de Baan Dam, no formato do salão de um templo Lanna.",
+    "title": "O grande salão"
+   }
+  },
+  "tagline": "As casas negras de Thawan Duchanee, ao norte de Chiang Rai",
+  "title": "Baan Dam Museum, a Casa Negra"
+ },
  "badaling-great-wall": {
   "stops": {
    "1": {
@@ -2548,6 +2804,86 @@
   },
   "tagline": "A Lisboa reconstruída: do Terreiro do Paço ao Chiado",
   "title": "Baixa e Chiado"
+ },
+ "ban-chiang-national-museum": {
+  "stops": {
+   "1": {
+    "line": "Você está no Museu Nacional de Ban Chiang, na aldeia de Ban Chiang, na província de Udon Thani, no nordeste da Tailândia.",
+    "paragraphs": [
+     "Você está no Museu Nacional de Ban Chiang, na aldeia de Ban Chiang, na província de Udon Thani, no nordeste da Tailândia.",
+     "A aldeia ainda vive de seus arrozais, como há muito tempo.",
+     "Debaixo dela fica um dos principais sítios pré-históricos do Sudeste Asiático. Aqui estão os vestígios mais antigos conhecidos da agricultura e do trabalho com metais na região.",
+     "Por isso, o sítio arqueológico entrou na Lista do Patrimônio Mundial em dezembro de 1992, quando o comitê se reuniu em Santa Fé, nos Estados Unidos."
+    ],
+    "title": "Chegada a Ban Chiang"
+   },
+   "2": {
+    "line": "O sítio antigo é um amplo montículo entre as lavouras da bacia do Mekong.",
+    "title": "O montículo e sua descoberta"
+   },
+   "3": {
+    "line": "O primeiro teste, feito na cerâmica, apontou datas tão antigas quanto cerca de 4400 antes de Cristo.",
+    "title": "Os primeiros agricultores"
+   },
+   "4": {
+    "line": "Durante séculos, Ban Chiang foi tanto aldeia quanto cemitério.",
+    "title": "Sepultamentos e cerâmica"
+   },
+   "5": {
+    "line": "Ban Chiang mostra também que seus moradores aprenderam cedo a produzir bronze.",
+    "title": "Bronze e ferro"
+   },
+   "6": {
+    "line": "Após o longo intervalo, a terra voltou a ficar verde.",
+    "title": "Os Thai Phuan de Ban Chiang"
+   },
+   "7": {
+    "line": "Aqui, no Wat Pho Si Nai, parte da escavação ficou aberta.",
+    "title": "A área escavada no Wat Pho Si Nai"
+   }
+  },
+  "tagline": "Uma aldeia pré-histórica de Udon Thani e seu museu",
+  "title": "Museu Nacional e sítio arqueológico de Ban Chiang"
+ },
+ "bang-pa-in-palace": {
+  "stops": {
+   "1": {
+    "line": "Você está no Bang Pa-In Palace, às margens do Chao Phraya, na província de Phra Nakhon Si Ayutthaya.",
+    "paragraphs": [
+     "Você está no Bang Pa-In Palace, às margens do Chao Phraya, na província de Phra Nakhon Si Ayutthaya. Muita gente o conhece simplesmente como Palácio de Verão.",
+     "A antiga cidade insular de Ayutthaya fica cerca de dezoito quilômetros ao norte.",
+     "O palácio teve duas vidas. Nasceu como refúgio dos reis de Ayutthaya no século dezessete e, após um longo sono, foi reconstruído pelos reis de Bangkok no século dezenove.",
+     "Hoje você percorre principalmente esse segundo palácio, um jardim de lagos e salões em muitos estilos."
+    ],
+    "title": "Chegada ao Bang Pa-In Palace"
+   },
+   "2": {
+    "line": "A história começa na época de Ayutthaya.",
+    "title": "O rei Prasat Thong e o palácio de Ayutthaya"
+   },
+   "3": {
+    "line": "Quando Ayutthaya caiu pela segunda vez, o palácio ficou abandonado.",
+    "title": "O renascimento na época de Bangkok"
+   },
+   "4": {
+    "line": "Como os grandes palácios de Bangkok, Bang Pa-In é dividido em dois.",
+    "title": "Os pátios externo e interno"
+   },
+   "5": {
+    "line": "O pavilhão Aisawan Thipphaya-at, no meio da água, se tornou o símbolo de Bang Pa-In.",
+    "title": "Os salões do palácio"
+   },
+   "6": {
+    "line": "Numa ilhota do lago ergue-se a torre Withun Thatsana, entre o salão do chalé suíço e o salão chinês.",
+    "title": "A torre de observação"
+   },
+   "7": {
+    "line": "O pátio interno abriga um grupo de residências de estilo ocidental.",
+    "title": "As residências e os memoriais"
+   }
+  },
+  "tagline": "O palácio de Bang Pa-In à beira do rio e seus reis",
+  "title": "Bang Pa-In Palace"
  },
  "baptism-site": {
   "stops": {
@@ -2992,6 +3328,31 @@
   },
   "tagline": "A biblioteca que renasceu à beira-mar"
  },
+ "big-buddha-phuket": {
+  "stops": {
+   "1": {
+    "line": "Você está diante do Grande Buda de Phuket, no alto da colina Nakkerd, acima de Karon.",
+    "paragraphs": [
+     "Você está diante do Grande Buda de Phuket, no alto da colina Nakkerd, acima de Karon.",
+     "O nome completo é Phra Phuttha Ming Mongkhon Ek Nakkhiri. Em termos simples, significa o Buda querido e de boa sorte na colina da naga, a serpente da tradição budista.",
+     "O Buda se senta na postura de vitória sobre Mara, o tentador. É uma obra moderna, e não antiga.",
+     "Tem quarenta e cinco metros de altura e pouco mais de vinte e cinco de largura. Por dentro há uma estrutura de concreto armado. Por fora, é revestido de mármore branco trazido de Myanmar, e só o mármore pesa cerca de cento e trinta e cinco toneladas.",
+     "A estátua olha para a baía de Chalong e é a principal imagem de Buda de Wat Kittisangkharam, templo mais conhecido como Wat Kata."
+    ],
+    "title": "A estátua na colina"
+   },
+   "2": {
+    "line": "O Grande Buda é recente.",
+    "title": "O nome da imagem"
+   },
+   "3": {
+    "line": "A grande figura branca está sentada na frente do parque budista de Nakkerd.",
+    "title": "O parque e as vistas"
+   }
+  },
+  "tagline": "Uma estátua de mármore branco com vista para a ilha",
+  "title": "O Grande Buda de Phuket"
+ },
  "big-wild-goose-pagoda": {
   "stops": {
    "1": {
@@ -3343,6 +3704,46 @@
   },
   "tagline": "A porta de Braga, a sua antiga catedral e um palácio rococó",
   "title": "O centro histórico de Braga"
+ },
+ "bridge-river-kwai-death-railway": {
+  "stops": {
+   "1": {
+    "line": "Você está na ponte sobre o rio Kwai, em Tha Makham, no distrito da cidade de Kanchanaburi.",
+    "paragraphs": [
+     "Você está na ponte sobre o rio Kwai, em Tha Makham, no distrito da cidade de Kanchanaburi.",
+     "A ponte foi construída na Segunda Guerra Mundial, como parte do trecho que ficou conhecido como Ferrovia da Morte. O Exército japonês assentou a linha desde o entroncamento de Nong Pla Duk, na província de Ratchaburi, até Thanbyuzayat, na Birmânia, atual Myanmar.",
+     "Durante a guerra, essa travessia era conhecida como Tamarkan.",
+     "Até hoje passam trens pela ponte. Ela é vista agora como símbolo de paz e recebe gente de toda a Tailândia e do mundo."
+    ],
+    "title": "A ponte em Kanchanaburi"
+   },
+   "2": {
+    "line": "Durante a guerra, o Exército japonês precisava levar tropas e suprimentos para a Birmânia.",
+    "title": "A ferrovia e por que foi construída"
+   },
+   "3": {
+    "line": "Para a ferrovia atravessar o Kwai Yai, os japoneses não construíram só uma ponte aqui em Tamarkan, mas duas.",
+    "title": "Duas pontes em Tamarkan"
+   },
+   "4": {
+    "line": "Quem construiu esta ponte foram prisioneiros de guerra aliados e trabalhadores de toda a Ásia.",
+    "title": "Os prisioneiros e os trabalhadores"
+   },
+   "5": {
+    "line": "As duas pontes foram bombardeadas repetidas vezes.",
+    "title": "Bombardeios e reconstrução"
+   },
+   "6": {
+    "line": "Quando os combates terminaram em 1945, o Exército britânico retirou cerca de quatro quilômetros de trilhos perto da fronteira birmanesa.",
+    "title": "Depois da guerra"
+   },
+   "7": {
+    "line": "O nome rio Kwai é mais recente que a ponte.",
+    "title": "O nome e o filme"
+   }
+  },
+  "tagline": "A ponte de Kanchanaburi e o custo humano da ferrovia",
+  "title": "A ponte sobre o rio Kwai e a Ferrovia da Morte"
  },
  "brijuni": {
   "stops": {
@@ -4619,6 +5020,106 @@
   },
   "tagline": "O Castelo das Damas, sobre o rio Cher",
   "title": "Castelo de Chenonceau"
+ },
+ "chiang-mai-old-city-walk": {
+  "stops": {
+   "1": {
+    "line": "Você está no portão Tha Phae, no lado leste da cidade antiga de Chiang Mai.",
+    "paragraphs": [
+     "Você está no portão Tha Phae, no lado leste da cidade antiga de Chiang Mai.",
+     "Um fosso e uma muralha cercam toda a cidade antiga, e cinco portões dão passagem. Há um em cada lado, menos no sul, que tem dois.",
+     "Eles se chamam Chang Phueak, Tha Phae, Chiang Mai, Suan Prung e Suan Dok.",
+     "Os relatos antigos não concordam sobre o total original. Um diz que a cidade do rei Mangrai tinha quatro portões, outro diz que tinha cinco desde o início.",
+     "De 1296 a 1564, Chiang Mai foi a sede real do reino de Lanna e o coração da sua cultura.",
+     "O passeio contorna a cidade antiga e conta sua fundação, o fosso e as muralhas, os portões e os fortes das esquinas."
+    ],
+    "title": "Portão Tha Phae"
+   },
+   "2": {
+    "line": "Aqui perto está o monumento aos três reis.",
+    "paragraphs": [
+     "Aqui perto está o monumento aos três reis.",
+     "O primeiro é o rei Mangrai. Ele governava o reino de Yonok, bem ao norte, nos vales do Kok e do Ing. Com seu exército tomou o reino de Hariphunchai, junto ao Ping e ao Kuang.",
+     "Com Hariphunchai nas mãos, escolheu um novo local na planície entre Doi Suthep e o rio Ping e lá instalou sua capital. Foi em 1296.",
+     "Sukhothai também tinha sido implantada entre montes e um rio, a serra de Luang e o Yom.",
+     "Segundo a tradição, outros dois reis ajudaram a planejar a cidade: Ramkhamhaeng de Sukhothai e Ngam Mueang de Phayao. São os outros dois reis do monumento.",
+     "Mangrai já havia tentado antes. Sua cidade anterior, Wiang Kum Kam, ficava no antigo leito do Ping e alagava tantas vezes que acabou ficando inabitável."
+    ],
+    "title": "A fundação de Chiang Mai"
+   },
+   "3": {
+    "line": "A água ao seu lado é o fosso.",
+    "paragraphs": [
+     "A água ao seu lado é o fosso.",
+     "A cidade foi planejada quase quadrada, com cerca de mil e seiscentos metros de cada lado. Sukhothai, que florescia na mesma época, pode ter servido de modelo.",
+     "A água ditou o traçado. O rio Ping passa pelo lado leste, e o riacho Huai Kaeo desce das colinas do oeste até o canto noroeste. Com rios em mais de um lado, o quadrado podia captar água para as plantações e desviar enchentes.",
+     "O fosso tem cerca de vinte metros de largura. A muralha tem cerca de quatro metros de espessura e cinco metros e meio de altura.",
+     "Fosso e muralha foram feitos juntos. Ao escavar o fosso, juntaram a terra num barranco, revestido depois com tijolos. Puseram em cima ameias de tijolos e muros no formato das pedras que delimitam templos. Os portões e os fortes das esquinas foram feitos inteiramente de tijolos.",
+     "Diz a tradição que começaram no canto nordeste e seguiram no sentido horário até fechar os quatro lados.",
+     "Em 1995, arqueólogos do patrimônio fizeram uma abertura na muralha e encontraram justamente isso: tijolos sobre um núcleo de terra.",
+     "As fundações mudavam de um ponto a outro. Nos cantos noroeste e nordeste, vigas profundas eram ligadas por vigas transversais. O Huai Kaeo deságua no fosso num desses cantos, e um grande lago, Nong Bua, ficava antes além do outro. A pressão da água pode explicar as fundações mais fortes nesses cantos.",
+     "Do lado oeste a água era calma, e bastou um núcleo de terra sob os tijolos, quase no nível da rua de hoje.",
+     "A muralha foi reparada muitas vezes. O rei Mueang Kaeo fez um grande reparo, concluído em 1520.",
+     "O último reparo registrado ocorreu em 1801, sob o rei Kawila, quando também limparam o fosso.",
+     "Em Jaeng Si Phum, escavadores encontraram uma faixa de carvão escuro entre esses dois reparos. Ela é associada a uma guerra com Ayutthaya por volta de 1661, quando houve danos de incêndio na cidade.",
+     "O fosso ainda serve à cidade."
+    ],
+    "title": "O fosso e as muralhas"
+   },
+   "4": {
+    "line": "Você está no portão Chang Phueak, o portão do Elefante Branco, no lado norte da cidade antiga.",
+    "paragraphs": [
+     "Você está no portão Chang Phueak, o portão do Elefante Branco, no lado norte da cidade antiga.",
+     "Cerca de quinhentos metros além da muralha, num terreno aberto chamado Khuang Chang, está o monumento ao Elefante Branco.",
+     "A tradição atribui ao rei Saen Mueang Ma o primeiro monumento ali. Sob o rei Kawila, em 1791, ergueram dois elefantes brancos.",
+     "Um mapa de Chiang Mai de 1893 mostra que todos os portões da muralha interna eram duplos. A muralha se interrompia, duas paredes avançavam para fechar um pátio pequeno e havia um segundo portão no fundo.",
+     "Os dois portões raramente ficavam alinhados. Isso talvez servisse de defesa, prendendo atacantes no pátio entre eles.",
+     "Em 2002, operários escavando um poço acharam longas fileiras de tijolos antigos que coincidiam com o portão duplo do mapa. Uma escavação de 2018, no meio do pátio desse portão, indicou que ele talvez tivesse um telhado de telhas.",
+     "Dentro das muralhas havia um palácio real, o Ho Kham, cercado de casas, templos e mercados. Havia praça central, torres de vigilância, torres de tambores e até uma prisão.",
+     "Muitos deixaram vestígios. Os mais evidentes são os templos: mais de quarenta foram erguidos dentro das muralhas."
+    ],
+    "title": "Portão Chang Phueak"
+   },
+   "5": {
+    "line": "Você está em Suan Dok, o portão oeste, de frente para Doi Suthep.",
+    "paragraphs": [
+     "Você está em Suan Dok, o portão oeste, de frente para Doi Suthep.",
+     "Muito antes de Chiang Mai, já havia gente neste vale. Cidades muradas pequenas ficavam na planície do rio e nas primeiras encostas da montanha. Os nomes sobreviveram: Chiang Chom e Wiang Chet Lin, Wiang Suan Dok, Wiang Rua Nang e Wiang Nophaburi.",
+     "Quem planejou Chiang Mai levou esses lugares antigos em conta. Assim conseguiu ajustar a cidade nova ao terreno.",
+     "A cidade antiga, com fosso, muralhas e portões, integra um sítio que a Tailândia propôs para a Lista do Patrimônio Mundial. O sítio também inclui grandes templos dentro e fora das muralhas.",
+     "A cidade antiga ainda tem jeito de cidade antiga. Costumes de outros tempos seguem vivos, como o Songkran, a festa do Ano Novo tailandês."
+    ],
+    "title": "Portão Suan Dok"
+   },
+   "6": {
+    "line": "Você está no portão Chiang Mai, do lado sul.",
+    "paragraphs": [
+     "Você está no portão Chiang Mai, do lado sul.",
+     "É o único lado com dois portões. O segundo foi aberto na muralha sul sob o rei Sam Fang Kaen, para chegar a uma residência real além da muralha. Seu nome era Suan Rae. O outro portão desse lado é Suan Prung.",
+     "Chiang Mai também tinha um cordão externo de terra com seu próprio fosso. Começava no canto sudoeste e virava para sul, leste e norte, até encontrar a muralha interna no canto nordeste. O traçado segue a curva do rio Ping.",
+     "O que há por baixo mostra que é mais recente que a muralha interna. Como nunca cercou a cidade toda, uma interpretação é que servia principalmente de dique para conter enchentes.",
+     "Ao longo do dique externo corre o Mae Kha, a caminho do Ping. Uns chamam de rio, outros de fosso, outros de canal. Ao lado do dique servia de fosso externo.",
+     "A crônica da cidade cita o Mae Kha entre os sete bons presságios da fundação de Chiang Mai. Também dá a ele outro nome, Mae Tho."
+    ],
+    "title": "Os dois portões do lado sul"
+   },
+   "7": {
+    "line": "Você está em Jaeng Si Phum, um dos quatro fortes nos cantos da muralha.",
+    "paragraphs": [
+     "Você está em Jaeng Si Phum, um dos quatro fortes nos cantos da muralha.",
+     "Cada canto tem seu jaeng, ou forte. Jaeng Hua Lin guarda o noroeste, Jaeng Ku Hueang, o sudoeste, e Jaeng Katam, o sudeste. Jaeng Si Phum guarda o nordeste.",
+     "Juntos, fosso, muralhas, portões e fortes ocupam cerca de dezenove hectares.",
+     "Sob o rei Tilokarat, abriram este canto da muralha. Ele mandou construir um palácio fora da cidade e abrir aqui o portão Si Phum para chegar até lá.",
+     "No bairro nordeste da cidade antiga fica Wat Chiang Man. Uma inscrição em pedra de 1581 conta como o rei Mangrai fundou Chiang Mai em 1296.",
+     "Ela conta também da amizade de três reis, Mangrai, Ngam Mueang de Phayao e o rei de Sukhothai, que percorreram juntos o terreno para escolher o local da cidade e do templo.",
+     "Mangrai morou no local de Wat Chiang Man enquanto a cidade era construída. Quando ela ficou pronta, fundou ali o templo.",
+     "Os três reis voltam a ficar juntos no monumento no centro da cidade antiga. De lá são disparados fogos de artifício como sinal para uma cerimônia da cidade."
+    ],
+    "title": "Os fortes dos cantos e Wat Chiang Man"
+   }
+  },
+  "tagline": "Portões, fossos e a fundação da capital de Lanna",
+  "title": "Passeio pela cidade antiga de Chiang Mai"
  },
  "chimaera": {
   "stops": {
@@ -7437,6 +7938,43 @@
   "tagline": "O teatro de acústica perfeita e o santuário do deus curador",
   "title": "Epidauro"
  },
+ "erawan-national-park-falls": {
+  "stops": {
+   "1": {
+    "line": "Você está no centro de visitantes do Parque Nacional de Erawan, na província de Kanchanaburi, no oeste da Tailândia.",
+    "paragraphs": [
+     "Você está no centro de visitantes do Parque Nacional de Erawan, na província de Kanchanaburi, no oeste da Tailândia.",
+     "Em 1959, o governo fez os primeiros planos para parques nacionais nas colinas de Salop. Durante os anos sessenta, agentes florestais vieram examinar o terreno ao redor das quedas. Encontraram uma região selvagem e impressionante, com mata rica.",
+     "Em 19 de junho de 1975, o parque foi declarado o décimo segundo parque nacional da Tailândia. Recebeu o nome da cachoeira que os moradores já conheciam e adoravam.",
+     "O parque cobre cerca de quinhentos e cinquenta quilômetros quadrados. É uma região de calcário, com morros íngremes como torres, e os picos mais altos chegam perto dos mil metros. Os morros mais íngremes ficam a leste e a oeste, em torno das cachoeiras, e a parte central é mais plana, cortada por uma crista longa.",
+     "As colinas barram boa parte da chuva das monções, então o parque é mais seco e quente que a maioria dos lugares parecidos. As chuvas vão de maio a outubro, o período fresco vai de novembro a janeiro, e a estação quente, de fevereiro a abril."
+    ],
+    "title": "O parque nacional"
+   },
+   "2": {
+    "line": "Dois riachos alimentam a cachoeira, o Mong Lai e o Amatara.",
+    "title": "Os dois primeiros níveis"
+   },
+   "3": {
+    "line": "O terceiro nível é Pha Nam Tok, o paredão da cachoeira, onde a água cai de uma boa altura.",
+    "title": "O terceiro e o quarto níveis"
+   },
+   "4": {
+    "line": "O quinto nível é Buea Mai Long, e se espalha por toda a largura do riacho.",
+    "title": "O quinto e o sexto níveis"
+   },
+   "5": {
+    "line": "O sétimo nível, Phu Pha Erawan, é o mais alto, e muita gente acha que é o mais bonito.",
+    "title": "O sétimo nível e o nome Erawan"
+   },
+   "6": {
+    "line": "A maior parte do parque, cerca de oitenta e um por cento, é de mata mista decídua.",
+    "title": "A mata e a fauna"
+   }
+  },
+  "tagline": "Sete níveis por entre o calcário e a mata",
+  "title": "Parque Nacional e cachoeiras de Erawan"
+ },
  "essaouira": {
   "stops": {
    "1": {
@@ -9199,6 +9737,50 @@
   "tagline": "A rua principal de Veneza de vaporetto, palácio a palácio, da estação a São Marcos",
   "title": "O Grande Canal de vaporetto"
  },
+ "grand-palace-wat-phra-kaew": {
+  "stops": {
+   "1": {
+    "line": "Você está dentro do Grande Palácio, na margem leste do rio Chao Phraya.",
+    "paragraphs": [
+     "Você está dentro do Grande Palácio, na margem leste do rio Chao Phraya.",
+     "Em 1782, o rei Rama Primeiro transferiu a capital para este lado do rio e começou a construir um novo palácio aqui. O terreno, cercado por muralhas com ameias, ocupa cerca de 218 mil metros quadrados.",
+     "O traçado segue o dos palácios das antigas capitais tailandesas, Sukhothai e Ayutthaya. Dentro das muralhas ficam os aposentos do rei, os salões do trono, os escritórios do Estado e um templo real.",
+     "Um claustro contorna o templo como um muro de mosteiro em volta de todos os seus edifícios. No entanto, nunca houve monges morando ali.",
+     "Foi aqui que o rei Rama Primeiro entronizou o Buda de Esmeralda e deu ao templo o nome de Wat Phra Si Rattana Satsadaram. A maioria diz simplesmente Wat Phra Kaew, o Templo do Buda de Esmeralda.",
+     "As obras do templo avançaram junto com as da nova cidade desde 1782 e terminaram em 1784. O modelo foi Wat Phra Si Sanphet, o templo real dentro do palácio de Ayutthaya.",
+     "Desde então, o templo passou por reparos em todos os reinados. A cada 50 anos, recebe uma restauração completa.",
+     "Ao norte e ao sul do salão de ordenação há doze pavilhões abertos sobre bases de mármore. Nos dias sagrados do budismo, os fiéis se sentavam ali para ouvir sermões."
+    ],
+    "title": "O portão de visitantes e a fundação do Grande Palácio"
+   },
+   "2": {
+    "line": "Nas paredes do claustro ao seu redor estão pintadas 178 cenas do Ramakien.",
+    "title": "Os claustros e os gigantes guardiões"
+   },
+   "3": {
+    "line": "À sua frente fica o Ho Phra Monthien Tham, o salão das escrituras.",
+    "title": "A biblioteca das escrituras e os dois salões ao lado"
+   },
+   "4": {
+    "line": "No meio do templo, ergue-se um terraço alto, ao qual levam cinco escadarias principais.",
+    "title": "O terraço elevado: o chedi dourado, a biblioteca e o Panteão Real"
+   },
+   "5": {
+    "line": "No lado leste do templo há oito prangs em fila, torres altas em forma de espiga de milho.",
+    "title": "Os oito prangs e o salão de ordenação"
+   },
+   "6": {
+    "line": "Neste salão está sentado o Buda de Esmeralda, a imagem mais venerada do país.",
+    "title": "O Buda de Esmeralda"
+   },
+   "7": {
+    "line": "À sua frente está Chakri Maha Prasat, um salão do trono com salas de recepção e um grande salão de refeições.",
+    "title": "Os salões reais: Chakri Maha Prasat e Dusit Maha Prasat"
+   }
+  },
+  "tagline": "O templo real do Buda de Esmeralda e os salões do palácio",
+  "title": "O Grande Palácio e Wat Phra Kaew"
+ },
  "graskop-panorama-waterfalls": {
   "stops": {
    "1": {
@@ -9992,6 +10574,100 @@
   },
   "tagline": "Vielas de coral, um forte reconstruído e a casa de um mercador de pérolas",
   "title": "O coração de Sharjah"
+ },
+ "hellfire-pass": {
+  "stops": {
+   "1": {
+    "line": "Você está no centro de interpretação de Hellfire Pass, no distrito de Sai Yok, província de Kanchanaburi.",
+    "paragraphs": [
+     "Você está no centro de interpretação de Hellfire Pass, no distrito de Sai Yok, província de Kanchanaburi. O centro e sua trilha memorial lembram os prisioneiros de guerra e trabalhadores asiáticos que construíram a ferrovia Birmânia-Tailândia.",
+     "O centro é financiado e administrado pelo governo australiano. Em tailandês, Hellfire Pass é Chong Khao Khat.",
+     "A ideia da ferrovia era anterior à guerra. Sob domínio britânico na Birmânia, projetistas estudaram uma linha pelos montes Tenasserim, a serra de selva entre Tailândia e Birmânia, hoje Myanmar. Desistiram: o terreno era difícil demais, o custo alto, e o risco para os homens era grande.",
+     "O Japão retomou o projeto em 1942. Depois da derrota na Batalha de Midway, em junho daquele ano, seus navios já não podiam levar suprimentos em segurança ao exército na Birmânia. Por isso, escolheu construir uma ferrovia de 415 quilômetros da Tailândia ao sul da Birmânia.",
+     "Fora uns cinquenta quilômetros, todo o trajeto passava por selva íngreme, com malária. Foram necessárias mais de seiscentas pontes, além de viadutos, aterros e cortes no terreno.",
+     "A obra começou em outubro de 1942 ao mesmo tempo nas pontas tailandesa e birmanesa. Mais de cem campos ao longo da rota construíram seus próprios trechos e a linha ficou pronta em 16 de outubro de 1943.",
+     "Em 2025, mais de cento e sessenta e seis mil pessoas visitaram o centro e a trilha."
+    ],
+    "title": "O centro de interpretação"
+   },
+   "2": {
+    "line": "Hellfire Pass é o corte de Konyu da ferrovia Birmânia-Tailândia.",
+    "paragraphs": [
+     "Hellfire Pass é o corte de Konyu da ferrovia Birmânia-Tailândia. É um dos lugares mais tristemente famosos da linha, pelo volume de rocha que foi preciso retirar.",
+     "Fica cerca de 130 quilômetros a noroeste de Ban Pong, onde começava o trecho tailandês, e a rocha é de calcário maciço e quartzo.",
+     "Pelo traçado da ferrovia, os cortes de Konyu ficam a cerca de cento e cinquenta e dois quilômetros de Nong Pladuk e cerca de duzentos e sessenta e dois de Thanbyuzayat.",
+     "As obras no corte de Konyu começaram em 25 de abril de 1943, no Anzac Day.",
+     "Os primeiros trabalhadores foram quatrocentos prisioneiros australianos do Batalhão T, da Força D.",
+     "Em junho, a obra tinha atrasado. Em julho chegaram mais seiscentos homens, na esperança de acabar o trecho a tempo. Os recém-chegados eram australianos de três outros batalhões da Força D, O, P e U, além de alguns prisioneiros britânicos.",
+     "Há dois cortes aqui. Um tem cerca de quatrocentos e cinquenta metros de comprimento e uns sete de profundidade. O principal é mais curto, uns setenta e cinco metros, mas vai muito mais fundo, cerca de vinte e cinco metros."
+    ],
+    "title": "O corte de Konyu"
+   },
+   "3": {
+    "line": "De julho de 1943 em diante, os prisioneiros trabalharam em turnos de doze a dezoito horas, sem um dia de descanso.",
+    "paragraphs": [
+     "De julho de 1943 em diante, os prisioneiros trabalharam em turnos de doze a dezoito horas, sem um dia de descanso.",
+     "Entre os prisioneiros, esse período era chamado de speedo. Durou até o trecho ficar pronto, em agosto de 1943.",
+     "Os homens trabalhavam dia e noite, quebrando rocha e desmatando, quase sempre só com ferramentas simples e às vezes com as próprias mãos.",
+     "À noite, o trabalho continuava à luz de fogueiras de bambu. O brilho sinistro sobre os homens magros e famintos no corte deu nome ao Hellfire Pass.",
+     "Em 24 de maio de 1943, o oficial australiano, brigadeiro Arthur Varley, escreveu no diário que os japoneses cumpririam o prazo, não importava quantas cruzes ficassem ao lado da linha.",
+     "Morreram mais homens em Hellfire Pass do que em outros pontos da ferrovia: a mortalidade foi de oito a dez por cento maior que em outros trechos.",
+     "Pelo menos setecentos prisioneiros de guerra aliados perderam a vida no trecho de Konyu. Sessenta e nove morreram espancados por engenheiros japoneses ou por guardas coreanos.",
+     "Muitos morreram de doenças, sobretudo cólera e malária. Outros morreram por falta de comida ou por ferimentos de maus-tratos."
+    ],
+    "title": "O período do speedo"
+   },
+   "4": {
+    "line": "Para escavar terra e pedra, usavam marretas de oito libras, brocas de aço, explosivos, barras de ferro, picaretas, pás e uma enxada larga chamada chunkel.",
+    "paragraphs": [
+     "Para escavar terra e pedra, usavam marretas de oito libras, brocas de aço, explosivos, barras de ferro, picaretas, pás e uma enxada larga chamada chunkel.",
+     "Usaram também um compressor de ar com britadeiras, mas só por pouco tempo.",
+     "A maior parte da rocha quebrada era retirada à mão, em cestos de cana ou sacos de arroz suspensos por duas varas.",
+     "Além do corte, a linha seguia por terreno difícil, com seis pontes sobre cavaletes de madeira entre Konyu e a estação de Hintok."
+    ],
+    "title": "Como cortaram a rocha"
+   },
+   "5": {
+    "line": "A trilha memorial segue a antiga via por 2,6 quilômetros, do centro até a estrada de Hintok.",
+    "paragraphs": [
+     "A trilha memorial segue a antiga via por 2,6 quilômetros, do centro até a estrada de Hintok.",
+     "Depois do memorial na passagem, a trilha segue por terreno mais difícil. Marcas dos construtores ainda estão ali: cortes menores, um grande aterro e locais onde havia pontes de cavaletes.",
+     "Uma das seis pontes, cerca de um quilômetro ao sul da estação de Hintok, encontrava um aterro alto, chamado aterro de sete metros por sua altura. Os prisioneiros cortavam a madeira da ponte na selva próxima e a carregavam até o local.",
+     "Logo ao norte da estação de Hintok havia uma ponte de cavaletes em três níveis, apelidada de ponte do Castelo de Cartas. Durante as obras, ela caiu três vezes, daí o apelido. Em setembro de 1943 a ponte foi abandonada, quando ficou pronto um alto aterro de terra e pedra ao lado."
+    ],
+    "title": "A trilha memorial"
+   },
+   "6": {
+    "line": "No fim da guerra, alguns trechos, como Hellfire Pass, ficaram sem uso.",
+    "paragraphs": [
+     "No fim da guerra, alguns trechos, como Hellfire Pass, ficaram sem uso. Poucos vinham por causa do terreno difícil e das lembranças dolorosas, e o lugar ficou intocado por décadas.",
+     "Nos anos 1980, ex-prisioneiros e viajantes aventureiros reencontraram a passagem. Seus relatos do cativeiro mostraram que o lugar devia ser preservado.",
+     "Com a ajuda dos prisioneiros sobreviventes e suas famílias, o governo australiano começou a planejar um memorial aqui, em homenagem aos homens que sofreram e aos que morreram.",
+     "O centro foi inaugurado formalmente em 1998, numa cerimônia com a presença de John Howard, então primeiro-ministro da Austrália.",
+     "Em toda a ferrovia, morreram mais de doze mil e quinhentos prisioneiros, cerca de dois mil e oitocentos deles australianos. Acredita-se que também morreram cerca de setenta e cinco mil trabalhadores asiáticos.",
+     "Os próprios médicos dos prisioneiros trabalhavam em hospitais precários na selva, quase sem remédios. O mais lembrado é o tenente-coronel Edward Dunlop, conhecido como Weary, cuja coragem e cuidado viraram símbolo dos homens da ferrovia.",
+     "Muitos dos mortos repousam hoje nos cemitérios de guerra de Kanchanaburi e Chungkai, na Tailândia, e em Thanbyuzayat, na Birmânia.",
+     "No fim da guerra, só poucos prisioneiros ainda trabalhavam na linha. A maioria tinha sido mandada de volta para Singapura, e muitos foram levados a outros lugares sob controle japonês.",
+     "Para muitos ex-prisioneiros e trabalhadores, os danos ao corpo e à mente duraram muito depois da libertação, e se recuperar muitas vezes exigiu bastante cuidado médico.",
+     "Alguns sobreviventes trabalharam pela paz e compreensão e participaram de iniciativas para manter viva a memória da ferrovia."
+    ],
+    "title": "O pós-guerra e o memorial"
+   },
+   "7": {
+    "line": "Na Austrália e na Nova Zelândia, o Anzac Day é um dia nacional de memória, em homenagem a quem, dos dois países, serviu e a quem morreu em guerras e outros conflitos.",
+    "paragraphs": [
+     "Na Austrália e na Nova Zelândia, o Anzac Day é um dia nacional de memória, em homenagem a quem, dos dois países, serviu e a quem morreu em guerras e outros conflitos.",
+     "Cai em 25 de abril, aniversário dos desembarques em Gallipoli de 1915, a primeira vez em que tropas australianas e neozelandesas lutaram lado a lado na Primeira Guerra Mundial.",
+     "Desde 1998, Hellfire Pass tem cerimônias anuais de Anzac Day em homenagem aos prisioneiros e trabalhadores que sofreram na construção da linha.",
+     "Hoje chegam pessoas de muitos países para a cerimônia ao amanhecer.",
+     "Veteranos, famílias e visitantes se reúnem quando o dia clareia. São depostas coroas de flores, há discursos e momentos de silêncio.",
+     "Um corneteiro toca o Last Post, e todos ficam dois minutos em silêncio para lembrar a coragem dos homens que trabalharam na linha e de quem morreu.",
+     "No centro, são guardadas e recontadas as histórias dos homens que não voltaram e dos que voltaram, em homenagem a eles e à resistência que mostraram."
+    ],
+    "title": "Anzac Day e memória"
+   }
+  },
+  "tagline": "Trabalho forçado e memória da ferrovia Birmânia-Tailândia"
  },
  "heraklion-museum": {
   "stops": {
@@ -11156,6 +11832,44 @@
   "tagline": "A fortaleza do Gobi no extremo oeste da muralha Ming",
   "title": "Passo de Jiayuguan"
  },
+ "jim-thompson-house": {
+  "stops": {
+   "1": {
+    "line": "Boas-vindas à Jim Thompson House, escondida na Soi Kasemsan 2, uma viela que sai da avenida Rama Primeiro, no centro de Bangkok.",
+    "paragraphs": [
+     "Boas-vindas à Jim Thompson House, escondida na Soi Kasemsan 2, uma viela que sai da avenida Rama Primeiro, no centro de Bangkok.",
+     "O americano James Harrison Wilson Thompson fez daqui sua casa em Bangkok, e ela ainda está cheia de peças da sua coleção de arte asiática. As ruas comerciais ficam a apenas um quarteirão, mas, no fim desta viela estreita, a casa e o jardim parecem outro mundo.",
+     "Rodeada de plantas tropicais, a casa fica sobre pilares de teca, um andar inteiro acima do chão. Thompson chamava o jardim de selva: palmeiras altas, bambus dourados e trepadeiras crescem juntos, bem cerrados. A vegetação ainda segue as linhas gerais do seu projeto."
+    ],
+    "title": "A viela e o jardim"
+   },
+   "2": {
+    "line": "Thompson nasceu em 1906 e se formou em arquitetura.",
+    "title": "Jim Thompson e a seda tailandesa"
+   },
+   "3": {
+    "line": "Em julho de 1957, Thompson achou um terreno de cerca de um rai, aproximadamente um sexto de hectare.",
+    "title": "A busca pelo terreno e pelas casas"
+   },
+   "4": {
+    "line": "A obra aconteceu em 1958 e 1959.",
+    "title": "A construção da casa"
+   },
+   "5": {
+    "line": "Olhe os telhados.",
+    "title": "Como é uma casa tailandesa"
+   },
+   "6": {
+    "line": "A maior unidade é a antiga casa do tecelão de Ban Krua, que Thompson transformou em sua sala de estar.",
+    "title": "Os cômodos da casa"
+   },
+   "7": {
+    "line": "Lá dentro, as peças ainda estão dispostas quase como Thompson as deixou: figuras budistas, pinturas tailandesas, porcelana chinesa azul e branca e muito mais.",
+    "title": "A coleção de arte e o museu"
+   }
+  },
+  "tagline": "Seis casas de teca e o homem que revitalizou a seda tailandesa"
+ },
  "jingshan-beihai": {
   "stops": {
    "1": {
@@ -11422,6 +12136,48 @@
   },
   "tagline": "A capital samurai entre as colinas e o mar"
  },
+ "kamphaeng-phet-historical-park": {
+  "stops": {
+   "1": {
+    "line": "Você está no Parque Histórico de Kamphaeng Phet, fora da cidade atual de Kamphaeng Phet.",
+    "paragraphs": [
+     "Você está no Parque Histórico de Kamphaeng Phet, fora da cidade atual de Kamphaeng Phet.",
+     "Em dezembro de 1991, o parque entrou na lista do Patrimônio Mundial com os de Sukhothai e Si Satchanalai.",
+     "Os monumentos ficam nas duas margens do rio Ping, a leste e a oeste, onde se usaram materiais de construção diferentes.",
+     "Na margem leste do Ping ficava Kamphaeng Phet, com grandes monumentos de laterita. Na margem oeste está Nakhon Chum, com monumentos menores, de tijolo.",
+     "Na arte das duas margens aparecem, lado a lado, traços dos períodos de Sukhothai e Ayutthaya.",
+     "Kamphaeng Phet ficava na fronteira sul do reino de Sukhothai. Tinha funções militares importantes, defendendo o reino de invasores e protegendo sua rede comercial."
+    ],
+    "title": "O parque e a cidade fronteiriça"
+   },
+   "2": {
+    "line": "Wat Phra Kaeo fica no coração da cidade antiga.",
+    "title": "Wat Phra Kaeo"
+   },
+   "3": {
+    "line": "Logo a leste de Wat Phra Kaeo fica Wat Phra That.",
+    "title": "Wat Phra That e Sa Mon"
+   },
+   "4": {
+    "line": "A muralha de Kamphaeng Phet é uma só obra defensiva, construída em duas partes.",
+    "title": "A muralha da cidade"
+   },
+   "5": {
+    "line": "Além da cidade ficam os mosteiros da floresta, na área chamada Aranyik.",
+    "title": "Os mosteiros da floresta"
+   },
+   "6": {
+    "line": "Wat Phra Si Iriyabot também é chamado de Wat Phra Yuen.",
+    "title": "Wat Phra Si Iriyabot, Wat Phra Non e Wat Phra Sing"
+   },
+   "7": {
+    "line": "Wat Chang Rop coroa uma colina de laterita ao norte da muralha, na área dos mosteiros da floresta.",
+    "title": "Wat Chang Rop"
+   }
+  },
+  "tagline": "A cidade fronteiriça de laterita do reino de Sukhothai",
+  "title": "Parque Histórico de Kamphaeng Phet"
+ },
  "kanazawa": {
   "stops": {
    "1": {
@@ -11463,6 +12219,99 @@
    }
   },
   "tagline": "A cidade dos senhores Maeda, com jardins, samurais e casas de chá"
+ },
+ "kanchanaburi-war-cemetery": {
+  "stops": {
+   "1": {
+    "line": "Você está no cemitério de guerra de Kanchanaburi, na cidade de mesmo nome.",
+    "paragraphs": [
+     "Você está no cemitério de guerra de Kanchanaburi, na cidade de mesmo nome. Em tailandês, ele é conhecido como cemitério de guerra aliado de Don Rak.",
+     "Fica na rua Saengchuto, a via principal que atravessa a cidade. É um cemitério gramado, com grama entre as fileiras de túmulos.",
+     "É o principal local de sepultamento dos prisioneiros de guerra aliados que morreram sob custódia japonesa enquanto trabalhavam na ferrovia Birmânia-Tailândia.",
+     "Os homens enterrados aqui vieram de vários países, entre eles a Austrália e outras nações aliadas. Os mortos da ferrovia foram distribuídos por três cemitérios de guerra da Commonwealth, um na Birmânia e dois na Tailândia. Este é o maior dos três.",
+     "Ele fica perto do local onde havia um hospital de prisioneiros de guerra, ao norte da cidade."
+    ],
+    "title": "O cemitério na rua Saengchuto"
+   },
+   "2": {
+    "line": "Os homens sepultados aqui não foram enterrados neste lugar de início.",
+    "paragraphs": [
+     "Os homens sepultados aqui não foram enterrados neste lugar de início. Durante a guerra, os prisioneiros que morriam eram enterrados em cemitérios pequenos perto dos campos e canteiros da ferrovia.",
+     "Havia quatro cemitérios de prisioneiros de guerra em Kanchanaburi, que os prisioneiros chamavam de Kanburi. Havia mais um em Tamarkan, cerca de cinco quilômetros ao norte, e outro em Tamuang, perto de um quilômetro ao sul.",
+     "Em Chungkai, cerca de dois quilômetros ao norte da cidade, junto ao rio Kwai Noi, havia dois cemitérios. Um tinha cerca de mil e quinhentas sepulturas; o outro tinha cento e sessenta e oito.",
+     "Mais adiante, ao longo da ferrovia, havia muitos outros. Em Tarsau, hoje Nam Tok, o cemitério do campo era conhecido como São Lucas e tinha seiscentas e treze sepulturas. Uma placa sobre a entrada dizia que foi consagrado no domingo de Páscoa de 1944.",
+     "Em Konyu, onde abriram o grande corte na rocha, havia também um cemitério, com fileiras de cruzes de madeira entre as árvores.",
+     "Os prisioneiros costumavam marcar os túmulos com cruzes de madeira.",
+     "Eles registravam os óbitos com cuidado. Escreviam diários, desenhavam plantas dos cemitérios e anotavam mortes e maus-tratos, e esses registros depois ajudaram a localizar os túmulos.",
+     "Às vezes, papéis confidenciais eram escondidos nos cemitérios dos campos, enterrados com os mortos. Os prisioneiros sabiam que os japoneses respeitavam os mortos e temiam doenças."
+    ],
+    "title": "Os túmulos feitos durante a guerra"
+   },
+   "3": {
+    "line": "Com a rendição do Japão em 1945 veio uma tarefa dolorosa: localizar as sepulturas dos prisioneiros aliados mortos na construção da ferrovia.",
+    "paragraphs": [
+     "Com a rendição do Japão em 1945 veio uma tarefa dolorosa: localizar as sepulturas dos prisioneiros aliados mortos na construção da ferrovia.",
+     "A equipe se baseou em registros japoneses e também interrogou militares japoneses rendidos e prisioneiros à espera de voltar para casa.",
+     "Foi formado um grupo de levantamento de sepulturas para localizar e exumar os mortos. Tinha oficiais aliados, ex-prisioneiros que se ofereceram para voltar e um intérprete japonês.",
+     "Saindo de Ban Pong, na Tailândia, em 22 de setembro de 1945, a equipe levou dois dias para chegar a Thanbyuzayat, na Birmânia. Passou depois duas semanas voltando pela linha em direção à Tailândia.",
+     "No caminho, encontrou muitas unidades japonesas ainda nas colinas. Algumas ainda não haviam se rendido formalmente, e mais de um encontro foi tenso. A selva tinha seus próprios perigos, de tigres a bandidos.",
+     "A maioria dos australianos vinha da vigésima sexta Unidade Australiana de Registro de Sepulturas, designada para ajudar. Um de seus oficiais era o tenente Jack Holder Leemon.",
+     "Ao todo, localizaram dez mil quinhentas e quarenta e nove sepulturas aliadas em cento e quarenta e quatro cemitérios ao longo da linha. Da lista, só cinquenta e duas não foram encontradas.",
+     "O calor e as chuvas tinham danificado os locais. Para identificar os mortos, a equipe recorreu a cadernetas de pagamento e papéis enterrados com eles.",
+     "O comerciante tailandês Boonpong Sirivejchapan ajudou a equipe. Durante a guerra ele arriscou a vida várias vezes para levar ajuda às escondidas aos prisioneiros australianos, e depois a Grã-Bretanha lhe concedeu a Medalha de Jorge.",
+     "O intérprete do grupo era Nagase Takashi. O que viu na viagem o impressionou tanto que dedicou o resto da vida à reconciliação em Kanchanaburi."
+    ],
+    "title": "A busca pelos túmulos depois da guerra"
+   },
+   "4": {
+    "line": "Depois que localizaram e marcaram os túmulos, começaram os novos sepultamentos.",
+    "paragraphs": [
+     "Depois que localizaram e marcaram os túmulos, começaram os novos sepultamentos.",
+     "Os Aliados decidiram reunir os mortos em três cemitérios, todos hoje mantidos pela Comissão de Sepulturas de Guerra da Commonwealth. Um fica em Thanbyuzayat, na Birmânia; os outros aqui em Kanchanaburi e em Chungkai, ambos na Tailândia. Os americanos mortos foram levados de volta aos Estados Unidos.",
+     "Este cemitério recebeu os mortos dos cemitérios de Kanchanaburi e arredores. Recebeu também sepulturas da ferrovia ao sul de Nieke e de outros locais da Tailândia.",
+     "No fim de 1945, os australianos sepultados nos dois cemitérios de Chungkai foram exumados e trazidos para cá. O cemitério de guerra de Chungkai fica no mesmo terreno em que prisioneiros foram enterrados de 1943 a 1945.",
+     "Assim, muitos australianos mortos na ferrovia ou em outros lugares da Tailândia vieram para cá, de túmulos na selva.",
+     "No lado birmanês, Thanbyuzayat recebeu os mortos aliados do trecho entre Moulmein, hoje Mawlamyine, e Ni Thea, hoje Nieke."
+    ],
+    "title": "O traslado aos novos cemitérios"
+   },
+   "5": {
+    "line": "Olhe as fileiras.",
+    "paragraphs": [
+     "Olhe as fileiras. Onde era possível, cada prisioneiro aliado recebeu uma lápide própria. Essa era a prática da comissão de sepulturas de guerra desde a Primeira Guerra Mundial.",
+     "A lápide costuma registrar nome, patente, número de serviço militar, data da morte, idade ao morrer e o emblema da unidade.",
+     "Não havia distinção por patente militar nem por raça.",
+     "Muitos túmulos britânicos e australianos trazem mensagens pessoais escolhidas pelas famílias, que ainda emocionam muito os visitantes. Os túmulos holandeses não seguiram esse costume.",
+     "Aqui há cinco mil e oitenta e quatro sepulturas de guerra da Commonwealth e mil oitocentas e noventa e seis sepulturas de guerra holandesas.",
+     "Um dos homens enterrados aqui é o soldado James Henry Robert Smith, de um batalhão australiano de metralhadoras. Morreu de cólera no campo de Hintok Mountain em 19 de julho de 1943.",
+     "Outro é o cabo Norman Frank Wild, enviado com a maioria dos prisioneiros da ferrovia a um campo em Tamarkan para se recuperar, em janeiro de 1944. Ele teve disenteria e morreu lá em 31 de janeiro de 1944, aos quarenta anos."
+    ],
+    "title": "As fileiras de túmulos e as lápides"
+   },
+   "6": {
+    "line": "Não foi possível encontrar todos os mortos ou dar a cada um um túmulo próprio.",
+    "paragraphs": [
+     "Não foi possível encontrar todos os mortos ou dar a cada um um túmulo próprio.",
+     "Alguns soldados cremados no interior são lembrados em lápides com a inscrição «Um soldado da guerra de 1939 a 1945, conhecido por Deus».",
+     "Seus nomes também estão listados numa câmara de pedra dentro do cemitério. Quando suas cinzas foram encontradas, foram enterradas juntas num túmulo coletivo aqui.",
+     "Os prisioneiros de guerra não foram os únicos a morrer na ferrovia. Operários asiáticos de vários países trabalharam nela e muitos perderam a vida.",
+     "Até noventa mil desses trabalhadores que morreram na ferrovia não têm túmulo marcado. Sem organização militar ou líderes, muitos foram para a selva morrer; outros foram colocados em valas comuns nunca registradas.",
+     "Mais tarde, ergueram um memorial a esses trabalhadores no cemitério chinês vizinho."
+    ],
+    "title": "Os desaparecidos e os trabalhadores asiáticos"
+   },
+   "7": {
+    "line": "Ao longo dos anos, Kanchanaburi se tornou um lugar importante de memória.",
+    "paragraphs": [
+     "Ao longo dos anos, Kanchanaburi se tornou um lugar importante de memória.",
+     "O Anzac Day, em 25 de abril, é uma das datas lembradas aqui.",
+     "Uma foto de 25 de abril de 1964 mostra o embaixador australiano na Tailândia e o embaixador britânico antes da cerimônia de Anzac Day daquele ano, realizada no cemitério de guerra aliado. A cerimônia foi conduzida pelo embaixador da Nova Zelândia na Tailândia."
+    ],
+    "title": "A memória hoje"
+   }
+  },
+  "tagline": "Os túmulos da ferrovia e a história de sua memória",
+  "title": "Cemitério de guerra de Kanchanaburi"
  },
  "karnak-amun-ra": {
   "stops": {
@@ -12501,6 +13350,38 @@
    }
   },
   "tagline": "O acampamento mais antigo do Kruger, granito ancestral e o caminho de carroças de Jock"
+ },
+ "kudeejeen-santa-cruz-walk": {
+  "stops": {
+   "1": {
+    "line": "Aqui é Kudeejeen, um bairro à beira do Chao Phraya, no subdistrito de Wat Kanlaya, no distrito de Thonburi, em Bangkok.",
+    "paragraphs": [
+     "Aqui é Kudeejeen, um bairro à beira do Chao Phraya, no subdistrito de Wat Kanlaya, no distrito de Thonburi, em Bangkok. Sua história remonta ao período de Thonburi, quando a capital ficava nesta margem do rio.",
+     "O nome Kudeejeen significa morada de um monge chinês.",
+     "Na queda de Ayutthaya, em 1767, pessoas de várias origens saíram da capital em ruínas para este lado do rio, entre elas famílias portuguesas. O rei Taksin deixou que se instalassem e se casassem com vizinhos tailandeses, e seus descendentes conservaram a fé católica. Em 1769 receberam terras para sua própria igreja.",
+     "Assim, vários povos se misturaram em Kudeejeen. Famílias tailandesas, tailandesas de origem portuguesa, chinesas e muçulmanas fixaram moradia aqui. Desde então, budistas, cristãos e muçulmanos compartilham estas vielas."
+    ],
+    "title": "Chegada a Kudeejeen"
+   },
+   "2": {
+    "line": "A igreja de Santa Cruz é um dos grandes marcos da comunidade.",
+    "title": "A igreja de Santa Cruz"
+   },
+   "3": {
+    "line": "Este santuário chinês, Kian Un Keng, ganhou sua forma atual no reinado de Rama Terceiro.",
+    "title": "O santuário Kian Un Keng"
+   },
+   "4": {
+    "line": "O museu Baan Kudeejeen reúne a história da comunidade.",
+    "title": "A casa-museu de Kudeejeen e a comida local"
+   },
+   "5": {
+    "line": "Ali perto fica o grande templo budista do bairro, Wat Kalayanamit Woramahawihan.",
+    "title": "Wat Kalayanamit"
+   }
+  },
+  "tagline": "Templos, igreja e quitutes à beira do Chao Phraya",
+  "title": "Passeio por Kudeejeen e Santa Cruz"
  },
  "kumano-kodo": {
   "stops": {
@@ -14370,6 +15251,42 @@
   },
   "tagline": "Uma torre negra na planície, uma escola Meiji e Nawate",
   "title": "O castelo de Matsumoto"
+ },
+ "maya-bay-phi-phi-leh": {
+  "stops": {
+   "1": {
+    "line": "Esta é a baía de Maya, na ilha de Phi Phi Leh, na província de Krabi, no sul da Tailândia.",
+    "paragraphs": [
+     "Esta é a baía de Maya, na ilha de Phi Phi Leh, na província de Krabi, no sul da Tailândia. A praia fica escondida atrás de uma parede de calcário, numa das ilhas Phi Phi.",
+     "Paredões de calcário cercam a baía de quase todos os lados. A água é transparente e verde-azulada. Uma praia branca acompanha a curva da margem.",
+     "As ilhas Phi Phi ficam no mar de Andamão, a 42 quilômetros da cidade de Krabi. Fazem parte do Hat Noppharat Thara-Mu Ko Phi Phi National Park. Além das duas ilhas grandes, Phi Phi Don e Phi Phi Leh, o parque inclui quatro pequenas: Ko Yung, Ko Mai Phai, Ko Pida Nok e Ko Pida Nai.",
+     "O parque nasceu de um plano do governo em 1977 para transformar Phuket num destino de férias sem estragar sua beleza natural. Os estudos vieram no início da década de 1980. O conselho do parque aprovou a proposta em junho de 1982. Em 6 de outubro de 1983, tornou-se o quadragésimo sétimo parque nacional da Tailândia.",
+     "O parque cobre cerca de 388 quilômetros quadrados. Os guarda-parques têm um posto aqui mesmo, na baía de Maya.",
+     "O mar ao redor de Phi Phi é cheio de vida. Nele nadam mansos tubarões-leopardo. Passeios de mergulho com cilindro ou snorkel e dias de descanso na areia atraem a maioria dos visitantes.",
+     "Há três tipos de tartarugas marinhas no parque: a tartaruga-verde, a tartaruga-de-pente e a tartaruga-oliva. Golfinhos-nariz-de-garrafa e toninhas-sem-barbatana dividem as águas. Pelo céu passam fragatas, milhafres-brahmanes, águias-marinhas-de-barriga-branca e andorinhões. Nos recifes crescem corais-dedo, corais-chifre-de-veado, corais-cogumelo e corais moles.",
+     "O clima é tropical e regido pelas monções. Chove de maio a dezembro. Os meses secos e quentes vão de janeiro a abril."
+    ],
+    "title": "Uma baía atrás dos paredões"
+   },
+   "2": {
+    "line": "Movimentos na crosta terrestre moldaram o litoral e as ilhas do mar de Andamão.",
+    "title": "Como a enseada se formou"
+   },
+   "3": {
+    "line": "Um filme tornou a baía de Maya conhecida no mundo inteiro.",
+    "title": "O filme e as multidões"
+   },
+   "4": {
+    "line": "Setembro chegou e a baía continuou fechada.",
+    "title": "Fechamento e recuperação"
+   },
+   "5": {
+    "line": "Um novo píer foi construído na Loh Samah Bay, atrás da ilha.",
+    "title": "A baía hoje"
+   }
+  },
+  "tagline": "Uma enseada de calcário em Phi Phi Leh e sua recuperação",
+  "title": "Baía de Maya, Phi Phi Leh"
  },
  "medina-azahara": {
   "stops": {
@@ -16747,6 +17664,47 @@
   "tagline": "Máscara de Agamémnon, grandes bronzes e o mecanismo de Anticítera",
   "title": "Museu Arqueológico Nacional"
  },
+ "national-museum-bangkok": {
+  "stops": {
+   "1": {
+    "line": "Você está no Museu Nacional de Banguecoque, na rua Na Phra That, no distrito de Phra Nakhon, em Bangkok.",
+    "paragraphs": [
+     "Você está no Museu Nacional de Banguecoque, na rua Na Phra That, no distrito de Phra Nakhon, em Bangkok.",
+     "O museu fica no terreno do Palácio da Frente, a residência do herdeiro no período Rattanakosin, chamada de Wang Na em tailandês.",
+     "O Palácio da Frente foi construído em 1782, junto com o Grande Palácio, como residência do príncipe do Palácio da Frente, Krom Phra Ratchawang Bowon Maha Surasinghanat.",
+     "O terreno do museu cobre cerca de vinte e três rai.",
+     "Hoje, a Thammasat University ocupa parte do terreno do antigo palácio. Perto estão faculdades de arte e teatro e o Teatro Nacional."
+    ],
+    "title": "O Palácio da Frente"
+   },
+   "2": {
+    "line": "Autores tailandeses consideram este o primeiro museu público do país.",
+    "title": "Os primeiros museus"
+   },
+   "3": {
+    "line": "Em 1887, o rei Rama Quinto extinguiu o cargo de príncipe do Palácio da Frente, e o palácio ficou vazio.",
+    "title": "A mudança para o Palácio da Frente"
+   },
+   "4": {
+    "line": "Sob o rei Rama Sexto, o Departamento de Museus se uniu ao setor de artesanato do Ministério das Obras Públicas.",
+    "title": "O museu de Bangkok"
+   },
+   "5": {
+    "line": "O museu guarda muitos dos grandes tesouros do país.",
+    "title": "As galerias de história tailandesa"
+   },
+   "6": {
+    "line": "O museu também guarda o artesanato da vida cotidiana e da corte, de arreios para elefantes e insígnias a cerâmica, trabalhos em metal e tecidos.",
+    "title": "As artes decorativas e a Casa Vermelha"
+   },
+   "7": {
+    "line": "O museu percorre a arte tailandesa de antes do fim do século doze até a era de Bangkok.",
+    "title": "Os salões de arte tailandesa"
+   }
+  },
+  "tagline": "O primeiro museu público da Tailândia, no antigo Palácio da Frente",
+  "title": "Museu Nacional de Banguecoque"
+ },
  "nice": {
   "stops": {
    "1": {
@@ -18756,6 +19714,86 @@
   "tagline": "Um palácio minoico sobre a planície e o Disco de Festo",
   "title": "Festos"
  },
+ "phang-nga-bay-james-bond-island": {
+  "stops": {
+   "1": {
+    "line": "Você está em Khao Phing Kan, no Parque Nacional de Ao Phang Nga, província de Phang Nga, no sul da Tailândia.",
+    "paragraphs": [
+     "Você está em Khao Phing Kan, no Parque Nacional de Ao Phang Nga, província de Phang Nga, no sul da Tailândia. Grande parte do mundo a conhece como James Bond Island.",
+     "É uma ilha pequena, perto da entrada da baía de Phang Nga, menor que sua vizinha Ko Panyi. Os guardas do parque têm um posto ali.",
+     "Nenhum outro morro daqui tem bem essa forma. Parecem dois morros apertados um contra o outro, separados por uma linha reta que vai do cume até a água.",
+     "Khao Phing Kan é uma das atrações principais do parque. Outras são Ko Panyi, Ko Hong, Khao Khian, Tham Lot e cavernas como Tham Nak, Tham Kaeo e Tham Khang Khao. As pessoas vêm pelas trilhas e cavernas, pelas plantas e aves, pela história e cultura, e para remar de canoa ou caiaque."
+    ],
+    "title": "Khao Phing Kan"
+   },
+   "2": {
+    "line": "Muita gente pergunta de onde veio o formato estranho da ilha.",
+    "title": "Os morros inclinados e seu nome"
+   },
+   "3": {
+    "line": "Lá na água se ergue uma rocha fina, Ko Ta Pu, também chamada Khao Ta Pu.",
+    "title": "Ko Ta Pu"
+   },
+   "4": {
+    "line": "O Parque Nacional de Ao Phang Nga ocupa duzentos e cinquenta mil rai.",
+    "title": "O parque nacional e a baía"
+   },
+   "5": {
+    "line": "Em 1974, a ilha apareceu no filme de James Bond O Homem com a Pistola de Ouro, um dos exemplos mais conhecidos de como as paisagens tailandesas conquistaram o público mundial.",
+    "title": "O filme"
+   },
+   "6": {
+    "line": "Ko Panyi abriga uma vila insular.",
+    "title": "Ko Panyi"
+   },
+   "7": {
+    "line": "Na pré-história, pessoas pintaram as falésias e cavernas da baía de Phang Nga.",
+    "title": "Pinturas rupestres e vida selvagem"
+   }
+  },
+  "tagline": "Ilhas de calcário, um morro inclinado e uma vila sobre palafitas",
+  "title": "Baía de Phang Nga e Khao Phing Kan (James Bond Island)"
+ },
+ "phanom-rung-historical-park": {
+  "stops": {
+   "1": {
+    "line": "Você está no Parque Histórico de Phanom Rung, no subdistrito de Ta Pek, província de Buriram, no nordeste da Tailândia.",
+    "paragraphs": [
+     "Você está no Parque Histórico de Phanom Rung, no subdistrito de Ta Pek, província de Buriram, no nordeste da Tailândia.",
+     "O monumento mais importante é Prasat Phanom Rung, um santuário de pedra em estilo khmer.",
+     "As construções seguem uma linha reta, com a torre principal no centro.",
+     "A montanha se ergue na cadeia de Phanom Dong Rek e é visível da planície em todas as direções."
+    ],
+    "title": "Chegada a Phanom Rung"
+   },
+   "2": {
+    "line": "O santuário fica no topo de um vulcão extinto, cerca de duzentos metros acima da planície ao redor.",
+    "title": "O nome e a montanha"
+   },
+   "3": {
+    "line": "O acesso começa com uma escadaria de laterita em três níveis, no pé da montanha.",
+    "title": "O caminho processional"
+   },
+   "4": {
+    "line": "A primeira ponte dos nagas liga o caminho processional à escadaria que sobe a encosta.",
+    "title": "As pontes dos nagas"
+   },
+   "5": {
+    "line": "A torre principal é o centro do santuário.",
+    "title": "A torre principal"
+   },
+   "6": {
+    "line": "Quase toda a torre principal é esculpida.",
+    "title": "As esculturas e o sol"
+   },
+   "7": {
+    "line": "Acredita-se que duas torres de tijolo sejam de cerca do fim do século nove ou do século dez.",
+    "title": "As construções antigas e posteriores e a restauração"
+   }
+  },
+  "tagline": "Um santuário hindu khmer num antigo vulcão de Buriram",
+  "title": "Parque Histórico de Phanom Rung"
+ },
  "phaselis": {
   "stops": {
    "1": {
@@ -18945,6 +19983,188 @@
   },
   "tagline": "O Pavilhão de Prata, um caminho junto ao canal e o grande portão do Nanzen-ji",
   "title": "O Caminho do Filósofo"
+ },
+ "phimai-historical-park": {
+  "stops": {
+   "1": {
+    "line": "Este é o Parque Histórico de Phimai, no distrito de Phimai, província de Nakhon Ratchasima, no nordeste da Tailândia.",
+    "paragraphs": [
+     "Este é o Parque Histórico de Phimai, no distrito de Phimai, província de Nakhon Ratchasima, no nordeste da Tailândia. O parque fica na cidade antiga de Phimai, na rua Ananthachinda.",
+     "No coração dele fica Prasat Phimai, um dos mais grandiosos e refinados monumentos da época khmer. O Departamento de Belas Artes da Tailândia o descreve como o maior templo khmer do país.",
+     "O grande santuário de pedra ainda se ergue no meio da cidade. A província de Nakhon Ratchasima é conhecida como a porta do nordeste."
+    ],
+    "title": "Chegada a Phimai"
+   },
+   "2": {
+    "line": "O nome Phimai veio de Vimaya ou Vimayapura.",
+    "title": "O nome e a cidade antiga"
+   },
+   "3": {
+    "line": "Phimai era bem situada e rica, com rios passando por ela e ao redor.",
+    "title": "A cidade e suas águas"
+   },
+   "4": {
+    "line": "Prasat Phimai tem algo incomum: fica voltado para o sul.",
+    "title": "O santuário voltado para o sul"
+   },
+   "5": {
+    "line": "A torre principal fica no centro do pátio interno, cercada pela galeria.",
+    "title": "A torre principal e as torres menores"
+   },
+   "6": {
+    "line": "Além dos muros do santuário ficam as muralhas e portões da própria cidade.",
+    "title": "Os portões da cidade e a estrada de Angkor"
+   },
+   "7": {
+    "line": "Com o passar dos séculos, Prasat Phimai se deteriorou.",
+    "title": "Proteção, restauração e o parque"
+   }
+  },
+  "tagline": "O grande santuário khmer no coração da antiga Phimai",
+  "title": "Parque Histórico de Phimai"
+ },
+ "phra-nakhon-khiri-phetchaburi": {
+  "stops": {
+   "1": {
+    "line": "Este é o Parque Histórico de Phra Nakhon Khiri, na cidade de Phetchaburi.",
+    "paragraphs": [
+     "Este é o Parque Histórico de Phra Nakhon Khiri, na cidade de Phetchaburi. Por aqui, chamam de Khao Wang, a colina do palácio.",
+     "Era um palácio de verão e faz parte da própria história de Phetchaburi. É o monumento mais conhecido da província e se tornou seu símbolo.",
+     "O palácio ocupa uma grande colina, com cerca de noventa e cinco metros de altura e três picos.",
+     "O palácio foi construído no reinado de Rama Quarto.",
+     "O rei se hospedava no alto da colina e gostava mais dela a cada vez. Encarregou Chao Phraya Si Suriyawong, nascido Chuang Bunnag, de construir aqui em cima uma residência real. Ficou pronta em 1860.",
+     "O rei a chamou de Phra Nakhon Khiri, a cidade santa sobre a colina. Mas os moradores de Phetchaburi sempre a chamaram de Khao Wang e ainda a chamam assim.",
+     "Pelos três picos se espalham salões reais, templos e muitos outros prédios. Misturam o desenho clássico ocidental com um toque chinês."
+    ],
+    "title": "Chegada a Khao Wang"
+   },
+   "2": {
+    "line": "No lado leste da colina ficam os templos mais importantes para a família real.",
+    "title": "O pico leste"
+   },
+   "3": {
+    "line": "No pico central fica Phra That Chom Phet.",
+    "title": "O pico central e Phra That Chom Phet"
+   },
+   "4": {
+    "line": "No pico oeste fica o palácio propriamente dito, onde morava o rei.",
+    "title": "O pico oeste e os prédios do palácio"
+   },
+   "5": {
+    "line": "Cada lado do palácio tinha seu forte.",
+    "title": "Os fortes e o museu"
+   }
+  },
+  "tagline": "O palácio do rei Rama Quarto nos picos de Khao Wang",
+  "title": "Phra Nakhon Khiri, o palácio no alto de Khao Wang"
+ },
+ "phra-prang-sam-yot-lopburi": {
+  "stops": {
+   "1": {
+    "line": "Este é Phra Prang Sam Yot, na cidade de Lopburi.",
+    "paragraphs": [
+     "Este é Phra Prang Sam Yot, na cidade de Lopburi. Ele se ergue sobre um monte baixo de terra.",
+     "Diante de você ficam três torres em fila, ligadas entre si por passagens cobertas.",
+     "Phra Prang Sam Yot é um santuário khmer no estilo Bayon, erguido por volta do fim do século doze ou início do treze. O estilo Bayon data de cerca de 1177 a 1230, e as torres foram levantadas sob o rei Jayavarman Sétimo.",
+     "Elas formavam um santuário budista Vajrayana para Lavo, como Lopburi se chamava na época. Lavo era então uma cidade khmer governada por um príncipe real.",
+     "As torres se alinham de norte a sul e todas olham para leste. A do meio é a mais alta e larga. São de laterita, revestidas de reboco e decoradas com estuques finos.",
+     "A laterita era uma pedra muito usada na época de Jayavarman Sétimo. Prang Phromathat, em Phimai, foi construído da mesma forma. Assim também as três torres em fila de Wat Kamphaeng Laeng, em Phetchaburi, e a torre central de Wat Phra Phai Luang, em Sukhothai."
+    ],
+    "title": "Chegada a Phra Prang Sam Yot"
+   },
+   "2": {
+    "line": "Veja as pequenas colunas de cada lado das portas.",
+    "title": "Os entalhes e as imagens"
+   },
+   "3": {
+    "line": "A leste, diante das torres, fica um viharn, salão para imagens de Buda.",
+    "title": "O viharn na frente"
+   },
+   "4": {
+    "line": "O uso das torres mudou ao longo dos séculos.",
+    "title": "Mudanças de fé ao longo do tempo"
+   },
+   "5": {
+    "line": "Lopburi é conhecida pelos macacos.",
+    "title": "Os macacos e o santuário de Phra Kan"
+   }
+  },
+  "tagline": "Três torres khmer de laterita na cidade antiga de Lopburi",
+  "title": "Phra Prang Sam Yot e a cidade antiga de Lopburi"
+ },
+ "phraya-nakhon-cave": {
+  "stops": {
+   "1": {
+    "line": "Você está no Parque Nacional Khao Sam Roi Yot, no distrito de Sam Roi Yot, província de Prachuap Khiri Khan.",
+    "paragraphs": [
+     "Você está no Parque Nacional Khao Sam Roi Yot, no distrito de Sam Roi Yot, província de Prachuap Khiri Khan. Foi o primeiro parque nacional costeiro da Tailândia e cobre uns noventa e oito quilômetros quadrados.",
+     "As colinas são de calcário depositado no Permiano. Esse período durou de cerca de duzentos e noventa e nove a cerca de duzentos e cinquenta e dois milhões de anos atrás. As colinas sobem íngremes desde a orla, ao lado de planícies de lama e águas rasas. Logo além da costa há uma cadeia de ilhas calcárias.",
+     "A rocha é íngreme, cheia de penhascos altos e cavidades profundas. O pico mais alto, Khao Krachom, fica a seiscentos e cinco metros acima do mar.",
+     "A chuva e as intempéries abriram grutas e poços enormes no calcário. As mais conhecidas são Kaeo Cave, Sai Cave e Phraya Nakhon Cave."
+    ],
+    "title": "As colinas calcárias de Khao Sam Roi Yot"
+   },
+   "2": {
+    "line": "O nome da caverna vem de uma história antiga.",
+    "title": "A história do nome"
+   },
+   "3": {
+    "line": "Phraya Nakhon Cave é enorme.",
+    "title": "O interior da caverna e o pavilhão Kuha Karuhat"
+   },
+   "4": {
+    "line": "Ninguém sabe ao certo de onde vem o nome Khao Sam Roi Yot.",
+    "title": "O nome do parque"
+   }
+  },
+  "tagline": "Um pavilhão real iluminado pelo sol dentro de uma caverna calcária",
+  "title": "Phraya Nakhon Cave e o pavilhão Kuha Karuhat"
+ },
+ "phuket-old-town-walk": {
+  "stops": {
+   "1": {
+    "line": "Você está na rua Thalang, no centro histórico de Phuket, distrito de Mueang Phuket.",
+    "paragraphs": [
+     "Você está na rua Thalang, no centro histórico de Phuket, distrito de Mueang Phuket. O centro histórico é o coração da cidade, com as marcas das muitas culturas que se encontraram na ilha.",
+     "O que o distingue são as fileiras de antigas casas sino-portuguesas nos dois lados da rua. O bairro cresceu no início do século vinte, sob Rama Quinto, construído por famílias chinesas que enriqueceram com o estanho.",
+     "O estanho atraiu europeus a Phuket já no século dezesseis.",
+     "O centro histórico inclui as ruas Thalang, Phuket, Rasada, Ranong, Phang Nga, Montri, Satun, Yaowarat e Thepkasattri.",
+     "Com o tempo, colonos chineses, indianos, europeus e muçulmanos viveram aqui."
+    ],
+    "title": "Rua Thalang"
+   },
+   "2": {
+    "line": "Sobrados comerciais antigos ladeiam a rua.",
+    "paragraphs": [
+     "Sobrados comerciais antigos ladeiam a rua. São da época de prosperidade do reinado de Rama Quinto, quando as minas de estanho estavam em alta.",
+     "Os primeiros moradores construíram essas casas geminadas no que hoje se chama estilo sino-europeu. Ninguém sabe quando ergueram o primeiro prédio assim, mas fotos do reinado de Rama Quinto mostram que o estilo já estava bem estabelecido.",
+     "Nos primeiros anos do século vinte, o governador Phraya Ratsadanupradit trouxe empresas mineradoras europeias e mandou abrir estradas e cavar canais.",
+     "As antigas minas de estanho de Phuket são museus, e muitos prédios antigos viraram pousadas, restaurantes, cafés e lojas de lembranças."
+    ],
+    "title": "Os sobrados comerciais e seu estilo"
+   },
+   "3": {
+    "line": "O Museu Phuket Thai Hua fica na rua Krabi.",
+    "paragraphs": [
+     "O Museu Phuket Thai Hua fica na rua Krabi.",
+     "É um prédio sino-português de dois andares, que começou como a primeira escola da província a ensinar em chinês hokkien. A escola abriu em 1934.",
+     "Mineiros chineses hokkien construíram a parte antiga da cidade. No século dezoito, grande parte da mineração de estanho de Phuket estava nas mãos deles.",
+     "Dos primeiros casamentos entre mineiros hokkien e mulheres siamesas nasceu a comunidade baba de Phuket, com língua, roupa e cozinha próprias."
+    ],
+    "title": "Rua Krabi e o Museu Thai Hua"
+   },
+   "4": {
+    "line": "Phuket é famosa pela comida, e sua cozinha tradicional é vista como algo que une culturas e gerações.",
+    "paragraphs": [
+     "Phuket é famosa pela comida, e sua cozinha tradicional é vista como algo que une culturas e gerações. Famílias e comunidades transmitiram receitas antigas de pais para filhos, e a comida ajuda a manter vivas essas tradições.",
+     "Todo ano, o Festival do Centro Histórico revive antigos saberes culinários, artesanato, arte popular e artes visuais. Dura três dias, e mais de quatrocentas mil pessoas vêm, de Phuket e do exterior.",
+     "Desde 2015, Phuket integra uma rede de cidades criativas da gastronomia."
+    ],
+    "title": "Festas e comida"
+   }
+  },
+  "tagline": "Estanho, sobrados comerciais e a herança baba",
+  "title": "Passeio pelo centro histórico de Phuket"
  },
  "pi-serra-da-capivara-circuits": {
   "stops": {
@@ -20040,6 +21260,42 @@
    }
   },
   "tagline": "Templo, mansão, templo de Yan e o cemitério de Confúcio"
+ },
+ "railay-phra-nang-walk": {
+  "stops": {
+   "1": {
+    "line": "Aqui é Railay, uma pequena península entre a cidade de Krabi e Ao Nang.",
+    "paragraphs": [
+     "Aqui é Railay, uma pequena península entre a cidade de Krabi e Ao Nang. Altas falésias calcárias a separam do continente. Os barcos de cauda longa de Ao Nang e do píer de Khlong Haeng chegam à praia de Railay West, e a travessia leva cerca de vinte minutos.",
+     "As praias de areia branca e fina ficam ao pé das falésias e são famosas entre os viajantes, sobretudo entre os escaladores.",
+     "Railay tem três praias: Railay West, Railay East e Phra Nang Cave Beach. Railay West é cercada por falésias calcárias, e o pessoal se reúne aqui para ver o pôr do sol.",
+     "Os paredões de calcário são o orgulho de Railay. Toda a área é cuidada como parte do Parque Nacional Hat Noppharat Thara–Mu Ko Phi Phi."
+    ],
+    "title": "Chegada a Railay West e as praias da península"
+   },
+   "2": {
+    "line": "De Railay West, o caminho até Railay East passa por uma rua de pedestres com lojas de comidas e bebidas.",
+    "paragraphs": [
+     "De Railay West, o caminho até Railay East passa por uma rua de pedestres com lojas de comidas e bebidas. Você caminha cerca de quinhentos metros e sai em Railay East.",
+     "A escalada atrai muitos visitantes estrangeiros a Railay East. Um paredão alto de calcário no fim da praia é ideal para a prática. Escaladores do mundo todo põem Railay na lista.",
+     "De Railay East, uma trilha de cerca de quinhentos metros acompanha a orla até Phra Nang Cave Beach."
+    ],
+    "title": "A rua de pedestres e Railay East"
+   },
+   "3": {
+    "line": "A terceira praia é Phra Nang Cave Beach, e a caverna que dá nome à praia se abre na falésia.",
+    "paragraphs": [
+     "A terceira praia é Phra Nang Cave Beach, e a caverna que dá nome à praia se abre na falésia.",
+     "Lá dentro há um santuário dedicado a Phra Nang, venerada pelos barqueiros desta costa, que costumam vir aqui rezar. Também é chamada de Caverna da Princesa, pois dizem que abriga o espírito de uma princesa. Pescadores deixam oferendas, entre elas muitos falos talhados em madeira, e pedem viagens seguras e redes cheias. Essas oferendas são símbolos de fertilidade ligados ao deus hindu Shiva.",
+     "As histórias divergem sobre quem foi a princesa. Alguns dizem que ela desapareceu num naufrágio ao largo; outros, que era mulher de um pescador e esperava na caverna pelo marido, que nunca voltou.",
+     "Vista de dentro, a boca da caverna tem estalactites penduradas como uma cortina com franjas.",
+     "Escaladores também vêm aos arredores da caverna, de onde se vê a praia."
+    ],
+    "title": "O caminho para Phra Nang, a caverna e o santuário"
+   }
+  },
+  "tagline": "Falésias calcárias e praias na península de Railay, em Krabi",
+  "title": "Caminhada por Railay e por Phra Nang Cave Beach"
  },
  "ramesseum": {
   "stops": {
@@ -22050,6 +23306,44 @@
   },
   "tagline": "Uma baía em forma de concha, centro antigo e pintxos"
  },
+ "sanctuary-of-truth-pattaya": {
+  "stops": {
+   "1": {
+    "line": "Este é o Santuário da Verdade, um enorme edifício de madeira no litoral de Laem Ratchawet, no subdistrito de Na Kluea, distrito de Bang Lamung, província de Chonburi.",
+    "paragraphs": [
+     "Este é o Santuário da Verdade, um enorme edifício de madeira no litoral de Laem Ratchawet, no subdistrito de Na Kluea, distrito de Bang Lamung, província de Chonburi.",
+     "Cada parte tem esculturas e ornamentos entalhados que mostram como seus criadores entendiam o mundo. A obra começou em 1981, no reinado de Rama Nono."
+    ],
+    "title": "Chegada ao Santuário da Verdade"
+   },
+   "2": {
+    "line": "O Santuário da Verdade nasceu da visão de Lek Viriyaphan.",
+    "title": "O fundador, Lek Viriyaphan"
+   },
+   "3": {
+    "line": "O prédio é de madeira de cima a baixo.",
+    "title": "Madeira encaixada à moda antiga"
+   },
+   "4": {
+    "line": "Olhe para cima.",
+    "title": "O edifício e sua ideia"
+   },
+   "5": {
+    "line": "Todos os entalhes em madeira seguem um tema: as sete verdades da vida.",
+    "title": "As sete verdades"
+   },
+   "6": {
+    "line": "O salão central é o coração do prédio.",
+    "title": "Os quatro lados e o salão central"
+   },
+   "7": {
+    "line": "O pátio de entalhe é um espaço amplo e aberto.",
+    "title": "O terreno e os entalhadores"
+   }
+  },
+  "tagline": "Um grande edifício de madeira entalhada à beira-mar, ainda crescendo",
+  "title": "Santuário da Verdade, Pattaya"
+ },
  "santiago-cathedral": {
   "stops": {
    "1": {
@@ -22882,6 +24176,47 @@
   },
   "tagline": "Casas de fazenda com telhado de palha erguidas como mãos em oração",
   "title": "Shirakawa-gō e Gokayama"
+ },
+ "si-satchanalai-historical-park": {
+  "stops": {
+   "1": {
+    "line": "Você está no Parque Histórico de Si Satchanalai, no distrito de Si Satchanalai, província de Sukhothai.",
+    "paragraphs": [
+     "Você está no Parque Histórico de Si Satchanalai, no distrito de Si Satchanalai, província de Sukhothai.",
+     "A localização da cidade era boa para abrigar um povoado. Há planícies baixas ao longo do rio Yom e encostas ao pé de Khao Phra Si e Khao Yai, de modo que a terra era fértil e oferecia defesas naturais contra inimigos.",
+     "A cidade antiga fica na área conhecida como Kaeng Luang.",
+     "O parque abrange partes de quatro subdistritos. Há 215 sítios e objetos antigos, dos quais 204 foram pesquisados.",
+     "Os monumentos estão bastante inteiros. A paisagem é sombreada e bonita, se mistura com as ruínas e abriga muitos tipos de aves e animais silvestres."
+    ],
+    "title": "A cidade antiga e seu entorno"
+   },
+   "2": {
+    "line": "Machados de pedra polida achados em Tha Chai e vestígios das escavações em Wat Chom Chuen mostram que comunidades viviam aqui desde cerca do quarto ou quinto século.",
+    "title": "De Chaliang a Si Satchanalai"
+   },
+   "3": {
+    "line": "Si Satchanalai era cidade do herdeiro, uma cidade real abaixo apenas de Sukhothai, mesmo depois de Sukhothai cair sob o domínio de Ayutthaya.",
+    "title": "Wat Phra Si Rattana Mahathat Chaliang"
+   },
+   "4": {
+    "line": "Wat Chang Lom fica dentro da muralha de Si Satchanalai, na planície ao pé da encosta sul de Khao Phanom Ploeng.",
+    "title": "Wat Chang Lom"
+   },
+   "5": {
+    "line": "Wat Chedi Chet Thaeo fica diante de Wat Chang Lom.",
+    "title": "Wat Chedi Chet Thaeo"
+   },
+   "6": {
+    "line": "Wat Nang Phaya é conhecido pelos belos estuques na parede em ruínas do viharn do lado noroeste, um viharn de sete vãos.",
+    "title": "Wat Nang Phaya"
+   },
+   "7": {
+    "line": "Wat Khao Phanom Ploeng fica no alto de Khao Phanom Ploeng, dentro da muralha.",
+    "title": "Os templos das colinas e Wat Chom Chuen"
+   }
+  },
+  "tagline": "A cidade irmã de Sukhothai, às margens do rio Yom",
+  "title": "Parque Histórico de Si Satchanalai"
  },
  "sibenik-cathedral-old-town": {
   "stops": {
@@ -24140,6 +25475,49 @@
   "tagline": "Uma catedral de arenito rosa, o relógio astronómico e a Petite France",
   "title": "Estrasburgo"
  },
+ "sukhothai-historical-park": {
+  "stops": {
+   "1": {
+    "line": "Este é o Parque Histórico de Sukhothai, no coração da cidade antiga.",
+    "paragraphs": [
+     "Este é o Parque Histórico de Sukhothai, no coração da cidade antiga. Em 1991, entrou na Lista do Patrimônio Mundial, junto com as cidades antigas ligadas a Sukhothai.",
+     "O sítio reúne três cidades antigas vizinhas: Sukhothai, Si Satchanalai e Kamphaeng Phet. Sukhothai foi a primeira capital do Siam, do século treze ao quinze. As três cidades administravam sua água da mesma forma. Uma grande estrada, Thanon Phra Ruang, passava entre elas. Ela tem o nome do rei que, segundo se diz, a construiu.",
+     "O reino de Sukhothai é citado como a origem de muitas coisas que caracterizam a cultura tailandesa. Muitas delas são ligadas ao seu governante mais famoso, o rei Ramkhamhaeng. As inscrições em pedra encontradas aqui contêm os registros mais antigos conhecidos da escrita tailandesa. Elas falam sobre comércio, fé, sociedade e governo no reino.",
+     "O budismo prosperou sob os reis dessas cidades. Muitos mosteiros de tijolo revestidos de estuque entalhado foram construídos no que passou a ser conhecido como estilo Sukhothai.",
+     "Wat Mahathat, no centro da cidade, era o maior templo de Sukhothai, o templo real da capital. O terreno mede cerca de 200 metros de cada lado. Um muro de tijolos antes o cercava por inteiro.",
+     "O templo é do início do período de Sukhothai. Dentro dos muros estão o chedi principal, salões de reuniões, pavilhões, um salão de ordenação e até 200 chedis menores. Também há bases de dez salões, oito nichos para imagens de Buda e quatro lagos pequenos no norte e no oeste.",
+     "A primeira inscrição do rei Ramkhamhaeng descreve o centro de Sukhothai. Ela menciona um viharn, um Buda de Ouro, os Budas Phra Attharot e outras imagens grandes."
+    ],
+    "title": "O centro de Sukhothai"
+   },
+   "2": {
+    "line": "O chedi principal de Wat Mahathat tem forma de botão de lótus.",
+    "title": "O chedi em botão de lótus"
+   },
+   "3": {
+    "line": "A leste do chedi principal ficava o viharn real, o salão de reuniões da realeza.",
+    "title": "O salão de reuniões real e o viharn alto"
+   },
+   "4": {
+    "line": "Ao sul do chedi principal fica um grupo separado.",
+    "title": "O chedi de cinco agulhas"
+   },
+   "5": {
+    "line": "Noen Prasat é a colina do palácio.",
+    "title": "Noen Prasat, a colina do palácio"
+   },
+   "6": {
+    "line": "Wat Sa Si fica em uma ilha de Traphang Trakuan, o maior reservatório de Sukhothai, com cerca de 70 rai.",
+    "title": "Wat Sa Si, o templo no lago"
+   },
+   "7": {
+    "line": "Wat Traphang Ngoen não tem muro em volta, pois a água é seu limite.",
+    "title": "Wat Traphang Ngoen e Wat Si Sawai"
+   }
+  },
+  "tagline": "Os chedis em botão de lótus do primeiro reino do Siam",
+  "title": "Parque Histórico de Sukhothai, zona central"
+ },
  "suleymaniye-mosque": {
   "stops": {
    "1": {
@@ -24801,6 +26179,43 @@
   },
   "tagline": "Uma caverna no céu, um longo teleférico e 99 curvas",
   "title": "Montanha Tianmen"
+ },
+ "tiger-cave-temple-krabi": {
+  "stops": {
+   "1": {
+    "line": "Este é Wat Tham Suea, o Templo da Caverna do Tigre, no subdistrito de Krabi Noi, distrito de Mueang Krabi, província de Krabi.",
+    "paragraphs": [
+     "Este é Wat Tham Suea, o Templo da Caverna do Tigre, no subdistrito de Krabi Noi, distrito de Mueang Krabi, província de Krabi. Fica em Khao Kaeo e é um centro de meditação vipassana.",
+     "A história do templo como mosteiro começou em 1975, quando o monge de meditação Jamnian Silasettho veio meditar na caverna.",
+     "Primeiro se chamou mosteiro de Na Ching, para a prática do dharma e a meditação. Depois recebeu o nome Wat Tham Suea, pelos tigres da caverna.",
+     "Phra Ajahn Jamnian, como abade do mosteiro de Tham Suea, guardou os achados do abrigo rochoso.",
+     "Na parte baixa há uma estátua de Guan Yin, a deusa da misericórdia, com mais de cinco metros de altura.",
+     "Macacos circulam pelas escadas inferiores e pelo recinto do templo."
+    ],
+    "title": "Chegando ao templo"
+   },
+   "2": {
+    "line": "O nome do templo, Caverna do Tigre, vem dos tigres que viviam na caverna.",
+    "paragraphs": [
+     "O nome do templo, Caverna do Tigre, vem dos tigres que viviam na caverna. Lá dentro há uma rocha naturalmente parecida com a pata de um tigre.",
+     "O templo está no vale de Khiriwong, numa floresta tropical cheia de árvores antigas e pequenas cavernas.",
+     "As colinas de calcário formam uma longa crista. Ao longo dela, cerca de cinco metros acima do chão, há um abrigo rochoso voltado para o leste, com o piso inclinado para a planície.",
+     "O abrigo foi usado em duas épocas, primeiro na pré-história e depois no começo do período histórico. As escavações revelaram ferramentas de pedra, placas votivas de argila crua, potes redondos com marcas de corda e cerâmica quebrada, incluindo pedaços de potes de três pés."
+    ],
+    "title": "O nome, as cavernas e os achados antigos"
+   },
+   "3": {
+    "line": "Do vale, uma escadaria com mais de mil e duzentos degraus sobe até o alto de Khao Kaeo.",
+    "paragraphs": [
+     "Do vale, uma escadaria com mais de mil e duzentos degraus sobe até o alto de Khao Kaeo.",
+     "No topo estão um chedi de relíquias, uma cópia da pegada de Buda e um grande Buda sentado em meditação.",
+     "Lá de cima, você pode olhar em volta de toda a cidade de Krabi, cercada de montanhas de formas estranhas."
+    ],
+    "title": "A escadaria e o alto de Khao Kaeo"
+   }
+  },
+  "tagline": "Meditação, achados antigos e a escadaria de Khao Kaeo",
+  "title": "Templo da Caverna do Tigre de Krabi"
  },
  "tiger-leaping-gorge": {
   "stops": {
@@ -26300,6 +27715,552 @@
   },
   "tagline": "Montanhas do deserto e antigas inscrições na rocha"
  },
+ "wat-arun": {
+  "stops": {
+   "1": {
+    "line": "Você está em Wat Arun, o Templo do Amanhecer.",
+    "paragraphs": [
+     "Você está em Wat Arun, o Templo do Amanhecer. Seu nome completo é Wat Arun Ratchawararam. É um mosteiro real de primeira categoria, na margem oeste do Chao Phraya, bem em frente a Wat Pho.",
+     "O templo é mais antigo que Bangkok. Data do período de Ayutthaya, mas não há registro do ano exato em que foi construído nem do nome de seu fundador. Um mapa francês de Thonburi, desenhado durante o reinado do rei Narai, já mostra seu recinto sagrado, com um antigo salão de ordenação e um salão de reuniões diante do prang. Portanto, o templo deve ter existido aqui antes daquele reinado.",
+     "Seu primeiro nome foi Wat Makok, pelo bairro de Bang Makok. Quando construíram outro templo mais acima no canal Bangkok Yai, as pessoas chamaram o novo de Wat Makok de dentro. Este aqui, na foz do canal, ficou sendo Wat Makok de fora.",
+     "A tradição liga o nome seguinte ao rei Taksin. Depois da queda de Ayutthaya, conta a história, ele abriu caminho lutando e chegou a este templo ao amanhecer. O lugar passou a se chamar Wat Chaeng, o Templo do Amanhecer.",
+     "Em 1768, o rei Taksin fez de Thonburi sua capital e construiu um novo palácio real. O terreno do palácio ia até o canal ao lado do templo. Assim, Wat Chaeng ficou dentro da área do palácio, como o templo real de Ayutthaya, e naquela época não havia monges morando aqui.",
+     "No fim do período de Thonburi, o Buda de Esmeralda e a imagem de Phra Bang vieram de Vientiane. O rei Taksin mandou guardar as duas imagens em Wat Chaeng por cerca de cinco anos, de 1779 a 1784. Mais tarde, com a mudança da capital para a outra margem pelo rei Rama Primeiro, as duas imagens foram para o novo templo real do Grande Palácio.",
+     "O rei Rama Segundo deu ao templo o nome de Wat Arun Ratchatharam. No reinado do rei Rama Quarto, ele foi restaurado outra vez e recebeu seu nome atual, Wat Arun Ratchawararam."
+    ],
+    "title": "A margem do rio e os nomes do templo"
+   },
+   "2": {
+    "line": "À sua frente há um portão com uma agulha em forma de coroa tailandesa.",
+    "title": "O portão da coroa e os dois gigantes"
+   },
+   "3": {
+    "line": "O salão principal de ordenação começou a ser construído no reinado do rei Rama Segundo.",
+    "title": "O salão de ordenação e seu claustro"
+   },
+   "4": {
+    "line": "O grande prang é o coração de Wat Arun.",
+    "title": "O grande prang"
+   },
+   "5": {
+    "line": "O prang foi planejado como um modelo do universo budista.",
+    "title": "O prang como modelo do universo"
+   },
+   "6": {
+    "line": "Diante do prang há dois edifícios pequenos, lado a lado.",
+    "title": "Os dois salões pequenos e o rei Taksin"
+   },
+   "7": {
+    "line": "O salão de reuniões, ou viharn, fica ao lado do salão de ordenação.",
+    "title": "O salão de reuniões, o pavilhão da pegada e as cerimônias reais"
+   }
+  },
+  "tagline": "O grande prang à beira do rio no Templo do Amanhecer",
+  "title": "Wat Arun, o Templo do Amanhecer"
+ },
+ "wat-benchamabophit": {
+  "stops": {
+   "1": {
+    "line": "Você está em Wat Benchamabophit, no distrito de Dusit, em Bangkok.",
+    "paragraphs": [
+     "Você está em Wat Benchamabophit, no distrito de Dusit, em Bangkok. Os visitantes estrangeiros costumam chamá-lo de Templo de Mármore porque os prédios são revestidos de mármore italiano. Ele fica na via Rama Quinto, perto do Palácio de Dusit.",
+     "O templo que você vê foi construído no reinado de Rama Quinto. As obras começaram em 1899, depois que o rei construiu seu palácio nas proximidades. O projeto é do príncipe Narisara Nuwattiwong.",
+     "A fachada do templo aparece na moeda de cinco baht."
+    ],
+    "title": "O Templo de Mármore e seus arredores"
+   },
+   "2": {
+    "line": "Muito antes dos prédios de mármore, já havia um templo aqui.",
+    "title": "O antigo templo e seus nomes"
+   },
+   "3": {
+    "line": "A sala de ordenação é o prédio principal do templo, revestido de mármore branco.",
+    "title": "A sala de ordenação"
+   },
+   "4": {
+    "line": "A principal imagem de Buda está sentada na sala.",
+    "title": "A réplica de Phra Phuttha Chinnarat"
+   },
+   "5": {
+    "line": "Um claustro coberto passa atrás da sala de ordenação.",
+    "title": "O claustro e suas 52 imagens de Buda"
+   },
+   "6": {
+    "line": "Perto da sala de ordenação fica Phra Viharn Somdet.",
+    "title": "Phra Viharn Somdet e os manuscritos antigos"
+   },
+   "7": {
+    "line": "As coleções do claustro, de Phra Viharn Somdet e de Sala Bannarotsaphak compõem o museu nacional de Wat Benchamabophit.",
+    "title": "O museu e Sala Bannarotsaphak"
+   }
+  },
+  "tagline": "Mármore, imagens antigas de Buda e manuscritos em folhas de palmeira",
+  "title": "Wat Benchamabophit"
+ },
+ "wat-chalong": {
+  "stops": {
+   "1": {
+    "line": "Você está em Wat Chalong, em Chalong, distrito de Mueang Phuket.",
+    "paragraphs": [
+     "Você está em Wat Chalong, em Chalong, distrito de Mueang Phuket. O templo também é conhecido como Wat Chaiyathararam, seu nome verdadeiro.",
+     "É um dos templos mais conhecidos da ilha. Reúne a fé dos budistas de Phuket e dos arredores.",
+     "O lema da província de Phuket cita a virtude de Luang Pho Chaem junto com as duas heroínas da ilha."
+    ],
+    "title": "O templo e seus nomes"
+   },
+   "2": {
+    "line": "A história mais ligada a este templo é a de Luang Pho Chaem.",
+    "title": "Luang Pho Chaem e a revolta"
+   },
+   "3": {
+    "line": "Ele desenhou figuras sagradas em pano branco para fazer pha prachiat e deu um pedaço a cada um.",
+    "title": "O pano branco e o título real"
+   },
+   "4": {
+    "line": "Além de Luang Pho Chaem, o templo está ligado a Luang Pho Chuang e Luang Pho Klueam.",
+    "title": "Luang Pho Chuang e os remédios de ervas"
+   },
+   "5": {
+    "line": "Dentro do templo se ergue um grande chedi, Phra Mahathat Chedi Phra Chom Thai Barami Prakat.",
+    "title": "O grande chedi das relíquias"
+   },
+   "6": {
+    "line": "O príncipe Damrong escreveu que nasceu em Wat Chalong o costume de colocar folhas de ouro no monge.",
+    "title": "O costume da folha de ouro"
+   },
+   "7": {
+    "line": "O príncipe Damrong escreveu que a fama do monge se espalhou pelas cidades da costa oeste.",
+    "title": "Os últimos anos e Penang"
+   }
+  },
+  "tagline": "Abades venerados, panos brancos e folhas de ouro"
+ },
+ "wat-chedi-luang": {
+  "stops": {
+   "1": {
+    "line": "Boas-vindas a Wat Chedi Luang.",
+    "paragraphs": [
+     "Boas-vindas a Wat Chedi Luang. O templo fica um pouco ao sul do centro da cidade antiga e segue o budismo theravada. Um muro cerca todo o recinto, e a entrada principal fica voltada para o leste.",
+     "À sua frente se ergue o grande chedi que dá nome ao templo, pois Chedi Luang quer dizer simplesmente grande chedi. Ele é tido como o maior chedi desse tipo já construído no reino de Lanna, cuja capital era Chiang Mai.",
+     "Ao redor ficam outros prédios: o salão principal de reuniões, um salão para um Buda reclinado e o santuário do pilar da cidade. Também há sala de ordenação, campanário e alojamentos dos monges.",
+     "O nome completo é Wat Chedi Luang Worawihan, e ele é um templo real onde monges moram e estudam. Cerca de cento e oitenta e sete monges vivem e estudam aqui."
+    ],
+    "title": "O grande chedi na cidade antiga"
+   },
+   "2": {
+    "line": "O chedi que você vê foi construído ao longo de vários reinados.",
+    "title": "A construção do chedi"
+   },
+   "3": {
+    "line": "Então a rainha Tiloka Chuda assumiu o trabalho em nome de seu filho jovem, o rei Sam Fang Kaen.",
+    "title": "O chedi do rei Tilokarat"
+   },
+   "4": {
+    "line": "Repare na base do chedi.",
+    "title": "Os elefantes em torno do chedi"
+   },
+   "5": {
+    "line": "Olhe para o alto do chedi.",
+    "title": "O terremoto e a ruína"
+   },
+   "6": {
+    "line": "Veja o nicho a leste do chedi.",
+    "title": "O Buda de Esmeralda e o viharn"
+   },
+   "7": {
+    "line": "No recinto fica o santuário do pilar da cidade de Chiang Mai.",
+    "title": "O pilar da cidade"
+   }
+  },
+  "tagline": "O grande chedi e o pilar da cidade de Chiang Mai"
+ },
+ "wat-pho": {
+  "stops": {
+   "1": {
+    "line": "Este é Wat Pho.",
+    "paragraphs": [
+     "Este é Wat Pho. Seu nome completo é Wat Phra Chetuphon Wimon Mangkhalaram. É um mosteiro real da mais alta categoria, logo ao sul do Grande Palácio.",
+     "Wat Pho é mais antigo que Bangkok. Seu primeiro nome foi Wat Phodharam e ele data do período de Ayutthaya. Segundo uma inscrição em pedra, o rei Rama Primeiro se mudou para seu novo palácio e viu que havia um templo antigo de cada lado. Wat Phodharam era o do sul.",
+     "Em 1788, ele encarregou os artesãos reais dos Dez Ofícios de restaurá-lo. O trabalho durou sete anos, cinco meses e vinte e oito dias. O rei celebrou a conclusão em 1801 e deu ao mosteiro o nome de Wat Phra Chetuphon.",
+     "No reinado do rei Rama Terceiro houve uma segunda reconstrução, muito maior, que durou dezesseis anos e sete meses. O templo cresceu para oeste e para sul, onde fica hoje o salão do Buda reclinado. O rei também acrescentou o jardim Missakawan, o salão das escrituras e uma sala de ensino.",
+     "Rama Primeiro queria que o templo se tornasse um centro de saber e arte tailandeses, onde as pessoas continuassem aprendendo muito depois dele. Artesãos do palácio, artistas de fora e monges dividiram o trabalho de decoração.",
+     "A área ocupa cerca de vinte acres, com Thai Wang Road ao norte e Maharat Road a oeste. Chetuphon Road atravessa o local, atrás de um muro alto e branco, dividindo o templo em dois: de um lado os salões de culto, do outro os aposentos dos monges."
+    ],
+    "title": "A área do templo e a história de Wat Pho"
+   },
+   "2": {
+    "line": "Este é o Buda reclinado, Phra Phuttha Saiyat.",
+    "title": "O Buda reclinado"
+   },
+   "3": {
+    "line": "Esses quatro chedis altos se chamam, juntos, Phra Maha Chedi Si Ratchakan, os grandes chedis dos quatro reinados.",
+    "title": "Os quatro grandes chedis"
+   },
+   "4": {
+    "line": "O salão das escrituras, Phra Mondop, data do reinado do rei Rama Terceiro.",
+    "title": "O salão das escrituras e os gigantes guardiões"
+   },
+   "5": {
+    "line": "Dois anéis de claustros contornam o salão de ordenação e unem quatro salões voltados para os quatro pontos cardeais.",
+    "title": "Os claustros e o salão de ordenação"
+   },
+   "6": {
+    "line": "Por toda a área do templo ficam os Khao Mo, pequenas montanhas artificiais de pedra.",
+    "title": "Os jardins de pedra e as figuras dos eremitas"
+   },
+   "7": {
+    "line": "Entre os quatro grandes chedis e o salão de ordenação ficam dois pavilhões abertos.",
+    "title": "Os pavilhões com inscrições e o templo do saber"
+   }
+  },
+  "tagline": "O Buda reclinado e o templo do saber",
+  "title": "Wat Pho, o Templo do Buda Reclinado"
+ },
+ "wat-phra-mahathat-nakhon-si-thammarat": {
+  "stops": {
+   "1": {
+    "line": "Você está no Wat Phra Mahathat Woramahawihan, na rua Ratchadamnoen, no centro antigo de Nakhon Si Thammarat, no sul da Tailândia.",
+    "paragraphs": [
+     "Você está no Wat Phra Mahathat Woramahawihan, na rua Ratchadamnoen, no centro antigo de Nakhon Si Thammarat, no sul da Tailândia. É um templo real de primeira classe. Seu nome antigo era Wat Phra Borommathat.",
+     "A Autoridade de Turismo o considera um dos lugares mais sagrados do sul e do país inteiro. Para o povo de Nakhon Si Thammarat e para os budistas em geral, é um centro de fé em comum. Muitos acreditam que homenagear o Grande Relicário traz sorte a você e à sua família.",
+     "É um mosteiro theravada na península tailandesa. Essa faixa estreita de terra já foi um importante ponto de encontro do comércio entre o oceano Índico e o Pacífico."
+    ],
+    "title": "Chegada ao templo"
+   },
+   "2": {
+    "line": "O mosteiro data do século oitavo.",
+    "title": "A fundação do mosteiro"
+   },
+   "3": {
+    "line": "O Grande Relicário é o chedi alto no centro do templo.",
+    "title": "O Grande Relicário"
+   },
+   "4": {
+    "line": "Vários salões cercam o relicário.",
+    "title": "Os salões ao redor"
+   },
+   "5": {
+    "line": "No centro do complexo está o Grande Relicário, disposto como uma mandala, o solo sagrado do Buda.",
+    "title": "A organização do mosteiro"
+   },
+   "6": {
+    "line": "Várias crenças do sul e do Sudeste Asiático se encontraram aqui: o bramanismo e o hinduísmo, e o budismo mahayana e theravada.",
+    "title": "Tradições vivas"
+   },
+   "7": {
+    "line": "A UNESCO inscreveu Wat Phra Mahathat Woramahawihan no Patrimônio Mundial em vinte e cinco de julho de 2026, na quadragésima oitava sessão do Comitê do Patrimônio Mundial.",
+    "title": "A inscrição no Patrimônio Mundial"
+   }
+  },
+  "tagline": "Um templo real e seu relicário dourado",
+  "title": "Wat Phra Mahathat Woramahawihan"
+ },
+ "wat-phra-singh": {
+  "stops": {
+   "1": {
+    "line": "Boas-vindas a Wat Phra Singh, um pouco a oeste do centro da cidade antiga de Chiang Mai.",
+    "paragraphs": [
+     "Boas-vindas a Wat Phra Singh, um pouco a oeste do centro da cidade antiga de Chiang Mai. Este templo theravada ocupa quase quatro hectares. Muros cercam o templo por todos os lados, e os visitantes entram pelo portão principal a leste. O nome completo é Wat Phra Singh Woramahawihan.",
+     "O recinto está cheio de prédios. Tem o chedi principal, o grande salão de reuniões e o salão Lai Kham, que abriga a imagem de Phra Phuttha Sihing. Você também encontra uma biblioteca de escrituras, uma sala de ordenação, um salão do Buda reclinado, um campanário, alojamentos dos monges e uma escola de estudos budistas.",
+     "Cerca de noventa monges vivem hoje no templo, e visitantes vêm conhecer a cultura de Lanna. O templo é registrado como monumento nacional. O escritório de Chiang Mai do Departamento de Belas Artes cuida dele junto com os monges e o comitê do templo."
+    ],
+    "title": "O templo na cidade antiga"
+   },
+   "2": {
+    "line": "O templo foi fundado pelo rei Phayu, quinto governante do reino de Lanna, que reinou de 1336 a 1355.",
+    "title": "A fundação e os nomes antigos"
+   },
+   "3": {
+    "line": "A imagem à sua frente é o Phra Phuttha Sihing.",
+    "title": "O Phra Phuttha Sihing"
+   },
+   "4": {
+    "line": "A imagem está sentada no salão Lai Kham.",
+    "title": "O salão Lai Kham"
+   },
+   "5": {
+    "line": "Dentro, as paredes são cobertas de belas pinturas do norte da Tailândia, do reinado do rei Rama Quinto.",
+    "title": "Os murais do salão Lai Kham"
+   },
+   "6": {
+    "line": "O chedi principal é um chedi lanna em forma de sino.",
+    "title": "O chedi principal e a sala de ordenação"
+   },
+   "7": {
+    "line": "A biblioteca de escrituras se chama Ho Trai.",
+    "title": "A biblioteca de escrituras e o salão principal de reuniões"
+   }
+  },
+  "tagline": "Uma imagem venerada de Buda e a arte de Lanna"
+ },
+ "wat-phra-that-doi-suthep": {
+  "stops": {
+   "1": {
+    "line": "Você está em Wat Phra That Doi Suthep, no alto da montanha Doi Suthep, a oeste de Chiang Mai.",
+    "paragraphs": [
+     "Você está em Wat Phra That Doi Suthep, no alto da montanha Doi Suthep, a oeste de Chiang Mai. O templo fica dentro do Doi Suthep-Pui National Park. É um lugar sagrado para os moradores de Chiang Mai e para budistas de toda parte. É muito ligado à história da cidade.",
+     "A montanha já era considerada sagrada muito antes da construção do templo. Segundo a tradição, o nome Doi Suthep vem do eremita Vasudeva, que costumava meditar numa caverna da montanha. O povo indígena Lawa venerava a montanha como morada dos espíritos de seus ancestrais muito antes de o rei Mangrai fundar Chiang Mai.",
+     "Em Chiang Mai há um ditado: quem vem à cidade e não presta homenagem em Doi Suthep é como se nunca tivesse chegado de verdade."
+    ],
+    "title": "Ao pé da escadaria dos nagas"
+   },
+   "2": {
+    "line": "A escadaria dos nagas é um dos símbolos do templo.",
+    "title": "A escadaria dos nagas"
+   },
+   "3": {
+    "line": "À sua frente está o chedi dourado de Doi Suthep.",
+    "title": "O chedi dourado da relíquia"
+   },
+   "4": {
+    "line": "O chedi é feito de tijolos e reboco, coberto com placas de ouro.",
+    "title": "A forma do chedi"
+   },
+   "5": {
+    "line": "Cinco tipos de elementos importantes ficam ao redor do chedi da relíquia.",
+    "title": "Ao redor do chedi da relíquia"
+   },
+   "6": {
+    "line": "O viharn foi construído em 1805 pelo rei Kawila e restaurado muitas vezes desde então.",
+    "title": "O viharn e a vista de Chiang Mai"
+   },
+   "7": {
+    "line": "Por muito tempo os peregrinos subiram a pé.",
+    "title": "A estrada da montanha e a peregrinação"
+   }
+  },
+  "tagline": "O chedi dourado da relíquia na montanha acima de Chiang Mai"
+ },
+ "wat-phra-that-lampang-luang": {
+  "stops": {
+   "1": {
+    "line": "Você está no Wat Phra That Lampang Luang, no subdistrito de Lampang Luang, distrito de Ko Kha, a cerca de dezoito quilômetros a sudoeste da cidade de Lampang.",
+    "paragraphs": [
+     "Você está no Wat Phra That Lampang Luang, no subdistrito de Lampang Luang, distrito de Ko Kha, a cerca de dezoito quilômetros a sudoeste da cidade de Lampang.",
+     "Desde tempos antigos, é o templo principal de Lampang e está ligado à cidade. A tradição o relaciona à época da rainha Chamathevi.",
+     "É um dos templos de madeira mais completos da Tailândia, rico em construções antigas e belas.",
+     "O templo fica sobre um montículo elevado, e sua planta é uma das mais completas do gênero. Uma escadaria com nagas sobe ao portal em arco chamado Pratu Khong. Depois dele vem o grande salão, o Wihan Luang, e, atrás, ergue-se o chedi.",
+     "Salões menores rodeiam o chedi. Ao norte estão Wihan Nam Taem e Wihan Ton Kaeo. A oeste ficam o salão de Lavo e o pavilhão da pegada do Buda. Ao sul, o Wihan Phra Phut e o salão de ordenação. Um muro cerca os quatro lados.",
+     "O chedi é o relicário dos nascidos no ano do boi, pois começou a ser construído em um ano do boi e foi terminado em outro."
+    ],
+    "title": "O templo sobre o montículo"
+   },
+   "2": {
+    "line": "Diante de você se ergue Phra That Lampang Luang.",
+    "title": "O grande chedi"
+   },
+   "3": {
+    "line": "Olhe a cerca de latão ao redor do chedi.",
+    "title": "As marcas de bala e Nan Thip Chang"
+   },
+   "4": {
+    "line": "Este é o Wihan Luang, o grande salão do templo.",
+    "title": "O Wihan Luang"
+   },
+   "5": {
+    "line": "Ao norte do chedi fica o Wihan Nam Taem.",
+    "title": "O Wihan Nam Taem e o Wihan Phra Phut"
+   },
+   "6": {
+    "line": "A oeste do chedi fica o pavilhão construído sobre uma pegada do Buda.",
+    "title": "O pavilhão da pegada e o salão de Lavo"
+   },
+   "7": {
+    "line": "Depois de um portão do muro sul fica a área dos monges.",
+    "title": "Phra Kaeo Don Tao e o museu"
+   }
+  },
+  "tagline": "Um templo de madeira, tijolo e ouro"
+ },
+ "wat-phra-yai-big-buddha-koh-samui": {
+  "stops": {
+   "1": {
+    "line": "Aqui fica Wat Phra Yai, o templo do Grande Buda, perto da praia de Bophut, no subdistrito de Bophut, na costa norte de Koh Samui, província de Surat Thani.",
+    "paragraphs": [
+     "Aqui fica Wat Phra Yai, o templo do Grande Buda, perto da praia de Bophut, no subdistrito de Bophut, na costa norte de Koh Samui, província de Surat Thani. Fica em Koh Fan, uma ilhota a nordeste de Samui. É um dos pontos mais conhecidos da ilha e um lugar de culto para budistas e visitantes de todo tipo.",
+     "Antes, Koh Fan era separada pelo mar. Para chegar lá, os moradores construíam pontes de madeira a partir de Samui, mas cada uma durava apenas dois ou três anos. Depois se uniram e fizeram um aterro de pedra, que virou uma estrada permanente. Hoje esse trecho curto fica a cerca de três quilômetros ao norte do aeroporto de Samui."
+    ],
+    "title": "Koh Fan e o caminho sobre o dique"
+   },
+   "2": {
+    "line": "A grande imagem se chama Phra Yai, o Grande Buda, ou Phra Phuttha Khodom.",
+    "paragraphs": [
+     "A grande imagem se chama Phra Yai, o Grande Buda, ou Phra Phuttha Khodom. Não é antiga: foi construída em 1972. Seu corpo inteiro é revestido de azulejos amarelo-dourados.",
+     "O Buda está sentado na postura de subjugar Mara. A pose lembra quando o Buda resistiu às tentações e aos terrores que Mara lhe enviou. A estátua tem doze metros de altura e o colo mede cinco wa e nove polegadas de largura. Os budistas de Samui a veneram, e ela atrai visitantes da Tailândia e de outros países.",
+     "Uma escadaria de sessenta degraus, margeada por serpentes naga, sobe até a imagem. Ao redor há edifícios religiosos que guardam imagens do Buda em várias posturas e uma de Guanyin. Depois, instalaram uma roda do darma, símbolo do ensinamento do Buda, ao lado da estátua. Há também um centro de meditação onde se pode ficar para praticar.",
+     "Do terraço no alto, vê-se bem Koh Phangan e as praias do litoral, incluindo Bophut. Quem chega de avião a Samui pode avistar o Grande Buda na ponta norte de Koh Fan."
+    ],
+    "title": "O Grande Buda"
+   }
+  },
+  "tagline": "Uma estátua dourada numa ilha pequena perto de Koh Samui",
+  "title": "Wat Phra Yai e o Grande Buda"
+ },
+ "wat-rong-khun-white-temple": {
+  "stops": {
+   "1": {
+    "line": "Este é Wat Rong Khun, o Templo Branco, no distrito de Mueang Chiang Rai.",
+    "paragraphs": [
+     "Este é Wat Rong Khun, o Templo Branco, no distrito de Mueang Chiang Rai. É o templo da vila natal do pintor Chalermchai Kositpipat.",
+     "O nome da vila remonta a cerca de 1887, quando algumas famílias se instalaram à beira do riacho Rong Khun. O pequeno riacho, que desaguava no rio Mae Lao, tinha água turva. Assim, o povoado ficou conhecido como Ban Hong Khun, ou Rong Khun.",
+     "O primeiro templo foi construído a oeste do Mae Lao, perto do riacho Mae Mon. A erosão da margem obrigou a transferir o templo. Mais tarde, com o crescimento da vila, o templo vivia alagando na estação das chuvas. As pessoas o mudaram de novo, para este lugar. O terreno de mais de quatro rai foi doado por Bua Kaew, esposa do chefe da vila.",
+     "O abade Phra Sai construiu um salão de ordenação em 1964. Em 1977 veio da vila de Nong Sa, no distrito de Mae Chai, um antigo Buda de pedra para ser a imagem principal.",
+     "Em 1995, aquele salão estava desmoronando, não era seguro para cerimônias e estava cheio de morcegos. Foi demolido após uma cerimônia em 3 de junho de 1995. As obras do salão novo começaram em 3 de fevereiro de 1996, mas só levantaram a estrutura do salão central. Então a crise econômica de 1997 deixou o templo sem dinheiro.",
+     "Foi aí que Chalermchai, artista já famoso e filho de Rong Khun, se ofereceu para pagar o resto do próprio bolso. Redesenhou o projeto à sua maneira, dando origem ao templo atual. Com a concordância do abade e da vila, os edifícios antigos foram removidos para abrir espaço. Chalermchai comprou mais terras, e o templo cresceu até virar um conjunto de construções em estilo tailandês moderno e luxuoso.",
+     "É uma vitrine da arte contemporânea tailandesa, com arquitetura, estuque moldado e pintura tailandesa. O artista mistura a própria imaginação às ideias budistas do céu e do inferno, do carma e das injustiças do mundo."
+    ],
+    "title": "Um templo de vila e um artista do lugar"
+   },
+   "2": {
+    "line": "De um lado fica um edifício revestido de ouro.",
+    "title": "O edifício dourado"
+   },
+   "3": {
+    "line": "O acesso ao salão principal é uma ponte, chamada ponte do ciclo do renascimento.",
+    "title": "A ponte e as mãos estendidas"
+   },
+   "4": {
+    "line": "Entre a ponte e o salão principal fica a estrutura chamada portões do céu.",
+    "title": "Os portões do céu"
+   },
+   "5": {
+    "line": "O edifício principal é o ubosot, o salão de ordenação.",
+    "title": "O salão branco de ordenação"
+   },
+   "6": {
+    "line": "Os murais do salão são obra do próprio Chalermchai, pintados à mão.",
+    "title": "Os murais e os outros edifícios"
+   }
+  },
+  "tagline": "Um templo branco feito como obra de arte em Chiang Rai",
+  "title": "Wat Rong Khun, o Templo Branco"
+ },
+ "wat-rong-suea-ten-blue-temple": {
+  "stops": {
+   "1": {
+    "line": "Este é Wat Rong Suea Ten, o Templo Azul, na comunidade de Rong Suea Ten, no subdistrito de Rim Kok, em Chiang Rai.",
+    "paragraphs": [
+     "Este é Wat Rong Suea Ten, o Templo Azul, na comunidade de Rong Suea Ten, no subdistrito de Rim Kok, em Chiang Rai. Fica à beira do rio Kok, a cerca de trezentos metros da ponte sobre o rio.",
+     "Os moradores mais velhos dizem que antes viam tigres saltando de um lado a outro de um canal. Daí o nome Rong Suea Ten, o canal dos tigres saltadores.",
+     "Neste terreno havia um templo abandonado, e encontraram aqui muitos restos de antigas construções de tijolo. Em 1996, o povo do vilarejo decidiu reconstruí-lo.",
+     "O templo que você vê é obra de Phuttha Kapkaeo, artista popular de Chiang Rai mais conhecido como Sala Nok. Ele estudou com Chalermchai Kositpipat, criador do Templo Branco. Aprendeu o ofício trabalhando com Chalermchai no Wat Rong Khun e aplicou o que aprendeu para construir este viharn.",
+     "As obras do viharn começaram em 27 de outubro de 2005 e acabaram em 22 de janeiro de 2016, onze anos depois. Ele tem treze metros de largura e quarenta e oito de comprimento.",
+     "O templo é conhecido pela decoração em tons fortes de azul e pelo estuque delicado. O destaque é o viharn, cujo azul se sobressai contra o dourado. Dois grandes nagas ficam deitados lado a lado à frente, num estilo que Sala Nok adaptou da obra do artista Thawan Duchanee.",
+     "Sala Nok também fez o enorme Buda branco atrás do viharn. A imagem mostra o gesto conhecido como apaziguar os parentes e atinge a altura inteira do viharn, branca contra o azul e o dourado."
+    ],
+    "title": "Chegada ao Wat Rong Suea Ten"
+   },
+   "2": {
+    "line": "O salão principal é um salão azul de ordenação, com decoração própria.",
+    "title": "O salão azul e a imagem principal de Buda"
+   }
+  },
+  "tagline": "O Templo Azul de Chiang Rai, às margens do rio Kok",
+  "title": "Wat Rong Suea Ten, o Templo Azul"
+ },
+ "wat-saket-golden-mount": {
+  "stops": {
+   "1": {
+    "line": "Este é Wat Saket, na antiga Bangkok, o templo da Montanha Dourada.",
+    "paragraphs": [
+     "Este é Wat Saket, na antiga Bangkok, o templo da Montanha Dourada. O endereço é a rua Chakkraphatdiphong.",
+     "De todas as construções, a mais conhecida é a Montanha Dourada, a colina coroada por um chedi dourado. Ela se tornou o símbolo de todo o templo, bem mais conhecido que tudo ao redor."
+    ],
+    "title": "O templo e seu nome antigo"
+   },
+   "2": {
+    "line": "O nome antigo do templo era Wat Sakae.",
+    "title": "O banho ritual e o novo nome"
+   },
+   "3": {
+    "line": "Para os budistas, a sala de ordenação é o prédio mais importante de um templo.",
+    "title": "A sala de ordenação"
+   },
+   "4": {
+    "line": "O nome real da Montanha Dourada é Borom Banphot, dado pelo rei Rama Quarto no lugar do antigo nome, chedi da Montanha Dourada.",
+    "title": "A Montanha Dourada e a primeira tentativa de construí-la"
+   },
+   "5": {
+    "line": "O rei Rama Quarto retomou o trabalho.",
+    "title": "A transformação da colina e seu novo nome"
+   },
+   "6": {
+    "line": "Sob o rei Rama Quinto, uma segunda etapa terminou o que faltava.",
+    "title": "As relíquias e o festival anual"
+   },
+   "7": {
+    "line": "As alturas publicadas da Montanha Dourada vão de 63,6 metros, medida do templo da base à ponta, até 77 metros.",
+    "title": "O pé da colina"
+   }
+  },
+  "tagline": "Um templo, uma colina e três depósitos de relíquias",
+  "title": "Wat Saket e a Montanha Dourada"
+ },
+ "wat-suthat-giant-swing": {
+  "stops": {
+   "1": {
+    "line": "Este é o Baloiço Gigante, Sao Ching Cha, em frente a Wat Suthat, na rua Bamrung Mueang, no distrito de Phra Nakhon de Bangkok.",
+    "paragraphs": [
+     "Este é o Baloiço Gigante, Sao Ching Cha, em frente a Wat Suthat, na rua Bamrung Mueang, no distrito de Phra Nakhon de Bangkok.",
+     "Dois pilares altos de madeira vermelha se erguem sobre uma base larga de pedra. Têm cerca de vinte e um metros de altura. A base redonda é um pedestal de pedra caiada em forma de pétalas de lótus, com placas ao redor que contam a história do baloiço.",
+     "Os pilares principais e os dois pares de postes laterais são de teca torneada, com topos arredondados. A viga de cima é finamente entalhada, com ornamentos de madeira de desenho tailandês, e tudo é pintado de vermelho."
+    ],
+    "title": "O Baloiço Gigante"
+   },
+   "2": {
+    "line": "A religião bramânica faz parte da vida tailandesa há séculos.",
+    "title": "O baloiço e o rito bramânico"
+   },
+   "3": {
+    "line": "Wat Suthat Thepwararam, ou Wat Suthat, é um templo real de primeira classe, de grau Ratchaworamahawihan, que poucos templos tailandeses têm.",
+    "title": "O templo e seu início"
+   },
+   "4": {
+    "line": "O viharn veio primeiro, para abrigar um grande Buda trazido de Sukhothai, onde estava no viharn principal de Wat Mahathat: Phra Si Sakyamuni, também chamado de Phra To.",
+    "title": "A longa construção do templo"
+   },
+   "5": {
+    "line": "Luang Pho To, como chamam Phra Si Sakyamuni, é a imagem principal do templo, a que veio de Sukhothai.",
+    "title": "O grande viharn e Phra Si Sakyamuni"
+   },
+   "6": {
+    "line": "As portas do viharn estão entre os melhores entalhes em madeira de Rattanakosin.",
+    "title": "As portas entalhadas e o fantasma pintado"
+   },
+   "7": {
+    "line": "O salão de ordenação de Wat Suthat é considerado o mais comprido da Tailândia.",
+    "title": "O salão de ordenação"
+   }
+  },
+  "tagline": "Um grande templo real da antiga Bangkok e o Baloiço Gigante",
+  "title": "Wat Suthat e o Baloiço Gigante"
+ },
+ "wat-traimit-golden-buddha": {
+  "stops": {
+   "1": {
+    "line": "Você está em Wat Traimit, no bairro chinês de Bangkok.",
+    "paragraphs": [
+     "Você está em Wat Traimit, no bairro chinês de Bangkok. O templo é conhecido sobretudo por um enorme Buda sentado de ouro, que atrai tanto peregrinos budistas quanto visitantes curiosos.",
+     "O prédio à sua frente é o Phra Maha Mondop, o salão construído para o Buda de Ouro."
+    ],
+    "title": "Wat Traimit no bairro chinês"
+   },
+   "2": {
+    "line": "O antigo nome do templo era Wat Sam Chin, o templo dos três chineses.",
+    "title": "O nome antigo e o templo"
+   },
+   "3": {
+    "line": "O nome formal do Buda de Ouro é Phra Phuttha Maha Suwanna Patimakon.",
+    "title": "O Buda de Ouro e seu nome"
+   },
+   "4": {
+    "line": "O Phra Maha Mondop, atual casa do Buda de Ouro, abriu em 14 de fevereiro de 2010.",
+    "title": "O mondop e o centro de patrimônio"
+   }
+  },
+  "tagline": "Bangkok, o bairro chinês e um Buda de ouro maciço",
+  "title": "Wat Traimit e o Buda de Ouro"
+ },
  "west-lake-hangzhou": {
   "stops": {
    "1": {
@@ -26596,6 +28557,82 @@
    }
   },
   "tagline": "Picos cársticos, balsas de bambu e cormorões no Li"
+ },
+ "yaowarat-chinatown-walk": {
+  "stops": {
+   "1": {
+    "line": "Você está na rotatória Odeon, na ponta leste da rua Yaowarat, o coração do bairro chinês de Bangkok.",
+    "paragraphs": [
+     "Você está na rotatória Odeon, na ponta leste da rua Yaowarat, o coração do bairro chinês de Bangkok.",
+     "À sua frente está o portal do bairro chinês. Fica na entrada leste do bairro. É de 1999, quando foi erguido para o aniversário de setenta e dois anos do rei Rama Nono.",
+     "Também é chamado de Portal do Jubileu Real, e o nome em tailandês homenageia o mesmo aniversário. É um portal cerimonial de estilo chinês, com uma só passagem e três frontões.",
+     "Todos os anos, o portal é palco da abertura das festas do Ano Novo Chinês no bairro. Autoridades tailandesas e chinesas já inauguraram juntas aqui as lanternas e os enfeites."
+    ],
+    "title": "O portal do bairro chinês na rotatória Odeon"
+   },
+   "2": {
+    "line": "A rua Yaowarat é a principal rua comercial do bairro chinês, a grande artéria do distrito.",
+    "paragraphs": [
+     "A rua Yaowarat é a principal rua comercial do bairro chinês, a grande artéria do distrito.",
+     "Foi aberta no reinado de Rama Quinto, e a obra durou oito anos, até 1900. Ela tem pouco mais de um quilômetro e meio.",
+     "De dia é uma rua comercial movimentada, cheia de lojas de ouro. À noite, enche de barracas de comida e pessoas de toda a cidade, além de visitantes, vêm comer dim sum, macarrão, omeletes e outros pratos de rua. O movimento é maior depois que escurece, quando letreiros acendem e barracas abrem nas calçadas. Às vezes fecham a rua para carros e abrem para pedestres, com comida, música e barracas de artesanato.",
+     "No Ano Novo Chinês, a rua principal se enfeita com bandeiras e lanternas, há desfiles de dragões e as barracas vendem doces e petiscos chineses. Luzes festivas já foram montadas da rotatória Odeon até o cruzamento Chaloem Buri, e o Festival Vegetariano acontece no mesmo trecho.",
+     "Em 3 de junho de 1946, o rei Rama Oitavo e seu irmão mais novo, o príncipe Bhumibol, percorreram Yaowarat e Sampheng a pé."
+    ],
+    "title": "Rua Yaowarat"
+   },
+   "3": {
+    "line": "Ao seu redor fica Sampheng, o antigo bairro chinês junto à rua Yaowarat.",
+    "paragraphs": [
+     "Ao seu redor fica Sampheng, o antigo bairro chinês junto à rua Yaowarat.",
+     "Sua história começa com a própria Bangkok. Em 1782, os chineses teochew que moravam no terreno escolhido para o Grande Palácio foram transferidos rio abaixo e se instalaram aqui. Ninguém sabe ao certo de onde veio o nome Sampheng. Uma hipótese é sam phraeng, um cruzamento de três vias; outra é lampheng, uma samambaia que antes crescia aqui em abundância.",
+     "O comércio local entre chineses e tailandeses remonta ao rei Rama Primeiro e se concentrava perto do cais de Ratchawong.",
+     "Sob o rei Rama Quinto, abriram novas ruas para facilitar o comércio, e uma ganhou o nome de Yaowarat."
+    ],
+    "title": "O antigo bairro chinês de Sampheng"
+   },
+   "4": {
+    "line": "Este é o beco de Sampheng, um estreito corredor comercial do bairro chinês.",
+    "paragraphs": [
+     "Este é o beco de Sampheng, um estreito corredor comercial do bairro chinês. É a rua original de Sampheng, hoje conhecida oficialmente como Soi Wanit 1.",
+     "É estreito, mais ou menos da largura dos seus braços abertos. De ponta a ponta, lojas vendem de tudo, de joias, sapatos e relógios a brinquedos, tecidos e todo tipo de comida. Geralmente cheio e animado, é um bom lugar para ver de perto o comércio do bairro chinês.",
+     "Sampheng sofreu mais de um incêndio no reinado de Rama Quinto, e depois o rei mandou abrir ruas nas áreas queimadas."
+    ],
+    "title": "O beco de Sampheng"
+   },
+   "5": {
+    "line": "Você está na rua Song Wat, um dos bairros históricos da antiga Bangkok.",
+    "paragraphs": [
+     "Você está na rua Song Wat, um dos bairros históricos da antiga Bangkok.",
+     "Aqui convivem comunidades de várias origens, comércio tradicional, prédios antigos, arte nova e a vida cotidiana do bairro. A rua mantém seu jeito antigo enquanto dá novos usos aos prédios históricos.",
+     "Ao longo da rua há um mural de elefante, o velho beco Trok Masjid, uma porta de madeira de cem anos no beco Songwat e o santuário de Lao Pun Tao Kong na escola Puey Ying."
+    ],
+    "title": "Rua Song Wat"
+   },
+   "6": {
+    "line": "Ao lado da rua fica Wat Samphanthawong, um templo budista tailandês no meio do bairro chinês.",
+    "paragraphs": [
+     "Ao lado da rua fica Wat Samphanthawong, um templo budista tailandês no meio do bairro chinês.",
+     "Perto fica outro templo antigo, Wat Chakkrawat Rachawat, também chamado Wat Sam Pluem. É um templo real de segunda classe. Sua história remonta ao período de Ayutthaya; ele passou por uma grande restauração nos primeiros anos de Bangkok, e o rei Rama Terceiro o tornou um templo real.",
+     "Há muito é ligado às pessoas da velha Bangkok e de Sampheng. Entre os prédios estão o salão da imagem de Phra Nak, a sala de ordenação, um salão central, um prang e um mondop que abriga uma pegada de Buda.",
+     "Em 2024, o Departamento de Belas Artes escavou no recinto, ajudado por voluntários, para saber mais sobre o templo e o distrito de Samphanthawong."
+    ],
+    "title": "Dois templos de Samphanthawong"
+   },
+   "7": {
+    "line": "Este é Wat Mangkon Kamalawat, na via Charoen Krung, no centro do bairro chinês.",
+    "paragraphs": [
+     "Este é Wat Mangkon Kamalawat, na via Charoen Krung, no centro do bairro chinês. Seu nome significa Templo do Lótus do Dragão, e ele é o maior templo budista chinês de Bangkok.",
+     "Também é conhecido como Wat Leng Nui Yee. Grandes festas como o Ano Novo Chinês e o Festival Vegetariano têm o templo como centro.",
+     "Os prédios são baixos e largos, e nos telhados os dragões brincam com uma pérola.",
+     "No Ano Novo Chinês, multidões vêm fazer boas ações para ganhar mérito e homenagear os deuses chineses. Alguns agitam um copo de bambu com varetas numeradas até uma cair, e leem nela sua sorte.",
+     "A estação de metrô ali perto leva o nome do templo. Fica na via Charoen Krung, tem decoração vermelha e dourada e uma escada inspirada em um dragão."
+    ],
+    "title": "Wat Mangkon Kamalawat visto da rua"
+   }
+  },
+  "tagline": "Um portal festivo, becos de comércio e templos chineses",
+  "title": "Passeio por Yaowarat e pelo bairro chinês"
  },
  "yazilikaya": {
   "stops": {

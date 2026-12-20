@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://getearwise.com/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/guides/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/guides/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/guides/portugal/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/guides/spain/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/guides/italy/</loc><lastmod>2026-12-19</lastmod></url>
@@ -465,7 +465,7 @@
   <url><loc>https://getearwise.com/privacy.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/terms.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/support.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/credits.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/credits.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/about.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/guides/south-africa/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/guides/croatia/</loc><lastmod>2026-12-19</lastmod></url>
@@ -697,8 +697,58 @@
   <url><loc>https://getearwise.com/tips/normandy/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/tips/chengdu/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/tips/garden-route/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/guides/thailand/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/grand-palace-wat-phra-kaew/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/wat-pho/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/wat-arun/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/wat-benchamabophit/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/wat-traimit-golden-buddha/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/yaowarat-chinatown-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/wat-saket-golden-mount/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/jim-thompson-house/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/national-museum-bangkok/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/wat-suthat-giant-swing/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/kudeejeen-santa-cruz-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ayutthaya-wat-mahathat/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ayutthaya-wat-phra-si-sanphet/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ayutthaya-wat-chaiwatthanaram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ayutthaya-wat-yai-chai-mongkhon/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ayutthaya-wat-ratchaburana-wat-phra-ram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/bang-pa-in-palace/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/sukhothai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/si-satchanalai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/kamphaeng-phet-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/phra-prang-sam-yot-lopburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/phra-nakhon-khiri-phetchaburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/phraya-nakhon-cave/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/sanctuary-of-truth-pattaya/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/wat-phra-that-doi-suthep/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/wat-chedi-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/wat-phra-singh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/chiang-mai-old-city-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/wat-rong-khun-white-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/wat-rong-suea-ten-blue-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/baan-dam-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/wat-phra-that-lampang-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/bridge-river-kwai-death-railway/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hellfire-pass/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/kanchanaburi-war-cemetery/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/erawan-national-park-falls/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/phanom-rung-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/phimai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ban-chiang-national-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/phang-nga-bay-james-bond-island/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/big-buddha-phuket/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/phuket-old-town-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/wat-chalong/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/tiger-cave-temple-krabi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/railay-phra-nang-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/maya-bay-phi-phi-leh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/wat-phra-yai-big-buddha-koh-samui/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ang-thong-marine-park-viewpoint/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/wat-phra-mahathat-nakhon-si-thammarat/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/de/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/de/guides/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/de/guides/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/de/guides/portugal/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/de/guides/spain/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/de/guides/italy/</loc><lastmod>2026-12-19</lastmod></url>
@@ -1135,7 +1185,7 @@
   <url><loc>https://getearwise.com/de/privacy.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/de/terms.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/de/support.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/de/credits.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/de/credits.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/de/guides/south-africa/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/de/guides/croatia/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/de/barone-subicevac-sibenik/</loc><lastmod>2026-12-19</lastmod></url>
@@ -1344,8 +1394,58 @@
   <url><loc>https://getearwise.com/de/yu-garden/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/de/yungang-grottoes/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/de/zhangjiajie-wulingyuan/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/de/guides/thailand/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/grand-palace-wat-phra-kaew/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/wat-pho/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/wat-arun/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/wat-benchamabophit/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/wat-traimit-golden-buddha/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/yaowarat-chinatown-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/wat-saket-golden-mount/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/jim-thompson-house/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/national-museum-bangkok/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/wat-suthat-giant-swing/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/kudeejeen-santa-cruz-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/ayutthaya-wat-mahathat/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/ayutthaya-wat-phra-si-sanphet/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/ayutthaya-wat-chaiwatthanaram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/ayutthaya-wat-yai-chai-mongkhon/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/ayutthaya-wat-ratchaburana-wat-phra-ram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/bang-pa-in-palace/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/sukhothai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/si-satchanalai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/kamphaeng-phet-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/phra-prang-sam-yot-lopburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/phra-nakhon-khiri-phetchaburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/phraya-nakhon-cave/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/sanctuary-of-truth-pattaya/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/wat-phra-that-doi-suthep/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/wat-chedi-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/wat-phra-singh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/chiang-mai-old-city-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/wat-rong-khun-white-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/wat-rong-suea-ten-blue-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/baan-dam-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/wat-phra-that-lampang-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/bridge-river-kwai-death-railway/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/hellfire-pass/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/kanchanaburi-war-cemetery/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/erawan-national-park-falls/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/phanom-rung-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/phimai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/ban-chiang-national-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/phang-nga-bay-james-bond-island/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/big-buddha-phuket/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/phuket-old-town-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/wat-chalong/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/tiger-cave-temple-krabi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/railay-phra-nang-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/maya-bay-phi-phi-leh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/wat-phra-yai-big-buddha-koh-samui/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/ang-thong-marine-park-viewpoint/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/de/wat-phra-mahathat-nakhon-si-thammarat/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/fr/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/fr/guides/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/fr/guides/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/fr/guides/portugal/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/fr/guides/spain/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/fr/guides/italy/</loc><lastmod>2026-12-19</lastmod></url>
@@ -1782,7 +1882,7 @@
   <url><loc>https://getearwise.com/fr/privacy.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/fr/terms.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/fr/support.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/fr/credits.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/fr/credits.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/fr/guides/south-africa/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/fr/guides/croatia/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/fr/barone-subicevac-sibenik/</loc><lastmod>2026-12-19</lastmod></url>
@@ -1991,8 +2091,58 @@
   <url><loc>https://getearwise.com/fr/yu-garden/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/fr/yungang-grottoes/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/fr/zhangjiajie-wulingyuan/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/fr/guides/thailand/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/grand-palace-wat-phra-kaew/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/wat-pho/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/wat-arun/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/wat-benchamabophit/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/wat-traimit-golden-buddha/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/yaowarat-chinatown-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/wat-saket-golden-mount/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/jim-thompson-house/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/national-museum-bangkok/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/wat-suthat-giant-swing/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/kudeejeen-santa-cruz-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/ayutthaya-wat-mahathat/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/ayutthaya-wat-phra-si-sanphet/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/ayutthaya-wat-chaiwatthanaram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/ayutthaya-wat-yai-chai-mongkhon/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/ayutthaya-wat-ratchaburana-wat-phra-ram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/bang-pa-in-palace/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/sukhothai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/si-satchanalai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/kamphaeng-phet-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/phra-prang-sam-yot-lopburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/phra-nakhon-khiri-phetchaburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/phraya-nakhon-cave/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/sanctuary-of-truth-pattaya/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/wat-phra-that-doi-suthep/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/wat-chedi-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/wat-phra-singh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/chiang-mai-old-city-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/wat-rong-khun-white-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/wat-rong-suea-ten-blue-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/baan-dam-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/wat-phra-that-lampang-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/bridge-river-kwai-death-railway/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/hellfire-pass/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/kanchanaburi-war-cemetery/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/erawan-national-park-falls/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/phanom-rung-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/phimai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/ban-chiang-national-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/phang-nga-bay-james-bond-island/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/big-buddha-phuket/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/phuket-old-town-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/wat-chalong/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/tiger-cave-temple-krabi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/railay-phra-nang-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/maya-bay-phi-phi-leh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/wat-phra-yai-big-buddha-koh-samui/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/ang-thong-marine-park-viewpoint/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/fr/wat-phra-mahathat-nakhon-si-thammarat/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/es/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/es/guides/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/es/guides/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/es/guides/portugal/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/es/guides/spain/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/es/guides/italy/</loc><lastmod>2026-12-19</lastmod></url>
@@ -2429,7 +2579,7 @@
   <url><loc>https://getearwise.com/es/privacy.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/es/terms.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/es/support.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/es/credits.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/es/credits.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/es/guides/south-africa/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/es/guides/croatia/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/es/barone-subicevac-sibenik/</loc><lastmod>2026-12-19</lastmod></url>
@@ -2638,8 +2788,58 @@
   <url><loc>https://getearwise.com/es/yu-garden/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/es/yungang-grottoes/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/es/zhangjiajie-wulingyuan/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/es/guides/thailand/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/grand-palace-wat-phra-kaew/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/wat-pho/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/wat-arun/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/wat-benchamabophit/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/wat-traimit-golden-buddha/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/yaowarat-chinatown-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/wat-saket-golden-mount/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/jim-thompson-house/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/national-museum-bangkok/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/wat-suthat-giant-swing/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/kudeejeen-santa-cruz-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/ayutthaya-wat-mahathat/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/ayutthaya-wat-phra-si-sanphet/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/ayutthaya-wat-chaiwatthanaram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/ayutthaya-wat-yai-chai-mongkhon/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/ayutthaya-wat-ratchaburana-wat-phra-ram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/bang-pa-in-palace/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/sukhothai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/si-satchanalai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/kamphaeng-phet-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/phra-prang-sam-yot-lopburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/phra-nakhon-khiri-phetchaburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/phraya-nakhon-cave/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/sanctuary-of-truth-pattaya/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/wat-phra-that-doi-suthep/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/wat-chedi-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/wat-phra-singh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/chiang-mai-old-city-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/wat-rong-khun-white-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/wat-rong-suea-ten-blue-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/baan-dam-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/wat-phra-that-lampang-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/bridge-river-kwai-death-railway/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/hellfire-pass/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/kanchanaburi-war-cemetery/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/erawan-national-park-falls/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/phanom-rung-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/phimai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/ban-chiang-national-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/phang-nga-bay-james-bond-island/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/big-buddha-phuket/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/phuket-old-town-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/wat-chalong/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/tiger-cave-temple-krabi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/railay-phra-nang-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/maya-bay-phi-phi-leh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/wat-phra-yai-big-buddha-koh-samui/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/ang-thong-marine-park-viewpoint/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/es/wat-phra-mahathat-nakhon-si-thammarat/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/it/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/it/guides/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/it/guides/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/it/guides/portugal/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/it/guides/spain/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/it/guides/italy/</loc><lastmod>2026-12-19</lastmod></url>
@@ -3076,7 +3276,7 @@
   <url><loc>https://getearwise.com/it/privacy.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/it/terms.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/it/support.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/it/credits.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/it/credits.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/it/guides/south-africa/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/it/guides/croatia/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/it/barone-subicevac-sibenik/</loc><lastmod>2026-12-19</lastmod></url>
@@ -3285,8 +3485,58 @@
   <url><loc>https://getearwise.com/it/yu-garden/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/it/yungang-grottoes/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/it/zhangjiajie-wulingyuan/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/it/guides/thailand/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/grand-palace-wat-phra-kaew/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/wat-pho/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/wat-arun/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/wat-benchamabophit/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/wat-traimit-golden-buddha/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/yaowarat-chinatown-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/wat-saket-golden-mount/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/jim-thompson-house/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/national-museum-bangkok/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/wat-suthat-giant-swing/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/kudeejeen-santa-cruz-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/ayutthaya-wat-mahathat/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/ayutthaya-wat-phra-si-sanphet/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/ayutthaya-wat-chaiwatthanaram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/ayutthaya-wat-yai-chai-mongkhon/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/ayutthaya-wat-ratchaburana-wat-phra-ram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/bang-pa-in-palace/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/sukhothai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/si-satchanalai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/kamphaeng-phet-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/phra-prang-sam-yot-lopburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/phra-nakhon-khiri-phetchaburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/phraya-nakhon-cave/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/sanctuary-of-truth-pattaya/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/wat-phra-that-doi-suthep/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/wat-chedi-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/wat-phra-singh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/chiang-mai-old-city-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/wat-rong-khun-white-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/wat-rong-suea-ten-blue-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/baan-dam-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/wat-phra-that-lampang-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/bridge-river-kwai-death-railway/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/hellfire-pass/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/kanchanaburi-war-cemetery/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/erawan-national-park-falls/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/phanom-rung-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/phimai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/ban-chiang-national-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/phang-nga-bay-james-bond-island/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/big-buddha-phuket/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/phuket-old-town-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/wat-chalong/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/tiger-cave-temple-krabi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/railay-phra-nang-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/maya-bay-phi-phi-leh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/wat-phra-yai-big-buddha-koh-samui/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/ang-thong-marine-park-viewpoint/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/it/wat-phra-mahathat-nakhon-si-thammarat/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/pt/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/pt/guides/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/pt/guides/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/pt/guides/portugal/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/pt/guides/spain/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/pt/guides/italy/</loc><lastmod>2026-12-19</lastmod></url>
@@ -3723,7 +3973,7 @@
   <url><loc>https://getearwise.com/pt/privacy.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/pt/terms.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/pt/support.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/pt/credits.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/pt/credits.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/pt/guides/south-africa/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/pt/guides/croatia/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/pt/barone-subicevac-sibenik/</loc><lastmod>2026-12-19</lastmod></url>
@@ -3932,8 +4182,58 @@
   <url><loc>https://getearwise.com/pt/yu-garden/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/pt/yungang-grottoes/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/pt/zhangjiajie-wulingyuan/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/pt/guides/thailand/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/grand-palace-wat-phra-kaew/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/wat-pho/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/wat-arun/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/wat-benchamabophit/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/wat-traimit-golden-buddha/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/yaowarat-chinatown-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/wat-saket-golden-mount/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/jim-thompson-house/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/national-museum-bangkok/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/wat-suthat-giant-swing/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/kudeejeen-santa-cruz-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/ayutthaya-wat-mahathat/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/ayutthaya-wat-phra-si-sanphet/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/ayutthaya-wat-chaiwatthanaram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/ayutthaya-wat-yai-chai-mongkhon/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/ayutthaya-wat-ratchaburana-wat-phra-ram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/bang-pa-in-palace/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/sukhothai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/si-satchanalai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/kamphaeng-phet-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/phra-prang-sam-yot-lopburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/phra-nakhon-khiri-phetchaburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/phraya-nakhon-cave/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/sanctuary-of-truth-pattaya/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/wat-phra-that-doi-suthep/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/wat-chedi-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/wat-phra-singh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/chiang-mai-old-city-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/wat-rong-khun-white-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/wat-rong-suea-ten-blue-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/baan-dam-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/wat-phra-that-lampang-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/bridge-river-kwai-death-railway/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/hellfire-pass/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/kanchanaburi-war-cemetery/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/erawan-national-park-falls/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/phanom-rung-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/phimai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/ban-chiang-national-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/phang-nga-bay-james-bond-island/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/big-buddha-phuket/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/phuket-old-town-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/wat-chalong/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/tiger-cave-temple-krabi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/railay-phra-nang-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/maya-bay-phi-phi-leh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/wat-phra-yai-big-buddha-koh-samui/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/ang-thong-marine-park-viewpoint/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/pt/wat-phra-mahathat-nakhon-si-thammarat/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/ru/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/ru/guides/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/ru/guides/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/ru/guides/portugal/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/ru/guides/spain/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/ru/guides/italy/</loc><lastmod>2026-12-19</lastmod></url>
@@ -4370,7 +4670,7 @@
   <url><loc>https://getearwise.com/ru/privacy.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/ru/terms.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/ru/support.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/ru/credits.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/ru/credits.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/ru/guides/south-africa/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/ru/guides/croatia/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/ru/barone-subicevac-sibenik/</loc><lastmod>2026-12-19</lastmod></url>
@@ -4579,8 +4879,58 @@
   <url><loc>https://getearwise.com/ru/yu-garden/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/ru/yungang-grottoes/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/ru/zhangjiajie-wulingyuan/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/ru/guides/thailand/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/grand-palace-wat-phra-kaew/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/wat-pho/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/wat-arun/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/wat-benchamabophit/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/wat-traimit-golden-buddha/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/yaowarat-chinatown-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/wat-saket-golden-mount/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/jim-thompson-house/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/national-museum-bangkok/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/wat-suthat-giant-swing/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/kudeejeen-santa-cruz-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/ayutthaya-wat-mahathat/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/ayutthaya-wat-phra-si-sanphet/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/ayutthaya-wat-chaiwatthanaram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/ayutthaya-wat-yai-chai-mongkhon/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/ayutthaya-wat-ratchaburana-wat-phra-ram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/bang-pa-in-palace/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/sukhothai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/si-satchanalai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/kamphaeng-phet-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/phra-prang-sam-yot-lopburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/phra-nakhon-khiri-phetchaburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/phraya-nakhon-cave/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/sanctuary-of-truth-pattaya/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/wat-phra-that-doi-suthep/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/wat-chedi-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/wat-phra-singh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/chiang-mai-old-city-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/wat-rong-khun-white-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/wat-rong-suea-ten-blue-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/baan-dam-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/wat-phra-that-lampang-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/bridge-river-kwai-death-railway/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/hellfire-pass/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/kanchanaburi-war-cemetery/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/erawan-national-park-falls/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/phanom-rung-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/phimai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/ban-chiang-national-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/phang-nga-bay-james-bond-island/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/big-buddha-phuket/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/phuket-old-town-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/wat-chalong/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/tiger-cave-temple-krabi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/railay-phra-nang-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/maya-bay-phi-phi-leh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/wat-phra-yai-big-buddha-koh-samui/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/ang-thong-marine-park-viewpoint/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ru/wat-phra-mahathat-nakhon-si-thammarat/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/ja/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/ja/guides/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/ja/guides/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/ja/guides/portugal/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/ja/guides/spain/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/ja/guides/italy/</loc><lastmod>2026-12-19</lastmod></url>
@@ -5017,7 +5367,7 @@
   <url><loc>https://getearwise.com/ja/privacy.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/ja/terms.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/ja/support.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/ja/credits.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/ja/credits.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/ja/guides/south-africa/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/ja/guides/croatia/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/ja/barone-subicevac-sibenik/</loc><lastmod>2026-12-19</lastmod></url>
@@ -5226,8 +5576,58 @@
   <url><loc>https://getearwise.com/ja/yu-garden/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/ja/yungang-grottoes/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/ja/zhangjiajie-wulingyuan/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/ja/guides/thailand/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/grand-palace-wat-phra-kaew/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/wat-pho/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/wat-arun/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/wat-benchamabophit/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/wat-traimit-golden-buddha/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/yaowarat-chinatown-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/wat-saket-golden-mount/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/jim-thompson-house/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/national-museum-bangkok/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/wat-suthat-giant-swing/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/kudeejeen-santa-cruz-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/ayutthaya-wat-mahathat/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/ayutthaya-wat-phra-si-sanphet/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/ayutthaya-wat-chaiwatthanaram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/ayutthaya-wat-yai-chai-mongkhon/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/ayutthaya-wat-ratchaburana-wat-phra-ram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/bang-pa-in-palace/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/sukhothai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/si-satchanalai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/kamphaeng-phet-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/phra-prang-sam-yot-lopburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/phra-nakhon-khiri-phetchaburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/phraya-nakhon-cave/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/sanctuary-of-truth-pattaya/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/wat-phra-that-doi-suthep/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/wat-chedi-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/wat-phra-singh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/chiang-mai-old-city-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/wat-rong-khun-white-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/wat-rong-suea-ten-blue-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/baan-dam-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/wat-phra-that-lampang-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/bridge-river-kwai-death-railway/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/hellfire-pass/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/kanchanaburi-war-cemetery/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/erawan-national-park-falls/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/phanom-rung-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/phimai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/ban-chiang-national-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/phang-nga-bay-james-bond-island/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/big-buddha-phuket/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/phuket-old-town-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/wat-chalong/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/tiger-cave-temple-krabi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/railay-phra-nang-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/maya-bay-phi-phi-leh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/wat-phra-yai-big-buddha-koh-samui/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/ang-thong-marine-park-viewpoint/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/ja/wat-phra-mahathat-nakhon-si-thammarat/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/zh/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/zh/guides/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/zh/guides/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/zh/guides/portugal/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/zh/guides/spain/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/zh/guides/italy/</loc><lastmod>2026-12-19</lastmod></url>
@@ -5664,7 +6064,7 @@
   <url><loc>https://getearwise.com/zh/privacy.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/zh/terms.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/zh/support.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/zh/credits.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/zh/credits.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/zh/guides/south-africa/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/zh/guides/croatia/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/zh/barone-subicevac-sibenik/</loc><lastmod>2026-12-19</lastmod></url>
@@ -5873,8 +6273,58 @@
   <url><loc>https://getearwise.com/zh/yu-garden/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/zh/yungang-grottoes/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/zh/zhangjiajie-wulingyuan/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/zh/guides/thailand/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/grand-palace-wat-phra-kaew/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/wat-pho/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/wat-arun/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/wat-benchamabophit/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/wat-traimit-golden-buddha/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/yaowarat-chinatown-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/wat-saket-golden-mount/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/jim-thompson-house/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/national-museum-bangkok/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/wat-suthat-giant-swing/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/kudeejeen-santa-cruz-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/ayutthaya-wat-mahathat/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/ayutthaya-wat-phra-si-sanphet/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/ayutthaya-wat-chaiwatthanaram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/ayutthaya-wat-yai-chai-mongkhon/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/ayutthaya-wat-ratchaburana-wat-phra-ram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/bang-pa-in-palace/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/sukhothai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/si-satchanalai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/kamphaeng-phet-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/phra-prang-sam-yot-lopburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/phra-nakhon-khiri-phetchaburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/phraya-nakhon-cave/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/sanctuary-of-truth-pattaya/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/wat-phra-that-doi-suthep/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/wat-chedi-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/wat-phra-singh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/chiang-mai-old-city-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/wat-rong-khun-white-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/wat-rong-suea-ten-blue-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/baan-dam-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/wat-phra-that-lampang-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/bridge-river-kwai-death-railway/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/hellfire-pass/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/kanchanaburi-war-cemetery/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/erawan-national-park-falls/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/phanom-rung-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/phimai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/ban-chiang-national-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/phang-nga-bay-james-bond-island/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/big-buddha-phuket/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/phuket-old-town-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/wat-chalong/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/tiger-cave-temple-krabi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/railay-phra-nang-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/maya-bay-phi-phi-leh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/wat-phra-yai-big-buddha-koh-samui/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/ang-thong-marine-park-viewpoint/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/zh/wat-phra-mahathat-nakhon-si-thammarat/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/hi/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/hi/guides/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/hi/guides/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/hi/guides/portugal/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/hi/guides/spain/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/hi/guides/italy/</loc><lastmod>2026-12-19</lastmod></url>
@@ -6311,7 +6761,7 @@
   <url><loc>https://getearwise.com/hi/privacy.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/hi/terms.html</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/hi/support.html</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://getearwise.com/hi/credits.html</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/hi/credits.html</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://getearwise.com/hi/guides/south-africa/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/hi/guides/croatia/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/hi/barone-subicevac-sibenik/</loc><lastmod>2026-12-19</lastmod></url>
@@ -6520,4 +6970,54 @@
   <url><loc>https://getearwise.com/hi/yu-garden/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/hi/yungang-grottoes/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://getearwise.com/hi/zhangjiajie-wulingyuan/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://getearwise.com/hi/guides/thailand/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/grand-palace-wat-phra-kaew/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/wat-pho/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/wat-arun/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/wat-benchamabophit/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/wat-traimit-golden-buddha/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/yaowarat-chinatown-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/wat-saket-golden-mount/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/jim-thompson-house/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/national-museum-bangkok/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/wat-suthat-giant-swing/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/kudeejeen-santa-cruz-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/ayutthaya-wat-mahathat/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/ayutthaya-wat-phra-si-sanphet/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/ayutthaya-wat-chaiwatthanaram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/ayutthaya-wat-yai-chai-mongkhon/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/ayutthaya-wat-ratchaburana-wat-phra-ram/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/bang-pa-in-palace/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/sukhothai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/si-satchanalai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/kamphaeng-phet-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/phra-prang-sam-yot-lopburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/phra-nakhon-khiri-phetchaburi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/phraya-nakhon-cave/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/sanctuary-of-truth-pattaya/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/wat-phra-that-doi-suthep/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/wat-chedi-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/wat-phra-singh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/chiang-mai-old-city-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/wat-rong-khun-white-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/wat-rong-suea-ten-blue-temple/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/baan-dam-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/wat-phra-that-lampang-luang/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/bridge-river-kwai-death-railway/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/hellfire-pass/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/kanchanaburi-war-cemetery/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/erawan-national-park-falls/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/phanom-rung-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/phimai-historical-park/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/ban-chiang-national-museum/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/phang-nga-bay-james-bond-island/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/big-buddha-phuket/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/phuket-old-town-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/wat-chalong/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/tiger-cave-temple-krabi/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/railay-phra-nang-walk/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/maya-bay-phi-phi-leh/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/wat-phra-yai-big-buddha-koh-samui/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/ang-thong-marine-park-viewpoint/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://getearwise.com/hi/wat-phra-mahathat-nakhon-si-thammarat/</loc><lastmod>2026-12-20</lastmod></url>
 </urlset>

@@ -4374,5 +4374,348 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Китай",
   "href": "/ru/kowloon-streets/",
   "q": "kowloon street markets hong kong china kowloon street markets рынки коулуна китай"
+ },
+ {
+  "title": "Большой королевский дворец и Ват Пхра Кео",
+  "place": "Bangkok",
+  "country": "Таиланд",
+  "href": "/ru/grand-palace-wat-phra-kaew/",
+  "q": "the grand palace and wat phra kaew bangkok thailand the grand palace and wat phra kaew большой королевский дворец и ват пхра кео таиланд"
+ },
+ {
+  "title": "Ват Пхо, храм лежащего Будды",
+  "place": "Bangkok",
+  "country": "Таиланд",
+  "href": "/ru/wat-pho/",
+  "q": "wat pho the temple of the reclining buddha bangkok thailand wat pho, the temple of the reclining buddha ват пхо, храм лежащего будды таиланд"
+ },
+ {
+  "title": "Ват Арун, храм Утренней зари",
+  "place": "Bangkok",
+  "country": "Таиланд",
+  "href": "/ru/wat-arun/",
+  "q": "wat arun the temple of dawn bangkok thailand wat arun, the temple of dawn ват арун, храм утренней зари таиланд"
+ },
+ {
+  "title": "Ват Бенчамабопхит",
+  "place": "Bangkok",
+  "country": "Таиланд",
+  "href": "/ru/wat-benchamabophit/",
+  "q": "wat benchamabophit the marble temple bangkok thailand wat benchamabophit, the marble temple ват бенчамабопхит таиланд"
+ },
+ {
+  "title": "Ват Траймит и Золотой Будда",
+  "place": "Bangkok",
+  "country": "Таиланд",
+  "href": "/ru/wat-traimit-golden-buddha/",
+  "q": "wat traimit and the golden buddha bangkok thailand wat traimit and the golden buddha ват траймит и золотой будда таиланд"
+ },
+ {
+  "title": "Прогулка по Яоварату и китайскому кварталу",
+  "place": "Bangkok",
+  "country": "Таиланд",
+  "href": "/ru/yaowarat-chinatown-walk/",
+  "q": "yaowarat chinatown walk bangkok thailand yaowarat chinatown walk прогулка по яоварату и китайскому кварталу таиланд"
+ },
+ {
+  "title": "Ват Сакет и Золотая гора",
+  "place": "Bangkok",
+  "country": "Таиланд",
+  "href": "/ru/wat-saket-golden-mount/",
+  "q": "wat saket and the golden mount bangkok thailand wat saket and the golden mount ват сакет и золотая гора таиланд"
+ },
+ {
+  "title": "Дом Джима Томпсона",
+  "place": "Bangkok",
+  "country": "Таиланд",
+  "href": "/ru/jim-thompson-house/",
+  "q": "jim thompson house bangkok thailand jim thompson house дом джима томпсона таиланд"
+ },
+ {
+  "title": "Национальный музей Бангкока",
+  "place": "Bangkok",
+  "country": "Таиланд",
+  "href": "/ru/national-museum-bangkok/",
+  "q": "national museum bangkok bangkok thailand national museum bangkok национальный музей бангкока таиланд"
+ },
+ {
+  "title": "Ват Сутхат и Гигантские качели",
+  "place": "Bangkok",
+  "country": "Таиланд",
+  "href": "/ru/wat-suthat-giant-swing/",
+  "q": "wat suthat and the giant swing bangkok thailand wat suthat and the giant swing ват сутхат и гигантские качели таиланд"
+ },
+ {
+  "title": "Прогулка по Кудичину к церкви Санта-Круш",
+  "place": "Thonburi, Bangkok",
+  "country": "Таиланд",
+  "href": "/ru/kudeejeen-santa-cruz-walk/",
+  "q": "kudeejeen and santa cruz walk thonburi thonburi bangkok thailand kudeejeen and santa cruz walk, thonburi прогулка по кудичину к церкви санта-круш таиланд"
+ },
+ {
+  "title": "Ват Махатхат, Аюттхая",
+  "place": "Ayutthaya",
+  "country": "Таиланд",
+  "href": "/ru/ayutthaya-wat-mahathat/",
+  "q": "wat mahathat ayutthaya ayutthaya thailand wat mahathat, ayutthaya ват махатхат, аюттхая таиланд"
+ },
+ {
+  "title": "Ват Пхра Си Санпхет",
+  "place": "Ayutthaya",
+  "country": "Таиланд",
+  "href": "/ru/ayutthaya-wat-phra-si-sanphet/",
+  "q": "wat phra si sanphet and the old royal palace grounds ayutthaya thailand wat phra si sanphet and the old royal palace grounds ват пхра си санпхет таиланд"
+ },
+ {
+  "title": "Ват Чайваттханарам",
+  "place": "Ayutthaya",
+  "country": "Таиланд",
+  "href": "/ru/ayutthaya-wat-chaiwatthanaram/",
+  "q": "wat chaiwatthanaram ayutthaya thailand wat chaiwatthanaram ват чайваттханарам таиланд"
+ },
+ {
+  "title": "Ват Яй Чай Монгкхон",
+  "place": "Ayutthaya",
+  "country": "Таиланд",
+  "href": "/ru/ayutthaya-wat-yai-chai-mongkhon/",
+  "q": "wat yai chai mongkhon ayutthaya thailand wat yai chai mongkhon ват яй чай монгкхон таиланд"
+ },
+ {
+  "title": "Ват Ратчабурана и Ват Пхра Рам",
+  "place": "Ayutthaya",
+  "country": "Таиланд",
+  "href": "/ru/ayutthaya-wat-ratchaburana-wat-phra-ram/",
+  "q": "wat ratchaburana and wat phra ram ayutthaya thailand wat ratchaburana and wat phra ram ват ратчабурана и ват пхра рам таиланд"
+ },
+ {
+  "title": "Дворец Банг Па-Ин",
+  "place": "Bang Pa-In",
+  "country": "Таиланд",
+  "href": "/ru/bang-pa-in-palace/",
+  "q": "bang pa in royal palace bang pa in thailand bang pa-in royal palace дворец банг па-ин таиланд"
+ },
+ {
+  "title": "Исторический парк Сукхотай, центральная зона",
+  "place": "Sukhothai",
+  "country": "Таиланд",
+  "href": "/ru/sukhothai-historical-park/",
+  "q": "sukhothai historical park the central zone sukhothai thailand sukhothai historical park, the central zone исторический парк сукхотай, центральная зона таиланд"
+ },
+ {
+  "title": "Исторический парк Си Сатчаналай",
+  "place": "Si Satchanalai",
+  "country": "Таиланд",
+  "href": "/ru/si-satchanalai-historical-park/",
+  "q": "si satchanalai historical park si satchanalai thailand si satchanalai historical park исторический парк си сатчаналай таиланд"
+ },
+ {
+  "title": "Исторический парк Кампхэнгпхет",
+  "place": "Kamphaeng Phet",
+  "country": "Таиланд",
+  "href": "/ru/kamphaeng-phet-historical-park/",
+  "q": "kamphaeng phet historical park kamphaeng phet thailand kamphaeng phet historical park исторический парк кампхэнгпхет таиланд"
+ },
+ {
+  "title": "Пхра Пранг Сам Йот и старый город Лопбури",
+  "place": "Lopburi",
+  "country": "Таиланд",
+  "href": "/ru/phra-prang-sam-yot-lopburi/",
+  "q": "phra prang sam yot and the old town of lopburi lopburi thailand phra prang sam yot and the old town of lopburi пхра пранг сам йот и старый город лопбури таиланд"
+ },
+ {
+  "title": "Пхра Накхон Кхири, дворец на холме Кхао Ванг",
+  "place": "Phetchaburi",
+  "country": "Таиланд",
+  "href": "/ru/phra-nakhon-khiri-phetchaburi/",
+  "q": "phra nakhon khiri the khao wang hilltop palace phetchaburi thailand phra nakhon khiri, the khao wang hilltop palace пхра накхон кхири, дворец на холме кхао ванг таиланд"
+ },
+ {
+  "title": "Пещера Пхрая Накхон и павильон Куха Карухат",
+  "place": "Khao Sam Roi Yot",
+  "country": "Таиланд",
+  "href": "/ru/phraya-nakhon-cave/",
+  "q": "phraya nakhon cave and the kuha karuhat pavilion khao sam roi yot thailand phraya nakhon cave and the kuha karuhat pavilion пещера пхрая накхон и павильон куха карухат таиланд"
+ },
+ {
+  "title": "Святилище Истины, Паттайя",
+  "place": "Pattaya",
+  "country": "Таиланд",
+  "href": "/ru/sanctuary-of-truth-pattaya/",
+  "q": "sanctuary of truth pattaya pattaya thailand sanctuary of truth, pattaya святилище истины, паттайя таиланд"
+ },
+ {
+  "title": "Ват Пхра Тхат Дой Сутхеп",
+  "place": "Chiang Mai",
+  "country": "Таиланд",
+  "href": "/ru/wat-phra-that-doi-suthep/",
+  "q": "wat phra that doi suthep chiang mai thailand wat phra that doi suthep ват пхра тхат дой сутхеп таиланд"
+ },
+ {
+  "title": "Ват Чеди Луанг",
+  "place": "Chiang Mai",
+  "country": "Таиланд",
+  "href": "/ru/wat-chedi-luang/",
+  "q": "wat chedi luang chiang mai thailand wat chedi luang ват чеди луанг таиланд"
+ },
+ {
+  "title": "Ват Пхра Синг",
+  "place": "Chiang Mai",
+  "country": "Таиланд",
+  "href": "/ru/wat-phra-singh/",
+  "q": "wat phra singh chiang mai thailand wat phra singh ват пхра синг таиланд"
+ },
+ {
+  "title": "Прогулка по старому Чиангмаю",
+  "place": "Chiang Mai",
+  "country": "Таиланд",
+  "href": "/ru/chiang-mai-old-city-walk/",
+  "q": "chiang mai old city walk chiang mai thailand chiang mai old city walk прогулка по старому чиангмаю таиланд"
+ },
+ {
+  "title": "Ват Ронг Кхун, Белый храм",
+  "place": "Chiang Rai",
+  "country": "Таиланд",
+  "href": "/ru/wat-rong-khun-white-temple/",
+  "q": "wat rong khun the white temple chiang rai thailand wat rong khun, the white temple ват ронг кхун, белый храм таиланд"
+ },
+ {
+  "title": "Ват Ронг Сыа Тен, Синий храм",
+  "place": "Chiang Rai",
+  "country": "Таиланд",
+  "href": "/ru/wat-rong-suea-ten-blue-temple/",
+  "q": "wat rong suea ten the blue temple chiang rai thailand wat rong suea ten, the blue temple ват ронг сыа тен, синий храм таиланд"
+ },
+ {
+  "title": "Музей Баан Дам, Чёрный дом",
+  "place": "Chiang Rai",
+  "country": "Таиланд",
+  "href": "/ru/baan-dam-museum/",
+  "q": "baan dam museum the black house chiang rai thailand baan dam museum, the black house музей баан дам, чёрный дом таиланд"
+ },
+ {
+  "title": "Ват Пхра Тхат Лампанг Луанг",
+  "place": "Lampang",
+  "country": "Таиланд",
+  "href": "/ru/wat-phra-that-lampang-luang/",
+  "q": "wat phra that lampang luang lampang thailand wat phra that lampang luang ват пхра тхат лампанг луанг таиланд"
+ },
+ {
+  "title": "Мост через реку Квай и Дорога смерти",
+  "place": "Kanchanaburi",
+  "country": "Таиланд",
+  "href": "/ru/bridge-river-kwai-death-railway/",
+  "q": "bridge over the river kwai and the death railway kanchanaburi thailand bridge over the river kwai and the death railway мост через реку квай и дорога смерти таиланд"
+ },
+ {
+  "title": "Перевал Хеллфайр",
+  "place": "Kanchanaburi",
+  "country": "Таиланд",
+  "href": "/ru/hellfire-pass/",
+  "q": "hellfire pass kanchanaburi thailand hellfire pass перевал хеллфайр таиланд"
+ },
+ {
+  "title": "Военное кладбище Канчанабури",
+  "place": "Kanchanaburi",
+  "country": "Таиланд",
+  "href": "/ru/kanchanaburi-war-cemetery/",
+  "q": "kanchanaburi war cemetery kanchanaburi thailand kanchanaburi war cemetery военное кладбище канчанабури таиланд"
+ },
+ {
+  "title": "Национальный парк Эраван и водопады",
+  "place": "Kanchanaburi",
+  "country": "Таиланд",
+  "href": "/ru/erawan-national-park-falls/",
+  "q": "erawan national park and falls kanchanaburi thailand erawan national park and falls национальный парк эраван и водопады таиланд"
+ },
+ {
+  "title": "Исторический парк Пханом Рунг",
+  "place": "Buriram",
+  "country": "Таиланд",
+  "href": "/ru/phanom-rung-historical-park/",
+  "q": "phanom rung historical park buriram thailand phanom rung historical park исторический парк пханом рунг таиланд"
+ },
+ {
+  "title": "Исторический парк Пхимай",
+  "place": "Phimai",
+  "country": "Таиланд",
+  "href": "/ru/phimai-historical-park/",
+  "q": "phimai historical park phimai thailand phimai historical park исторический парк пхимай таиланд"
+ },
+ {
+  "title": "Национальный музей и археологический памятник Бан Чианг",
+  "place": "Udon Thani",
+  "country": "Таиланд",
+  "href": "/ru/ban-chiang-national-museum/",
+  "q": "ban chiang national museum and archaeological site udon thani thailand ban chiang national museum and archaeological site национальный музей и археологический памятник бан чианг таиланд"
+ },
+ {
+  "title": "Бухта Пхангнга и Кхао Пхинг Кан (остров Джеймса Бонда)",
+  "place": "Phang Nga Bay",
+  "country": "Таиланд",
+  "href": "/ru/phang-nga-bay-james-bond-island/",
+  "q": "phang nga bay and khao phing kan james bond island phang nga bay thailand phang nga bay and khao phing kan (james bond island) бухта пхангнга и кхао пхинг кан (остров джеймса бонда) таиланд"
+ },
+ {
+  "title": "Большой Будда Пхукета",
+  "place": "Phuket",
+  "country": "Таиланд",
+  "href": "/ru/big-buddha-phuket/",
+  "q": "big buddha phuket phuket thailand big buddha phuket большой будда пхукета таиланд"
+ },
+ {
+  "title": "Прогулка по старому Пхукету",
+  "place": "Phuket",
+  "country": "Таиланд",
+  "href": "/ru/phuket-old-town-walk/",
+  "q": "phuket old town walk phuket thailand phuket old town walk прогулка по старому пхукету таиланд"
+ },
+ {
+  "title": "Ват Чалонг",
+  "place": "Phuket",
+  "country": "Таиланд",
+  "href": "/ru/wat-chalong/",
+  "q": "wat chalong phuket thailand wat chalong ват чалонг таиланд"
+ },
+ {
+  "title": "Храм Тигровой пещеры в Краби",
+  "place": "Krabi",
+  "country": "Таиланд",
+  "href": "/ru/tiger-cave-temple-krabi/",
+  "q": "tiger cave temple wat tham suea krabi thailand tiger cave temple (wat tham suea) храм тигровой пещеры в краби таиланд"
+ },
+ {
+  "title": "Прогулка по Райлею и пляжу у пещеры Пхра Нанг",
+  "place": "Railay, Krabi",
+  "country": "Таиланд",
+  "href": "/ru/railay-phra-nang-walk/",
+  "q": "railay and phra nang cave beach walk railay krabi thailand railay and phra nang cave beach walk прогулка по райлею и пляжу у пещеры пхра нанг таиланд"
+ },
+ {
+  "title": "Бухта Майя, Пхи-Пхи-Ле",
+  "place": "Phi Phi Leh",
+  "country": "Таиланд",
+  "href": "/ru/maya-bay-phi-phi-leh/",
+  "q": "maya bay phi phi leh phi phi leh thailand maya bay, phi phi leh бухта майя, пхи-пхи-ле таиланд"
+ },
+ {
+  "title": "Ват Пхра Яй и Большой Будда",
+  "place": "Koh Samui",
+  "country": "Таиланд",
+  "href": "/ru/wat-phra-yai-big-buddha-koh-samui/",
+  "q": "wat phra yai the big buddha koh samui koh samui thailand wat phra yai, the big buddha, koh samui ват пхра яй и большой будда таиланд"
+ },
+ {
+  "title": "Смотровая площадка морского парка Му Ко Ангтхонг",
+  "place": "Koh Samui",
+  "country": "Таиланд",
+  "href": "/ru/ang-thong-marine-park-viewpoint/",
+  "q": "ang thong national marine park the pha jun viewpoint and emerald lake koh samui thailand ang thong national marine park, the pha jun viewpoint and emerald lake смотровая площадка морского парка му ко ангтхонг таиланд"
+ },
+ {
+  "title": "Ват Пхра Махатхат Ворамахавихан",
+  "place": "Nakhon Si Thammarat",
+  "country": "Таиланд",
+  "href": "/ru/wat-phra-mahathat-nakhon-si-thammarat/",
+  "q": "wat phra mahathat woramahawihan nakhon si thammarat nakhon si thammarat thailand wat phra mahathat woramahawihan, nakhon si thammarat ват пхра махатхат ворамахавихан таиланд"
  }
 ];
