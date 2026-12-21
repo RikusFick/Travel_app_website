@@ -820,6 +820,46 @@
         "emei-shan",
         "sanxingdui"
       ]
+    },
+    {
+      "id": "bangkok",
+      "href": "/tips/bangkok/",
+      "title": "Bangkok’s river temples and Chinatown",
+      "teaser": "The Grand Palace and Wat Pho, Wat Arun across the river, a walk through Chinatown, the Golden Mount, the Giant Swing, and a few quieter houses and museums.",
+      "country": "Thailand",
+      "image": "/img/guides/wat-arun.jpg",
+      "imageAlt": "The great prang of Wat Arun, the Temple of Dawn, on the Chao Phraya in Bangkok",
+      "guides": [
+        "grand-palace-wat-phra-kaew",
+        "wat-pho",
+        "wat-arun",
+        "kudeejeen-santa-cruz-walk",
+        "yaowarat-chinatown-walk",
+        "wat-traimit-golden-buddha",
+        "wat-saket-golden-mount",
+        "wat-suthat-giant-swing",
+        "jim-thompson-house",
+        "national-museum-bangkok",
+        "wat-benchamabophit"
+      ]
+    },
+    {
+      "id": "chiang-mai",
+      "href": "/tips/chiang-mai/",
+      "title": "Chiang Mai’s walled city, Doi Suthep and Chiang Rai",
+      "teaser": "The moat and gates of the old Lanna capital, Wat Chedi Luang and Wat Phra Singh, the golden chedi on Doi Suthep, and Chiang Rai’s White Temple, Blue Temple and Black House.",
+      "country": "Thailand",
+      "image": "/img/guides/wat-phra-that-doi-suthep.jpg",
+      "imageAlt": "The golden relic chedi of Wat Phra That Doi Suthep above Chiang Mai",
+      "guides": [
+        "chiang-mai-old-city-walk",
+        "wat-chedi-luang",
+        "wat-phra-singh",
+        "wat-phra-that-doi-suthep",
+        "wat-rong-khun-white-temple",
+        "wat-rong-suea-ten-blue-temple",
+        "baan-dam-museum"
+      ]
     }
   ]
 }
