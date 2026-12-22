@@ -1527,6 +1527,40 @@
   "tagline": "Das Herz des demokratischen Athen und sein besterhaltener Tempel",
   "title": "Antike Agora von Athen"
  },
+ "andahuaylillas": {
+  "stops": {
+   "1": {
+    "line": "Andahuaylillas liegt etwa 40 Kilometer südöstlich von Cusco; die Kirche steht am Hauptplatz hinter einer schlichten Lehmziegelfassade.",
+    "paragraphs": [
+     "Andahuaylillas liegt etwa 40 Kilometer südöstlich von Cusco; die Kirche steht am Hauptplatz hinter einer schlichten Lehmziegelfassade. Nach den Vorschriften für indigene Ortschaften rückte man die Kirche ins Zentrum, mit der Front zum Hauptplatz.",
+     "Draußen sehen Sie den ummauerten Vorhof mit Steinkreuz, einen geschnitzten Holzportikus und links einen viereckigen Glockenturm. Der von Tourismusroute und Presse benutzte Beiname Sixtinische Kapelle Amerikas bezieht sich nicht auf die Architektur, sondern auf die dichte Bemalung aller Wände.",
+     "Der World Monuments Fund nahm die Kirche 2008 in seine Beobachtungsliste auf und unterstützte die Restaurierung von Fassade, Empore, Wandbildern, Leinwänden und Decke. Aus dem Projekt entstand auch die Jugendgruppe für Kulturerbe Grupo Patrimonio Qoriorqo. 2024 erschütterten mehrere Erdbeben Andahuaylillas. Fachleute des Kulturministeriums stellten Schäden am Glockenturm fest; der World Monuments Fund unterstützte eine dringende Untersuchung zur bestmöglichen Stabilisierung der Kirche."
+    ],
+    "title": "Der Platz und der Vorhof mit Steinkreuz"
+   },
+   "2": {
+    "line": "Über dem Eingangsbogen steht in vergoldeten Großbuchstaben Bene fundata est domus Domini supra firmam petram, das Haus des Herrn ist fest auf Fels gegründet.",
+    "title": "Fassade, bemalter Eingang und die Wege zu Himmel und Hölle"
+   },
+   "3": {
+    "line": "Ein Fries entlang des Schiffs zeigt in Medaillons jungfräuliche Märtyrerinnen mit Palmzweigen, die über dem Triumphbogen zu Maria ziehen.",
+    "title": "Das Kirchenschiff und seine bemalte Decke"
+   },
+   "4": {
+    "line": "Laut einer Quelle stammt der Hochaltar aus dem frühen achtzehnten Jahrhundert, mit drei senkrechten Abschnitten, zwei Etagen und einem Aufsatz.",
+    "title": "Der barocke Hochaltar und der Altarraum"
+   },
+   "5": {
+    "line": "Die Kirche besitzt zwei Orgeln aus dem siebzehnten Jahrhundert, von etwa 1606 bis 1620 und 1626 bis 1630, die als die ältesten in Amerika gelten.",
+    "title": "Die Chorempore und die Orgeln"
+   },
+   "6": {
+    "line": "Das Portal zur Taufkapelle trägt den Taufritus in fünf Sprachen: Latein, Spanisch, Quechua, Aymara und Puquina.",
+    "title": "Die Taufkapelle mit Inschrift in fünf Sprachen und die Seitenkapellen"
+   }
+  },
+  "tagline": "Die bemalte Kirche San Pedro"
+ },
  "ang-thong-marine-park-viewpoint": {
   "stops": {
    "1": {
@@ -1882,6 +1916,43 @@
    }
   },
   "tagline": "Napoleons Bogen, der Unbekannte Soldat und der Blick über die Avenuen"
+ },
+ "arequipa-plaza-de-armas": {
+  "stops": {
+   "1": {
+    "line": "Die Stadt um dich herum wurde am 15.",
+    "paragraphs": [
+     "Die Stadt um dich herum wurde am 15. August 1540 nach einer Te-Deum-Messe von Garcí Manuel de Carbajal als Villa Hermosa von Arequipa gegründet. Auf dem Brunnen steht der Tuturutu, die kleine Figur eines Soldaten, der Trompete spielt. Sie ist aus Bronze, einen Meter hoch und aus sieben Teilen zusammengenietet und geschweißt. Sie wurde im achtzehnten Jahrhundert zur Verschönerung des Platzes aufgestellt; beim Jahr gehen die Angaben auseinander: einmal 1735, einmal die Mitte des Jahrhunderts.",
+     "Um 2002 wurde der Brunnen unter Bürgermeister Juan Manuel Guillén umgestaltet. Einer Darstellung zufolge nannte der Restaurator Franz Grupp die Arbeiten von 2002 eine Umgestaltung, weil sich das Aussehen stark änderte. Eine spätere Sandstrahlung soll die schützende Patina abgetragen haben."
+    ],
+    "title": "Die Plaza de Armas und ihr Brunnen: der Tuturutu"
+   },
+   "2": {
+    "line": "Drei Arkaden umschließen den Platz: Portal de la Municipalidad, Portal de Flores und Portal de San Agustín, aus Sillar und Granit.",
+    "title": "Die Arkaden aus Sillar, die Portales"
+   },
+   "3": {
+    "line": "Die Fassade hat 70 korinthische Säulen und drei Portale.",
+    "title": "Die Fassade der Kathedrale und was Sillar ist"
+   },
+   "4": {
+    "line": "Am 1.",
+    "title": "In der Kathedrale: die belgische Orgel und die Kanzel"
+   },
+   "5": {
+    "line": "Die heutige Jesuitenkirche ersetzte den ersten Bauversuch, der bei einem Erdbeben einstürzte.",
+    "title": "Die Kirche La Compañía und ihre Jesuiten-Kreuzgänge"
+   },
+   "6": {
+    "line": "Einer Darstellung zufolge hat die Calle Mercaderes fast 300 Jahre Geschichte, und ihr Name gehört zu den ältesten Straßennamen Arequipas.",
+    "title": "Calle Mercaderes"
+   },
+   "7": {
+    "line": "Domingo Carlos Tristán del Pozo und seine Frau Ana María Carazas bauten das Haus 1738.",
+    "title": "Casa Tristán del Pozo"
+   }
+  },
+  "tagline": "Weiße Sillar-Arkaden, eine Kathedrale und Jesuiten-Steinmetzkunst"
  },
  "arles": {
   "stops": {
@@ -2803,6 +2874,38 @@
   "tagline": "Das neu erbaute Lissabon: vom Flussplatz bis zum Chiado",
   "title": "Baixa und Chiado"
  },
+ "ballestas-islands": {
+  "stops": {
+   "1": {
+    "line": "Paracas liegt 259 Kilometer von Lima entfernt, etwa dreieinhalb Stunden auf der Straße.",
+    "paragraphs": [
+     "Paracas liegt 259 Kilometer von Lima entfernt, etwa dreieinhalb Stunden auf der Straße. Die Ballestas-Inseln liegen von hier aus draußen im Meer. Ein Anbieter nennt ungefähr 30 Minuten mit dem Motorboot ab El Chaco. Die Nationalparkbehörde SERNANP gibt von Paracas zu den Ballestas 19 Kilometer und eine Stunde und 40 Minuten an.",
+     "Am 29. Dezember 2016 wurde das Bodenbild Candelabra zum nationalen Kulturerbe erklärt, als erste ausgewiesene Kulturlandschaft in Peru. Das gewaltige Bodenbild ist etwa 170 Meter lang und im Schnitt 1,20 Meter tief; es stammt von Menschen des alten Peru.",
+     "Die salzhaltige Luft hat den Sand in der Umgebung verdichtet und verhärtet und so das Bild erhalten. Die starken Paracas-Winde fegen überschüssigen Sand immer wieder aus den Rinnen.",
+     "Das Kulturministerium nennt es in Amerika einzigartig: Kein anderes Bodenbild habe dieselbe Form und Lage. Es heißt auch Tridente, der Dreizack, oder Tres Cruces, die drei Kreuze. Alter und Zweck sind laut Ministerium weiter ein Rätsel. Die Menschen in San Andrés, Pisco und Paracas verbinden damit symbolische Bedeutungen und Bräuche, die sie seit Generationen weitergeben."
+    ],
+    "title": "Der Anleger El Chaco in Paracas und das Bodenbild Candelabra (vom Boot aus)"
+   },
+   "2": {
+    "line": "Die Ballestas bestehen aus drei Inseln, Nord, Mitte und Süd, mit Bögen, die das Meer ausgewaschen hat.",
+    "title": "Die Felsbögen und Höhlen"
+   },
+   "3": {
+    "line": "Die Geschichte des Guanos hier betrifft ganz Peru und seine Guano-Inseln, nicht nur die Ballestas.",
+    "title": "Die Guano-Plattformen und der Guano-Handel"
+   },
+   "4": {
+    "line": "Laut einem Anbieter ist der Südamerikanische Seelöwe die häufigste Art hier, auf Spanisch lobo marino chusco.",
+    "title": "Die Seelöwenkolonien"
+   },
+   "5": {
+    "line": "Auf den Ballestas liegt Saltadero, die wichtigste Pinguinkolonie der Gegend.",
+    "title": "Die Humboldt-Pinguine und Seevogelkolonien"
+   }
+  },
+  "tagline": "Bootsfahrt zum Candelabra, zu Seelöwen und Pinguinen",
+  "title": "Die Ballestas-Inseln"
+ },
  "ban-chiang-national-museum": {
   "stops": {
    "1": {
@@ -2949,6 +3052,56 @@
   },
   "tagline": "Das Hügelfort, das half, die Belagerung von 1647 zu brechen",
   "title": "Festung Barone, Šibenik"
+ },
+ "barranco": {
+  "stops": {
+   "1": {
+    "line": "Einer Quelle zufolge wurde der Bezirk Barranco am 26.",
+    "paragraphs": [
+     "Einer Quelle zufolge wurde der Bezirk Barranco am 26. Oktober 1874 unter Präsident Manuel Pardo gegründet, mit der Ermita del Barranco als Hauptort. Der Parque Municipal wurde am 13. Februar 1898 eröffnet. Die nach Manuel Beingolea benannte Stadtbibliothek am Park hat mehr als 25.000 Bücher und wurde 2022 hundert Jahre alt. 2020 öffnete man die Räume wieder in ihrer ursprünglichen Gestaltung, und Farbproben an der Fassade halfen, die ersten Farbtöne zu ermitteln. Bei der Umgestaltung des Parks kamen die Pergola und drei Skulpturen hinzu: La Danaide, der Barberini-Kandelaber und die Putti. Die Jahresangaben weichen ab: laut Stadtverwaltung um 1940, laut einer anderen Quelle 1943. Die halbmondförmige Pergola hat eine breite Plattform und acht Säulen, die den Zierbogen tragen. In seinen Anfangsjahren soll der Park zwei Pavillons im maurischen Stil gehabt haben.",
+     "Der Barberini-Kandelaber besteht aus Carrara-Marmor mit geschnitzten Akanthusblättern; das Original steht in den Vatikanischen Museen. Die Putti zeigen drei Engelsfiguren auf zwei Marmorsockeln; die Originale stehen in den Gärten der Vatikanischen Museen. 1906 wurde ein Brunnen mit einer Najadenfigur aufgestellt und von Bürgermeister Pedro Solari eingeweiht.",
+     "Berichten zufolge rahmen Bauten wie die Iglesia Santísima Cruz den Park ein; sie entstand im neunzehnten Jahrhundert als Lehmziegelkapelle für die Menschen in der Küstengegend."
+    ],
+    "title": "Der Parque Municipal und die Kirche Santísima Cruz"
+   },
+   "2": {
+    "line": "Die Brücke sollte die Straßen Ayacucho und Ábregu über die Schlucht hinweg verbinden.",
+    "paragraphs": [
+     "Die Brücke sollte die Straßen Ayacucho und Ábregu über die Schlucht hinweg verbinden. Einem Bericht zufolge wurde sie am 14. Februar 1876 unter Bürgermeister Francisco García Monterroso eingeweiht. Ursprünglich war sie 44 Meter lang, drei Meter breit und 8,5 Meter hoch.",
+     "1881 setzte die chilenische Armee einen Teil der Brücke in Brand. Nach 1881 wurde sie mit Spenden wieder aufgebaut, darunter 600 Soles von General Patricio Lynch und Geld von Anwohnern; Bürgermeister Alberto Lafón koordinierte die Arbeiten. 1910 soll sie in der ersten in Lima gedrehten Wochenschau zu sehen gewesen sein. Um 1960 machte Chabuca Granda den Namen mit ihrem Walzer Puente de los Suspiros bekannt.",
+     "2014 wurde sie vollständig restauriert, der Gehbelag mit Huayruro-Holz verstärkt und eine Leuchtdiodenbeleuchtung ergänzt. Bei den Arbeiten von Plan COPESCO und der Stadt Lima im Jahr 2014 wurden 600 Geländerteile gereinigt und versiegelt. Die nächsten größeren Arbeiten folgten 2026, als die Brücke 150 Jahre alt wurde. Das nationale Tourismusministerium zahlte dafür etwas mehr als eine Million Soles, und die Arbeiten dauerten sechs Monate. Die Holzkonstruktion wurde verstärkt, die Gehplanken wurden ersetzt und Geländer und alte Lampen restauriert, dazu kam eine neue Leuchtdiodenbeleuchtung. Seit August 2026 durften Fußgänger wieder über die Brücke."
+    ],
+    "title": "Der Puente de los Suspiros, die Seufzerbrücke"
+   },
+   "3": {
+    "line": "Die Bajada de Baños ist nach dem Weg zum Meer und den alten Baños de Barranco benannt, den Seebädern.",
+    "paragraphs": [
+     "Die Bajada de Baños ist nach dem Weg zum Meer und den alten Baños de Barranco benannt, den Seebädern. Mehrere Treppen führen zur Küste hinab, vorbei an traditionellen Häusern von Barranco. Früher wuchsen am Hang Olivenbäume und Weiden, später wurden sie durch Ficus-Bäume ersetzt.",
+     "Einer Quelle zufolge legten Fischer aus der Gegend die Seebäder in den Achtzehnhundertsechzigerjahren an. In den Neunzehnhundertzwanzigerjahren, unter Präsident Leguía, kamen die Baños de Barranco in Mode. Laut einer Quelle entstanden ab dem frühen zwanzigsten Jahrhundert schöne ranchos, also Sommerhäuser, an der Steilküste, von denen einige erhalten sind. Die Behörden bauten später einen Fußweg hinunter und eine Standseilbahn; der Abriss der Bäder begann, als der Staat beschloss, die Schnellstraße Costa Verde unterhalb der Klippe zu bauen. Berichten zufolge stehen noch siebenundfünfzig Pfähle der alten Badeanlage, die mit Hilfe der peruanischen Marine vermessen wurden.",
+     "Die Bajada de Baños liegt im historischen Viertel von Barranco, das 1972 zum nationalen Kulturerbe erklärt wurde."
+    ],
+    "title": "Die Bajada de Baños, der Weg hinunter zum alten Badestrand"
+   },
+   "4": {
+    "line": "La Ermita steht vor der Seufzerbrücke und ist nicht dieselbe Kirche wie die Iglesia Santísima Cruz, die ein paar Straßenblöcke von der Uferpromenade entfernt liegt.",
+    "paragraphs": [
+     "La Ermita steht vor der Seufzerbrücke und ist nicht dieselbe Kirche wie die Iglesia Santísima Cruz, die ein paar Straßenblöcke von der Uferpromenade entfernt liegt. Der Legende nach beteten Fischer, die sich auf See verirrt hatten, sahen ein Licht am Ufer und fanden, als sie näher kamen, nur ein Holzkreuz. Ein Bäcker namens Caicedo soll die erste Kapelle aus Dank für die Genesung seiner schwer kranken Frau gebaut haben.",
+     "Einem Bericht zufolge brannte die Kirche am 14. Januar 1881, als chilenische Truppen in Barranco einzogen. Die heutige Kirche stammt etwa von 1901 und erhielt ihre neugotische Form in quincha, aus Rohr und Lehm, auf dem Grundriss eines lateinischen Kreuzes mit spitzem Tonnengewölbe. Laut einer Quelle beschädigte ein Erdbeben 1940 den Lehmziegelbau, der daraufhin geschlossen wurde; die Glockentürme wurden 1960 wieder aufgebaut. 1955 und 1972 wurde sie zum Denkmal erklärt und 2016 in die Beobachtungsliste des Weltdenkmalfonds aufgenommen. Den Berichten zufolge liefen von Februar bis Juli 2016 vom Erzbistum Lima finanzierte Notsicherungen, und 2026 schrieb Mincetur die Restaurierung aus.",
+     "Der Mirador Catalina Recavarren wurde an der Klippenkante hinter La Ermita gebaut. Berichten zufolge wurde er von Arturo Solís Málaga entworfen und gestiftet und Ende 1988 unter Bürgermeister Pedro Allemant Centeno gebaut. Er ist nach der Dichterin Catalina Recavarren Ulloa aus Barranco benannt, die etwa 13 Bücher mit Prosa und Versen veröffentlichte und auf Kinderliteratur spezialisiert war. Rundum stehen Holzgeländer und Bänke, und zur Zierde baute man noch einen Brunnen."
+    ],
+    "title": "Die Kirche La Ermita von außen und der Mirador Catalina Recavarren"
+   },
+   "5": {
+    "line": "Barranco liegt rund 8 Kilometer südlich vom Zentrum Limas.",
+    "paragraphs": [
+     "Barranco liegt rund 8 Kilometer südlich vom Zentrum Limas. Bis zum frühen zwanzigsten Jahrhundert hatte sich die Zahl der vornehmen ranchos und Villen vervielfacht. Die Zona Monumental von Barranco ist seit etwa 1972 das offizielle historische Zentrum.",
+     "1858 nahm unter Ramón Castilla die Eisenbahn von Lima nach Chorrillos durch Barranco den Betrieb auf. Elektrische Straßenbahnen nach Chorrillos fuhren von 1906 bis 1965. Das Museo de la Electricidad baute einen Straßenbahnwagen wieder auf und setzte ihn am 22. August 1997 auf die Gleise der Avenida Pedro de Osma. Die Società Ernesto Breda aus Mailand baute in den Neunzehnhundertzwanzigerjahren Straßenbahnen dieses Typs. Dem Wagen fehlte das Drehgestell, deshalb bauten die Ingenieure des Museums aus Eisenbahnwagenteilen ein neues mit vier Rädern. Die Wagennummer 97 ist erfunden: Sie steht für das Jahr der Restaurierung.",
+     "Das Elektrizitätsmuseum öffnete am neunten August 1994 und nach der Schließung 2020 im Juli 2024 erneut. An derselben Straße beherbergt eine Villa aus dem frühen zwanzigsten Jahrhundert das Museo Pedro de Osma. Es zeigt die von Pedro de Osma Gildemeister aufgebaute Sammlung von Kunst aus der Zeit des Vizekönigreichs: Gemälde, Skulpturen, Silberarbeiten und Möbel aus dem sechzehnten bis neunzehnten Jahrhundert. Das Museum bezeichnet sie als die bedeutendste Sammlung ihrer Art in Peru."
+    ],
+    "title": "Die Villen aus der Zeit der Republik und die alte Straßenbahn"
+   }
+  },
+  "tagline": "Park, Brücke, Steilküste und alte Villen"
  },
  "basilica-cistern": {
   "stops": {
@@ -3903,6 +4056,40 @@
   "tagline": "Saladins Festung und die Moschee Muhammad Alis über Kairo",
   "title": "Zitadelle von Kairo, Zitadelle des Salah ad-Din"
  },
+ "cajamarca": {
+  "stops": {
+   "1": {
+    "line": "Am 16.",
+    "paragraphs": [
+     "Am 16. November 1532 nahmen in Cajamarca spanische Soldaten unter Francisco Pizarro den Inka Atahualpa gefangen. Der Thronkrieg zwischen Atahualpa und seinem Bruder Huáscar hatte den Inkastaat geschwächt. Die Spanier versteckten sich in den Hauptgebäuden rund um den zentralen Platz und warteten auf den richtigen Moment zum Handeln.",
+     "Der Dominikaner Vicente de Valverde traf Atahualpa in Begleitung des Soldaten Hernando de Aldana und des Dolmetschers Felipillo. Atahualpa kam auf einer Sänfte mit einem großen Gefolge aus Begleitern, Soldaten und Dienern an. Einem Bericht zufolge hielten die Träger die Sänfte trotz ihrer Schwertwunden fest; erst nachdem mehrere von ihnen getötet worden waren, kippte sie, und Atahualpa wurde gefangen genommen.",
+     "Die Schätzungen zu indigenen Opfern weichen ab: Ein Bericht nennt vier- bis fünftausend Tote und siebentausend Verletzte, ein anderer rund siebentausend Verluste auf Inka-Seite und keine bei den Spaniern. Alle diese Angaben sind Schätzungen."
+    ],
+    "title": "Plaza de Armas: Atahualpas Gefangennahme"
+   },
+   "2": {
+    "line": "Die Kathedrale hieß früher Santa Catalina.",
+    "title": "Die Kathedrale, früher Santa Catalina, und ihre gemeißelte Fassade"
+   },
+   "3": {
+    "line": "San Francisco liegt südöstlich der Plaza de Armas in der Franziskaneranlage.",
+    "title": "Kirche und Kloster San Francisco"
+   },
+   "4": {
+    "line": "Der Lösegeldraum ist 11,80 Meter lang, 7,30 Meter breit und 3,1 Meter hoch.",
+    "title": "Cuarto del Rescate: der Lösegeldraum"
+   },
+   "5": {
+    "line": "Laut einem Bericht wurde der Belén-Komplex im siebzehnten und achtzehnten Jahrhundert als Männerkrankenhaus Nuestra Señora de la Piedad gebaut und vom Bethlehemitenorden geführt.",
+    "title": "Der Belén-Komplex mit Kirche und Kolonialkrankenhäusern"
+   },
+   "6": {
+    "line": "Der Cerro Santa Apolonia liegt ungefähr zweihundert Meter südlich der Plaza de Armas; die behauenen Steine oben heißen Sitze des Inka.",
+    "title": "Cerro Santa Apolonia und die Sitze des Inka"
+   }
+  },
+  "tagline": "Wo Atahualpa gefangen genommen wurde"
+ },
  "calanques": {
   "stops": {
    "1": {
@@ -4192,6 +4379,40 @@
    }
   },
   "tagline": "Kaiservillen, die Blaue Grotte und die Faraglioni-Felsen auf der Insel Capri"
+ },
+ "caral": {
+  "stops": {
+   "1": {
+    "line": "Die Heilige Stadt Caral-Supe ist rund 5.000 Jahre alt und umfasst 626 Hektar auf einer trockenen Wüstenterrasse über dem grünen Supe-Tal.",
+    "paragraphs": [
+     "Die Heilige Stadt Caral-Supe ist rund 5.000 Jahre alt und umfasst 626 Hektar auf einer trockenen Wüstenterrasse über dem grünen Supe-Tal. Sie liegt etwa 180 Kilometer von Lima entfernt und ungefähr 25 Kilometer talaufwärts von Supe Puerto. Caral ist eine von 18 städtischen Siedlungen in diesem Gebiet und hat sechs große pyramidenförmige Bauten. Die 626 Hektar umfassen das gesamte Schutzgebiet; der Stadtkern ist viel kleiner, je nach Quelle etwa 66 bis 68 Hektar.",
+     "1994 untersuchten die peruanische Archäologin Ruth Shady und ihr Team das Supe-Tal. Die Stätte lag auf der früheren Hacienda Chupacigarro, und Shady gab ihr den alten Namen des nächstgelegenen Dorfs, Caral. Das um 2003 eingerichtete Proyecto Especial Arqueológico Caral Supe ermöglichte dem Team Ausgrabungen im ganzen Tal, und heute verwaltet der peruanische Staat Caral über seine eigene Einrichtung, die Zona Arqueológica Caral.",
+     "Laut einer Quelle datierten Radiokarbonmessungen an 28 Proben aus den Jahren 1999 bis 2001 den Bau von Caral auf die Zeit zwischen 2700 und 2550 vor Christus, fast tausend Jahre vor Chavín. 2009 wurde Caral in die Welterbeliste der UNESCO aufgenommen."
+    ],
+    "title": "Das Besucherzentrum und die Geschichte von Caral"
+   },
+   "2": {
+    "line": "Die Pirámide Mayor ist eine Stufenpyramide mit einem runden Platz direkt an ihrer Vorderseite.",
+    "title": "Die Pirámide Mayor, die Große Pyramide, und ihr versenkter Rundplatz"
+   },
+   "3": {
+    "line": "Die Pirámide de la Galería misst etwa 68 mal 72 Meter und ist rund 18,6 Meter hoch.",
+    "title": "Die Pirámide de la Galería"
+   },
+   "4": {
+    "line": "Die Pirámide de la Huanca misst etwa 52 mal 54 Meter und ist fast 13 Meter hoch.",
+    "title": "Die Pirámide de la Huanca und der aufrechte Stein"
+   },
+   "5": {
+    "line": "Der Amphitheater-Tempel misst ungefähr 157 mal 82 Meter und ist etwa 8 Meter hoch.",
+    "title": "Der Amphitheater-Tempel und sein Rundplatz, die Knochenflöten"
+   },
+   "6": {
+    "line": "Die Stadt war in zwei Sektoren gegliedert: einen oberen im Norden und einen unteren im Süden.",
+    "title": "Die Wohnbereiche der Oberschicht und der Unterstadt"
+   }
+  },
+  "tagline": "Eine fünftausend Jahre alte Stadt über dem Supe-Tal"
  },
  "carcassonne": {
   "stops": {
@@ -4646,6 +4867,41 @@
   "tagline": "Das Traumschloss Franz' I. und seine doppelte Wendeltreppe",
   "title": "Schloss Chambord"
  },
+ "chan-chan": {
+  "stops": {
+   "1": {
+    "line": "Das Grabungsmuseum von Chan Chan eröffnete 1990.",
+    "paragraphs": [
+     "Das Grabungsmuseum von Chan Chan eröffnete 1990. Die archäologische Stätte umfasst etwa 20 Quadratkilometer, der ummauerte Kern etwa sechs. Chan Chan war die Hauptstadt des Chimú-Reiches, das vor der Eroberung durch die Inkas im fünfzehnten Jahrhundert seine Blüte erlebte. Das Reich Chimor reichte von Tumbes bis Carabayllo. Die Bevölkerung der Stadt wird auf etwa 30.000 bis 80.000 Menschen geschätzt.",
+     "Ein etwa 80 Kilometer langer Bewässerungskanal, gespeist von den Flüssen Moche und Chicama, versorgte das Gebiet. Nach der Eroberung durch die Inkas um 1470 wurde Chan Chan geplündert, und bei Pizarros Ankunft 1532 war es nur noch ein Schatten seiner selbst.",
+     "Chan Chan wurde 1986 Welterbe und kam im selben Jahr auf die Liste des gefährdeten Welterbes, weil die Lehmbauten empfindlich sind und El Niño sie bedroht. 2025 ließ das Welterbekomitee die Stätte auf dieser Liste. Es drängte Peru, Regeln für die Pufferzone und ein Gesetz gegen illegale Ansiedlungen in der Stätte fertigzustellen, und verlangte eine Untersuchung der Fernstraße, die sie durchquert. Im Dezember 2025 vereinbarten Perus Kultur- und Umweltminister und der Regionalgouverneur eine Arbeitsgruppe für einen gemeinsamen Plan gegen die Schäden. Der Kulturminister sagte, die größten Gefahren gingen inzwischen von Menschen aus, nicht von El Niño.",
+     "Einer Darstellung zufolge untersuchte das von Michael Moseley und Carol Mackey geleitete Chan Chan-Moche Valley Project die Stätte von 1969 bis 1974 als städtisches System. Wendell Bennett hatte dort 1937 als Erster gegraben."
+    ],
+    "title": "Das Grabungsmuseum und die Stadt Chan Chan"
+   },
+   "2": {
+    "line": "Nik An, das zentrale Haus, soll dem Meeresgott Ni geweiht sein, daher wohl der maritime Schmuck.",
+    "title": "Nik An, der Tschudi-Palast: Mauern, Eingang und großer Platz"
+   },
+   "3": {
+    "line": "Audiencias waren Räume für Zeremonien in den Palästen.",
+    "title": "Die Audienzhöfe und ihre Vogel- und Fischfriese"
+   },
+   "4": {
+    "line": "Huachaques waren abgesenkte Flächen, auf denen Totora-Schilf für Caballito-Boote wuchs.",
+    "title": "Der Huachaque, ein begehbarer Brunnen"
+   },
+   "5": {
+    "line": "Jede Ciudadela enthielt die Bestattungsplattform des Königs, einen Hügel mit abgeflachter Spitze.",
+    "title": "Die Bestattungsplattform"
+   },
+   "6": {
+    "line": "Die Huaca Arco Iris hat ihren Namen von Relieffriesen mit wiederholten Bögen, die als Regenbögen gedeutet werden, sowie Schlangen und Tieren.",
+    "title": "Huaca Arco Iris und Huaca Esmeralda"
+   }
+  },
+  "tagline": "Die Lehmziegel-Hauptstadt des Chimú-Reiches"
+ },
  "chania": {
   "stops": {
    "1": {
@@ -4901,6 +5157,70 @@
   },
   "tagline": "Die Inselfestung und das Gefängnis des Grafen von Monte Christo"
  },
+ "chauchilla-cemetery": {
+  "stops": {
+   "1": {
+    "line": "Der Friedhof von Chauchilla liegt in der Region Ica, etwa 30 Kilometer südlich der Stadt Nazca.",
+    "paragraphs": [
+     "Der Friedhof von Chauchilla liegt in der Region Ica, etwa 30 Kilometer südlich der Stadt Nazca. Er liegt im Distrikt Vista Alegre in der Provinz Nasca. Sein offizieller Name ist Sector Chauchilla des Área de Reserva Arqueológica Líneas y Geoglifos de Nasca.",
+     "Chauchilla war eine Grabstätte der Nazca-Kultur, die sich etwa von 100 vor Christus bis 800 nach Christus in den Tälern Südperus entfaltete und für die Nazca-Linien berühmt ist. Die ersten Bestattungen hier fanden um 200 unserer Zeitrechnung statt, und man nutzte den Friedhof bis etwa ins neunte Jahrhundert. Der Ort ist wichtig für die Erforschung der Nazca-Kultur und ihrer Bestattungsbräuche. Das Kulturministerium bezeichnet die archäologische Landschaft von Chauchilla als wertvolles Zeugnis der vorspanischen Gesellschaften im Becken von Nasca."
+    ],
+    "title": "Der Eingang und die Geschichte des Friedhofs"
+   },
+   "2": {
+    "line": "Am Besucherweg kommst du an einer Reihe offener, rechteckiger Gräber vorbei, die in den Wüstenboden gegraben und seitlich mit Lehmziegeln ausgekleidet sind.",
+    "title": "Die ersten offenen Gräber: Wie die Nazca ihre Toten bestatteten"
+   },
+   "3": {
+    "line": "Die Toten saßen mit bis unters Kinn angezogenen Knien und waren in mehrere Lagen verzierter Tücher gewickelt.",
+    "title": "Die sitzenden Mumien, Haare und Textilien: Warum sie erhalten sind"
+   },
+   "4": {
+    "line": "Als in den 1920er-Jahren Forschende aus Lima eintrafen, hatten Generationen von Huaqueros, also Grabräubern, den Ort bereits geplündert.",
+    "title": "Die Grabräuber, die Huaqueros, und der Schutz des Ortes"
+   },
+   "5": {
+    "line": "Laut einer Quelle folgt das letzte Wegstück zum Friedhof dem Flussbett des Poroma, etwa 28 bis 30 Kilometer südlich von Nazca.",
+    "title": "Die Wüste und das Tal des Poroma"
+   }
+  },
+  "tagline": "Eine Grabstätte der Nazca in der Wüste",
+  "title": "Friedhof von Chauchilla"
+ },
+ "chavin-de-huantar": {
+  "stops": {
+   "1": {
+    "line": "Das Museo Nacional Chavín eröffnete am 18.",
+    "paragraphs": [
+     "Das Museo Nacional Chavín eröffnete am 18. Juli 2008. Berichten zufolge war es als Nationalmuseum für die Formativzeit geplant, nicht bloß als Museum der Fundstätte; das alte Museum, das es ersetzte, hatte nur einen Raum. Es zeigt Dauer- und Wechselausstellungen. Der Entwurf greift die Chavín-Tradition auf, und die japanische Regierung unterstützte den Bau maßgeblich.",
+     "Die Sammlung umfasst feine Keramik, die berühmten Zapfenköpfe, Steinmetzarbeiten allen voran den Tello-Obelisken und Pututos, also Muscheltrompeten, aus der Galería de las Caracolas. Für das Nationale Kulturinstitut leitete der Archäologe Christian Mejía Montenegro das Projekt.",
+     "Das Museum steht auf dem Grundstück des ehemaligen Hotel de Turistas, das in den 1980er-Jahren bei einem Anschlag mit Dynamit gesprengt wurde."
+    ],
+    "title": "Museo Nacional Chavín: Zapfenköpfe und Steinreliefs"
+   },
+   "2": {
+    "line": "Die Stätte liegt etwa 3177 Meter über dem Meer, am Zusammenfluss von Mosna und Wacheksa.",
+    "title": "Der Alte Tempel und der abgesenkte Rundplatz"
+   },
+   "3": {
+    "line": "Der Lanzón ist etwa 4,5 Meter hoch und wurde aus einem einzigen großen Block weißen Granits gehauen, ungefähr in Form einer Lanze.",
+    "title": "Die Galerien und der Lanzón"
+   },
+   "4": {
+    "line": "Zapfenköpfe sind menschliche Gesichter mit Tiermerkmalen von Katzen und Schlangen; sie umgaben die Gebäude wohl zu rituellen Zwecken.",
+    "title": "Der Zapfenkopf am ursprünglichen Ort (cabeza clava)"
+   },
+   "5": {
+    "line": "Gebäude A, das Castillo, gilt als Haupttempel und soll die meisten Galerien haben.",
+    "title": "Der Neue Tempel (Castillo) und das Schwarz-Weiß-Portal"
+   },
+   "6": {
+    "line": "Auf der Terrasse findest du die Plaza Mayor selbst und die Schwarz-Weiß-Treppe, mit den Gebäuden E, F und G zu beiden Seiten.",
+    "title": "Der quadratische Platz (Plaza Mayor)"
+   }
+  },
+  "tagline": "Der Tempel des Lanzón und der steinernen Zapfenköpfe"
+ },
  "chefchaouen": {
   "stops": {
    "1": {
@@ -5140,6 +5460,39 @@
   "tagline": "Ewige Flammen am Berghang, Heimat der Chimära",
   "title": "Die Flammen der Chimaira"
  },
+ "chinchero": {
+  "stops": {
+   "1": {
+    "line": "Die Inkapaläste von Chinchero wurden unter dem Inka Túpac Yupanqui nach seinen Plänen errichtet.",
+    "paragraphs": [
+     "Die Inkapaläste von Chinchero wurden unter dem Inka Túpac Yupanqui nach seinen Plänen errichtet. Die Mauer vor dir besteht aus fein gearbeiteten, kissenförmig gewölbten Steinen und hat zwölf große, trapezförmige Nischen von fast zwei Metern Höhe. Eine Seite zählt zehn Nischen, die meisten Angaben nennen zwölf.",
+     "Bei Sonnenfesten der Inka sollen königliche Mumien und Abbilder von huacas in den Nischen gestanden haben. Der Fuß der Mauer stützt den Vorhof der Kolonialkirche. An Festtagen siehst du hier vielleicht die varayoq, die traditionellen Amtsträger der 15 bäuerlichen Gemeinden von Chinchero, mit ihren Amtsstäben. Perus Kulturministerium hat ihr Amtssystem zum nationalen Kulturerbe erklärt. Sie organisieren Feste wie das andine Fronleichnamsfest und das Fest Mariä Geburt von Chinchero."
+    ],
+    "title": "Die Nischenmauer auf dem Platz"
+   },
+   "2": {
+    "line": "Vor den Inka lebten hier die Killke, die Landwirtschaft betrieben und Lamas und Alpakas hielten.",
+    "title": "Der Platz (1536 abgebrannt, unter Vizekönig Toledo wieder aufgebaut)"
+   },
+   "3": {
+    "line": "Die Kirche wurde um 1607 auf den Ruinen des Palastes von Túpac Yupanqui gebaut.",
+    "title": "Die Kirche Nuestra Señora de Monserrat und ihr Portalbild"
+   },
+   "4": {
+    "line": "Das renovierte Museum wurde im Februar 2020 vom Kulturministerium übergeben.",
+    "title": "Das Museum der Ausgrabungsstätte"
+   },
+   "5": {
+    "line": "Die Restaurierung der Terrassen von Q'entepata dauerte von November 2013 bis Oktober 2019.",
+    "title": "Die Terrassen von Q'entepata"
+   },
+   "6": {
+    "line": "Die Webkunst wird hier, so heißt es, über Generationen von Müttern an ihre Töchter weitergegeben.",
+    "title": "Die Webzentren"
+   }
+  },
+  "tagline": "Inkamauern, eine Bergkirche und Webtraditionen"
+ },
  "chongqing-hongyadong": {
   "stops": {
    "1": {
@@ -5179,6 +5532,37 @@
    }
   },
   "tagline": "Pfahlhäuser am Felsen, ein Kriegsdenkmal und ein Flusshafen"
+ },
+ "choquequirao": {
+  "stops": {
+   "1": {
+    "line": "Capuliyoc liegt auf etwa 2.915 Metern und bietet einen weiten Blick in die Apurímac-Schlucht.",
+    "paragraphs": [
+     "Capuliyoc liegt auf etwa 2.915 Metern und bietet einen weiten Blick in die Apurímac-Schlucht. Hier endet die Fahrstraße und der Fußweg beginnt. Auf dem ersten Abschnitt geht es etwa 1.500 Höhenmeter hinab zum Río Apurímac. Der Fluss trennt die Regionen Cusco und Apurímac, deshalb heißt die Stätte sowohl Choquequirao, Cusco, als auch Choquequirao, Apurímac.",
+     "Einer Quelle zufolge ist Playa Rosalina auf etwa 1.500 Metern der tiefste und heißeste Punkt des Weges, mit einer Brücke über den Apurímac. Auf der klassischen Route steigst du etwa 1.500 Höhenmeter zum Fluss hinab und etwa 1.500 wieder zur Stätte hinauf. Santa Rosa ist ein Lagerplatz am gegenüberliegenden Hang. Zu den Wegpunkten gehören Chiquisca, Santa Rosa und Marampata.",
+     "Marampata liegt auf etwa 2.850 bis 2.900 Metern und ist ein Dorf mit Unterkünften und Blick hinüber zu den Ruinen. Von Capuliyoc nach Choquequirao sind es rund 22,2 Kilometer pro Strecke. Reiseveranstalter nennen für Hin- und Rückweg etwa 42 Kilometer, während sich die ältere Angabe von etwa 62 Kilometern auf die frühere Route ab Cachora bezieht.",
+     "Eine Seilbahn nach Choquequirao ist geplant; Ende November 2026 bewarben sich vier Unternehmen oder Konsortien um die noch nicht vergebene Konzession. Heute dauert die Wanderung hin und zurück vier bis fünf Tage, und die Stätte empfängt etwa 8.000 Besucher im Jahr, die meisten zwischen 20 und 35 Jahren."
+    ],
+    "title": "Der Zustieg: Capuliyoc, Playa Rosalina und Marampata"
+   },
+   "2": {
+    "line": "Choquequirao bedeutet auf Quechua „Wiege aus Gold“.",
+    "title": "Der Eingang zur Stätte und der Hauptplatz"
+   },
+   "3": {
+    "line": "Einer Quelle zufolge liegt der größte Platz im Hauptsektor Usno, mit einem ushnu in der Mitte.",
+    "title": "Die Zeremonialplattform usnu und die oberen und unteren Sektoren"
+   },
+   "4": {
+    "line": "Weiße Quarzitfiguren in den Terrassen zeigen Lasten tragende Lamas, die ein Mann anführt.",
+    "title": "Die Terrassen der Lamas"
+   },
+   "5": {
+    "line": "Berichten zufolge liegen mehrere hundert Meter unter den Platzgruppen zwei Tempelstätten, huacas mit sorgfältig gebauten Stufenterrassen.",
+    "title": "Die Riesentreppe und die Wasserheiligtümer"
+   }
+  },
+  "tagline": "Die Wiege aus Gold über der Apurímac-Schlucht"
  },
  "chora-kariye": {
   "stops": {
@@ -5374,6 +5758,49 @@
   },
   "tagline": "Portugals älteste Universität und ihre Barockbibliothek",
   "title": "Universität Coimbra und Alte Kathedrale"
+ },
+ "colca-canyon": {
+  "stops": {
+   "1": {
+    "line": "Du stehst am Mirador de los Volcanes, dem Aussichtspunkt der Vulkane, auf etwa 4.900 Metern über dem Meeresspiegel.",
+    "paragraphs": [
+     "Du stehst am Mirador de los Volcanes, dem Aussichtspunkt der Vulkane, auf etwa 4.900 Metern über dem Meeresspiegel. Um dich herum stehen kleine Steinhaufen. Seit vorspanischer Zeit schichten Reisende Steine zu diesen Apachetas auf, als Opfergaben an die Apus, die Schutzgeister der Berge.",
+     "Schau zum Horizont. Auf dem Ampato, den du von hier siehst, wurde 1995 das als Juanita bekannte Mädchen vom Ampato gefunden. Es lag in zeremoniellen Gewändern auf dem 6.715 Meter hohen Gipfel des Ampato.",
+     "Der Sabancaya ist ein aktiver Vulkan, an dem oft Dampf oder Fumarolen zu sehen sind. Hualca Hualca und Mismi speisen Quellflüsse, die zum Flusssystem des Amazonas gehören."
+    ],
+    "title": "Der Patapampa-Pass und der Mirador de los Volcanes"
+   },
+   "2": {
+    "line": "Chivay ist der Hauptort des Tals und liegt auf fast 3.600 Metern, höher als Cusco.",
+    "title": "Chivay und sein Hauptplatz"
+   },
+   "3": {
+    "line": "La Calera ist ein städtisches Thermalbad etwa drei Kilometer von Chivay entfernt, auf ungefähr 3.610 Metern.",
+    "title": "Die Thermalquellen von La Calera"
+   },
+   "4": {
+    "line": "Franziskaner unter Fray Pedro de los Ríos bauten 1560 hier die erste Kirche.",
+    "title": "Yanque: die Kirche Inmaculada Concepción und der Hauptplatz"
+   },
+   "5": {
+    "line": "Einer Darstellung zufolge wurden die Terrassen an diesen Hängen vor über tausend Jahren erstmals bewirtschaftet.",
+    "title": "Die Terrassen des Tals aus der Zeit vor den Inka"
+   },
+   "6": {
+    "line": "Ein schweres Erdbeben traf Maca und machte weite Teile des Ortes dem Erdboden gleich.",
+    "title": "Die Kirche von Maca"
+   },
+   "7": {
+    "line": "Der Fluss fließt etwa 1.200 Meter unter diesem Geländer.",
+    "title": "Der Aussichtspunkt Cruz del Cóndor"
+   },
+   "8": {
+    "line": "In Cabanaconde beginnen die meisten Wanderungen durch die Schlucht.",
+    "title": "Cabanaconde"
+   }
+  },
+  "tagline": "Vulkane, Terrassentäler und der Flug des Kondors",
+  "title": "Colca-Schlucht"
  },
  "colmar": {
   "stops": {
@@ -5884,6 +6311,70 @@
    }
   },
   "tagline": "Hängende Häuser auf einer Klippe über zwei Flussschluchten"
+ },
+ "cusco-san-blas": {
+  "stops": {
+   "1": {
+    "line": "Der Straßenname stammt aus dem Quechua: Hatun bedeutet groß, und rumiyoq heißt, Steine zu haben; Hatun Rumiyoq ist also der Ort der großen Steine.",
+    "paragraphs": [
+     "Der Straßenname stammt aus dem Quechua: Hatun bedeutet groß, und rumiyoq heißt, Steine zu haben; Hatun Rumiyoq ist also der Ort der großen Steine. Die Straße ist etwa 100 Meter lang und wurde 1972 als städtisches Denkmalensemble zum nationalen Kulturerbe erklärt.",
+     "Der Überlieferung nach gehörte die Mauer neben dir zum Palast von Inca Roca, dem sechsten Herrscher. Auf seinen Überresten steht der Erzbischofspalast. Die Mauer besteht aus Blöcken aus grünem Diorit und Andesit, millimetergenau und ohne Mörtel zusammengefügt.",
+     "Such jetzt den Zwölfwinkligen Stein. Seine zwölf Ecken greifen ohne Mörtel und ohne Fugen in die umliegenden Steine; meist heißt es, er sei aus Diorit, doch andere Berichte nennen Andesit. Das nationale Tourismusinventar Perus gibt seine Höhe mit rund 1,2 Metern und sein Gewicht mit etwa sechs Tonnen an. In manchen anderen Inkamauern gibt es Steine mit genauso vielen oder sogar mehr Ecken. Einige Fachleute vermuten, dass der Stein für die ungefähr 24 Familien königlicher Abstammung in Cusco steht, die Panacas.",
+     "Der Stein wurde Ziel von Vandalismus. Um 2014 besprühte ihn jemand mit Farbe. Einem Bericht zufolge schlug am 18. Februar 2025 gegen zwanzig vor eins nachts ein Mann mit einem Metallgegenstand darauf und brach Stücke ab. Der Leiter der regionalen Kulturbehörde reichte verwaltungsrechtliche und strafrechtliche Beschwerden ein.",
+     "Laut einer Quelle wurde der alte Palast hinter der Mauer zum Museum für religiöse Kunst, das am 24. Juni 1969 eingeweiht wurde. Monsignore Ricardo Durand Flórez leitete das Projekt zusammen mit dem Sammler José Orihuela Yábar."
+    ],
+    "title": "Calle Hatunrumiyoc und der Zwölfwinklige Stein"
+   },
+   "2": {
+    "line": "Der Überlieferung nach gründete Inca Roca hier um 1350 das Yachaywasi, ein „Haus des Lernens“.",
+    "title": "Die Plazoleta de las Nazarenas"
+   },
+   "3": {
+    "line": "Zur Zeit der Inka hieß die Gegend T'oqokachi, „Salzhöhle“, nach einer Salzwasserquelle.",
+    "title": "Die Cuesta de San Blas"
+   },
+   "4": {
+    "line": "Die Kirche San Blas geht auf eine Verordnung des Vizekönigs Hurtado de Mendoza um 1559 zurück und wurde in den frühen 1560er-Jahren gegründet.",
+    "title": "Die Kirche San Blas und ihre geschnitzte Kanzel"
+   },
+   "5": {
+    "line": "Der Kaskadenbrunnen auf diesem Platz heißt Paccha.",
+    "title": "Die Plazoleta de San Blas und ihr Brunnen"
+   },
+   "6": {
+    "line": "San Blas ist ein Hangviertel gleich nordöstlich der Plaza de Armas und seit Langem als Viertel der Kunsthandwerker und der Bohème bekannt.",
+    "title": "Calle Tandapata und der Aussichtspunkt"
+   }
+  },
+  "tagline": "Der Zwölfwinklige Stein und das Viertel der Kunsthandwerker"
+ },
+ "cusco-san-pedro-san-francisco": {
+  "stops": {
+   "1": {
+    "line": "Kirche und Kloster stehen am gleichnamigen Platz, drei Häuserblocks vom Hauptplatz entfernt.",
+    "paragraphs": [
+     "Kirche und Kloster stehen am gleichnamigen Platz, drei Häuserblocks vom Hauptplatz entfernt. Laut einer Darstellung wurde die ursprüngliche Kirche 1645 zur Modernisierung abgerissen; das Erdbeben von 1650 traf die Bauarbeiten, und 1652 war die Kirche fertig. Der Architekt ist unbekannt, doch der Cuscoer Baumeister Francisco Domínguez Chávez war der leitende Maurermeister.",
+     "Die Kirche hat einen romanisch gestalteten Turm mit sieben Glocken, einen Grundriss in Form eines lateinischen Kreuzes mit drei Schiffen und eine platereske Fassade aus Andesit von vorspanischen Bauten. Den oberen Chor schnitzten die Franziskaner Fray Luis Montes, Isidro Fernández Inca und Antonio de Paz um 1652 aus heimischer Zeder. Laut einer Quelle kamen die ursprünglichen barocken Altaraufsätze im neunzehnten Jahrhundert in die Kirche San Jerónimo.",
+     "Das Stammbaumgemälde des Franziskanerordens aus dem Kloster ist eines der größten Bilder des Museums. Angaben zu Größe und Datum widersprechen sich. Eine nennt etwa 12 mal 9 Meter, von 1699, von Juan Espinoza de los Monteros. Eine andere nennt 4,12 mal 3,86 Meter, 1723 gemalt von der Werkstatt Círculo de Espinoza de los Monteros. Das Bild zeigt 12 Ordenszweige mit 683 Figuren, 224 Wappen und 203 biografischen Bildinschriften.",
+     "Bis etwa 1925 verkauften Händler ihre Erzeugnisse im Freien auf der Plaza de Armas und der Plaza San Francisco."
+    ],
+    "title": "Die Plaza San Francisco und die Kirche und das Kloster San Francisco"
+   },
+   "2": {
+    "line": "Der Bogen von Santa Clara entstand um 1835 zu Ehren der Gründung der Peruanisch-Bolivianischen Konföderation.",
+    "title": "Der Bogen und die Kirche Santa Clara"
+   },
+   "3": {
+    "line": "Die Kirche steht an der Calle Cascaparo gegenüber dem Markt und Platz San Pedro.",
+    "title": "Der Platz und die Kirche San Pedro"
+   },
+   "4": {
+    "line": "Der Markt entstand in der ersten Hälfte der 1920er-Jahre und wurde 1925 fertig, als er seinen heutigen Namen erhielt; zum Baubeginn gibt es unterschiedliche Angaben: 1920 oder 1922.",
+    "title": "Der Zentralmarkt San Pedro: Bau und Geschichte"
+   }
+  },
+  "tagline": "Klostergemälde, Spiegelaltäre und ein Markt von 1925",
+  "title": "Cusco: San Francisco, Santa Clara und San Pedro"
  },
  "d-day-beaches": {
   "stops": {
@@ -9401,6 +9892,29 @@
   },
   "tagline": "Steinzeitliche Kreise riesiger T-Pfeiler mit Tierreliefs"
  },
+ "gocta-waterfall": {
+  "stops": {
+   "1": {
+    "line": "Gocta liegt etwa 700 Kilometer nordwestlich von Lima, zwischen den Weilern San Pablo, La Coca und Cocachimba.",
+    "paragraphs": [
+     "Gocta liegt etwa 700 Kilometer nordwestlich von Lima, zwischen den Weilern San Pablo, La Coca und Cocachimba. Cocachimba wurde in den Fünfzigerjahren des zwanzigsten Jahrhunderts gegründet. Bevor die Wasserfälle bekannt wurden, lebten etwa 200 Menschen fast direkt unterhalb der Fälle. Heute ziehen die Wasserfälle viel mehr Menschen an. 2025 zählte die offizielle Tourismusstatistik 42.802 Besucher, fast neun von zehn davon kamen aus Peru. Das sind immer noch weniger als die 59.531 Besucher, die 2019 gezählt wurden.",
+     "Die Einwohner von Cocachimba sollen den Wasserfall Gocta genannt haben, nach dem krächzenden Ruf einer heimischen Affenart. Einer Legende nach traf ein Mann namens Gregorio am Fuß von Gocta eine schöne blonde Meerjungfrau; als seine eifersüchtige Frau ihm folgte, zog die Meerjungfrau ihn ins Wasser. Dem örtlichen Glauben nach hütet eine Meerjungfrau eine goldene Schale, die eine Riesenschlange bewacht, und darum mieden die Menschen lange den Wasserfall, den sie „den Ausguss“ nennen. Erst als Dutzende Touristen den Wasserfall besucht hatten und heil zurückgekehrt waren, verloren die Einwohner ihre Angst davor.",
+     "Einem Bericht zufolge wurde die erste Straße nach Cocachimba im Jahr nach der Bekanntgabe von 2006 fertig, und 2008 folgte die erste Stromleitung. Um 2011 arbeitete etwa ein Fünftel der Einwohner als Wanderführer. Vor Ort organisiert die Asociación Comunal de Turismo de Cocachimba die Wanderung."
+    ],
+    "title": "Cocachimba und der Beginn des Wanderwegs"
+   },
+   "2": {
+    "line": "Von Cocachimba wanderst du etwa drei Stunden durch Nebelwald bis zum Fuß des unteren Wasserfalls.",
+    "title": "Der Weg durch den Nebelwald"
+   },
+   "3": {
+    "line": "Gocta ist insgesamt 771 Meter hoch.",
+    "title": "Der Blick auf beide Wasserfälle und der Fuß des unteren Falls"
+   }
+  },
+  "tagline": "Ein Wasserfall im Nebelwald oberhalb von Cocachimba",
+  "title": "Gocta-Wasserfall"
+ },
  "gods-window": {
   "stops": {
    "1": {
@@ -11116,6 +11630,152 @@
   "tagline": "Kapelle auf dem Berg, verehrt als letztes Haus Marias",
   "title": "Haus der Jungfrau Maria"
  },
+ "huaca-el-brujo": {
+  "stops": {
+   "1": {
+    "line": "Das Museo Cao eröffnete am 2.",
+    "paragraphs": [
+     "Das Museo Cao eröffnete am 2. April 2009; der Rundgang endet beim mumifizierten Körper der Dame von Cao. Nach dem Fund von 2006 plante die Fundación Wiese das Museum für ihre sterblichen Überreste und die Funde aus Huaca Cao Viejo und errichtete es auf Grundlage einer Vereinbarung mit dem Instituto Nacional de Cultura. Bei der Eröffnung zeigte das Museum ein großes Götterbild, geschnitzt aus einem Lúcuma-Stamm, und ein Schilfboot, ein Caballito de totora, das 2008 am Strand El Brujo hergestellt wurde.",
+     "Die Dame von Cao trägt Tätowierungen von Schlangen und Spinnen an Unterarmen, Knöcheln und Zehen. Forschende verbinden die Schlangen mit Flüssen und die Spinnen mit Regen, beides steht für die Fruchtbarkeit des Landes. Sie starb im Alter von etwa zwanzig bis fünfundzwanzig Jahren. Im Grab lagen achtzehn Halsketten, offenbar Schmuck für verschiedene Zeremonien.",
+     "Ihr goldener und silberner Nasenschmuck zeigt nackte Gefangene mit Seilen am Hals, den Gott der Enthauptung, Skorpione, Pelikane und Kondore. Vor diesem Fund war kein Nasenschmuck aus Frauengräbern der Moche bekannt. Ihr Schmuck, darunter zwei Zepter, weist sie als Mochica-Herrscherin vor rund 1700 Jahren aus, etwa im vierten Jahrhundert nach Christus. Sie war nur etwa anderthalb Meter groß. Im Juli 2017 präsentierte das Kulturministerium eine Rekonstruktion ihres Gesichts und eine genaue Nachbildung ihres Körpers. Die Archäologen der Stätte, die Fundación Wiese und ein Unternehmen für dreidimensionale Technik arbeiteten zehn Monate daran. Seit 2025 werden die Grabungsfunde mit Schweizer Mitteln erfasst und katalogisiert, und dreidimensionale Drucke sind geplant, damit mehr Besucher sie ertasten können."
+    ],
+    "title": "Das Museo Cao und die Dame von Cao: Tätowierungen und Grabbeigaben"
+   },
+   "2": {
+    "line": "Huaca Cao Viejo ist heute 27 Meter hoch; in der letzten Bauphase maß sie 150 mal 100 Meter und war fast 40 Meter hoch.",
+    "title": "Der Platz von Huaca Cao Viejo und die bemalten Reliefs"
+   },
+   "3": {
+    "line": "Die Moche bedeckten den alten Tempel wiederholt mit geordneten Lehmziegelblöcken und bauten darauf einen neuen.",
+    "title": "Die oberen Ebenen und die Grabkammer der Dame von Cao"
+   },
+   "4": {
+    "line": "Vor etwa 7800 Jahren begannen Menschen, den Zeremonialhügel Huaca Prieta aufzuschütten.",
+    "title": "Huaca Prieta, eine der ältesten Fundstätten Amerikas"
+   },
+   "5": {
+    "line": "Diese Station hören Sie am Aussichtspunkt.",
+    "title": "Huaca El Brujo, auch Huaca Cortada, und die Ruine der Kolonialkirche"
+   }
+  },
+  "tagline": "Die Dame von Cao, bemalte Tempel und Huaca Prieta"
+ },
+ "huaca-luna-sol": {
+  "stops": {
+   "1": {
+    "line": "Durch einen Universitätsbeschluss von 2018 wurde das Grabungsmuseum nach seinem Direktor Santiago Uceda Castillo benannt, der am 14.",
+    "paragraphs": [
+     "Durch einen Universitätsbeschluss von 2018 wurde das Grabungsmuseum nach seinem Direktor Santiago Uceda Castillo benannt, der am 14. Januar 2018 starb. Die Ausstellung soll den heiligen Berg, rituelle Wettläufe und Kämpfe sowie die Opferung von Gefangenen zeigen.",
+     "Huacas de Moche war das politische und religiöse Zentrum der Moche. Als Moche-Hauptstadt war die Stätte etwa von 100 bis 850 nach Christus bewohnt; manche nennen 50 nach Christus. Sie liegt sechs Kilometer vom Meer entfernt, am Fuß des Cerro Blanco, am linken Ufer des Moche. Die Nationale Universität Trujillo leitet und finanziert das Projekt Huacas de Moche, und bei den Grabungen kommen immer noch neue Funde zutage. Im Oktober 2026 fand das Team auf der Begräbnisplattform Uhle neben dem Patio de las Serpientes das Grab eines Moche-Kindes aus der Oberschicht mit 32 Keramikstücken und einer Metallmaske über dem Schädel. Bis dahin hatten alle reich ausgestatteten Gräber auf dieser Plattform Erwachsenen gehört."
+    ],
+    "title": "Das Grabungsmuseum"
+   },
+   "2": {
+    "line": "Die Huaca de la Luna besteht aus zwei aufeinanderfolgenden Tempeln: dem Alten Tempel, etwa von 50 bis 600 nach Christus, den du besichtigen kannst, und dem Neuen Tempel, etwa von 600 bis 850.",
+    "title": "Der in Schichten gebaute Tempel und der große Platz"
+   },
+   "3": {
+    "line": "Der Alte Tempel war dem Berggott Aiapaec geweiht.",
+    "title": "Der Hof des Alten Tempels, die Reliefs des Berggotts und die Nordfassade"
+   },
+   "4": {
+    "line": "Auf einem Platz oben im Tempel ließ man einen Felsvorsprung stehen, wie ein Modell des Cerro Blanco dahinter.",
+    "title": "Der heilige Fels und der Neue Tempel"
+   },
+   "5": {
+    "line": "Von hier siehst du die Huaca del Sol.",
+    "title": "Blick von der Huaca de la Luna auf die Huaca del Sol und die Moche-Stadt"
+   }
+  },
+  "tagline": "Ein Moche-Tempel mit Schichten, Wandbildern und einem Berggott",
+  "title": "Huacas de Moche: Huaca de la Luna und Huaca del Sol"
+ },
+ "huaca-pucllana": {
+  "stops": {
+   "1": {
+    "line": "Das Wachstum Limas verschlang etwa zwei Drittel der ursprünglichen Huaca, und Goldsucher gruben von der spanischen Eroberung bis etwa 1980 in ihr.",
+    "paragraphs": [
+     "Das Wachstum Limas verschlang etwa zwei Drittel der ursprünglichen Huaca, und Goldsucher gruben von der spanischen Eroberung bis etwa 1980 in ihr. Systematische Grabungen begannen um 1981 unter der Archäologin Isabel Flores Espinoza.",
+     "Laut einer Quelle öffnete das Museum der Ausgrabungsstätte Pucllana am 7. Juli 1984; Forschung, Konservierung und Restaurierung hatten 1981 begonnen. Seit der Eröffnung ist es Forschungszentrum und Lernort für das Kulturerbe; Perus Kulturministerium und die Gemeinde Miraflores betreiben die Stätte gemeinsam. Das Museum zeigt Grabungsfunde: verzierte Keramik der Lima-Kultur, Textilien, Stein- und Knochenwerkzeuge sowie Tier- und Pflanzenreste.",
+     "Der Name wird mit dem Quechua-Wort pucllay verbunden, einem Ort für Spiele oder rituelle Handlungen, doch die Forschung ist sich uneins, ob er die ursprüngliche Nutzung widerspiegelt."
+    ],
+    "title": "Eingang und Museum der Ausgrabungsstätte"
+   },
+   "2": {
+    "line": "Huaca Pucllana entstand ab etwa 400 nach Christus über mehrere Generationen hinweg durch die Lima-Kultur, ein Küstenvolk lange vor den Inka.",
+    "title": "Die Lehmziegelmauern (die Bücherregal-Technik)"
+   },
+   "3": {
+    "line": "Die Plattformen entstanden aus Lehmziegeln mit Füllungen aus Erde, Sand und Steinen.",
+    "title": "Die Plätze und der wiederholte Umbau"
+   },
+   "4": {
+    "line": "Die Größenangaben für die erhaltene Pyramide weichen voneinander ab.",
+    "title": "Die Große Pyramide und die Wari-Bestattungen"
+   },
+   "5": {
+    "line": "Beim Tagesbesuch gehört ein Bereich mit Pflanzen und Tieren dazu, die mit dem Alltag im alten Peru verbunden sind.",
+    "title": "Der Park mit heimischen Pflanzen und Tieren"
+   }
+  },
+  "tagline": "Eine Pyramide aus hochkant gesetzten Lehmziegeln in Miraflores"
+ },
+ "huaca-rajada": {
+  "stops": {
+   "1": {
+    "line": "Huaca Rajada ist die archäologische Anlage von Sipán mit zwei Lehmziegelpyramiden, der Grabplattform und einem Museum vor Ort.",
+    "paragraphs": [
+     "Huaca Rajada ist die archäologische Anlage von Sipán mit zwei Lehmziegelpyramiden, der Grabplattform und einem Museum vor Ort. Sie liegt beim Dorf Sipán im Distrikt Zaña, östlich von Chiclayo. Einer Quelle zufolge umfasst der monumentale Bereich 29,5 Hektar. Die Moche an der Nordküste Perus bauten und nutzten ihn.",
+     "Die Pyramide für Politik und Verwaltung ist quadratisch, etwa 140 Meter breit und rund 25 Meter hoch. Die Zeremonialpyramide soll etwa 80 Meter lang, 66 Meter breit und 30 Meter hoch sein. Die Grabplattform, die niedrigste der drei, ist 110 Meter lang, 60 Meter breit und etwa 10 Meter hoch. Vermutlich ergänzten sich die Bauten bei politischen Aufgaben, Verwaltung, religiösen Feiern und Bestattungen. Von den Wegen aus siehst du zwei große, stark verwitterte Bauten aus Lehmziegeln.",
+     "Die Moche schichteten Lehmziegel in einzelnen Blöcken aufeinander, sodass sich bei Erdbeben Energie ableiten konnte und das Bauwerk nicht einstürzte. Östlich der Monumentalbauten erhebt sich der Cerro Caballo Blanco, dessen Gipfel von Mauern umgeben ist. Bis Mitte der 1980er-Jahre war Huaca Rajada kaum dokumentiert und nie ausgegraben worden."
+    ],
+    "title": "Die Anlage Huaca Rajada und die beiden Lehmziegelpyramiden"
+   },
+   "2": {
+    "line": "Laut einer Quelle begannen Grabräuber ab Mitte November 1986, Stollen in Huaca Rajada zu graben.",
+    "title": "Die Plünderung und Rettung: die Ereignisse von 1987"
+   },
+   "3": {
+    "line": "Heute zeigt die Plattform unter einem Dach Nachbildungen der Gräber im Zustand ihrer Entdeckung.",
+    "title": "Oben auf der Grabplattform: die Gräber des Herrschers und des Priesters als Nachbildungen"
+   },
+   "4": {
+    "line": "Laut einer Quelle lagen auf Ebene 6, damals die tiefste bekannte, die Gräber des alten Herrschers von Sipán, Grab 3, und eines Kriegers, Grab 9.",
+    "title": "Die tiefsten Ebenen: das Grab des alten Herrschers und die Bauphasen der Plattform"
+   },
+   "5": {
+    "line": "Das Museum eröffnete am 29.",
+    "title": "Das Fundstellenmuseum, Museo de Sitio Huaca Rajada-Sipán: Gräber 14, 15 und 16"
+   }
+  },
+  "tagline": "Die Grabungsstätte von Sipán: Plünderung und Rettung"
+ },
+ "huacachina": {
+  "stops": {
+   "1": {
+    "line": "Die kleine Lagune ist von Geschäften, Hotels und Restaurants umgeben.",
+    "paragraphs": [
+     "Die kleine Lagune ist von Geschäften, Hotels und Restaurants umgeben. Satellitenbilder zeigen, dass ihre offene Wasserfläche von rund 3,75 Hektar 1988 auf rund 1,44 im Jahr 2016 schrumpfte. Bis 2023 wuchs sie wieder ein wenig, was die Forschenden mit Schutzmaßnahmen und von den örtlichen Behörden zugepumptem Wasser erklären. Eine Studie von 2024 vermaß den Grund auf 401,5 bis 404,2 Metern über dem Meer und das Fassungsvermögen auf etwa 35.800 Kubikmeter.",
+     "Laut der Regionalregierung von Ica stammt der Name vom Quechua-Ausdruck huaccac china, dem Weinen einer Frau. Der Legende nach trauerte eine junge Frau namens Huacay China, auch Huacca China genannt, um ihren Geliebten, einen jungen Krieger, der in den Krieg gerufen wurde, und aus ihren Tränen entstand die Lagune. In der Legende wurden ihre Beine zu einer Flosse, und sie wurde zur Meerjungfrau. Im Volksglauben sollen unverheiratete Männer nicht allein schwimmen, damit die Meerjungfrau sie nicht zur tiefsten Stelle zieht.",
+     "1869 untersuchte der Naturforscher Sebastián Barranca das Wasser und fand Mineralsalze, Jod und Chlor. Huacachina war einst auf der Rückseite des peruanischen Geldscheins über 50 Nuevos Soles abgebildet."
+    ],
+    "title": "Die Lagune und ihre Legende"
+   },
+   "2": {
+    "line": "Um 1890 kam Angela Olivetti aus Andorno Micca im Piemont mit ihrem Mann Perotti von Uruguay nach Ica.",
+    "title": "Die Uferpromenade und die alten Kurbauten"
+   },
+   "3": {
+    "line": "Hinter der Oase ragen die Dünen so hoch wie kleine Berge auf.",
+    "title": "Der Aussichtspunkt auf der Düne über der Oase"
+   },
+   "4": {
+    "line": "Die Oasen entstanden dort, wo hoch stehendes Grundwasser aus dem Ica-Tal in tiefen Mulden zwischen den Dünen an die Oberfläche tritt.",
+    "title": "Das Dünenfeld und der sinkende Wasserstand"
+   }
+  },
+  "tagline": "Eine Wüstenlagune, ihre Legende und ihr Wasser"
+ },
  "huanglong": {
   "stops": {
    "1": {
@@ -11223,6 +11883,33 @@
   },
   "tagline": "Heiße Quellen der Tang, eine unglückliche Gemahlin und der Putsch von 1936",
   "title": "Huaqing-Palast"
+ },
+ "humantay-lake": {
+  "stops": {
+   "1": {
+    "line": "Mollepata kommt von zwei Quechua-Wörtern: molle heißt Baum und pata Anhöhe.",
+    "paragraphs": [
+     "Mollepata kommt von zwei Quechua-Wörtern: molle heißt Baum und pata Anhöhe. Der Ort liegt auf etwa 2.803 Metern. Er geht auf die Inkazeit zurück, mit Ruinen, Anbauterrassen und alten Wegen.",
+     "Seit der Kolonialzeit gehörte Mollepata zum Bezirk Limatambo, und seine Einwohner wollten einen eigenen Bezirk. Berichten zufolge machte ein Gesetz vom 29. April 1929 den Ort zum Bezirk der Provinz Anta. Die Abzweigung nach Mollepata baute der Grundbesitzer David Samanez Ocampo mit der Arbeitskraft der Bauern und ohne staatliche Mittel. Von Cusco nach Mollepata sind es auf der Straße etwa 90 bis 97 Kilometer, bis Soraypampa etwa 25 weitere. Die Straße führt an Balcompata vorbei, wo es in der Regenzeit häufig Erdrutsche gibt.",
+     "Nach einer Quelle feiert der Ort ab dem 13. September das Fest seines Patrons, des Señor Manuel de la Exaltación de la Santa Cruz. Der Überlieferung nach wurden drei Skulpturen durch die Region getragen; eine blieb in Mollepata, eine andere wurde zum Señor de los Temblores in Cusco."
+    ],
+    "title": "Mollepata und die Straße hinauf"
+   },
+   "2": {
+    "line": "Soraypampa, der Ausgangspunkt, liegt auf etwa 3.850 bis 3.900 Metern; eine andere Angabe nennt 3.800.",
+    "title": "Soraypampa: das Lager und der Blick auf den Salkantay"
+   },
+   "3": {
+    "line": "Von Soraypampa steigst du rund 350 Meter auf, wofür du 90 Minuten bis 2 Stunden brauchst.",
+    "title": "Der Aufstieg zum See"
+   },
+   "4": {
+    "line": "Der Humantay-See liegt auf rund 4.200 Metern unterhalb des etwa 5.473 Meter hohen Humantay in der Cordillera Vilcabamba.",
+    "title": "Der Humantay-See, der Gletscher und die Steinopfergaben"
+   }
+  },
+  "tagline": "Von Mollepata zum Gletschersee unter dem Humantay",
+  "title": "Der Humantay-See"
  },
  "hvar-town": {
   "stops": {
@@ -11377,6 +12064,53 @@
   "tagline": "Geh durch das Herz der verschwundenen Burg der Shōgune",
   "title": "Östliche Gärten des Kaiserpalasts und die Reste der Burg Edo"
  },
+ "inca-trail": {
+  "stops": {
+   "1": {
+    "line": "Eine staatliche Kontrollstelle in Piscacucho markiert die Grenze des historischen Schutzgebiets von Machu Picchu.",
+    "paragraphs": [
+     "Eine staatliche Kontrollstelle in Piscacucho markiert die Grenze des historischen Schutzgebiets von Machu Picchu. Der Ort heißt Km 82, weil er an dieser Stelle der Bahnstrecke zwischen Cusco und Aguas Calientes liegt. Seine Höhe wird mit etwa 2.680 bis 2.720 Metern angegeben. Seit den Neunzigerjahren des zwanzigsten Jahrhunderts ist Km 82 die offizielle Kontrollstelle für den klassischen Inka-Pfad. Nach der Kontrolle der Genehmigung führt der Pfad auf einer Brücke über den Urubamba.",
+     "In der Hauptsaison nutzen etwa 500 Menschen am Tag den Pfad: Reisende, Wanderführer und Träger. Hiram Bingham erkundete ihn erstmals 1911, und der peruanische Archäologe Víctor Angles öffnete ihn 1970 für Wanderer.",
+     "Das größere Straßennetz der Inka heißt Qhapaq Ñan. Das Andenstraßennetz Qhapaq Ñan wurde 2014 in die Welterbeliste aufgenommen. Der Eintrag umfasst sechs Länder und 273 Teilstätten entlang von mehr als 6.000 Kilometern Wegstrecke. Für das gesamte Netz werden rund 30.000 Kilometer genannt, manche geben 40.000 an."
+    ],
+    "title": "Km 82 und Piscacucho: Kontrollstelle und Brücke"
+   },
+   "2": {
+    "line": "Der Quechua-Name Llactapata wird als Stadt am Hang gedeutet, und der Ort liegt oberhalb des Cusichaca.",
+    "title": "Llactapata (Patallacta)"
+   },
+   "3": {
+    "line": "Wayllabamba ist ein bewohntes Dorf, und für Wanderer gibt es hier einen Zeltplatz.",
+    "title": "Wayllabamba und der Pass Warmiwañusqa (Pass der toten Frau)"
+   },
+   "4": {
+    "line": "Anders als die meisten rechteckigen Inka-Bauten ist der Hauptbau von Runkuraqay oval und halbkreisförmig.",
+    "title": "Runkuraqay"
+   },
+   "5": {
+    "line": "Sayaqmarka steht auf einem Felsvorsprung, der an drei Seiten abfällt und über eine schmale, in den Stein gehauene Treppe erreichbar ist.",
+    "title": "Sayaqmarka"
+   },
+   "6": {
+    "line": "Der Name Phuyupatamarka wird als Stadt auf Wolkenhöhe gedeutet.",
+    "title": "Phuyupatamarka"
+   },
+   "7": {
+    "line": "Intipata ist eine lange Reihe von Terrassen, die dem Bogen des Berges folgt.",
+    "title": "Intipata"
+   },
+   "8": {
+    "line": "Wiñay Wayna bedeutet für immer jung, benannt nach den rosafarbenen Orchideen der Art Epidendrum secundum, die das ganze Jahr blühen.",
+    "title": "Wiñay Wayna"
+   },
+   "9": {
+    "line": "Intipunku bedeutet auf Quechua Sonnentor und liegt auf einer Höhe von etwa 2.720 bis 2.745 Metern.",
+    "title": "Das Sonnentor (Intipunku)"
+   }
+  },
+  "tagline": "Zehn Stationen auf dem Inka-Pfad nach Machu Picchu",
+  "title": "Der klassische Inka-Pfad nach Machu Picchu"
+ },
  "invalides": {
   "stops": {
    "1": {
@@ -11421,6 +12155,40 @@
    }
   },
   "tagline": "Louis' XIV. Soldatenheim, der goldene Dom und Napoleons Grab"
+ },
+ "iquitos": {
+  "stops": {
+   "1": {
+    "line": "Die Iglesia Matriz heißt auch Kathedrale San Juan Bautista.",
+    "paragraphs": [
+     "Die Iglesia Matriz heißt auch Kathedrale San Juan Bautista. Die ursprüngliche Kirche aus dem neunzehnten Jahrhundert wurde um 1911 abgerissen, um der heutigen Platz zu machen. Ihr Turm wurde erst nach der Eröffnung der Kirche fertig. Er ist etwa 20 Meter hoch und beherbergt eine in der Schweiz gekaufte öffentliche Uhr und einen Glockenstuhl. Die Uhr zeigt die Stunden mit römischen Ziffern, doch die Vier hat statt der üblichen Schreibweise vier Striche.",
+     "Laut einer Quelle leitete Pater Avencio Villarejo von 1944 bis 1949 Erweiterungen, die der Kirche ihre endgültige Gestalt gaben. Ihr neugotischer Stil war ein bewusster Bruch mit dem damaligen Neoklassizismus. Um 1996 wurde sie zum nationalen Kulturerbe erklärt.",
+     "Die Stadt entstand um 1757, als der Jesuit Mauricio Caligari eine kleine Mission auf die Anhöhe am Itaya verlegte, auf der heute Iquitos liegt. Fast ein Jahrhundert lang blieb der Ort ein Weiler: Die Volkszählung von 1862 erfasste 431 Menschen. Um 1864 kamen Marinedampfer und Teile einer Marinewerkstatt an, und der Ort begann zu wachsen."
+    ],
+    "title": "Die Plaza de Armas und die Kathedrale"
+   },
+   "2": {
+    "line": "Die Casa de Fierro steht an der Plaza de Armas zwischen der Calle Putumayo und der Calle Próspero.",
+    "title": "Das Eisenhaus, die Casa de Fierro"
+   },
+   "3": {
+    "line": "Der Kautschukboom dauerte etwa 30 Jahre, von rund 1885 bis 1915, und brachte versklavte indigene Arbeitskräfte, plötzlichen Reichtum und eine neue Stadt im Wald.",
+    "title": "Der Malecón Tarapacá und die gefliesten Villen der Kautschukzeit"
+   },
+   "4": {
+    "line": "Der Markt von Belén liegt am Südende von Iquitos am Itaya; sein Hauptgebäude heißt La Casona.",
+    "title": "Das Viertel und der Markt Belén, vom öffentlichen Rand"
+   },
+   "5": {
+    "line": "Dieser Halt liegt außerhalb der Stadt, etwa 13 Kilometer südlich von Iquitos, am Kilometer 6 der Straße nach Nauta.",
+    "title": "See und Park von Quistococha"
+   },
+   "6": {
+    "line": "Dieser Halt liegt außerhalb der Stadt in Padre Cocha am Nanay, etwa 20 Bootsminuten von Iquitos entfernt.",
+    "title": "Die Schmetterlingsfarm und Tierauffangstation Pilpintuwasi"
+   }
+  },
+  "tagline": "Villen des Kautschukbooms, das Eisenhaus und der Fluss"
  },
  "isimangaliso-st-lucia": {
   "stops": {
@@ -13371,6 +14139,44 @@
   "tagline": "Tempel, Kirche und alte Backkunst am Chao Phraya",
   "title": "Rundgang durch Kudeejeen und zur Santa-Cruz-Kirche"
  },
+ "kuelap": {
+  "stops": {
+   "1": {
+    "line": "Die Seilbahn hat 26 Kabinen für je acht Personen an einem 8.200 Meter langen Seil.",
+    "paragraphs": [
+     "Die Seilbahn hat 26 Kabinen für je acht Personen an einem 8.200 Meter langen Seil. Sie wurde gebaut, um auf einer rund vier Kilometer langen Strecke 1.000 Menschen pro Stunde zu befördern. Die Fahrt dauert rund 20 Minuten, in einer Höhe von fast 670 Metern über dem Boden. Die regionale Kulturbehörde von Amazonas meldete 2026, dass 90 bis 98 Prozent der Besucher von Kuélap die Bahn nutzen.",
+     "Vor ihrer Eröffnung fuhren Besucher 32 Kilometer unbefestigte Straße bis zu 90 Minuten lang oder gingen etwa drei Stunden zu Fuß. Sie kostete knapp 71 Millionen Soles, wurde als öffentlich-private Partnerschaft gebaut und wird über eine private Konzession betrieben.",
+     "Präsident Pedro Pablo Kuczynski eröffnete sie am 2. März 2017 als erste Seilbahn Perus. Den Grundstein legte der frühere Präsident Ollanta Humala, wie Kuczynski bei der Eröffnung in Nuevo Tingo sagte."
+    ],
+    "title": "Die Seilbahn von Nuevo Tingo nach La Malca"
+   },
+   "2": {
+    "line": "Kuélap liegt etwa 70 Kilometer südwestlich von Chachapoyas auf rund 3.000 Metern Höhe und damit höher als Machu Picchu.",
+    "title": "La Malca und der Weg hinauf zur Llaqta"
+   },
+   "3": {
+    "line": "Die großen Plattformmauern haben drei enge Eingänge, zwei nach Osten und einen nach Westen.",
+    "title": "Das Haupttor und die großen Mauern: der Einsturz von 2022"
+   },
+   "4": {
+    "line": "Die Gebäudezahlen unterscheiden sich.",
+    "title": "Die Rundhäuser und ihre Friese"
+   },
+   "5": {
+    "line": "Der runde Templo Mayor hat die Form eines umgekehrten Kegelstumpfs und ist 13,5 Meter im Durchmesser und fünf Meter hoch.",
+    "title": "Der Tintero, der Templo Mayor"
+   },
+   "6": {
+    "line": "Der nordwestliche Alto-Sektor ist durch eine vier Meter hohe Innenmauer abgetrennt und hat 80 runde und drei rechteckige Bauten.",
+    "title": "Pueblo Alto"
+   },
+   "7": {
+    "line": "Der Torreón steht auf der zweiten, höheren Plattform und ist sieben Meter hoch.",
+    "title": "Der Torreón"
+   }
+  },
+  "tagline": "Die Nebelwald-Festung der Chachapoya"
+ },
  "kumano-kodo": {
   "stops": {
    "1": {
@@ -13558,6 +14364,31 @@
   "tagline": "Vom trockenen Bachbett zur berühmtesten Straße Barcelonas",
   "title": "La Rambla und La Boqueria"
  },
+ "laguna-69": {
+  "stops": {
+   "1": {
+    "line": "Chinancocha liegt 25 Kilometer von Yungay entfernt auf 3.820 Metern.",
+    "paragraphs": [
+     "Chinancocha liegt 25 Kilometer von Yungay entfernt auf 3.820 Metern. Der See ist 1.472 Meter lang, 672 Meter breit und bis zu 29 Meter tief. Der Name verbindet zwei Quechua-Wörter: chinan, weiblich, und cocha, See. Die Wege rund um den See führen an Polylepis-Bäumen, Queñual genannt, und anderen heimischen Sträuchern vorbei. Reste der Quisuar- und Queñua-Wälder sind vor allem nördlich des Llanganuco-Sektors erhalten.",
+     "Hier leben unter anderem Andenmöwen, Punenten und Andengänse."
+    ],
+    "title": "Die Llanganuco-Seen Chinancocha und Orconcocha an der Straße"
+   },
+   "2": {
+    "line": "Die Wanderung startet in Cebollapampa auf etwa 3.915 Metern; dorthin kommst du durch den Callejón de Huaylas und das Llanganuco-Tal.",
+    "title": "Startpunkt in Cebollapampa"
+   },
+   "3": {
+    "line": "Der erste Abschnitt ist recht flach und bietet Ausblicke auf den Huascarán, Perus höchsten Berg.",
+    "title": "Der Aufstieg: Wasserfälle, Kehren und die obere Wiese"
+   },
+   "4": {
+    "line": "Laguna 69 liegt in der Quebrada Demanda, 58 Kilometer von Yungay entfernt.",
+    "title": "Laguna 69 mit Chacraraju und Pisco"
+   }
+  },
+  "tagline": "Ein Gletschersee unter Chacraraju und Pisco"
+ },
  "lake-como": {
   "stops": {
    "1": {
@@ -13640,6 +14471,53 @@
   },
   "tagline": "Vom Prinzenpalast zum tibetisch-buddhistischen Kloster",
   "title": "Lamatempel, der Yonghe-Tempel"
+ },
+ "larco": {
+  "stops": {
+   "1": {
+    "line": "Rafael Larco Hoyle gründete dieses Museum am 28.",
+    "paragraphs": [
+     "Rafael Larco Hoyle gründete dieses Museum am 28. Juli 1926, dem peruanischen Unabhängigkeitstag, auf der Hacienda Chiclín. Er war 25 Jahre alt, und sein Vater half ihm beim Ankauf von Sammlungen. In den 1950er-Jahren brachte Larco das Museum nach Lima und kaufte dort ein Grundstück von der Familie Luna Cartland.",
+     "Das Herrenhaus aus dem achtzehnten Jahrhundert gestaltete er mit Geländern, Türen, Säulen, Balken und Konsolen aus dem Haus der Markgrafen Herrera y Villahermosa in Trujillo um. Das Herrenhaus soll auf einer Pyramide aus der Zeit vor der spanischen Eroberung stehen, und Bougainvilleen ranken über die Gartenmauern.",
+     "Durch Larcos Ausgrabungen und Forschungen wuchs die Sammlung auf rund 45.000 Stücke. 1946 legte er die erste Zeittafel der Kulturen der Nordküste vor, noch vor der Radiokarbondatierung."
+    ],
+    "title": "Das Herrenhaus und seine Gärten"
+   },
+   "2": {
+    "line": "Die Sammlung begann 1923 mit einem Stück, das sein Vater ihm schenkte.",
+    "title": "Die Porträtgefäße der Moche"
+   },
+   "3": {
+    "line": "Die Göttin von Pacopampa ist eine aus Stein gemeißelte Gottheit mit Merkmalen eines Vogels, einer Raubkatze und einer Schlange.",
+    "title": "Die Göttin und die Raubkatze von Pacopampa"
+   },
+   "4": {
+    "line": "Der Paracas-Drachenmantel aus der Zeit von 1250 vor Christus bis 1 nach Christus steht im Museumsplan von 2025.",
+    "title": "Der Paracas-Mantel"
+   },
+   "5": {
+    "line": "Ai Apaec ist eine Gestalt aus den Mythen der Moche, mit riesigen Fangzähnen, einer Schlange als Gürtel und Schmuck in den Ohren.",
+    "title": "Ai Apaec und das Opfergefäß"
+   },
+   "6": {
+    "line": "Die Nasca-Trommel ist Keramik von der Südküste und stammt aus der Zeit von 1 nach Christus bis 800 nach Christus.",
+    "title": "Die Schamanentrommel der Nasca"
+   },
+   "7": {
+    "line": "Dieses Goldgewand gehörte einem bedeutenden Herrscher von Chan Chan, der Hauptstadt des Chimú-Reichs, das von 1300 nach Christus bis 1532 nach Christus bestand.",
+    "title": "Gold und Silber: das Grabgewand der Chimú"
+   },
+   "8": {
+    "line": "Das Museo Larco war eines der ersten Museen weltweit, das sein Depot öffentlich zugänglich machte und die ganze Sammlung online stellte.",
+    "title": "Das offene Depot"
+   },
+   "9": {
+    "line": "Die Galerie Checán zeigt Berichten zufolge etwa 190 der 300 erotischen Stücke der Sammlung.",
+    "title": "Die Erotische Galerie (Checán)"
+   }
+  },
+  "tagline": "Moche-Porträts, Gold und ein Museum mit offenem Depot",
+  "title": "Das Larco-Museum"
  },
  "lascaux-iv": {
   "stops": {
@@ -13888,6 +14766,141 @@
   },
   "tagline": "Naxi-Kanäle, Wandbilder und Musik unter dem Schneeberg",
   "title": "Altstadt von Lijiang"
+ },
+ "lima-historic-centre": {
+  "stops": {
+   "1": {
+    "line": "Die Plaza San Martín wurde am 27.",
+    "paragraphs": [
+     "Die Plaza San Martín wurde am 27. Juli 1921 zur Hundertjahrfeier von Perus Unabhängigkeit eingeweiht. Sie ist Teil des historischen Zentrums von Lima, das zum Welterbe gehört. Der spanische Architekt Manuel Piqueras Cotolí entwarf den Platz im Neobarock, vom Grundriss bis zu den Details, Bänken und Skulpturen. Das Reiterdenkmal für José de San Martín in der Mitte stammt vom spanischen Bildhauer Mariano Benlliure.",
+     "Der Architekt Elio Martuccelli nennt den Platz den großen Salon der Stadt; seit einem Jahrhundert finden dort Ehrungen und soziale und politische Proteste statt. Acht der etwa 16 Marmorbänke des Platzes wurden irgendwann an den Paseo de los Héroes Navales versetzt.",
+     "Die umstehenden Gebäude entstanden von den frühen neunzehnhundertzwanziger bis in die neunzehnhundertvierziger Jahre, meist im akademischen neokolonialen Stil. Berichten zufolge eröffnete 1924 das Gran Hotel Bolívar gegenüber dem Denkmal; es hatte anfangs drei Stockwerke und wurde 1938 auf fünf erhöht. Die Portale Zela und Pumacahua und die Gebäude Sudamérica und Boza, beide von etwa 1941, stehen immer noch am Platz."
+    ],
+    "title": "Plaza San Martín"
+   },
+   "2": {
+    "line": "Die Jirón de la Unión besteht aus etwa elf Straßenblöcken, jeder mit einem eigenen Namen aus der Kolonialzeit.",
+    "title": "Jirón de la Unión"
+   },
+   "3": {
+    "line": "Die Mercedarier weihten ihre von Pater Pedro Galeano errichtete Kirche um 1630 ein.",
+    "title": "Die Basilika La Merced"
+   },
+   "4": {
+    "line": "Der Torre-Tagle-Palast wurde für José de Tagle Bracho erbaut, den ersten Markgrafen von Torre Tagle.",
+    "title": "Der Torre-Tagle-Palast"
+   },
+   "5": {
+    "line": "Die Dominikaner erhielten ihr Grundstück in der Gründungsurkunde Limas.",
+    "title": "Santo Domingo: Kirche, Turm, Kloster und Heilige"
+   },
+   "6": {
+    "line": "Jerónimo de Aliaga erhielt das Grundstück nach der Gründung Limas, nahe Pizarros Haus, dem heutigen Regierungspalast.",
+    "title": "Casa de Aliaga"
+   },
+   "7": {
+    "line": "Vizekönig Juan de Mendoza y Luna, Markgraf von Montesclaros, gab die Brücke um 1608 in Auftrag, um Limas Zentrum mit dem Norden zu verbinden.",
+    "title": "Die Puente de Piedra, die Steinbrücke"
+   },
+   "8": {
+    "line": "Der Bahnhof Desamparados eröffnete am 22.",
+    "title": "Der Bahnhof Desamparados, Casa de la Literatura Peruana"
+   },
+   "9": {
+    "line": "Der Bau der Stadtmauer begann 1684 unter Vizekönig Melchor de Navarra y Rocafull und wurde durch Abgaben oder Arbeit finanziert.",
+    "title": "Parque de la Muralla und die alte Stadtmauer"
+   }
+  },
+  "tagline": "Plätze, Kirchen und Brücken des kolonialen Lima",
+  "title": "Historisches Zentrum von Lima"
+ },
+ "lima-plaza-mayor": {
+  "stops": {
+   "1": {
+    "line": "Als Lima gegründet wurde, stellte Pizarro mitten auf dem künftigen Platz den rollo auf, einen hohen Pfahl für Hinrichtungen.",
+    "paragraphs": [
+     "Als Lima gegründet wurde, stellte Pizarro mitten auf dem künftigen Platz den rollo auf, einen hohen Pfahl für Hinrichtungen. Pizarro soll mit Nicolás de Rivera dem Älteren, Hauptmann Diego de Agüero und dem Lotsen Francisco Quintero das Raster der Straßen und Häuserblöcke abgesteckt haben.",
+     "Rund um den Platz stehen der Regierungspalast, die Kathedrale, der Erzbischofspalast, der Stadtpalast und der Club de la Unión.",
+     "José de San Martín rief hier am 28. Juli 1821 die Unabhängigkeit Perus aus.",
+     "Die Inquisition, 1570 in Lima eingerichtet und 1820 abgeschafft, hielt hier ihre öffentlichen Autodafés ab."
+    ],
+    "title": "Die Plaza Mayor"
+   },
+   "2": {
+    "line": "Den ersten Brunnen des Platzes gab Vizekönig Francisco de Toledo in Auftrag; er wurde am 21.",
+    "title": "Der Bronzebrunnen"
+   },
+   "3": {
+    "line": "Der Stadtpalast soll auf den Stadtrat zurückgehen, den Pizarro mit der Ernennung der ersten Bürgermeister gründete.",
+    "title": "Der Stadtpalast"
+   },
+   "4": {
+    "line": "Das Haus des Gouverneurs Francisco Pizarro war schlicht gebaut.",
+    "title": "Der Regierungspalast (Palacio de Gobierno)"
+   },
+   "5": {
+    "line": "Die Casa del Oidor ist nach den königlichen Richtern benannt, die hier Beschwerden und Bittgesuche anhörten.",
+    "title": "Die Casa del Oidor (Balkone)"
+   },
+   "6": {
+    "line": "Den heutigen Palast entwarf Ricardo de Jaxa Malachowski, bekannt als der Architekt Limas.",
+    "title": "Der Erzbischofspalast"
+   },
+   "7": {
+    "line": "Pizarro legte am 18.",
+    "title": "Die Fassade der Kathedrale"
+   },
+   "8": {
+    "line": "In der Kathedrale liegt das Grab von Francisco Pizarro, der am 26.",
+    "title": "In der Kathedrale: Kirchenschiff und Kapelle mit Pizarros Grab"
+   }
+  },
+  "tagline": "Brunnen, Paläste und Kathedrale am Hauptplatz von Lima",
+  "title": "Die Plaza Mayor in Lima"
+ },
+ "lima-san-francisco": {
+  "stops": {
+   "1": {
+    "line": "Das Kloster findest du an der Ecke von Jirón Ancash und Jirón Lampa, nur einen halben Häuserblock von der Plaza Mayor entfernt, dem Hauptplatz.",
+    "paragraphs": [
+     "Das Kloster findest du an der Ecke von Jirón Ancash und Jirón Lampa, nur einen halben Häuserblock von der Plaza Mayor entfernt, dem Hauptplatz. Francisco Pizarro soll den Franziskanern das Grundstück kurz nach der Gründung Limas überlassen haben. In der Kolonialzeit erstreckte sich die Anlage über ein Grundstück von etwa 250 Metern Länge.",
+     "Eine Quelle berichtet, ein Erdbeben am 4. Februar 1655 habe die Franziskanerkirche zum Einsturz gebracht. Der Franziskanerkommissar Francisco de Borja beauftragte darauf den portugiesischen Architekten Constantino de Vasconcellos und den Baumeister Manuel Escobar aus Lima, an derselben Stelle eine neue Kirche zu bauen. Sie wurde am 3. Oktober 1672 eröffnet; im Kloster wurde bis 1729 weitergearbeitet.",
+     "Wie die meisten Kirchen Limas verbindet sie behauenen Stein mit einem Dach aus quincha, verflochtenem Schilf und Putz, das Erdbeben besser standhält als Steingewölbe. Die Fassade wird Vasconcellos zugeschrieben, der auch die Kirche entwarf. Sie ist wie ein Altaraufsatz gestaltet und erinnert an die geschnitzten Retabel im Kircheninneren. Eine Marmortafel links vom Hauptportal hält fest, dass Papst Johannes der Dreiundzwanzigste die Kirche am 11. Januar 1963 zur Basilica minor erhob.",
+     "Die Anlage San Francisco liegt in der Welterbestätte Historisches Zentrum von Lima, die 1988 erstmals eingetragen und 1991 erheblich erweitert wurde."
+    ],
+    "title": "Die Fassade und der Platz"
+   },
+   "2": {
+    "line": "Der Besuch beginnt im Vorraum, wo Fliesen die unteren Wandbereiche bedecken und ein Triptychon den gekreuzigten Herrn zeigt.",
+    "title": "Die Eingangsräume und die Fliesen aus Sevilla (mit Medaillons zu Franz Solano)"
+   },
+   "3": {
+    "line": "Der Hauptkreuzgang umgibt einen quadratischen Hof mit Rundbögen auf Pilastern, elf auf jeder Seite.",
+    "title": "Der Hauptkreuzgang und die Mudéjar-Kuppel über der Treppe"
+   },
+   "4": {
+    "line": "Im Kapitelsaal trafen sich die Brüder zum Kapitel, um einen neuen Oberen zu wählen oder über wichtige Angelegenheiten zu entscheiden.",
+    "title": "Kapitelsaal, Sakristei und Gemälde des Speisesaals"
+   },
+   "5": {
+    "line": "Die Bibliothek besitzt rund 20.000 bis 25.000 Bände.",
+    "title": "Die Bibliothek"
+   },
+   "6": {
+    "line": "Einer Darstellung zufolge stammt das barocke Chorgestühl aus dem siebzehnten Jahrhundert und ist aus Zedernholz aus Costa Rica geschnitzt.",
+    "title": "Der Chor"
+   },
+   "7": {
+    "line": "Laut einer Quelle dienten die Katakomben seit dem siebzehnten Jahrhundert als Friedhof.",
+    "title": "Die Katakomben"
+   },
+   "8": {
+    "line": "Laut einer Quelle gibt es fünf rund zehn Meter tiefe Schächte mit geometrisch angeordneten Knochen: Schädel über Oberschenkelknochen in Kreisen.",
+    "title": "Die Knochenschächte (wer hier unten bestattet ist)"
+   }
+  },
+  "tagline": "Barockkloster, geflieste Kreuzgänge und die Katakomben",
+  "title": "Das Kloster San Francisco in Lima"
  },
  "lindos": {
   "stops": {
@@ -14703,6 +15716,125 @@
   "tagline": "Zehn Orte, an denen portugiesisches und chinesisches Macau sich begegnen",
   "title": "Historisches Zentrum von Macau"
  },
+ "machu-picchu-classic": {
+  "stops": {
+   "1": {
+    "line": "Neben dir steht ein kleines Steinhaus, das Wachhaus, mit seinem rekonstruierten Strohdach.",
+    "paragraphs": [
+     "Neben dir steht ein kleines Steinhaus, das Wachhaus, mit seinem rekonstruierten Strohdach. Es liegt auf dem südlichen Bergrücken, wo ein Wachposten den Zugang von außen und das Innere der Zitadelle im Blick haben konnte.",
+     "Unter dir stützen steinerne Mauern die Anbauterrassen. Jede Terrasse wurde so geschichtet, dass Wasser abfließen konnte: unten Steine, dann Kies, dann sandiges Material und ganz oben Mutterboden. Die Terrassen verschafften den Inka mehr Anbaufläche und schützten den Landwirtschaftsbereich vor Erosion.",
+     "Schau an den Mauern beim Hauptabfluss entlang, dem Kanal, der quer durch die Anlage verläuft. Dort liegen die Terrassen nicht in einer Linie, sondern sind gegeneinander versetzt. Der Forscher Ken Wright vermutet, dass es beim Bau zu einem Erdrutsch kam. Seiner Ansicht nach stabilisierten die Inka den Hang und bauten weiter, ohne den Versatz zu korrigieren.",
+     "Von hier breitet sich die Stadt unter dir aus: etwa 200 Bauwerke auf einem steilen, von Steinterrassen durchzogenen Bergrücken. Das Welterbegebiet reicht weit darüber hinaus und umfasst mehr als 32.000 Hektar Hänge, Gipfel und Täler rund um die Zitadelle. Außerhalb der Region wurde die Anlage erst 1911 durch Binghams Expedition bekannt.",
+     "Wie die Inka diesen Ort nannten, ist weniger sicher. Später erzählte der Sohn eines Landbesitzers Bingham, die Ruinen seien als Huayna Picchu bekannt. Die Historiker Gonzales und Bauer vertreten die Ansicht, dass die Inka-Stadt Picchu oder wahrscheinlicher Huayna Picchu hieß.",
+     "1912 barg Binghams Team außerdem die Überreste von etwa 160 bis 180 Menschen aus Grabhöhlen rund um Machu Picchu; die Zahl unterscheidet sich zwischen der ersten Studie und einer späteren Neuauswertung. Viel später bestimmte Richard Burgers Team das Alter von Zähnen und Knochen von 26 Menschen aus Grabstätten rund um die Zitadelle mittels Radiokarbondatierung mit Beschleuniger-Massenspektrometrie. Die Ergebnisse zeigen, dass hier mindestens von 1420 bis 1530 durchgehend Menschen lebten. Spanische Kolonialtexte sagen, der Herrscher Pachacuti habe 1438 die Macht ergriffen, später als es diese Datierung zulässt."
+    ],
+    "title": "Die Anbauterrassen und der obere Aussichtspunkt"
+   },
+   "10": {
+    "line": "Der Tempel des Kondors liegt im Hurin, dem unteren Teil der Anlage, südlich des Bauwerks Intimachay.",
+    "title": "Der Tempel des Kondors"
+   },
+   "2": {
+    "line": "Die Inka-Stadt liegt auf einer geologischen Verwerfung, an steilen Hängen, auf die jährlich rund 2.000 Millimeter Regen fallen.",
+    "title": "Der trockene Graben und das Stadttor"
+   },
+   "3": {
+    "line": "Der Sonnentempel hat gebogene Mauern, eine Seltenheit in der Bauweise der Inka.",
+    "title": "Der Sonnentempel (Torreón)"
+   },
+   "4": {
+    "line": "Berichten zufolge gelangt das Wasser über sechzehn Brunnen in die Stadt.",
+    "title": "Die gestaffelten Brunnen"
+   },
+   "5": {
+    "line": "Die Stadt wurde aus weißem Granit gebaut, der hier vor Ort im Steinbruch gewonnen wurde.",
+    "title": "Das Granitchaos (der Steinbruch)"
+   },
+   "6": {
+    "line": "Auf der einen Seite des Platzes steht der Haupttempel, auf der anderen der Tempel der drei Fenster.",
+    "title": "Der Tempelplatz (Haupttempel und Tempel der drei Fenster)"
+   },
+   "7": {
+    "line": "Das Intihuatana ist aus dem gewachsenen Fels gehauen, aus dem in der Mitte ein Prisma aufragt.",
+    "title": "Das Intihuatana"
+   },
+   "8": {
+    "line": "Der Heilige Felsen ist ein Monolith aus weißem Granit, ungefähr drei Meter hoch und sieben Meter breit.",
+    "title": "Der Heilige Felsen und die Vorratshäuser"
+   },
+   "9": {
+    "line": "Dieses Gebäude ist als Wasserspiegel bekannt und auch als Sala de los Morteros, der Mörserraum.",
+    "title": "Die Wasserspiegel"
+   }
+  },
+  "tagline": "Terrassen, Tempel und Wasserkanäle der Inka-Zitadelle",
+  "title": "Machu Picchu: die klassische Route durch die Zitadelle"
+ },
+ "machu-picchu-huayna-picchu": {
+  "stops": {
+   "1": {
+    "line": "Huayna Picchu ist ein Name aus dem Quechua: wayna heißt jung und picchu Gipfel, also ist dies der junge Gipfel.",
+    "paragraphs": [
+     "Huayna Picchu ist ein Name aus dem Quechua: wayna heißt jung und picchu Gipfel, also ist dies der junge Gipfel. Ihm gegenüber liegt Machu Picchu, der alte Berg auf der anderen Seite der Zitadelle. Perus Kulturministerium schreibt den Namen in einem Wort: Waynapicchu. 1983 erklärte die UNESCO Machu Picchu zum Weltnatur- und Weltkulturerbe. Im offiziellen Ticketsystem ist dieser Aufstieg Route 3-A des Rundwegs 3. Ab Januar 2027 schließt der Zugang um zehn Uhr morgens, und ab dem Kontrollpunkt dauert der Hin- und Rückweg im Schnitt rund drei Stunden.",
+     "Die Namen der beiden Berge haben ihre eigene Geschichte. Eine Studie von 2021 von Donato Amado Gonzales aus dem Kulturministerium in Cusco und dem Forscher Brian Bauer besagt, dass Bingham den Namen Machu Picchu mit seinen Veröffentlichungen erst ab 1911 mit den Ruinen verband.",
+     "Forschende sagen, Bingham habe 1911 noch vor seiner Abreise aus Cusco von Ruinen namens Huayna Picchu am Urubamba gehört. In seinem Feldtagebuch steht die Auskunft des örtlichen Bergmanns als „Huainapichu“; Jahrzehnte später erinnerte Bingham sich an „Machu Picchu“. 1913 schrieb Bingham, ein Mann habe ihm von Ruinen am Machu Picchu und von „noch unzugänglicheren“ am Huayna Picchu, einem nahen Gipfel, erzählt."
+    ],
+    "title": "Der Kontrollpunkt und der Beginn des Wegs"
+   },
+   "2": {
+    "line": "Zum Gipfel legten die Inka eine lange Steintreppe an, deren Stufen sie zum Teil direkt in den Fels schlugen.",
+    "title": "Die steinerne Inka-Treppe"
+   },
+   "3": {
+    "line": "Nahe dem Gipfel zwängt sich der Pfad durch eine enge natürliche Felsspalte.",
+    "title": "Der Felstunnel"
+   },
+   "4": {
+    "line": "Über der Zitadelle und mit Blick in die ganze Schlucht diente der Berg höchstwahrscheinlich als Beobachtungsposten.",
+    "title": "Die oberen Terrassen und Gebäude"
+   },
+   "5": {
+    "line": "Der Gipfel ist ein Haufen großer Felsblöcke.",
+    "title": "Der Gipfel"
+   },
+   "6": {
+    "line": "Von hier oben siehst du die ganze Zitadelle, die, wie PromPerú es ausdrückt, von Bergen und dem Urubamba umringt ist.",
+    "title": "Der Blick zurück auf die Zitadelle"
+   }
+  },
+  "tagline": "Die steile Inka-Treppe zum Gipfel über Machu Picchu",
+  "title": "Huayna Picchu, der Berg über Machu Picchu"
+ },
+ "machu-picchu-mountain": {
+  "stops": {
+   "1": {
+    "line": "Auf der offiziellen Karte des Kulturministeriums führt Route 1-A vom Eingang an der unteren und oberen Aussichtsplattform vorbei zum Gipfel des Machu Picchu, ohne durch die Inkastadt zu führen.",
+    "paragraphs": [
+     "Auf der offiziellen Karte des Kulturministeriums führt Route 1-A vom Eingang an der unteren und oberen Aussichtsplattform vorbei zum Gipfel des Machu Picchu, ohne durch die Inkastadt zu führen. Das Ministerium nennt sie die Bergroute Machu Picchu; sie gehört zum Rundgang 1, auf dem Besucher den Berg besteigen können. Laut einer Quelle legt ein Ministerialbeschluss von 2023 fest, dass Rundgang 1 die Plattformen am Haus des Wächters, die Terrassen vor der Inkabrücke und den Weg auf den Berg Machu Picchu umfasst.",
+     "Hinter den Terrassen führt der Weg in den Wald zur Kontrollstelle, wo vor dem Aufstieg die Eintrittskarten geprüft werden. Laut Regeln ist der Aufstieg freiwillig und für Menschen in guter körperlicher Verfassung gedacht. Das Ministerium gibt für Hin- und Rückweg rund 3,8 Kilometer an und stuft die Strecke als körperlich sehr anstrengend ein."
+    ],
+    "title": "Der Kontrollpunkt und der Beginn des Bergwegs"
+   },
+   "2": {
+    "line": "Der Aufstieg führt auf einem Weg aus überwiegend steinernen Stufen durch den Wald nach Südosten.",
+    "title": "Die steinerne Inkastiege durch den Nebelwald"
+   },
+   "3": {
+    "line": "Weiter oben werden die Stufen schmaler und führen aus dem Wald zu einer ebenen Fläche mit einer alten Gebäuderuine; ein Stück darüber liegt ein kleiner, aus dem Fels gehauener Durchgang.",
+    "title": "Die Gebäuderuine, der Felsdurchgang und der Berggrat"
+   },
+   "4": {
+    "line": "Der Gipfel des Machu Picchu wird meist mit 3.082 Metern angegeben, der höchste Aussichtspunkt über dem Schutzgebiet.",
+    "title": "Der Gipfel"
+   },
+   "5": {
+    "line": "Gleich hinter dem Gipfel bietet eine breitere Fläche den Blick auf die gesamte archäologische Stätte und die scharf gezeichnete Silhouette des Huayna Picchu.",
+    "title": "Der Blick auf die Zitadelle und den Huayna Picchu"
+   }
+  },
+  "tagline": "Die lange Steintreppe zum Gipfel über der Zitadelle",
+  "title": "Der Berg Machu Picchu"
+ },
  "madaba": {
   "stops": {
    "1": {
@@ -14998,6 +16130,72 @@
   "tagline": "Eine maurische Festung über Málagas römischem Theater",
   "title": "Alcazaba und Gibralfaro in Málaga"
  },
+ "mali": {
+  "stops": {
+   "1": {
+    "line": "Der Palast entstand für Perus erste öffentliche Ausstellung von Naturprodukten, Industrieerzeugnissen, Kunst und Archäologie.",
+    "paragraphs": [
+     "Der Palast entstand für Perus erste öffentliche Ausstellung von Naturprodukten, Industrieerzeugnissen, Kunst und Archäologie. Laut einer Quelle gab Präsident José Balta ihn 1869 zum fünfzigjährigen Jubiläum der peruanischen Unabhängigkeit in Auftrag. Er wurde von 1870 bis 1871 gebaut und im Juli 1872 eröffnet. Die Arbeiten leitete der italienische Architekt Antonio Leonardi mit Manuel Atanasio Fuentes, dem Organisator der Ausstellung von 1872.",
+     "Berichten zufolge steht der Palast auf einem 80 Meter langen und 54 Meter breiten Grundstück. Seine zwei Geschosse umfassen etwa 10000 Quadratmeter um einen zentralen Innenhof. Unten besteht das Gebäude aus Ziegeln, oben aus Quincha, also Rohrgeflecht und Lehm. Es gilt als eines der frühesten und bedeutendsten Bauwerke Lateinamerikas mit der neuen Eisenbauweise; die Eisensäulen wurden aus Europa eingeführt und der Firma Eiffel zugeschrieben.",
+     "Einer Darstellung zufolge steht er dort, wo einst das südliche Guadalupe-Tor der Stadtmauer war, im Parque de la Exposición, Limas erstem großen öffentlichen Freiraum. Architekt José García Bryce, der ab 1956 an der Restaurierung beteiligt war, schrieb, dass venezianische Architektur des sechzehnten und siebzehnten Jahrhunderts und französische des siebzehnten Jahrhunderts Pate standen, nachgebildet in Gips statt Stein. Berichten zufolge war die Konservierung aller vier Fassaden im Januar 2022 im Vorfeld der Zweihundertjahrfeier abgeschlossen."
+    ],
+    "title": "Der Palacio de la Exposición: das Gebäude von 1872 und der Park"
+   },
+   "2": {
+    "line": "1954 gründeten 25 Unternehmer und Intellektuelle den Patronato de las Artes, um ein Kunstmuseum aufzubauen.",
+    "title": "Wie das Museum und seine Sammlung entstanden"
+   },
+   "3": {
+    "line": "Das Museum besitzt mehr als 1700 Textilien, darunter Werke der Mochica und Nasca.",
+    "title": "Die präkolumbische Sammlung: Textilien, Keramik und die Pacchas-Ausstellung 2026"
+   },
+   "4": {
+    "line": "Das Museum besitzt zwei anonyme Dreifaltigkeitsgemälde aus Cusco aus der Mitte des achtzehnten Jahrhunderts, zur Blütezeit der Cusco-Schule.",
+    "title": "Die Kolonialsammlung: Gemälde der Cusco-Schule"
+   },
+   "5": {
+    "line": "Eine Quelle gibt für Luis Monteros Los funerales de Atahualpa eine Höhe von 3,50 Metern und eine Breite von 5,37 Metern an.",
+    "title": "Die Republikzeit: Los funerales de Atahualpa und Gil de Castro"
+   },
+   "6": {
+    "line": "Zur modernen Sammlung zählen die Indigenismo-Meister José Sabogal, Jorge Vinatea und Mario Urteaga.",
+    "title": "Kunst des zwanzigsten Jahrhunderts und zeitgenössische Kunst"
+   }
+  },
+  "tagline": "Der Palast von 1872 und die Kunst Perus",
+  "title": "Kunstmuseum von Lima, MALI"
+ },
+ "manu-national-park": {
+  "stops": {
+   "1": {
+    "line": "Einer Quelle zufolge umfasst der riesige Park Manú rund 1,5 Millionen Hektar mit Vegetationsstufen von 150 bis 4200 Metern über dem Meer.",
+    "paragraphs": [
+     "Einer Quelle zufolge umfasst der riesige Park Manú rund 1,5 Millionen Hektar mit Vegetationsstufen von 150 bis 4200 Metern über dem Meer. Der Acjanaco-Pass liegt auf etwa 3650 bis 3850 Metern, an der Grenze zwischen der hohen Puna und dem Bergwald. Auf dem Grasland der Puna überwiegt das Nadelgras ichu, neben Schwingel, Rispengras und Rohr-Straußgras. Acjanaco-Tres Cruces ist eines der zwei Erholungsgebiete des Parks, etwa 200 Hektar groß, am Südende neben der Hauptzufahrtsstraße.",
+     "Jeden Juli überqueren Tausende den Acjanaco zum Fest der Virgen del Carmen in Paucartambo.",
+     "Das Gebiet Manú wurde um 1968 zum Naturschutzgebiet erklärt, und 1973 entstand der Nationalpark per oberstem Dekret. 1977 wurde Manú zum Biosphärenreservat der UNESCO erklärt, mit einer Fläche von 1.881.200 Hektar. Laut einer Quelle wurde der Park 1987 wegen seines Naturerbes nach den Kriterien neun und zehn in die Welterbeliste aufgenommen; 2009 wuchs seine Welterbefläche auf 1.716.295 Hektar. Laut einem Bericht legte der Sammler Kalinowski Ende der Fünfzigerjahre des zwanzigsten Jahrhunderts die ersten Sammlungen aus Manú an; seine Arbeit brachte erstmals Naturschützer und das Field Museum aus Chicago hierher."
+    ],
+    "title": "Der Acjanaco-Pass am Parkeingang und der Aussichtspunkt Tres Cruces"
+   },
+   "2": {
+    "line": "In wenigen Stunden führt die Straße von etwa 3800 Metern hinab in warme Zonen auf rund 500 Metern.",
+    "title": "Die Nebelwaldstraße und der Balzplatz des Andenfelsenhahns"
+   },
+   "3": {
+    "line": "Der Park umfasst fast das gesamte Einzugsgebiet des Río Manú und viele linke Nebenflüsse des Alto Madre de Dios, dessen Wasser über den Madeira den Amazonas erreicht.",
+    "title": "Die Flüsse Alto Madre de Dios und Manú"
+   },
+   "4": {
+    "line": "Im Tieflandwald von Manú leben sechs Araarten, darunter Gelbbrustaras, Grünflügelaras, Hellrote Aras und Rotbugaras.",
+    "title": "Die Lehmlecke der Aras (collpa)"
+   },
+   "5": {
+    "line": "Eine cocha ist ein hufeisenförmiger See, der entsteht, wenn der Manú seinen Lauf ändert und stilles Wasser zurücklässt.",
+    "title": "Ein Altarmsee (cocha) und die Riesenotter"
+   }
+  },
+  "tagline": "Vom Pass in der Puna zum Tieflandregenwald",
+  "title": "Nationalpark Manu"
+ },
  "mapungubwe": {
   "stops": {
    "1": {
@@ -15027,6 +16225,40 @@
    }
   },
   "tagline": "Ein frühes Königreich, ein goldenes Nashorn und der Zusammenfluss am Limpopo"
+ },
+ "maras-salt-pans": {
+  "stops": {
+   "1": {
+    "line": "Unter dir ziehen sich die Salineras de Maras, die Salzbecken von Maras, in Stufen den Hang hinauf.",
+    "paragraphs": [
+     "Unter dir ziehen sich die Salineras de Maras, die Salzbecken von Maras, in Stufen den Hang hinauf. Es sind Tausende Becken, angelegt am Hang des Hügels Qaqawiñay. Die Salzbecken liegen rund 52 Kilometer nordöstlich von Cusco auf einer Höhe von etwa 3.200 bis 3.380 Metern.",
+     "Salzwasser aus einer Quelle wird in kleine Becken geleitet, wo es in der Sonne verdunstet, bis nur Salzkristalle übrig bleiben. Salz war für die tägliche Ernährung und zum Haltbarmachen von Lebensmitteln wichtig. Das System stammt aus vorspanischer Zeit."
+    ],
+    "title": "Der Aussichtspunkt über den Salzbecken"
+   },
+   "2": {
+    "line": "Die Quelle heißt Qoripujio und entspringt am Hang des Hügels Qaqawiñay.",
+    "title": "Die Salzquelle am oberen Rand"
+   },
+   "3": {
+    "line": "Ein Netz kleiner Kanäle aus Erde und Stein bringt das Salzwasser zu den Becken.",
+    "title": "Die Kanäle und Beckenmauern"
+   },
+   "4": {
+    "line": "Schau dir ein Becken an.",
+    "title": "Ein Salzbecken in Betrieb: So entsteht das Salz"
+   },
+   "5": {
+    "line": "Die Salzgesellschaft vereint mehr als 633 Familien aus den beiden landwirtschaftlichen Gemeinden Maras Ayllu und Pichingoto.",
+    "title": "Die unteren Becken: Wer sie besitzt und bewirtschaftet"
+   },
+   "6": {
+    "line": "Die Becken stammen wohl aus der Zeit vor den Inka und wurden unter den Inka um das fünfzehnte Jahrhundert weiterentwickelt und ausgebaut.",
+    "title": "Der Weg hinunter: Alter, Salzhandel und der Streit ums Salz"
+   }
+  },
+  "tagline": "Tausende Salzbecken an einem Hang im Heiligen Tal",
+  "title": "Die Salzterrassen von Maras"
  },
  "marjan-hill": {
   "stops": {
@@ -16214,6 +17446,36 @@
   "tagline": "Singende Dünen, Mondsichelquelle und Nachtmarkt von Dunhuang",
   "title": "Mingsha-Berg und Mondsichelquelle bei Dunhuang"
  },
+ "miraflores": {
+  "stops": {
+   "1": {
+    "line": "Laut Stadtverwaltung wurde die Kirche Virgen Milagrosa 1930 auf dem Gelände der alten Pfarrei San Miguel von Miraflores gebaut.",
+    "paragraphs": [
+     "Laut Stadtverwaltung wurde die Kirche Virgen Milagrosa 1930 auf dem Gelände der alten Pfarrei San Miguel von Miraflores gebaut. Der polnische Architekt Ricardo de Jaxa Malachowski entwarf sie; um 2000 wurde sie zum unbeweglichen Kulturerbe der republikanischen Zeit erklärt. Hinter dem neoklassizistischen Hauptportal zeigen von Familien aus Miraflores gestiftete Buntglasfenster das Leben Christi. Das Bild der Virgen Milagrosa steht auf dem Hochaltar. Der Name San Miguel de Miraflores ist älter als jede Kirche hier. Laut Stadtverwaltung bewirtschafteten Mercedarierbrüder dieses Land und gaben einer ihrer Weiden diesen Namen. Anfang des siebzehnten Jahrhunderts siedelten sie die Einheimischen aus ihrem alten Dorf am Meer nahe dem heutigen Malecón Balta dorthin um. Die Stadtverwaltung leitet den Namen Miraflores von einem Kartäuserkloster nahe Burgos in Spanien ab. Miraflores wurde mit fünf weiteren neuen Gemeinden durch ein Gesetz vom zweiten Januar 1857 zum Bezirk, unterzeichnet vom Übergangspräsidenten Ramón Castilla.",
+     "Berichten zufolge war das Gelände im neunzehnten Jahrhundert ein Schauplatz des Pazifikkriegs und blieb bis zum Bau der Pfarrkirche weitgehend unverändert. Der Park wuchs auf rund 22.000 Quadratmeter an, aufgeteilt in Parque Kennedy und Parque 7 de Junio. Laut einem Bericht ehrt der Parque 7 de Junio die peruanischen Soldaten, die 1880 am Morro de Arica starben.",
+     "Einem Nachrichtenbericht zufolge lebten 2019 rund hundert Katzen im Park. Gefüttert werden sie dank Spenden aus der Bevölkerung."
+    ],
+    "title": "Der Parque Kennedy und die Kirche Virgen Milagrosa"
+   },
+   "2": {
+    "line": "Der Malecón verläuft etwa fünf Kilometer von Norden nach Süden über den Klippen der Costa Verde.",
+    "title": "Der Malecón: die Parks über der Steilküste"
+   },
+   "3": {
+    "line": "Larcomar entstand um 1998, in die Klippe hineingebaut, statt darüber aufzuragen.",
+    "title": "Larcomar und der Klippenrand an der Costa Verde"
+   },
+   "4": {
+    "line": "Der Parque del Amor wurde am vierzehnten Februar 1993 eröffnet.",
+    "title": "Parque del Amor und El Beso von Víctor Delfín"
+   },
+   "5": {
+    "line": "Vom Parque Raimondi starten Tandem-Gleitschirmflüge über der Costa Verde.",
+    "title": "Parque Raimondi, Gleitschirmflieger und der Leuchtturm La Marina"
+   }
+  },
+  "tagline": "Parks, Steilküste und Leuchtturm über dem Pazifik"
+ },
  "mirogoj-cemetery": {
   "stops": {
    "1": {
@@ -16542,6 +17804,43 @@
   },
   "tagline": "Sintras maurische Mauern entlang dem Bergrücken",
   "title": "Maurische Burg"
+ },
+ "moray": {
+  "stops": {
+   "1": {
+    "line": "Unter dir liegt eine kreisrunde Senke mit Terrassen, die wie ein Amphitheater angeordnet sind.",
+    "paragraphs": [
+     "Unter dir liegt eine kreisrunde Senke mit Terrassen, die wie ein Amphitheater angeordnet sind. Das ist Moray. Nach Angaben der Dienststelle des Kulturministeriums in Cusco liegt die Anlage im Schnitt 3.480 Meter über dem Meeresspiegel, auf der Hochebene der Gemeinde Mullak'as Misminay nordöstlich von Maras. Die Behörde nennt eine Fläche von 31,70 Hektar und einen Umfang von ungefähr 2.270 Metern. Moray liegt sieben Kilometer von Maras entfernt. Die Anlage wurde 2002 zum Kulturerbe erklärt; ihre Grenzen wurden 2008 festgelegt.",
+     "Der Name hat zwei Deutungen. Laut Doktor Pardo stammt Moray von den Quechua-Wörtern muyu für rund und uray für unten und verweist auf die terrassenartige Form eines Amphitheaters. Die zweite Deutung von Doktor Angles Vargas bezieht den Namen auf Feldfrüchte: aymoray, die Maisernte, oder moraya, getrocknete Kartoffel.",
+     "Die Welt sah Moray zum ersten Mal auf Luftbildern der Shippee-Johnson-Expedition von 1931. Die Bauern vor Ort nutzten das Land schon, als ein Vermessungsflugzeug darüberflog.",
+     "Vor den Inka soll das Gebiet den Gruppen Maras und Ayar Macas gehört haben. Eine Deutung setzt den Bau nach der Expansion unter Pachacuti an, doch eine sichere Datierung gibt es nicht.",
+     "Symbolisch verbindet die Dienststelle in Cusco Moray mit der Vorstellung des tinkuy in den Anden: der Vereinigung zweier Elemente: Moray ist der weibliche und Wañin Marka der männliche Teil."
+    ],
+    "title": "Der Rand der Hauptsenke und die Herkunft des Namens"
+   },
+   "2": {
+    "line": "Das ist die Hauptsenke, die in einigen Quellen Qechuyoq oder Quechuyoc Muyu heißt.",
+    "title": "Qechuyoq, die große kreisrunde Senke"
+   },
+   "3": {
+    "line": "Die Dienststelle in Cusco beschreibt Moray als landwirtschaftliche Versuchsanlage, die mithilfe verschiedener ökologischer Höhenstufen die Anbaugrenze ausweiten sollte.",
+    "title": "Die Terrassenstufen und die Frage nach Wärme und Kälte"
+   },
+   "4": {
+    "line": "Die Terrassen wurden aus Stein und verdichteter Erde gebaut und in natürliche Senken gesetzt.",
+    "title": "Eine Terrassenmauer: Erde, Stein und Wasserkanäle"
+   },
+   "5": {
+    "line": "Die meisten Besucher sehen drei Senken, die muyus heißen, aber es gibt vier.",
+    "title": "Die kleineren Senken"
+   },
+   "6": {
+    "line": "Aufrechte Steine namens ñustas könnten laut Earls markieren, bis wohin die Schatten nachmittags zu den Tagundnachtgleichen und Sonnenwenden reichten.",
+    "title": "Die aufrechten Steine und die restaurierten Mauern"
+   }
+  },
+  "tagline": "Die runden Terrassen über dem Heiligen Tal",
+  "title": "Moray, die runden Terrassen"
  },
  "motovun": {
   "stops": {
@@ -17187,6 +18486,74 @@
   },
   "tagline": "Das älteste Ägyptische Museum der Welt, mit einem unversehrten Grab und einem Tempel aus Nubien"
  },
+ "museo-nacional-arqueologia-lima": {
+  "stops": {
+   "1": {
+    "line": "Das Gebäude liegt an der Plaza Bolívar in Pueblo Libre.",
+    "paragraphs": [
+     "Das Gebäude liegt an der Plaza Bolívar in Pueblo Libre. Vizekönig Joaquín de la Pezuela ließ das alte Kolonialhaus, die Quinta de los Libertadores, als Landsitz zur Erholung bauen. Später wohnten José de San Martín und Simón Bolívar darin, daher der Name. Die Angaben zur Bauzeit weichen voneinander ab: Laut Museumsdirektor waren es die frühen Jahre des neunzehnten Jahrhunderts, laut anderen Quellen 1799 oder 1818.",
+     "Im Juli 1924 begann auf Anordnung von Präsident Augusto Leguía zum hundertsten Jahrestag der Unabhängigkeit der Bau des Museums neben der Quinta. Der neobarocke Neubau öffnete am 16. Dezember 1924 im Rahmen der Hundertjahrfeier der Schlacht von Ayacucho.",
+     "Das Museumsgelände umfasst mehr als 23000 Quadratmeter, davon entfallen etwa 6500 auf die Quinta selbst. Im Salpeterkrieg von 1879 bis 1884 war die Quinta von chilenischen Truppen besetzt."
+    ],
+    "title": "Zwei Gebäude: die Quinta de los Libertadores und der Museumsbau von 1924"
+   },
+   "2": {
+    "line": "Die Raimondi-Stele ist eine 1,98 Meter hohe Granitplatte; für Breite und Dicke finden sich unterschiedliche Angaben, einmal 74 und 15 Zentimeter, anderswo 78 und 17.",
+    "title": "Die Raimondi-Stele aus Chavín"
+   },
+   "3": {
+    "line": "Die Ausstellung Arte y Tecnologías del Perú Milenario vereint mehr als 150 Stücke zu sechs Themen: Holztechnik, Metallhandwerk, Fischfang, Buchführung, Krieg und Textilien.",
+    "title": "Arte y Tecnologías del Perú Milenario: der goldene Tumi und sechs Technologien"
+   },
+   "4": {
+    "line": "In den Anden begann die Textilherstellung vor rund zehntausend Jahren.",
+    "title": "Die Textilien aus Paracas"
+   },
+   "5": {
+    "line": "Am 18.",
+    "title": "Die Schätze des Museums: der Eulenpriester der Moche und die Keramiksammlung"
+   },
+   "6": {
+    "line": "Seit dem 20.",
+    "title": "Die Sala Independencia in der Quinta und die Zweihundertjahrfeier"
+   },
+   "7": {
+    "line": "Das Museo Nacional entstand 1822 unter dem Protektorat von José de San Martín und gilt als erstes in Peru gegründetes Museum.",
+    "title": "Julio C. Tello und die Geschichte des Museums: sein Grab im Garten"
+   }
+  },
+  "tagline": "Stelen, Gold, Textilien und der Landsitz der Befreier",
+  "title": "Nationalmuseum für Archäologie, Anthropologie und Geschichte Perus"
+ },
+ "museo-santuarios-andinos": {
+  "stops": {
+   "1": {
+    "line": "Die Universidad Católica de Santa María betreibt das Museo Santuarios Andinos.",
+    "paragraphs": [
+     "Die Universidad Católica de Santa María betreibt das Museo Santuarios Andinos. Es liegt in der Calle La Merced 110, rund 200 Meter von der Plaza de Armas in Arequipa entfernt. Berichten zufolge eröffnete das Museum am 5. Dezember 1996, um die Ergebnisse des Projekts zu den Höhenheiligtümern der südlichen Anden zu zeigen, und es gehört zum Museumsnetz von Arequipa. Die Dauerausstellung zeigt Fundstücke von den hohen Gipfeln und Vulkanen Perus.",
+     "Zu Beginn der Ausstellung erzählen riesige Fotos und Schautafeln von der Entdeckung am Ampato im Jahr 1995. Johan Reinhard fand die Mumie 1995 auf einer Expedition nahe dem Gipfel des rund 6300 Meter hohen Ampato. Sein Bergpartner war Miguel Zárate. Reinhard war über die Nordflanke aufgestiegen, um den Ausbruch eines nahen Vulkans zu fotografieren. Zunächst schien der Fund aus einem einzigen großen Stoffbündel zu bestehen. Die Mumie wurde auf einem Esel ins Tal gebracht."
+    ],
+    "title": "Der Einführungsfilm und die Ampato-Expedition von 1995"
+   },
+   "2": {
+    "line": "Das Museum zeigt etwa 20 mehrfarbige Stücke, die bei Juanita gefunden wurden, darunter einen Aríbalo, also einen Krug von einem Meter Höhe.",
+    "title": "Die Funde vom Berg: Keramik, Metallfiguren und Textilien"
+   },
+   "3": {
+    "line": "Laut einer Quelle war Juanita Teil des Inka-Rituals Capacocha, das im fünfzehnten und sechzehnten Jahrhundert im ganzen Inkareich stattfand.",
+    "title": "Das Capacocha-Ritual der Inka nach den Quellen"
+   },
+   "4": {
+    "line": "Juanita war etwa zwölf bis fünfzehn Jahre alt, als sie im fünfzehnten Jahrhundert bei einer Capacocha geopfert wurde.",
+    "title": "Juanita, die Dame von Ampato, oder von Januar bis April Sarita"
+   },
+   "5": {
+    "line": "Das Museum zeigt auch Opfergaben vom Sara Sara an der Grenze zwischen Arequipa und Ayacucho, die bis auf 5505 Meter hinaufgebracht wurden.",
+    "title": "Weitere Opfergaben von den Gipfeln: Sara Sara und Misti"
+   }
+  },
+  "tagline": "Juanita und die Opfergaben der hohen Berge"
+ },
  "museum-islamic-art": {
   "stops": {
    "1": {
@@ -17578,6 +18945,34 @@
   },
   "tagline": "Tempel, ein Großer Buddha und heilige Hirsche in Nara",
   "title": "Nara-Park: Kōfuku-ji, die Hirsche, Tōdai-ji und Kasuga Taisha"
+ },
+ "nasca-lines": {
+  "stops": {
+   "1": {
+    "line": "Dieser Turm steht bei Kilometer 424 der Panamericana Sur im Bezirk El Ingenio in der Provinz Nasca.",
+    "paragraphs": [
+     "Dieser Turm steht bei Kilometer 424 der Panamericana Sur im Bezirk El Ingenio in der Provinz Nasca. Er ist etwa zwanzig Meter hoch. Einer Quelle zufolge wurde er am 4. Februar 2020 eingeweiht und mit Geldern aus der Zusammenarbeit mit Japan sowie einem Beitrag des Kulturministeriums gebaut. Bei der Eröffnung erinnerte das Ministerium daran, dass María Reiche selbst die erste Aussichtsplattform an den Linien aufgestellt hatte. Die japanischen Geldgeber steuerten mehr als 118.000 US-Dollar bei und finanzierten damit den Metallturm und die Prüfung seiner Standfestigkeit. Die Lokalpresse berichtete, er habe den niedrigeren Turm aus María Reiches Zeit ersetzt.",
+     "Von oben siehst du drei der bekanntesten Figuren von Nasca: den Baum, die Hände, die auch als Frosch gedeutet werden, und die Eidechse. Du siehst sie schräg, nicht senkrecht von oben.",
+     "Eine Quelle nennt für die trockene Wüste folgende Deutung: Der Baum könnte für erhofften Regen oder für das lebenswichtige Grundwasser stehen; es ist nur eine Vermutung.",
+     "Die Linien sind alt. Sie wurden von der Paracas- und der Nasca-Kultur ungefähr zwischen 500 vor Christus und 500 nach Christus geschaffen. 1994 nahm die UNESCO sie in die Welterbeliste auf, und die geschützte Stätte umfasst rund 75.358 Hektar."
+    ],
+    "title": "Der Aussichtsturm aus Metall, der Baum und die Hände"
+   },
+   "2": {
+    "line": "Von diesem niedrigen Hügel siehst du, wie die Linien am Boden aussehen.",
+    "title": "Der natürliche Aussichtshügel"
+   },
+   "3": {
+    "line": "Aus der Luft treten die Figuren hervor.",
+    "title": "Der Rundflug: die wichtigsten Figuren"
+   },
+   "4": {
+    "line": "María Reiche wurde am 15.",
+    "title": "Das Wohnhaus und Museum von María Reiche in San Pablo"
+   }
+  },
+  "tagline": "Wüstenfiguren, der Aussichtsturm und María Reiche",
+  "title": "Die Nasca-Linien"
  },
  "national-archaeological-museum": {
   "stops": {
@@ -18154,6 +19549,40 @@
   "tagline": "Kaisergarten in Ruinen: Brunnen, ein Labyrinth, ein verlorener Tierkreis",
   "title": "Alter Sommerpalast, Yuanmingyuan"
  },
+ "ollantaytambo": {
+  "stops": {
+   "1": {
+    "line": "Ollantaytambo liegt rund 72 Kilometer nordwestlich von Cusco, auf 2.792 Metern über dem Meeresspiegel.",
+    "paragraphs": [
+     "Ollantaytambo liegt rund 72 Kilometer nordwestlich von Cusco, auf 2.792 Metern über dem Meeresspiegel. Der Ort kontrollierte den westlichen Zugang zum Heiligen Tal, einem sehr ertragreichen Anbaugebiet.",
+     "Vor dir steigen die Terrassen von Pumatallis den Hang hinauf. Sie machten aus einem steilen Hang ebenes Ackerland. Jede Terrassenmauer ist etwa drei Meter hoch und besteht aus genau eingepassten Steinen.",
+     "Diese Terrassen waren auch ein Schlachtfeld. 1537 versuchten spanische Reiter, die Terrassen unterhalb der Zitadelle zu stürmen. Nach der Eroberung veränderte sich dieses Ackerland allmählich. Eine Studie von 2024 untersuchte Pflanzenreste aus einem stillgelegten Wasserspeicher der Inka und zeigte, dass die spanische Herrschaft neue Pflanzen, Tiere und Formen der Landnutzung brachte und die Landwirtschaft weniger intensiv wurde. Diese Veränderung begann aber erst Jahrzehnte nach dem Einmarsch. Eine Studie von 2025 ergänzt, dass die kolonialen Haciendas auf ungleichem Zugang zu Land und auf unfreier Arbeit beruhten und die Umwelt des Tals nachhaltig veränderten."
+    ],
+    "title": "Die Terrassen von Pumatallis"
+   },
+   "2": {
+    "line": "Über den Terrassen liegen auf der Hauptplattform herausgearbeitete Nischen und Lagerräume.",
+    "title": "Das unvollendete Tor und die Mauer mit zehn Nischen"
+   },
+   "3": {
+    "line": "Der Sonnentempel besteht aus sechs gewaltigen Monolithen aus rosa Porphyr, die je rund fünfzig Tonnen wiegen.",
+    "title": "Die Mauer der sechs Monolithen, der Sonnentempel"
+   },
+   "4": {
+    "line": "Nach seiner gescheiterten Belagerung von Cusco machte Manco Inca Ollantaytambo zu seinem Stützpunkt.",
+    "title": "Der Tempelberg, die Schlacht von 1537"
+   },
+   "5": {
+    "line": "Unterhalb der Zitadelle liegt der Ort.",
+    "title": "Die Brunnen und das Baño de la Ñusta"
+   },
+   "6": {
+    "line": "Schau hinauf zum Hügel im Nordosten des Orts.",
+    "title": "Die Speicher am Pinkuylluna"
+   }
+  },
+  "tagline": "Inkaterrassen, ein Tempel aus Riesensteinen und ein lebendiger Ort"
+ },
  "olympia": {
   "stops": {
    "1": {
@@ -18641,6 +20070,48 @@
   "tagline": "Eisenmärkte und Boote im Morgengrauen vor der Haustür des Amazonas",
   "title": "Ver-o-Peso, die Eisenmärkte und Docks von Belém"
  },
+ "pachacamac": {
+  "stops": {
+   "1": {
+    "line": "Das Museum öffnete im Februar 2016.",
+    "paragraphs": [
+     "Das Museum öffnete im Februar 2016. Bei der Eröffnung zeigte es 277 Stücke, vor allem Opfergaben von Pilgern aus Keramik, Stoff, Holz und Metall. Das Museum ehrt seinen Gründer von 1965, Doktor Arturo Jiménez Borja. Die Architekten Llosa Cortegana entwarfen das Gebäude so, dass es die Formensprache vorspanischer Bauten aufgreift und das Heiligtum einrahmt.",
+     "Einer Darstellung nach ist das Götterbild ein 2,34 Meter hoher Pfosten aus lúcuma-Holz mit drei Abschnitten. Der obere Teil, rund 58 Zentimeter hoch, zeigt eine menschliche Doppelfigur, Rücken an Rücken, mit Gesichtern in entgegengesetzte Richtungen. Die Radiokarbondatierung zeigt, dass das Holz zwischen 760 nach Christus und 876 nach Christus geschlagen wurde, Jahrhunderte vor der Eroberung. Die Figur war rot, gelb und weiß bemalt; das Rot war Zinnober, der vor Ort nicht vorkommt.",
+     "Die wissenschaftliche Untersuchung des Götterbildes von 2020 leitete Marcela Sepúlveda von der Universität Tarapacá in Chile. Alberto Giesecke fand es um 1938 unter Schutt nahe dem Bemalten Tempel."
+    ],
+    "title": "Das Museum der Ausgrabungsstätte und das Götterbild von Pachacamac"
+   },
+   "2": {
+    "line": "Dieser Bautyp heißt Rampenpyramide.",
+    "title": "Rampenpyramide Nummer 1"
+   },
+   "3": {
+    "line": "Taurichumpi entstand im Späten Horizont, von 1470 nach Christus bis 1533 nach Christus, als Wohnsitz des curaca Taurichumpi.",
+    "title": "Der Palast von Taurichumpi"
+   },
+   "4": {
+    "line": "Der Alte Tempel steht innerhalb der ersten Mauer im Zeremonienbereich, zu dem auch der Bemalte Tempel und der Sonnentempel gehören.",
+    "title": "Der Alte Tempel (Templo Viejo)"
+   },
+   "5": {
+    "line": "Der Bemalte Tempel ist eine Stufenpyramide von bis zu 100 Metern Länge und rund 50 Metern Breite.",
+    "title": "Der Bemalte Tempel"
+   },
+   "6": {
+    "line": "Der Sonnentempel, Punchao Cancha, steht am höchsten Punkt der Stätte, dem Meer und den Inseln zugewandt.",
+    "title": "Der Sonnentempel"
+   },
+   "7": {
+    "line": "Der trapezförmige Pilgerplatz, von den Inka erbaut, diente Versammlungen und öffentlichen Zeremonien.",
+    "title": "Der Pilgerplatz"
+   },
+   "8": {
+    "line": "Die Inka bauten das Acllawasi, den Tempel der Mamaconas, für Frauen, die sich dem Kult widmeten.",
+    "title": "Das Acllawasi (Haus der auserwählten Frauen)"
+   }
+  },
+  "tagline": "Tempel, Pilger und ein hölzernes Götterbild südlich von Lima"
+ },
  "paklenica": {
   "stops": {
    "1": {
@@ -18923,6 +20394,34 @@
    }
   },
   "tagline": "Frankreichs große Namen unter einer Kuppel und Foucaults Pendel"
+ },
+ "paracas-national-reserve": {
+  "stops": {
+   "1": {
+    "line": "Das Reservat wurde am 25.",
+    "paragraphs": [
+     "Das Reservat wurde am 25. September 1975 per höchstem Dekret an Land und auf See in den Provinzen Pisco und Ica eingerichtet, um einen Teil der peruanischen Meeresökosysteme an der Küste zu schützen. Es umfasst 335.000 Hektar, davon sind 65 Prozent Meer. Die Artenzahlen fallen unterschiedlich aus. Eine Quelle nennt über 335 Arten, davon über 20 endemische und 34 bedrohte; die Nationalparkverwaltung spricht heute von über 1.500 Tier- und Pflanzenarten.",
+     "Präsident Belaúnde Terry und der Archäologe Frederic Engel gründeten das Museum am 16. August 1964. Es eröffnete 2016 in einem Neubau der Architekten Sandra Barclay und Jean Pierre Crousse wieder und wurde 2018 als bestes neues Museum Lateinamerikas ausgezeichnet.",
+     "Eine Quelle berichtet, dass Julio C. Tello 1925 bei einer Expedition auf der Halbinsel zwei Gräberfelder fand. Er teilte die Geschichte von Paracas in zwei Phasen ein: Cavernas und Necrópolis. Die Cavernas-Gräber am Cerro Colorado sind sechs bis sieben Meter tiefe Kammern, die durch einen senkrechten Schacht erreichbar sind. 1927 grub Tello am Cerro Colorado über 400 Mumienbündel aus, die dem Meer und der Bucht zugewandt waren. Die Bündel waren fest umwickelt und zu Kegeln verschnürt, mit Körben, Keramik, Lebensmitteln, Stäben und Waffen zu ihren Füßen. Forschende erkannten sieben künstliche Farbtöne sowie naturweiße und braune Baumwolle. Einer Quelle zufolge grub Tello die Nekropole Wari Kayan 1927 und 1928 aus.",
+     "Am Morgen des 8. September 1820 landete die Befreiungsarmee von José de San Martín ohne Zwischenfall in dieser Bucht. Admiral Thomas Cochrane führte 11 Kriegsschiffe und 15 Transportschiffe mit rund 4.000 Soldaten. Die Expedition lief am 20. August 1820 aus Valparaíso in Chile aus, und das Geschwader fuhr unter chilenischer Flagge."
+    ],
+    "title": "Das Julio C. Tello-Museum und Besucherzentrum: die Paracas-Kultur"
+   },
+   "2": {
+    "line": "Lagunillas ist eine Fischerbucht zwischen Playa Roja und La Mina.",
+    "title": "Die Bucht Lagunillas"
+   },
+   "3": {
+    "line": "Beim Erdbeben vom 15.",
+    "title": "Der Aussichtspunkt La Catedral"
+   },
+   "4": {
+    "line": "Der rote Sand der Playa Roja stammt von einem rosafarbenen Granodioritgestein.",
+    "title": "Playa Roja: der rote Strand"
+   }
+  },
+  "tagline": "Wüstenküste, roter Sand und die Geschichte von Paracas",
+  "title": "Nationalreservat Paracas"
  },
  "park-guell": {
   "stops": {
@@ -20372,6 +21871,78 @@
   "tagline": "Schiefer Turm, Dom, Baptisterium und Camposanto auf Pisas Platz der Wunder",
   "title": "Schiefer Turm und Piazza dei Miracoli"
  },
+ "pisac": {
+  "stops": {
+   "1": {
+    "line": "Pisac ist eine Inkastätte im Heiligen Tal.",
+    "paragraphs": [
+     "Pisac ist eine Inkastätte im Heiligen Tal. Von hier blickst du über ihre Terrassen. Nach einer Quelle umfasst die Anlage mit ihren untersten Terrassen rund 65 Hektar und erstreckt sich etwa einen Kilometer entlang eines Bergrückens zwischen den Flüssen Kitamayu und Chongo. Qantus Raqay, wo du gerade stehst, liegt auf etwa 3.450 Metern an einer Abbruchkante.",
+     "Laut einer Quelle wurde die Anlage frühestens 1440 gebaut und meist auf etwa 1450 datiert, in die Regierungszeit von Pachacuti. Vermutlich war sie königlicher Wohnsitz, Verwaltungs- und Zeremonienzentrum, Zufluchtsort und landwirtschaftlicher Betrieb und stand mit Pachacutis Panaca in Verbindung, seiner königlichen Verwandtschaftsgruppe.",
+     "Peruanische Behörden beschreiben Pisac als Zentrum des Maisanbaus; möglicherweise wuchsen auf diesen Terrassen auch Kartoffeln.",
+     "Der Name soll vom Quechua-Wort Pisaqa für Rebhuhn kommen, weil der Umriss der Anlage an den Vogel erinnert.",
+     "Im neunzehnten Jahrhundert beschrieben Außenstehende die Anlage. Ephraim George Squier beschrieb Pisac 1877 ausführlich, Charles Wiener folgte 1880."
+    ],
+    "title": "Qantus Raqay und die Terrassen"
+   },
+   "2": {
+    "line": "Schau über die Schlucht zur Felswand.",
+    "title": "Tankanamarka, die Felswand mit den Gräbern"
+   },
+   "3": {
+    "line": "Q'allaqasa liegt auf etwa 3.500 Metern an einem steilen Hang.",
+    "title": "Q'allaqasa, die Zitadelle"
+   },
+   "4": {
+    "line": "Amaru Punku ist ein Tor, dessen Sturz erhalten ist; du siehst noch die Befestigungen für die Scharniere.",
+    "title": "Amaru Punku und der Felstunnel"
+   },
+   "5": {
+    "line": "Intihuatana wird meist als „Anbindepfosten der Sonne“ übersetzt.",
+    "title": "Der Intihuatana-Bereich, der Sonnentempel"
+   },
+   "6": {
+    "line": "In Coriwayrachina stehen Türme, die Pucaras heißen und für Signale oder als Wachposten dienten, sowie sehr steile Verteidigungsterrassen.",
+    "title": "Die Türme von Coriwayrachina und P'isaqa"
+   }
+  },
+  "tagline": "Ein Inka-Bergrücken mit Terrassen, Türmen und Tempeln"
+ },
+ "plaza-de-armas": {
+  "stops": {
+   "1": {
+    "line": "Du stehst mitten in Cusco, etwa 3.400 Meter über dem Meeresspiegel.",
+    "paragraphs": [
+     "Du stehst mitten in Cusco, etwa 3.400 Meter über dem Meeresspiegel. Schon vor den Inka war dieser Ort mehr als 3.000 Jahre lang besiedelt. Im fünfzehnten Jahrhundert wurde die Stadt unter dem Herrscher Pachacuti neu gestaltet und zur Hauptstadt des Inkareichs.",
+     "Zur Zeit der Inka hieß der Platz Huacaypata, auch Aucaypata geschrieben, ein Name aus dem Quechua, der als „Ort des Weinens“ übersetzt worden ist. Auf dem Brunnen in der Mitte steht eine Statue von Pachacuti.",
+     "Die spanischen Eroberer kamen 1533 nach Cusco. Sie behielten das Straßennetz der Inka bei, errichteten auf den Ruinen aber barocke Kirchen und Paläste. Der koloniale Platz um dich herum steht mit seinen Kirchen und Herrenhäusern auf Fundamenten der Inka. Schau zu den Arkaden an den Seiten hinauf. Die geschnitzten Holzbalkone darüber sind typisch für die Kolonialarchitektur von Cusco.",
+     "Viele dieser Gebäude haben gelitten. Die UNESCO stellte fest, dass nach dem Erdbeben von 1950 viele wertvolle Gebäude verfallen waren und aus Geldmangel nicht instand gesetzt wurden.",
+     "Am 18. Mai 1781, einem regnerischen, stürmischen Tag, wurde Túpac Amaru der Zweite auf diesem Platz hingerichtet. Richter Benito de Matta Linares hatte ihm den Prozess gemacht, und er war zusammen mit seinen Mitarbeitern, seiner Frau und seinem Sohn zum Tode verurteilt worden. Noch vor ihm wurden hier sein Sohn Hipólito, seine Frau Micaela Bastidas und weitere Anführer hingerichtet, darunter Tomasa Tito Condemayta."
+    ],
+    "title": "Mitten auf der Plaza de Armas: Huacaypata, der Platz der Inka"
+   },
+   "2": {
+    "line": "Die Kathedrale heißt mit vollem Namen Basílica Catedral de la Virgen de la Asunción, Basilikakathedrale Unserer Lieben Frau von der Aufnahme in den Himmel.",
+    "title": "Die Fassade der Kathedrale"
+   },
+   "3": {
+    "line": "Die Kathedrale beherbergt eine bedeutende Sammlung von Gemälden der Schule von Cusco, Werke indigener Kunstschaffender und von Kunstschaffenden gemischter Herkunft.",
+    "title": "Das Innere der Kathedrale"
+   },
+   "4": {
+    "line": "Diese Kirche wurde über Suntur Wasi errichtet, einem Inka-Bau für Zeremonien und Waffen, der mit Wiracochas Palast verbunden war.",
+    "title": "Die Kirche El Triunfo"
+   },
+   "5": {
+    "line": "La Compañía steht auf Amarucancha, auf Quechua „Gehege der großen Schlange“, wo der Inka Huayna Cápac seinen Palast hatte.",
+    "title": "Die Fassade von La Compañía de Jesús"
+   },
+   "6": {
+    "line": "Die wiederaufgebaute Kirche wurde am 24.",
+    "title": "Das Innere von La Compañía"
+   }
+  },
+  "tagline": "Der Platz der Inka mit seiner Kathedrale und seinen Kirchen"
+ },
  "plaza-espana-seville": {
   "stops": {
    "1": {
@@ -21138,6 +22709,76 @@
   },
   "tagline": "Im arbeitenden Palast der Emirate"
  },
+ "qenqo": {
+  "stops": {
+   "1": {
+    "line": "Q'enqo ist eine von 96 archäologischen Stätten im Archäologiepark Saqsaywaman.",
+    "paragraphs": [
+     "Q'enqo ist eine von 96 archäologischen Stätten im Archäologiepark Saqsaywaman. Der Park umfasst etwa 2997 Hektar, wurde 2006 als nationales Kulturerbe anerkannt und 2011 offiziell abgegrenzt. Q'enqo Grande liegt rund 3603 Meter über dem Meer.",
+     "In seine Oberfläche sind Sitze, Stufen, senkrechte Rinnen, Treppen und breite polierte Flächen gehauen. Am bekanntesten ist eine gewundene Rinne, die neben zwei zylindrischen Vertiefungen in einem Kreis endet. Q'enqo bedeutet auf Quechua Zickzack und bezieht sich auf die Rinnen oben im Fels. Inka-Steinmetze formten den gesamten Felsblock zu einem heiligen Ort.",
+     "Fachleute diskutieren noch, ob Wasser oder Blut durch die Zickzackrinnen floss. Einer Deutung zufolge galt bei Opferritualen die Fließrichtung von Blut oder Chicha als Omen."
+    ],
+    "title": "Q'enqo Grande: der behauene Fels und seine Zickzackrinne"
+   },
+   "2": {
+    "line": "Im Norden umschließt eine mit trapezförmigen Nischen besetzte Stützmauer einen halbrunden Platz.",
+    "title": "Q'enqo Grande: das Halbrund und der aufrechte Stein"
+   },
+   "3": {
+    "line": "Felsgänge führen zu unterirdischen Kammern mit altarähnlichen Formen, Bereichen wie rituellen Tischen und Nischen in der Felswand.",
+    "title": "Q'enqo Grande: die unterirdische Kammer und der Felsaltar"
+   },
+   "4": {
+    "line": "Diese Station ist optional.",
+    "title": "Q'enqo Chico, falls Sie es erreichen"
+   },
+   "5": {
+    "line": "Puka Pukara liegt auf rund 3786 Metern Meereshöhe.",
+    "title": "Puka Pukara, die rote Festung"
+   },
+   "6": {
+    "line": "Der Brunnenbereich von Tambomachay hat vier Plattformen; an den unteren beiden von etwa 1,20 Metern Höhe speist eine Rinne einen fein gearbeiteten Brunnen mit zwei Ausläufen.",
+    "title": "Tambomachay und seine Brunnen"
+   }
+  },
+  "tagline": "Drei kleine Inkastätten oberhalb von Cusco",
+  "title": "Q'enqo, Puka Pukara und Tambomachay"
+ },
+ "qorikancha": {
+  "stops": {
+   "1": {
+    "line": "Vor dir steht eine spanische Kirche auf einem Inka-Tempel.",
+    "paragraphs": [
+     "Vor dir steht eine spanische Kirche auf einem Inka-Tempel. Sein bekanntester Name, Qorikancha, wird gewöhnlich mit „Goldener Palast“ oder „goldene Einfriedung“ übersetzt. Chronisten nannten ihn auch Intiwasi, „Haus der Sonne“, oder Intikancha. Die Historikerin María Rostworowski vermutet, dass er vor dem Herrscher Pachacuti Intikancha hieß und nach ihm Qorikancha.",
+     "Der Überlieferung nach ließ Pachacuti, der neunte Inka, die Anlage ab 1438 umbauen und erweitern und den Tempel mit Gold verkleiden. Er war das Zentrum des Ceque-Systems, eines Netzes heiliger Linien, die vom Tempel ausgingen; nach einer Zählung führten 41 Linien zu 328 heiligen Orten.",
+     "Dann kam die Eroberung. Als die Eroberer das Land von Cusco unter sich aufteilten, fiel Qorikancha an Juan Pizarro. Vor seinem Tod übergab er es den Dominikanern, die ihr Kloster auf den Fundamenten des Tempels errichteten."
+    ],
+    "title": "Die Plazoleta de Santo Domingo"
+   },
+   "2": {
+    "line": "Die große gebogene Mauer am Westende war für ihre Form und ihr gleichmäßiges Mauerwerk bekannt.",
+    "title": "Die gebogene Inka-Mauer und der Sonnengarten"
+   },
+   "3": {
+    "line": "Der koloniale Kreuzgang wurde innerhalb der Inka-Einfriedung gebaut.",
+    "title": "Der Innenhof (Kreuzgang innerhalb der Inka-Mauern)"
+   },
+   "4": {
+    "line": "Diese Räume waren Tempel.",
+    "title": "Die Inka-Kammern (Tempel der Sonne, des Mondes und anderer Gottheiten)"
+   },
+   "5": {
+    "line": "Die Dominikaner trugen die oberen Teile der Inka-Heiligtümer ab und bauten ihre Kirche und ihr Kloster auf den gebogenen Inka-Fundamenten.",
+    "title": "Kirche und kolonialer Kreuzgang von Santo Domingo"
+   },
+   "6": {
+    "line": "Dieses Museum zeigt Funde aus dem Tempel selbst.",
+    "title": "Das Museum von Qorikancha (Avenida El Sol)"
+   }
+  },
+  "tagline": "Der Sonnentempel der Inka unter einem Dominikanerkloster",
+  "title": "Qorikancha und Santo Domingo, Cusco"
+ },
  "quai-branly": {
   "stops": {
    "1": {
@@ -21276,6 +22917,36 @@
   "tagline": "Kalkfelsen und Strände auf Krabis Halbinsel Railay",
   "title": "Spaziergang auf Railay und zum Phra Nang Cave Beach"
  },
+ "rainbow-mountain-vinicunca": {
+  "stops": {
+   "1": {
+    "line": "Der Berg vor dir gehört Gemeinden in zwei Bezirken: Cusipata in der Provinz Quispicanchi und Pitumarca in der Provinz Canchis.",
+    "paragraphs": [
+     "Der Berg vor dir gehört Gemeinden in zwei Bezirken: Cusipata in der Provinz Quispicanchi und Pitumarca in der Provinz Canchis. Die Straße von Cusipata führt über Chillihuani und Llaqto bergauf. Von Pitumarca geht es über Checacupe zum Parkplatz Kayrahuiri. Den Zugang verwalten nach vorliegenden Angaben die Gemeinden, über deren Land der Weg führt, und keine nationale Behörde.",
+     "Im November 2023 wurde der Zugang von Cusipata gesperrt, weil Gemeinden sich über die Zuständigkeit stritten. Laut Perus Ombudsstelle begannen die Konflikte um 2015, als der Berg zum Ausflugsziel wurde, und betrafen auch Teile von Pitumarca."
+    ],
+    "title": "Der Ausgangspunkt (Cusipata über Chillihuani; Pitumarca über Pampachiri/Kayrahuiri)"
+   },
+   "2": {
+    "line": "Besucher sollen den Kleinbus auf einer Höhe verlassen, die über dem Pass der toten Frau liegt, dem höchsten Punkt des klassischen Inkapfads.",
+    "title": "Der Aufstieg durchs Tal (Alpakas, Pferde; Blick auf den Ausangate)"
+   },
+   "3": {
+    "line": "Auf Quechua heißt der Berg Winikunka und liegt gut 100 Kilometer südöstlich von Cusco, in der Provinz Canchis im Vilcanota-Gebirge nahe dem Ausangate.",
+    "title": "Der Aussichtspunkt Vinicunca (Gipfelgrat)"
+   },
+   "4": {
+    "line": "Schau vom Grat neben dem Aussichtspunkt hinunter ins Rote Tal, das Valle Rojo, mit seinen rostfarbenen Hängen.",
+    "title": "Aussichtspunkt am Roten Tal (Valle Rojo)"
+   },
+   "5": {
+    "line": "Der Ausangate ist etwa 6.385 Meter hoch.",
+    "title": "Blick auf den Ausangate (manuell)"
+   }
+  },
+  "tagline": "Der gestreifte Berg im Schatten des Ausangate",
+  "title": "Regenbogenberg (Vinicunca)"
+ },
  "ramesseum": {
   "stops": {
    "1": {
@@ -21323,6 +22994,39 @@
   },
   "tagline": "Ozymandias, Kadesch und ein Tempel der Speicher",
   "title": "Ramesseum, Totentempel Ramses’ des Zweiten"
+ },
+ "raqchi": {
+  "stops": {
+   "1": {
+    "line": "Die Inka nannten Raqchi Cacha; es liegt am Fuß des erloschenen Vulkans Kinsach'ata am Vilcanota.",
+    "paragraphs": [
+     "Die Inka nannten Raqchi Cacha; es liegt am Fuß des erloschenen Vulkans Kinsach'ata am Vilcanota. Es gehört zum Bezirk San Pedro in Canchis, Cusco, und liegt im Schnitt auf 3480 Metern. Es liegt 117 Kilometer südlich von Cusco an der Straße nach Sicuani, und der Eingang ist ebenerdig, sodass Menschen mit Behinderungen hineinkommen können. Der Archäologiepark Raqchi umfasst 1097 Hektar und wurde 2002 als Kulturerbe anerkannt.",
+     "Eine hier gefundene Tonrezeptur der Inkazeit ähnelt stark derjenigen, die die Töpfer von Raqchi heute verwenden. Forschende vermuten, dass die Inka in Raqchi eine neue Gruppe von Töpfern ansiedelten. Die einheimischen Canas verbündeten sich mit den Inka bei deren Vorstoß nach Süden zum Titicacasee und behielten viel von ihrer Eigenständigkeit."
+    ],
+    "title": "Der Eingang und das Töpferdorf Raqchi"
+   },
+   "2": {
+    "line": "Die große Mittelwand ist heute etwa zwölf Meter hoch, unten aus feinem Inka-Steinmauerwerk und oben aus großen rechteckigen Lehmziegeln.",
+    "title": "Die Mittelwand des Wiracocha-Tempels"
+   },
+   "3": {
+    "line": "Durch die Mitte jedes Hauptschiffs zieht sich eine Reihe von elf Säulen.",
+    "title": "Die runden Säulenbasen"
+   },
+   "4": {
+    "line": "Ein großes ummauertes Areal enthält zehn Reihen runder Bauten mit rund acht Metern Durchmesser, andernorts sind neun angegeben.",
+    "title": "Die Reihen runder Bauten, die Qolqas"
+   },
+   "5": {
+    "line": "Die regelmäßig angelegten Hofhäuser heißen Yanacancha, so benannt von Manuel Chávez Ballón in den 1960er Jahren.",
+    "title": "Die Hofhäuser von Yanacancha und die Brunnen"
+   },
+   "6": {
+    "line": "Laut einer Quelle zieht sich die steinerne Außenmauer am Lavageröll des Kinsach'ata entlang: bis zu 3,5 Meter hoch, 1,5 bis zwei Meter breit, mit vier Toren und auf mehr als 3,5 Kilometern um Raqchi.",
+    "title": "Das Lavafeld Quimsachata und die Außenmauer"
+   }
+  },
+  "tagline": "Der Tempel des Wiracocha und seine Rundhäuser"
  },
  "ras-mohammed": {
   "stops": {
@@ -22992,6 +24696,41 @@
   },
   "tagline": "Die weiße Basilika auf dem Hügel und das Künstlerdorf darunter"
  },
+ "sacsayhuaman": {
+  "stops": {
+   "1": {
+    "line": "Du stehst auf einer weiten, ebenen Grasfläche.",
+    "paragraphs": [
+     "Du stehst auf einer weiten, ebenen Grasfläche. Auf der einen Seite ragen die gewaltigen Festungsmauern auf. Auf der anderen liegt ein großer Fels aus vulkanischem Diorit.",
+     "1534 schrieb der Eroberer Pedro Sancho, die Festung übertreffe alles in Europa, selbst die Bauwerke der Römer.",
+     "Jedes Jahr am 24. Juni wird diese Fläche zur Bühne. In den Ruinen wird dann Inti Raymi nachgestellt. 2025 ließ die Kulturbehörde von Cusco die Menschen von zwei Bereichen aus kostenlos zuschauen: Suchuna und Cruz del Papa.",
+     "Auf diesem Boden wurde auch Krieg geführt. 1536, während der großen Belagerung Cuscos durch die Inka, wurde um diese Festung gekämpft. 1983 erklärte ein nationales Gesetz den archäologischen Park zum Kulturerbe der Nation. 2024, nach 19 Jahren, aktualisierte das Kulturministerium den Rahmenplan für den Park bis 2030; die Einteilung der Zonen wurde mit den Gemeinschaften im Park abgestimmt."
+    ],
+    "title": "Die Esplanade, Bühne des Inti Raymi"
+   },
+   "2": {
+    "line": "Vor dir ziehen sich drei parallele Steinwälle im Zickzack über das Plateau.",
+    "title": "Die Zickzackmauern und die gewaltigen Steinblöcke"
+   },
+   "3": {
+    "line": "Nach der Einnahme Cuscos waren die Spanier einer langen Belagerung durch ein großes Inkaheer unter Manco ausgesetzt.",
+    "title": "Die drei Tore, Schauplatz der Belagerung von 1536"
+   },
+   "4": {
+    "line": "Diese kreisförmigen Fundamente gehörten zu einem großen runden Turm, Muyuqmarka.",
+    "title": "Muyuqmarka, die Fundamente des Turms"
+   },
+   "5": {
+    "line": "Dieser Felsvorsprung heißt Rodadero, also „Ort zum Rutschen“.",
+    "title": "Der Rodadero, auch Suchuna, und der Thron des Inka"
+   },
+   "6": {
+    "line": "Chinkana ist der Name dieser Felsgänge auf Quechua.",
+    "title": "Die Chinkanas, Gänge im Fels"
+   }
+  },
+  "tagline": "Gewaltige Zickzackmauern über Cusco und die Belagerung von 1536"
+ },
  "sagrada-familia": {
   "stops": {
    "1": {
@@ -23206,6 +24945,34 @@
   },
   "tagline": "Goldener Sandstein, eine alte Universität, zwei Kathedralen"
  },
+ "salkantay-trek": {
+  "stops": {
+   "1": {
+    "line": "Der Salkantay-Pass ist mit etwa 4.630 bis 4.650 Metern der höchste Punkt der Route.",
+    "paragraphs": [
+     "Der Salkantay-Pass ist mit etwa 4.630 bis 4.650 Metern der höchste Punkt der Route. Der Nevado Salkantay steigt auf rund 6.271 Meter. Salkantay hat in den vergangenen Jahrzehnten einen großen Teil seiner Gletscherfläche verloren. Der Berg kann auch gefährlich sein. Am 23. Februar 2020 wurde aus einem Hangrutsch an seiner Südwestflanke eine Fels- und Eislawine von ein bis zwei Millionen Kubikmetern. Sie stürzte in den Salkantaycocha-See und löste eine etwa 27 Meter hohe Welle aus, die über den Moränendamm schwappte. Bei der anschließenden Flut kamen im Tal darunter Menschen ums Leben, andere blieben vermisst. Forschende nennen Regen oder Schmelzen und Auftauen als mögliche Auslöser.",
+     "Oben am Pass verehren Reisende oft den großen Apu von Cusco; der Überlieferung nach ist Salkantay ein heiliger Berg. Manche Gruppen halten am Pass für eine kurze Dankeszeremonie für Pachamama und die Apus an und steigen dann ab.",
+     "Die erste Gipfelexpedition stammt aus dem Jahr 1952. Die erste französisch-amerikanische Expedition brachte am 5. August 1952 sechs Bergsteiger auf den eigentlichen Gipfel, etwa fünf Wochen nach dem Aufbruch der Gruppe aus Limatambo. Der eigentliche Gipfel ist eine winzige Eisspitze, ein letzter gotischer Turm, den man hinter dem Schweizer Gipfel über ein Plateau erreicht. Zwei Schweizer, Marx und Marcus Brönnimann, erreichten den niedrigeren Schweizer Gipfel früher im Jahr 1952, und das Team von 1952 fand den gebrochenen Fahnenmast, den die Schweizer aufgestellt hatten.",
+     "Claude Kogan aus Nizza, die 1951 schon bei der Erstbesteigung des Alpamayo dabei gewesen war, gehörte zum Team von 1952 und erreichte als erste Frau den Gipfel. Laut einer Quelle war Luis Crispín Quispe aus Cusco, ein ehemaliger Maultiertreiber und späterer Bergsteiger, 2013 mit einem US-Team der erste Peruaner auf dem Gipfel."
+    ],
+    "title": "Der Salkantay-Pass (Apacheta)"
+   },
+   "2": {
+    "line": "Hinter dem Pass steigst du fast 2.000 Meter ab, und die Landschaft geht von eisiger Puna in Nebelwald über.",
+    "title": "Abstieg, Chaullay und Nebelwald (Lucmabamba)"
+   },
+   "3": {
+    "line": "Hiram Bingham berichtete erstmals im April 1913 in einem Artikel über Llactapata und beschrieb es als Ruinen einer Inkaburg.",
+    "title": "Llactapata (Inka-Stätte gegenüber Machu Picchu)"
+   },
+   "4": {
+    "line": "Der Weg führt hinunter zum Wasserkraftwerk Machupicchu, das alle Hidroeléctrica nennen.",
+    "title": "Hidroeléctrica"
+   }
+  },
+  "tagline": "Vom heiligen Pass zum Fuß von Machu Picchu",
+  "title": "Salkantay-Trek"
+ },
  "salona": {
   "stops": {
    "1": {
@@ -23320,6 +25087,42 @@
   },
   "tagline": "Ein großer geschnitzter Holzbau am Meer, der weiter wächst",
   "title": "Heiligtum der Wahrheit, Pattaya"
+ },
+ "santa-catalina-monastery": {
+  "stops": {
+   "1": {
+    "line": "Am 10.",
+    "paragraphs": [
+     "Am 10. September 1579 wurde die Gründungsurkunde dieses Klosters mit Erlaubnis von Vizekönig Toledo unterzeichnet. Sie nannte Doña María de Guzmán die „erste Bewohnerin und Priorin“. Die wohlhabende junge Witwe gab ihren Besitz weg, um ins Klosterleben einzutreten. Das Kloster war als Klausur für junge Frauen spanisch-kreolischer Herkunft gedacht, und am 2. Oktober 1580 begann mit einer feierlichen Messe die Einkleidung der ersten Schwestern.",
+     "Die Anlage der Dominikanerinnen umfasst rund 20.000 Quadratmeter und ist eine „Stadt in der Stadt“. Sie besteht aus weißem sillar, einem Vulkangestein vom Chachani, und aus rosafarbenem Stein vom El Misti. 1944 wurde sie zum nationalen Kulturerbe Perus erklärt.",
+     "Fast 400 Jahre lebten die Nonnen in strenger Klausur. Um den Unterhalt zu finanzieren, wurde ein Teil des Klosters dann am 15. August 1970 für die Öffentlichkeit geöffnet.",
+     "Novizinnen brachten beim Eintritt meist zwei Bedienstete ihrer Familie mit, oft ein Kindermädchen und eine Köchin."
+    ],
+    "title": "Der Eingang und die Locutorios (Besuchsräume)"
+   },
+   "2": {
+    "line": "Der Claustro de los Naranjos, der Kreuzgang der Orangenbäume, zählt für das Kloster zu seinen Höhepunkten.",
+    "title": "Der Orangenkreuzgang"
+   },
+   "3": {
+    "line": "Laut einer Quelle wuchs das Kloster im siebzehnten und achtzehnten Jahrhundert um Gassen, Kreuzgänge, Kapellen, Innenhöfe und Waschplätze.",
+    "title": "Calle Málaga und Calle Toledo (die Gassen mit den Zellen)"
+   },
+   "4": {
+    "line": "Einer Quelle zufolge misst der Hauptkreuzgang 753 Quadratmeter und ist der größte des Klosters.",
+    "title": "Der Große Kreuzgang und der Waschplatz"
+   },
+   "5": {
+    "line": "Ana Monteagudo Ponce de León wurde um 1602 in Arequipa geboren.",
+    "title": "Eine Küche und eine Klosterzelle (die Zelle von Sor Ana de los Ángeles)"
+   },
+   "6": {
+    "line": "Berichten zufolge stammen die meisten Gemälde hier aus der Cusco-Schule des siebzehnten und achtzehnten Jahrhunderts.",
+    "title": "Die Gemäldegalerie"
+   }
+  },
+  "tagline": "Eine ummauerte Stadt mit Nonnen, Gassen und Kreuzgängen",
+  "title": "Kloster Santa Catalina, Arequipa"
  },
  "santiago-cathedral": {
   "stops": {
@@ -24320,6 +26123,35 @@
    }
   },
   "tagline": "Sienas muschelförmige Piazza del Campo, der Rathausturm und der gestreifte Dom"
+ },
+ "sillustani": {
+  "stops": {
+   "1": {
+    "line": "Sillustani ist eine Grabanlage auf einer Halbinsel im Umayo-See, etwa 34 Kilometer nordwestlich von Puno.",
+    "paragraphs": [
+     "Sillustani ist eine Grabanlage auf einer Halbinsel im Umayo-See, etwa 34 Kilometer nordwestlich von Puno. Die Anlage liegt am Ostufer des Sees, auf rund 3.820 bis 3.900 Metern. Der Umayo-See ist ein eigener See, ein Stück vom Titicacasee entfernt. Die Türme stehen auf einer hohen, ungeschützten Halbinsel und sind von vielen Zugangswegen und vom See aus sichtbar.",
+     "Sillustani wurde um 2003 zum nationalen Kulturerbe erklärt. Hatuncolla, die Hauptstadt der Colla, lag in der Nähe, und die Straße führt noch durch das Dorf Atuncolla. 1905 beschrieb Adolph Bandelier die Ruinen und erwähnte die Steinblöcke und unfertigen Bauten."
+    ],
+    "title": "Der Eingang und der Weg über dem Umayo-See"
+   },
+   "2": {
+    "line": "Die Aymara sprechenden Colla beherrschten das Titicacabecken bis zur Eroberung durch die Inka und wetteiferten mit den Lupaca, dem anderen großen Reich am See.",
+    "title": "Die Chullpas der Colla, die älteren Türme"
+   },
+   "3": {
+    "line": "Ihren Namen verdankt sie einer Eidechse, die in einen der Blöcke gemeißelt ist.",
+    "title": "Die Eidechsen-Chullpa und die feinste Steinmetzarbeit"
+   },
+   "4": {
+    "line": "Steinbrüche, lose und halb bearbeitete Blöcke, unfertige Türme und eine große Baurampe zeigen, wie die Anlage entstand.",
+    "title": "Die unfertige Chullpa und die Rampe: der Bau der Türme"
+   },
+   "5": {
+    "line": "Zur Anlage gehören Sonnenkreise oder Intiwatanas, Rundbauten, die mit der Beobachtung von Sonne und Himmel verbunden werden.",
+    "title": "Die Zeremonialkreise und der Umayo-See"
+   }
+  },
+  "tagline": "Die Grabtürme über dem Umayo-See"
  },
  "simatai-great-wall": {
   "stops": {
@@ -25772,6 +27604,37 @@
   },
   "tagline": "Eine Kaufmannsstadt in den Bergen von Hida"
  },
+ "tambopata-lake-sandoval": {
+  "stops": {
+   "1": {
+    "line": "Laut einer Quelle wurde Puerto Maldonado am 10.",
+    "paragraphs": [
+     "Laut einer Quelle wurde Puerto Maldonado am 10. Juli 1902 gegründet. Der Gründer war Juan Villalta, der eine Expedition von Sandia in Puno den Tambopata hinab leitete. Die erste Siedlung lag im heutigen Pueblo Viejo, am Zusammenfluss von Madre de Dios und Tambopata. Peru gründete die Stadt als Verwaltungs- und Handelszentrum, um seine Präsenz im Amazonasgebiet zu stärken.",
+     "Die Stadt ist nach dem peruanischen Entdecker Faustino Maldonado benannt, der um 1861 das Becken des Madre de Dios bereiste. Laut einer Quelle ertrank er am 18. März 1861, als sein Boot kenterte. Der Überlieferung nach ritzte er seinen Nachnamen am Zusammenfluss in einen Baum, was die Namensgebung angeregt haben soll.",
+     "Die Stadt wuchs mit dem Kautschukhandel, später mit Holz, kleingewerblichem Goldabbau, dem Sammeln von Paranüssen und dem Flusshandel. Laut Berichten wurde das Departamento Madre de Dios am 26. Dezember 1912 mit Puerto Maldonado als Hauptstadt gegründet. Der Aussichtsturm der Artenvielfalt ist 47 Meter hoch und zeigt auf allen 15 Etagen Fotos. Er hat die Form eines Paranussbaums, einer in Madre de Dios heimischen Art. Laut einer Quelle ist die Puente Continental über den Madre de Dios 723 Meter lang und gilt als längste Brücke Perus."
+    ],
+    "title": "Puerto Maldonado und sein Hafen am Madre de Dios"
+   },
+   "2": {
+    "line": "Das nationale Schutzgebiet Tambopata wurde am 4.",
+    "title": "Der Tambopata und das nationale Schutzgebiet Tambopata"
+   },
+   "3": {
+    "line": "Von der Stadt geht es etwa 30 Minuten mit dem Boot und dann rund drei Kilometer auf einem Waldweg zum See.",
+    "title": "Der Weg zum Sandoval-See und der Aguaje-Palmensumpf"
+   },
+   "4": {
+    "line": "Laut einer Quelle ist der Sandoval-See ein Altarmsee, etwa drei Kilometer lang, einen Kilometer breit und 0,5 bis drei Meter tief.",
+    "title": "Sandoval-See: Riesenotter und Kanufahrt"
+   },
+   "5": {
+    "line": "Dieser Halt ist optional und liegt nicht auf dem Tagesausflug zum Sandoval-See; für die Lehmlecken musst du mehrere Tage in einer Lodge bleiben.",
+    "title": "Die Lehmlecken der Aras: Collpa Colorado und Collpa Chuncho"
+   }
+  },
+  "tagline": "Puerto Maldonado, das Schutzgebiet und ein Altarmsee",
+  "title": "Tambopata und der Sandoval-See"
+ },
  "taormina": {
   "stops": {
    "1": {
@@ -25809,6 +27672,33 @@
   },
   "tagline": "Ein griechisches Theater mit Blick auf Ätna und Meer und die mittelalterlichen Gassen Taorminas",
   "title": "Griechisches Theater und Altstadt von Taormina"
+ },
+ "taquile-island": {
+  "stops": {
+   "1": {
+    "line": "Die Insel liegt etwa 35 bis 45 Kilometer östlich von Puno.",
+    "paragraphs": [
+     "Die Insel liegt etwa 35 bis 45 Kilometer östlich von Puno. Ihr Ufer liegt laut Berichten etwa 3.950 Meter über dem Meer, und mit rund 5,72 Quadratkilometern ist sie nach Amantaní die zweitgrößte Insel auf der peruanischen Seite des Sees. Sie ragt mehr als 200 Meter über den See auf.",
+     "Einer Darstellung zufolge legen die Boote meist im Hafen Chilcano an, von wo mehrere Hundert Steinstufen zum Hauptdorf hinaufführen.",
+     "Bis in die neunzehnhundertfünfziger Jahre lebten die Inselbewohner recht abgeschieden vom Festland. Am 15. Mai 1946 kauften die Brüder Prudencio und Lino Huata in Puno für tausend Soles das erste Boot der Insel. Der Tourismus begann in den neunzehnhundertsiebziger Jahren, meist mit Tagesausflügen von Puno."
+    ],
+    "title": "Der Hafen und der Aufstieg vom Anleger"
+   },
+   "2": {
+    "line": "Oben markiert ein einfaches Steintor den Eingang zur Gemeinde.",
+    "title": "Das Steintor, der Hauptplatz und die Kirche"
+   },
+   "3": {
+    "line": "Die Gemeinde betreibt die Kooperative, und die Einnahmen gehen direkt an die Handwerker.",
+    "title": "Die Textilkooperative der Gemeinde"
+   },
+   "4": {
+    "line": "Mulsina, das wichtigste Heiligtum der Insel, liegt auf ihrem höchsten Punkt, etwa 4.050 bis 4.107 Meter hoch.",
+    "title": "Auf dem Hügel: Mulsina, die Terrassen und die Aussicht"
+   }
+  },
+  "tagline": "Insel der Weber am Titicacasee",
+  "title": "Insel Taquile"
  },
  "teide": {
   "stops": {
@@ -26693,6 +28583,74 @@
   },
   "tagline": "Wald, Meer und die Brücke über den Storms River"
  },
+ "tucume": {
+  "stops": {
+   "1": {
+    "line": "Das neue Museum eröffnete im September 2014.",
+    "paragraphs": [
+     "Das neue Museum eröffnete im September 2014. Es entstand über Plan COPESCO auf Grundlage einer Vereinbarung zwischen dem Ministerium für Außenhandel und Tourismus und dem Kulturministerium. Auf 23000 Quadratmetern zeigt es 1500 Miniatur-Opfergaben aus versilbertem Kupfer. Es zeigt rekonstruierte Bestattungen der Chimú und Inka. Außerdem gibt es Pyramidenmodelle und eine Erklärung der Metallverarbeitung, vom Erzabbau bis zum fertigen Stück.",
+     "Das Kulturministerium datiert das Museum auf den 20. August 1992, ein anderer Bericht nennt 1993; im ersten Gebäude fehlten angemessene Einrichtungen für Besucher. Berichten zufolge begann das archäologische Projekt Túcume 1989 unter Alfredo Narváez, mit einer ersten Phase bis 1994 dank des norwegischen Entdeckers Thor Heyerdahl. 2015 gewann das Museum von Túcume den Preis der britischen Vereinigung der Reisejournalisten, der im Londoner Savoy bekannt gegeben wurde. Im selben Jahr entstand ein Ökomuseum, das die örtliche Bevölkerung mit ihrem Erbe verbindet. Seit 2017 gräbt das Museumsteam jedes Jahr an der Huaca Las Abejas und der Huaca Los Gavilanes im Südwesten der Anlage. Bis August 2025 waren 61 Bestattungen von Erwachsenen, Jugendlichen und Kindern entdeckt worden, offenbar ein Friedhof der Oberschicht aus der Inkazeit. Ein Kind von etwa zwei oder drei Jahren wurde mit feiner Keramik und Schmuck aus Stein, Holz und Metall begraben. Etwa 30 Einheimische arbeiteten an der Grabung mit. Die Kampagne 2025 brachte mehr Funde als alle früheren, darunter Gruben wohl zur Lagerung von Nahrung und ein Gebäudemodell aus Ton."
+    ],
+    "title": "Das Museum der Ausgrabungsstätte"
+   },
+   "2": {
+    "line": "Eine lange Treppe führt auf den Cerro Purgatorio und zum Blick über die 26 Pyramiden.",
+    "title": "Aussichtspunkt am Cerro Purgatorio, auch La Raya"
+   },
+   "3": {
+    "line": "Die Huaca 1, auch Huaca El Mirador genannt, ist rund 30 Meter hoch und gilt als höchste Pyramide der Anlage.",
+    "title": "Huaca 1"
+   },
+   "4": {
+    "line": "Die Huaca Larga ist laut den Archäologen Bernarda Delgado und Alfredo Narváez 700 Meter lang, 280 Meter breit und 30 Meter hoch; andere Berichte nennen eine andere Höhe und Breite.",
+    "title": "Huaca Larga"
+   },
+   "5": {
+    "line": "Der Tempel des heiligen Steins gilt als einzigartiges Bauwerk der Andenarchäologie.",
+    "title": "Der Tempel des heiligen Steins"
+   },
+   "6": {
+    "line": "Die Huaca Las Balsas wurde 1991 beim archäologischen Projekt in Túcume entdeckt.",
+    "title": "Huaca Las Balsas und die Reliefs der Schilfboote"
+   }
+  },
+  "tagline": "Das Tal der Pyramiden"
+ },
+ "tumbas-reales-sipan": {
+  "stops": {
+   "1": {
+    "line": "Der peruanische Architekt Celso Prado Pastor entwarf das Museum nach dem Vorbild der Moche-Pyramiden mit abgeflachter Spitze, etwa der Huaca del Sol und der Huaca de la Luna; den Entwurf stiftete er.",
+    "paragraphs": [
+     "Der peruanische Architekt Celso Prado Pastor entwarf das Museum nach dem Vorbild der Moche-Pyramiden mit abgeflachter Spitze, etwa der Huaca del Sol und der Huaca de la Luna; den Entwurf stiftete er. Auf drei Stockwerken hat es rund 3.156 Quadratmeter überdachte Fläche.",
+     "Du gehst über eine etwa 74 Meter lange Rampe hinein, so wie Menschen einst zu den Moche-Tempeln hinaufstiegen. Die Rampe führt nach oben, der Rundgang dann durch das Gebäude hinab.",
+     "Laut einer Quelle begann der Bau 1995 mit Mitteln des Schweizerisch-Peruanischen Gegenwertfonds, und das Museum eröffnete am 8. November 2002. Erster Direktor war der Archäologe Walter Alva, der das Grab des Herrn von Sipán mit Luis Chero und Susana Meneses entdeckte. 2025 erreichte das Museum mit 191.682 Besuchern einen Rekord. Ein in München erschienener internationaler Führer zu den 100 besten Museen der Welt setzt es für 2026 und 2027 weltweit auf Platz 23, in Südamerika auf Platz zwei. Eine Modernisierung und Erweiterung im Wert von mehr als 90 Millionen Soles wurde vereinbart, mit einem Zentrum für archäologische Forschung und Konservierung. Das Museum steht in Lambayeque, etwa 10,5 Kilometer nordwestlich von Chiclayo."
+    ],
+    "title": "Die Eingangsrampe und das pyramidenförmige Gebäude"
+   },
+   "2": {
+    "line": "Die Sala Real zeigt den Herrn in Kriegstracht mit goldenem Brustschmuck sowie seine Grabkammer mit den Gefolgsleuten, die mit ihm bestattet wurden.",
+    "title": "Der Herr von Sipán und die Grabausstellung"
+   },
+   "3": {
+    "line": "Nach dem Grab des Herrn folgen das Grab des Priesters und seine Schmuckstücke.",
+    "title": "Der Priester"
+   },
+   "4": {
+    "line": "Die größte Ausstellung ist dem Grab des Alten Herrn von Sipán gewidmet, dem frühesten Herrscher und wahrscheinlich Vorfahren des Herrn.",
+    "title": "Der Alte Herr von Sipán"
+   },
+   "5": {
+    "line": "Schmuck und Würdezeichen werden getrennt und punktuell beleuchtet gezeigt, sodass sie im Halbdunkel zu schweben scheinen.",
+    "title": "Die Vitrinen mit Gold und Schmuck"
+   },
+   "6": {
+    "line": "Die Nachbildung der Casa Real hat etwa 35 Figuren, davon zehn mit beweglichen Gelenken, dazu Licht, einheimische Musik und Bewegung; die Figuren stellen den Hof der Moche nach.",
+    "title": "Die Ausstellungsräume zur Welt der Moche und die Casa Real"
+   }
+  },
+  "tagline": "Der Herr von Sipán und die Welt der Moche",
+  "title": "Museum der Königsgräber von Sipán"
+ },
  "turpan": {
   "stops": {
    "1": {
@@ -26955,6 +28913,40 @@
   },
   "tagline": "Der größte je begonnene Obelisk, der liegen blieb",
   "title": "Der unvollendete Obelisk und die Granitsteinbrüche von Assuan"
+ },
+ "uros-floating-islands": {
+  "stops": {
+   "1": {
+    "line": "Die schwimmenden Inseln der Uros liegen im Nationalreservat Titicaca.",
+    "paragraphs": [
+     "Die schwimmenden Inseln der Uros liegen im Nationalreservat Titicaca. Der peruanische Teil des Titicacasees ist seit dem 20. Januar 1997 ein Ramsar-Feuchtgebiet von internationaler Bedeutung. Das Reservat selbst wurde am 31. Oktober 1978 gegründet und umfasst 36.180 Hektar in zwei getrennten Sektoren. Der Sektor Puno, in dem du jetzt bist, liegt zwischen der Halbinsel Capachica und der Insel Esteves. Nur rund neun Prozent des Seewassers fließen durch den Desaguadero ab. Der Rest verdunstet.",
+     "An der Fahrrinne wächst Totora, ein Schilf mit aufrechten, ein bis drei Meter hohen Halmen."
+    ],
+    "title": "Der Hafen von Puno und die Fahrrinne durch das Totora-Schilf"
+   },
+   "2": {
+    "line": "Eine Insel beginnt mit großen Blöcken aus dicht verflochtenen Totora-Wurzeln, khili genannt, die mit Seilen verbunden und verankert werden.",
+    "title": "Ankunft auf einer Schilfinsel: Bau und Verankerung"
+   },
+   "3": {
+    "line": "Das weiße Ende frisch gezogener Totora, chullo genannt, wird gegessen, und aus den Blüten wird Tee.",
+    "title": "Das Totora-Schilf und seine Verwendung"
+   },
+   "4": {
+    "line": "Aus Bündeln trockener Totora entstehen die traditionellen geschwungenen Boote, die balsas.",
+    "title": "Das Schilfboot (balsa)"
+   },
+   "5": {
+    "line": "Laut einer Darstellung bestehen die Häuser überwiegend aus Totora und stehen zum Schutz vor Feuchtigkeit auf einem zusätzlichen Meter trockenem Schilf; gekocht wird auf Steinunterlagen, damit das Feuer das Schilf nicht berührt.",
+    "title": "Häuser und Inselleben, wie die Gemeinschaft sie vorstellt"
+   },
+   "6": {
+    "line": "Die Ursprünge der Uro reichen in die Zeit vor den Inka zurück.",
+    "title": "Der offene See und die Geschichte der Uros (manuell)"
+   }
+  },
+  "tagline": "Schilfinseln im Titicacasee und ihre lange Geschichte",
+  "title": "Die schwimmenden Inseln der Uros"
  },
  "va-waterfront": {
   "stops": {

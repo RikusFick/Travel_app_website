@@ -44,6 +44,8 @@
  "Read along": "साथ में पढ़ें",
  "All {n} stop pins for this guide are marked.": "इस गाइड के सभी {n} पड़ाव नक्शे पर दिखाए गए हैं।",
  "All {n} stops are marked; some stops share a pin.": "सभी {n} पड़ाव दिखाए गए हैं; कुछ पड़ाव एक ही पिन साझा करते हैं।",
+ "{marked} of {total} stops are marked. Stops without a pin play when you tap them.": "{total} में से {marked} पड़ाव मानचित्र पर अंकित हैं। बिना पिन वाले पड़ाव टैप करके चलते हैं।",
+ "These stops play when you tap them.": "ये पड़ाव टैप करने पर चलते हैं।",
  "Free": "मुफ़्त",
  "This guide is free": "यह गाइड मुफ़्त है",
  "Every recorded stop plays here.": "हर रिकॉर्ड किया गया पड़ाव यहाँ चलता है।",

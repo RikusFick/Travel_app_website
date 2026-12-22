@@ -4717,5 +4717,411 @@ window.EARWISE_ATTRACTIONS = [
   "country": "थाईलैंड",
   "href": "/hi/wat-phra-mahathat-nakhon-si-thammarat/",
   "q": "wat phra mahathat woramahawihan nakhon si thammarat nakhon si thammarat thailand wat phra mahathat woramahawihan, nakhon si thammarat वाट फ्रा महाथात वोरामहाविहान थाईलैंड"
+ },
+ {
+  "title": "माचू पिच्चू के गढ़ का पारंपरिक मार्ग",
+  "place": "Machu Picchu",
+  "country": "पेरू",
+  "href": "/hi/machu-picchu-classic/",
+  "q": "machu picchu the classic citadel route machu picchu peru machu picchu, the classic citadel route माचू पिच्चू के गढ़ का पारंपरिक मार्ग पेरू"
+ },
+ {
+  "title": "वायना पिच्चू, माचू पिच्चू के ऊपर का पहाड़",
+  "place": "Machu Picchu",
+  "country": "पेरू",
+  "href": "/hi/machu-picchu-huayna-picchu/",
+  "q": "huayna picchu the mountain above machu picchu machu picchu peru huayna picchu, the mountain above machu picchu वायना पिच्चू, माचू पिच्चू के ऊपर का पहाड़ पेरू"
+ },
+ {
+  "title": "माचू पिच्चू पर्वत",
+  "place": "Machu Picchu",
+  "country": "पेरू",
+  "href": "/hi/machu-picchu-mountain/",
+  "q": "machu picchu mountain machu picchu peru machu picchu mountain माचू पिच्चू पर्वत पेरू"
+ },
+ {
+  "title": "माचू पिच्चू का क्लासिक इंका ट्रेल",
+  "place": "Inca Trail",
+  "country": "पेरू",
+  "href": "/hi/inca-trail/",
+  "q": "the classic inca trail to machu picchu inca trail peru the classic inca trail to machu picchu माचू पिच्चू का क्लासिक इंका ट्रेल पेरू"
+ },
+ {
+  "title": "प्लाज़ा दे आर्मास, कुस्को",
+  "place": "Cusco",
+  "country": "पेरू",
+  "href": "/hi/plaza-de-armas/",
+  "q": "plaza de armas cusco cusco peru plaza de armas, cusco प्लाज़ा दे आर्मास, कुस्को पेरू"
+ },
+ {
+  "title": "कोरिकांचा और सांतो दोमिंगो, कुस्को",
+  "place": "Cusco",
+  "country": "पेरू",
+  "href": "/hi/qorikancha/",
+  "q": "qorikancha and santo domingo cusco cusco peru qorikancha and santo domingo, cusco कोरिकांचा और सांतो दोमिंगो, कुस्को पेरू"
+ },
+ {
+  "title": "सक्सायवामान, कुस्को",
+  "place": "Cusco",
+  "country": "पेरू",
+  "href": "/hi/sacsayhuaman/",
+  "q": "sacsayhuamán cusco cusco peru sacsayhuamán, cusco सक्सायवामान, कुस्को पेरू"
+ },
+ {
+  "title": "सान ब्लास, कुस्को",
+  "place": "Cusco",
+  "country": "पेरू",
+  "href": "/hi/cusco-san-blas/",
+  "q": "san blas cusco cusco peru san blas, cusco सान ब्लास, कुस्को पेरू"
+ },
+ {
+  "title": "कुस्को: सान फ्रांसिस्को, सांता क्लारा और सान पेद्रो",
+  "place": "Cusco",
+  "country": "पेरू",
+  "href": "/hi/cusco-san-pedro-san-francisco/",
+  "q": "cusco san francisco santa clara and san pedro cusco peru cusco: san francisco, santa clara and san pedro कुस्को: सान फ्रांसिस्को, सांता क्लारा और सान पेद्रो पेरू"
+ },
+ {
+  "title": "केन्को, पुका पुकारा और ताम्बोमाचाय",
+  "place": "Cusco",
+  "country": "पेरू",
+  "href": "/hi/qenqo/",
+  "q": "q'enqo puka pukara and tambomachay cusco peru q'enqo, puka pukara and tambomachay केन्को, पुका पुकारा और ताम्बोमाचाय पेरू"
+ },
+ {
+  "title": "ओल्यांताईतांबो",
+  "place": "Ollantaytambo",
+  "country": "पेरू",
+  "href": "/hi/ollantaytambo/",
+  "q": "ollantaytambo ollantaytambo peru ollantaytambo ओल्यांताईतांबो पेरू"
+ },
+ {
+  "title": "पिसाक",
+  "place": "Pisac",
+  "country": "पेरू",
+  "href": "/hi/pisac/",
+  "q": "pisac pisac peru pisac पिसाक पेरू"
+ },
+ {
+  "title": "मोराय के गोल सीढ़ीदार खेत",
+  "place": "Sacred Valley",
+  "country": "पेरू",
+  "href": "/hi/moray/",
+  "q": "moray the circular terraces sacred valley peru moray, the circular terraces मोराय के गोल सीढ़ीदार खेत पेरू"
+ },
+ {
+  "title": "मारास के नमक कुंड",
+  "place": "Maras",
+  "country": "पेरू",
+  "href": "/hi/maras-salt-pans/",
+  "q": "maras salt pans maras peru maras salt pans मारास के नमक कुंड पेरू"
+ },
+ {
+  "title": "चिंचेरो",
+  "place": "Chinchero",
+  "country": "पेरू",
+  "href": "/hi/chinchero/",
+  "q": "chinchero chinchero peru chinchero चिंचेरो पेरू"
+ },
+ {
+  "title": "आंदाहुआयलीयास",
+  "place": "Andahuaylillas",
+  "country": "पेरू",
+  "href": "/hi/andahuaylillas/",
+  "q": "andahuaylillas andahuaylillas peru andahuaylillas आंदाहुआयलीयास पेरू"
+ },
+ {
+  "title": "राक्ची",
+  "place": "Raqchi",
+  "country": "पेरू",
+  "href": "/hi/raqchi/",
+  "q": "raqchi raqchi peru raqchi राक्ची पेरू"
+ },
+ {
+  "title": "इंद्रधनुषी पर्वत (विनिकुंका)",
+  "place": "Vinicunca",
+  "country": "पेरू",
+  "href": "/hi/rainbow-mountain-vinicunca/",
+  "q": "rainbow mountain vinicunca vinicunca peru rainbow mountain (vinicunca) इंद्रधनुषी पर्वत (विनिकुंका) पेरू"
+ },
+ {
+  "title": "सालकांताय की पैदल यात्रा",
+  "place": "Salkantay",
+  "country": "पेरू",
+  "href": "/hi/salkantay-trek/",
+  "q": "salkantay trek salkantay peru salkantay trek सालकांताय की पैदल यात्रा पेरू"
+ },
+ {
+  "title": "हुमांताय झील",
+  "place": "Humantay",
+  "country": "पेरू",
+  "href": "/hi/humantay-lake/",
+  "q": "humantay lake humantay peru humantay lake हुमांताय झील पेरू"
+ },
+ {
+  "title": "चोकेकिराओ",
+  "place": "Choquequirao",
+  "country": "पेरू",
+  "href": "/hi/choquequirao/",
+  "q": "choquequirao choquequirao peru choquequirao चोकेकिराओ पेरू"
+ },
+ {
+  "title": "लीमा का प्लाज़ा मायोर",
+  "place": "Lima",
+  "country": "पेरू",
+  "href": "/hi/lima-plaza-mayor/",
+  "q": "lima's plaza mayor lima peru lima's plaza mayor लीमा का प्लाज़ा मायोर पेरू"
+ },
+ {
+  "title": "लीमा का सान फ्रांसिस्को मठ",
+  "place": "Lima",
+  "country": "पेरू",
+  "href": "/hi/lima-san-francisco/",
+  "q": "the convent of san francisco lima lima peru the convent of san francisco, lima लीमा का सान फ्रांसिस्को मठ पेरू"
+ },
+ {
+  "title": "लीमा का ऐतिहासिक केंद्र",
+  "place": "Lima",
+  "country": "पेरू",
+  "href": "/hi/lima-historic-centre/",
+  "q": "lima historic centre lima peru lima historic centre लीमा का ऐतिहासिक केंद्र पेरू"
+ },
+ {
+  "title": "लार्को संग्रहालय",
+  "place": "Lima",
+  "country": "पेरू",
+  "href": "/hi/larco/",
+  "q": "the larco museum lima peru the larco museum लार्को संग्रहालय पेरू"
+ },
+ {
+  "title": "वाका पुक्याना",
+  "place": "Lima",
+  "country": "पेरू",
+  "href": "/hi/huaca-pucllana/",
+  "q": "huaca pucllana lima peru huaca pucllana वाका पुक्याना पेरू"
+ },
+ {
+  "title": "पाचाकामाक",
+  "place": "Pachacamac",
+  "country": "पेरू",
+  "href": "/hi/pachacamac/",
+  "q": "pachacamac pachacamac peru pachacamac पाचाकामाक पेरू"
+ },
+ {
+  "title": "बार्रांको",
+  "place": "Lima",
+  "country": "पेरू",
+  "href": "/hi/barranco/",
+  "q": "barranco lima peru barranco बार्रांको पेरू"
+ },
+ {
+  "title": "मिराफ़्लोरेस",
+  "place": "Lima",
+  "country": "पेरू",
+  "href": "/hi/miraflores/",
+  "q": "miraflores lima peru miraflores मिराफ़्लोरेस पेरू"
+ },
+ {
+  "title": "पेरू का राष्ट्रीय पुरातत्व, मानवशास्त्र और इतिहास संग्रहालय",
+  "place": "Lima",
+  "country": "पेरू",
+  "href": "/hi/museo-nacional-arqueologia-lima/",
+  "q": "museo nacional de arqueología antropología e historia del perú lima peru museo nacional de arqueología, antropología e historia del perú पेरू का राष्ट्रीय पुरातत्व, मानवशास्त्र और इतिहास संग्रहालय पेरू"
+ },
+ {
+  "title": "लीमा कला संग्रहालय, माली",
+  "place": "Lima",
+  "country": "पेरू",
+  "href": "/hi/mali/",
+  "q": "museo de arte de lima mali lima peru museo de arte de lima (mali) लीमा कला संग्रहालय, माली पेरू"
+ },
+ {
+  "title": "काराल",
+  "place": "Caral",
+  "country": "पेरू",
+  "href": "/hi/caral/",
+  "q": "caral caral peru caral काराल पेरू"
+ },
+ {
+  "title": "नाज़्का की रेखाएँ",
+  "place": "Nasca",
+  "country": "पेरू",
+  "href": "/hi/nasca-lines/",
+  "q": "the nasca lines nasca peru the nasca lines नाज़्का की रेखाएँ पेरू"
+ },
+ {
+  "title": "बायेस्तास द्वीप",
+  "place": "Paracas",
+  "country": "पेरू",
+  "href": "/hi/ballestas-islands/",
+  "q": "the ballestas islands paracas peru the ballestas islands बायेस्तास द्वीप पेरू"
+ },
+ {
+  "title": "पाराकास राष्ट्रीय आरक्षित क्षेत्र",
+  "place": "Paracas",
+  "country": "पेरू",
+  "href": "/hi/paracas-national-reserve/",
+  "q": "paracas national reserve paracas peru paracas national reserve पाराकास राष्ट्रीय आरक्षित क्षेत्र पेरू"
+ },
+ {
+  "title": "हुआकाचीना",
+  "place": "Ica",
+  "country": "पेरू",
+  "href": "/hi/huacachina/",
+  "q": "huacachina ica peru huacachina हुआकाचीना पेरू"
+ },
+ {
+  "title": "चाउचिया का कब्रिस्तान",
+  "place": "Nasca",
+  "country": "पेरू",
+  "href": "/hi/chauchilla-cemetery/",
+  "q": "chauchilla cemetery nasca peru chauchilla cemetery चाउचिया का कब्रिस्तान पेरू"
+ },
+ {
+  "title": "अरेकिपा: प्लासा दे आर्मास",
+  "place": "Arequipa",
+  "country": "पेरू",
+  "href": "/hi/arequipa-plaza-de-armas/",
+  "q": "arequipa plaza de armas arequipa peru arequipa: plaza de armas अरेकिपा: प्लासा दे आर्मास पेरू"
+ },
+ {
+  "title": "सांता कैटालिना मठ, अरेकिपा",
+  "place": "Arequipa",
+  "country": "पेरू",
+  "href": "/hi/santa-catalina-monastery/",
+  "q": "santa catalina monastery arequipa arequipa peru santa catalina monastery, arequipa सांता कैटालिना मठ, अरेकिपा पेरू"
+ },
+ {
+  "title": "कोल्का की घाटी",
+  "place": "Colca Canyon",
+  "country": "पेरू",
+  "href": "/hi/colca-canyon/",
+  "q": "colca canyon colca canyon peru colca canyon कोल्का की घाटी पेरू"
+ },
+ {
+  "title": "मूसेओ सांतुआरियोस आंदीनोस",
+  "place": "Arequipa",
+  "country": "पेरू",
+  "href": "/hi/museo-santuarios-andinos/",
+  "q": "museo santuarios andinos arequipa peru museo santuarios andinos मूसेओ सांतुआरियोस आंदीनोस पेरू"
+ },
+ {
+  "title": "उरोस के तैरते द्वीप",
+  "place": "Puno",
+  "country": "पेरू",
+  "href": "/hi/uros-floating-islands/",
+  "q": "the uros floating islands puno peru the uros floating islands उरोस के तैरते द्वीप पेरू"
+ },
+ {
+  "title": "ताकीले द्वीप",
+  "place": "Lake Titicaca",
+  "country": "पेरू",
+  "href": "/hi/taquile-island/",
+  "q": "taquile island lake titicaca peru taquile island ताकीले द्वीप पेरू"
+ },
+ {
+  "title": "सियुस्तानी",
+  "place": "Puno",
+  "country": "पेरू",
+  "href": "/hi/sillustani/",
+  "q": "sillustani puno peru sillustani सियुस्तानी पेरू"
+ },
+ {
+  "title": "चान चान",
+  "place": "Trujillo",
+  "country": "पेरू",
+  "href": "/hi/chan-chan/",
+  "q": "chan chan trujillo peru chan chan चान चान पेरू"
+ },
+ {
+  "title": "हुआकास दे मोचे: हुआका दे ला लूना और हुआका देल सोल",
+  "place": "Trujillo",
+  "country": "पेरू",
+  "href": "/hi/huaca-luna-sol/",
+  "q": "huacas de moche huaca de la luna and huaca del sol trujillo peru huacas de moche: huaca de la luna and huaca del sol हुआकास दे मोचे: हुआका दे ला लूना और हुआका देल सोल पेरू"
+ },
+ {
+  "title": "वाका एल ब्रूहो",
+  "place": "Trujillo",
+  "country": "पेरू",
+  "href": "/hi/huaca-el-brujo/",
+  "q": "huaca el brujo trujillo peru huaca el brujo वाका एल ब्रूहो पेरू"
+ },
+ {
+  "title": "सिपान के शाही मकबरों का संग्रहालय",
+  "place": "Lambayeque",
+  "country": "पेरू",
+  "href": "/hi/tumbas-reales-sipan/",
+  "q": "royal tombs of sipán museum lambayeque peru royal tombs of sipán museum सिपान के शाही मकबरों का संग्रहालय पेरू"
+ },
+ {
+  "title": "वाका राखादा",
+  "place": "Sipán",
+  "country": "पेरू",
+  "href": "/hi/huaca-rajada/",
+  "q": "huaca rajada sipán peru huaca rajada वाका राखादा पेरू"
+ },
+ {
+  "title": "तूकुमे",
+  "place": "Túcume",
+  "country": "पेरू",
+  "href": "/hi/tucume/",
+  "q": "túcume túcume peru túcume तूकुमे पेरू"
+ },
+ {
+  "title": "कुएलाप",
+  "place": "Kuélap",
+  "country": "पेरू",
+  "href": "/hi/kuelap/",
+  "q": "kuélap kuélap peru kuélap कुएलाप पेरू"
+ },
+ {
+  "title": "गोक्टा जलप्रपात",
+  "place": "Gocta",
+  "country": "पेरू",
+  "href": "/hi/gocta-waterfall/",
+  "q": "gocta waterfall gocta peru gocta waterfall गोक्टा जलप्रपात पेरू"
+ },
+ {
+  "title": "काखामार्का",
+  "place": "Cajamarca",
+  "country": "पेरू",
+  "href": "/hi/cajamarca/",
+  "q": "cajamarca cajamarca peru cajamarca काखामार्का पेरू"
+ },
+ {
+  "title": "लागूना 69",
+  "place": "Huaraz",
+  "country": "पेरू",
+  "href": "/hi/laguna-69/",
+  "q": "laguna 69 huaraz peru laguna 69 लागूना 69 पेरू"
+ },
+ {
+  "title": "चाविन दे हुआंतार",
+  "place": "Chavín de Huántar",
+  "country": "पेरू",
+  "href": "/hi/chavin-de-huantar/",
+  "q": "chavín de huántar chavín de huántar peru chavín de huántar चाविन दे हुआंतार पेरू"
+ },
+ {
+  "title": "मानू राष्ट्रीय उद्यान",
+  "place": "Manu",
+  "country": "पेरू",
+  "href": "/hi/manu-national-park/",
+  "q": "manu national park manu peru manu national park मानू राष्ट्रीय उद्यान पेरू"
+ },
+ {
+  "title": "ताम्बोपाता और सान्दोवाल झील",
+  "place": "Puerto Maldonado",
+  "country": "पेरू",
+  "href": "/hi/tambopata-lake-sandoval/",
+  "q": "tambopata and lake sandoval puerto maldonado peru tambopata and lake sandoval ताम्बोपाता और सान्दोवाल झील पेरू"
+ },
+ {
+  "title": "इकितोस",
+  "place": "Iquitos",
+  "country": "पेरू",
+  "href": "/hi/iquitos/",
+  "q": "iquitos iquitos peru iquitos इकितोस पेरू"
  }
 ];

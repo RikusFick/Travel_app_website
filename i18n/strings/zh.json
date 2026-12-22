@@ -44,6 +44,8 @@
  "Read along": "阅读文稿",
  "All {n} stop pins for this guide are marked.": "本导览的全部 {n} 个站点均已在地图上标出。",
  "All {n} stops are marked; some stops share a pin.": "全部 {n} 个站点均已标出；部分站点共用一个标记。",
+ "{marked} of {total} stops are marked. Stops without a pin play when you tap them.": "地图标出了 {total} 个站点中的 {marked} 个。没有图钉的站点可通过点按播放。",
+ "These stops play when you tap them.": "这些站点可通过点按播放。",
  "Free": "免费",
  "This guide is free": "本导览免费",
  "Every recorded stop plays here.": "所有已录制的站点都可在此播放。",

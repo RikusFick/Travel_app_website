@@ -44,6 +44,8 @@
  "Read along": "Ler o texto",
  "All {n} stop pins for this guide are marked.": "As {n} paragens deste guia estão marcadas no mapa.",
  "All {n} stops are marked; some stops share a pin.": "As {n} paragens estão marcadas; algumas partilham um marcador.",
+ "{marked} of {total} stops are marked. Stops without a pin play when you tap them.": "{marked} de {total} paragens estão marcadas. As paragens sem marca reproduzem-se ao tocar.",
+ "These stops play when you tap them.": "Estas paragens reproduzem-se ao tocar.",
  "Free": "Grátis",
  "This guide is free": "Este guia é gratuito",
  "Every recorded stop plays here.": "Todas as paragens gravadas tocam aqui.",

@@ -4717,5 +4717,411 @@ window.EARWISE_ATTRACTIONS = [
   "country": "泰国",
   "href": "/zh/wat-phra-mahathat-nakhon-si-thammarat/",
   "q": "wat phra mahathat woramahawihan nakhon si thammarat nakhon si thammarat thailand wat phra mahathat woramahawihan, nakhon si thammarat 帕玛哈泰寺 泰国"
+ },
+ {
+  "title": "马丘比丘：城堡经典路线",
+  "place": "Machu Picchu",
+  "country": "秘鲁",
+  "href": "/zh/machu-picchu-classic/",
+  "q": "machu picchu the classic citadel route machu picchu peru machu picchu, the classic citadel route 马丘比丘：城堡经典路线 秘鲁"
+ },
+ {
+  "title": "瓦伊纳比丘，马丘比丘上方的山峰",
+  "place": "Machu Picchu",
+  "country": "秘鲁",
+  "href": "/zh/machu-picchu-huayna-picchu/",
+  "q": "huayna picchu the mountain above machu picchu machu picchu peru huayna picchu, the mountain above machu picchu 瓦伊纳比丘，马丘比丘上方的山峰 秘鲁"
+ },
+ {
+  "title": "马丘比丘山",
+  "place": "Machu Picchu",
+  "country": "秘鲁",
+  "href": "/zh/machu-picchu-mountain/",
+  "q": "machu picchu mountain machu picchu peru machu picchu mountain 马丘比丘山 秘鲁"
+ },
+ {
+  "title": "通往马丘比丘的经典印加古道",
+  "place": "Inca Trail",
+  "country": "秘鲁",
+  "href": "/zh/inca-trail/",
+  "q": "the classic inca trail to machu picchu inca trail peru the classic inca trail to machu picchu 通往马丘比丘的经典印加古道 秘鲁"
+ },
+ {
+  "title": "库斯科武器广场",
+  "place": "Cusco",
+  "country": "秘鲁",
+  "href": "/zh/plaza-de-armas/",
+  "q": "plaza de armas cusco cusco peru plaza de armas, cusco 库斯科武器广场 秘鲁"
+ },
+ {
+  "title": "库斯科的科里坎查与圣多明各",
+  "place": "Cusco",
+  "country": "秘鲁",
+  "href": "/zh/qorikancha/",
+  "q": "qorikancha and santo domingo cusco cusco peru qorikancha and santo domingo, cusco 库斯科的科里坎查与圣多明各 秘鲁"
+ },
+ {
+  "title": "库斯科的萨克萨瓦曼",
+  "place": "Cusco",
+  "country": "秘鲁",
+  "href": "/zh/sacsayhuaman/",
+  "q": "sacsayhuamán cusco cusco peru sacsayhuamán, cusco 库斯科的萨克萨瓦曼 秘鲁"
+ },
+ {
+  "title": "库斯科的圣布拉斯",
+  "place": "Cusco",
+  "country": "秘鲁",
+  "href": "/zh/cusco-san-blas/",
+  "q": "san blas cusco cusco peru san blas, cusco 库斯科的圣布拉斯 秘鲁"
+ },
+ {
+  "title": "库斯科：圣弗朗西斯科、圣克拉拉和圣佩德罗",
+  "place": "Cusco",
+  "country": "秘鲁",
+  "href": "/zh/cusco-san-pedro-san-francisco/",
+  "q": "cusco san francisco santa clara and san pedro cusco peru cusco: san francisco, santa clara and san pedro 库斯科：圣弗朗西斯科、圣克拉拉和圣佩德罗 秘鲁"
+ },
+ {
+  "title": "肯科、普卡普卡拉与坦博马查伊",
+  "place": "Cusco",
+  "country": "秘鲁",
+  "href": "/zh/qenqo/",
+  "q": "q'enqo puka pukara and tambomachay cusco peru q'enqo, puka pukara and tambomachay 肯科、普卡普卡拉与坦博马查伊 秘鲁"
+ },
+ {
+  "title": "奥扬泰坦博",
+  "place": "Ollantaytambo",
+  "country": "秘鲁",
+  "href": "/zh/ollantaytambo/",
+  "q": "ollantaytambo ollantaytambo peru ollantaytambo 奥扬泰坦博 秘鲁"
+ },
+ {
+  "title": "皮萨克",
+  "place": "Pisac",
+  "country": "秘鲁",
+  "href": "/zh/pisac/",
+  "q": "pisac pisac peru pisac 皮萨克 秘鲁"
+ },
+ {
+  "title": "莫拉伊环形梯田",
+  "place": "Sacred Valley",
+  "country": "秘鲁",
+  "href": "/zh/moray/",
+  "q": "moray the circular terraces sacred valley peru moray, the circular terraces 莫拉伊环形梯田 秘鲁"
+ },
+ {
+  "title": "马拉斯盐田",
+  "place": "Maras",
+  "country": "秘鲁",
+  "href": "/zh/maras-salt-pans/",
+  "q": "maras salt pans maras peru maras salt pans 马拉斯盐田 秘鲁"
+ },
+ {
+  "title": "钦切罗",
+  "place": "Chinchero",
+  "country": "秘鲁",
+  "href": "/zh/chinchero/",
+  "q": "chinchero chinchero peru chinchero 钦切罗 秘鲁"
+ },
+ {
+  "title": "安达瓦伊利亚斯",
+  "place": "Andahuaylillas",
+  "country": "秘鲁",
+  "href": "/zh/andahuaylillas/",
+  "q": "andahuaylillas andahuaylillas peru andahuaylillas 安达瓦伊利亚斯 秘鲁"
+ },
+ {
+  "title": "拉克奇",
+  "place": "Raqchi",
+  "country": "秘鲁",
+  "href": "/zh/raqchi/",
+  "q": "raqchi raqchi peru raqchi 拉克奇 秘鲁"
+ },
+ {
+  "title": "彩虹山（维尼昆卡）",
+  "place": "Vinicunca",
+  "country": "秘鲁",
+  "href": "/zh/rainbow-mountain-vinicunca/",
+  "q": "rainbow mountain vinicunca vinicunca peru rainbow mountain (vinicunca) 彩虹山（维尼昆卡） 秘鲁"
+ },
+ {
+  "title": "萨尔坎泰徒步路线",
+  "place": "Salkantay",
+  "country": "秘鲁",
+  "href": "/zh/salkantay-trek/",
+  "q": "salkantay trek salkantay peru salkantay trek 萨尔坎泰徒步路线 秘鲁"
+ },
+ {
+  "title": "乌曼泰湖",
+  "place": "Humantay",
+  "country": "秘鲁",
+  "href": "/zh/humantay-lake/",
+  "q": "humantay lake humantay peru humantay lake 乌曼泰湖 秘鲁"
+ },
+ {
+  "title": "乔克基劳",
+  "place": "Choquequirao",
+  "country": "秘鲁",
+  "href": "/zh/choquequirao/",
+  "q": "choquequirao choquequirao peru choquequirao 乔克基劳 秘鲁"
+ },
+ {
+  "title": "利马主广场",
+  "place": "Lima",
+  "country": "秘鲁",
+  "href": "/zh/lima-plaza-mayor/",
+  "q": "lima's plaza mayor lima peru lima's plaza mayor 利马主广场 秘鲁"
+ },
+ {
+  "title": "利马圣弗朗西斯科修道院",
+  "place": "Lima",
+  "country": "秘鲁",
+  "href": "/zh/lima-san-francisco/",
+  "q": "the convent of san francisco lima lima peru the convent of san francisco, lima 利马圣弗朗西斯科修道院 秘鲁"
+ },
+ {
+  "title": "利马历史中心",
+  "place": "Lima",
+  "country": "秘鲁",
+  "href": "/zh/lima-historic-centre/",
+  "q": "lima historic centre lima peru lima historic centre 利马历史中心 秘鲁"
+ },
+ {
+  "title": "拉尔科博物馆",
+  "place": "Lima",
+  "country": "秘鲁",
+  "href": "/zh/larco/",
+  "q": "the larco museum lima peru the larco museum 拉尔科博物馆 秘鲁"
+ },
+ {
+  "title": "普克利亚纳瓦卡",
+  "place": "Lima",
+  "country": "秘鲁",
+  "href": "/zh/huaca-pucllana/",
+  "q": "huaca pucllana lima peru huaca pucllana 普克利亚纳瓦卡 秘鲁"
+ },
+ {
+  "title": "帕查卡马克",
+  "place": "Pachacamac",
+  "country": "秘鲁",
+  "href": "/zh/pachacamac/",
+  "q": "pachacamac pachacamac peru pachacamac 帕查卡马克 秘鲁"
+ },
+ {
+  "title": "巴兰科",
+  "place": "Lima",
+  "country": "秘鲁",
+  "href": "/zh/barranco/",
+  "q": "barranco lima peru barranco 巴兰科 秘鲁"
+ },
+ {
+  "title": "米拉弗洛雷斯",
+  "place": "Lima",
+  "country": "秘鲁",
+  "href": "/zh/miraflores/",
+  "q": "miraflores lima peru miraflores 米拉弗洛雷斯 秘鲁"
+ },
+ {
+  "title": "秘鲁国家考古、人类学与历史博物馆",
+  "place": "Lima",
+  "country": "秘鲁",
+  "href": "/zh/museo-nacional-arqueologia-lima/",
+  "q": "museo nacional de arqueología antropología e historia del perú lima peru museo nacional de arqueología, antropología e historia del perú 秘鲁国家考古、人类学与历史博物馆 秘鲁"
+ },
+ {
+  "title": "利马艺术博物馆",
+  "place": "Lima",
+  "country": "秘鲁",
+  "href": "/zh/mali/",
+  "q": "museo de arte de lima mali lima peru museo de arte de lima (mali) 利马艺术博物馆 秘鲁"
+ },
+ {
+  "title": "卡拉尔",
+  "place": "Caral",
+  "country": "秘鲁",
+  "href": "/zh/caral/",
+  "q": "caral caral peru caral 卡拉尔 秘鲁"
+ },
+ {
+  "title": "纳斯卡线条",
+  "place": "Nasca",
+  "country": "秘鲁",
+  "href": "/zh/nasca-lines/",
+  "q": "the nasca lines nasca peru the nasca lines 纳斯卡线条 秘鲁"
+ },
+ {
+  "title": "巴列斯塔斯群岛",
+  "place": "Paracas",
+  "country": "秘鲁",
+  "href": "/zh/ballestas-islands/",
+  "q": "the ballestas islands paracas peru the ballestas islands 巴列斯塔斯群岛 秘鲁"
+ },
+ {
+  "title": "帕拉卡斯国家保护区",
+  "place": "Paracas",
+  "country": "秘鲁",
+  "href": "/zh/paracas-national-reserve/",
+  "q": "paracas national reserve paracas peru paracas national reserve 帕拉卡斯国家保护区 秘鲁"
+ },
+ {
+  "title": "瓦卡奇纳",
+  "place": "Ica",
+  "country": "秘鲁",
+  "href": "/zh/huacachina/",
+  "q": "huacachina ica peru huacachina 瓦卡奇纳 秘鲁"
+ },
+ {
+  "title": "乔奇亚墓地",
+  "place": "Nasca",
+  "country": "秘鲁",
+  "href": "/zh/chauchilla-cemetery/",
+  "q": "chauchilla cemetery nasca peru chauchilla cemetery 乔奇亚墓地 秘鲁"
+ },
+ {
+  "title": "阿雷基帕：武器广场",
+  "place": "Arequipa",
+  "country": "秘鲁",
+  "href": "/zh/arequipa-plaza-de-armas/",
+  "q": "arequipa plaza de armas arequipa peru arequipa: plaza de armas 阿雷基帕：武器广场 秘鲁"
+ },
+ {
+  "title": "阿雷基帕的圣卡塔利娜修道院",
+  "place": "Arequipa",
+  "country": "秘鲁",
+  "href": "/zh/santa-catalina-monastery/",
+  "q": "santa catalina monastery arequipa arequipa peru santa catalina monastery, arequipa 阿雷基帕的圣卡塔利娜修道院 秘鲁"
+ },
+ {
+  "title": "科尔卡峡谷",
+  "place": "Colca Canyon",
+  "country": "秘鲁",
+  "href": "/zh/colca-canyon/",
+  "q": "colca canyon colca canyon peru colca canyon 科尔卡峡谷 秘鲁"
+ },
+ {
+  "title": "安第斯圣地博物馆",
+  "place": "Arequipa",
+  "country": "秘鲁",
+  "href": "/zh/museo-santuarios-andinos/",
+  "q": "museo santuarios andinos arequipa peru museo santuarios andinos 安第斯圣地博物馆 秘鲁"
+ },
+ {
+  "title": "乌罗斯浮岛",
+  "place": "Puno",
+  "country": "秘鲁",
+  "href": "/zh/uros-floating-islands/",
+  "q": "the uros floating islands puno peru the uros floating islands 乌罗斯浮岛 秘鲁"
+ },
+ {
+  "title": "塔基莱岛",
+  "place": "Lake Titicaca",
+  "country": "秘鲁",
+  "href": "/zh/taquile-island/",
+  "q": "taquile island lake titicaca peru taquile island 塔基莱岛 秘鲁"
+ },
+ {
+  "title": "锡尤斯塔尼",
+  "place": "Puno",
+  "country": "秘鲁",
+  "href": "/zh/sillustani/",
+  "q": "sillustani puno peru sillustani 锡尤斯塔尼 秘鲁"
+ },
+ {
+  "title": "昌昌",
+  "place": "Trujillo",
+  "country": "秘鲁",
+  "href": "/zh/chan-chan/",
+  "q": "chan chan trujillo peru chan chan 昌昌 秘鲁"
+ },
+ {
+  "title": "莫切瓦卡：月亮瓦卡与太阳瓦卡",
+  "place": "Trujillo",
+  "country": "秘鲁",
+  "href": "/zh/huaca-luna-sol/",
+  "q": "huacas de moche huaca de la luna and huaca del sol trujillo peru huacas de moche: huaca de la luna and huaca del sol 莫切瓦卡：月亮瓦卡与太阳瓦卡 秘鲁"
+ },
+ {
+  "title": "瓦卡埃尔布鲁霍",
+  "place": "Trujillo",
+  "country": "秘鲁",
+  "href": "/zh/huaca-el-brujo/",
+  "q": "huaca el brujo trujillo peru huaca el brujo 瓦卡埃尔布鲁霍 秘鲁"
+ },
+ {
+  "title": "西潘王陵博物馆",
+  "place": "Lambayeque",
+  "country": "秘鲁",
+  "href": "/zh/tumbas-reales-sipan/",
+  "q": "royal tombs of sipán museum lambayeque peru royal tombs of sipán museum 西潘王陵博物馆 秘鲁"
+ },
+ {
+  "title": "瓦卡拉哈达",
+  "place": "Sipán",
+  "country": "秘鲁",
+  "href": "/zh/huaca-rajada/",
+  "q": "huaca rajada sipán peru huaca rajada 瓦卡拉哈达 秘鲁"
+ },
+ {
+  "title": "图库梅",
+  "place": "Túcume",
+  "country": "秘鲁",
+  "href": "/zh/tucume/",
+  "q": "túcume túcume peru túcume 图库梅 秘鲁"
+ },
+ {
+  "title": "库埃拉普",
+  "place": "Kuélap",
+  "country": "秘鲁",
+  "href": "/zh/kuelap/",
+  "q": "kuélap kuélap peru kuélap 库埃拉普 秘鲁"
+ },
+ {
+  "title": "戈克塔瀑布",
+  "place": "Gocta",
+  "country": "秘鲁",
+  "href": "/zh/gocta-waterfall/",
+  "q": "gocta waterfall gocta peru gocta waterfall 戈克塔瀑布 秘鲁"
+ },
+ {
+  "title": "卡哈马卡",
+  "place": "Cajamarca",
+  "country": "秘鲁",
+  "href": "/zh/cajamarca/",
+  "q": "cajamarca cajamarca peru cajamarca 卡哈马卡 秘鲁"
+ },
+ {
+  "title": "69号湖",
+  "place": "Huaraz",
+  "country": "秘鲁",
+  "href": "/zh/laguna-69/",
+  "q": "laguna 69 huaraz peru laguna 69 69号湖 秘鲁"
+ },
+ {
+  "title": "查文德万塔尔",
+  "place": "Chavín de Huántar",
+  "country": "秘鲁",
+  "href": "/zh/chavin-de-huantar/",
+  "q": "chavín de huántar chavín de huántar peru chavín de huántar 查文德万塔尔 秘鲁"
+ },
+ {
+  "title": "马努国家公园",
+  "place": "Manu",
+  "country": "秘鲁",
+  "href": "/zh/manu-national-park/",
+  "q": "manu national park manu peru manu national park 马努国家公园 秘鲁"
+ },
+ {
+  "title": "坦博帕塔和桑多瓦尔湖",
+  "place": "Puerto Maldonado",
+  "country": "秘鲁",
+  "href": "/zh/tambopata-lake-sandoval/",
+  "q": "tambopata and lake sandoval puerto maldonado peru tambopata and lake sandoval 坦博帕塔和桑多瓦尔湖 秘鲁"
+ },
+ {
+  "title": "伊基托斯",
+  "place": "Iquitos",
+  "country": "秘鲁",
+  "href": "/zh/iquitos/",
+  "q": "iquitos iquitos peru iquitos 伊基托斯 秘鲁"
  }
 ];

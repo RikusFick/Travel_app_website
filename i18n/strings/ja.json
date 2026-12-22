@@ -44,6 +44,8 @@
  "Read along": "スクリプトを読む",
  "All {n} stop pins for this guide are marked.": "このガイドの全{n}スポットを地図に表示しています。",
  "All {n} stops are marked; some stops share a pin.": "全{n}スポットを表示しています。一部は同じピンです。",
+ "{marked} of {total} stops are marked. Stops without a pin play when you tap them.": "{total}か所のうち{marked}か所が地図に表示されています。ピンのない停留所はタップして再生します。",
+ "These stops play when you tap them.": "これらの停留所はタップして再生します。",
  "Free": "無料",
  "This guide is free": "このガイドは無料です",
  "Every recorded stop plays here.": "収録済みのスポットはすべてここで再生できます。",
