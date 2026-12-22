@@ -860,6 +860,41 @@
         "wat-rong-suea-ten-blue-temple",
         "baan-dam-museum"
       ]
+    },
+    {
+      "id": "ayutthaya",
+      "href": "/tips/ayutthaya/",
+      "title": "A day in Ayutthaya and Bang Pa-In",
+      "teaser": "The ruined temples of the old island capital, from Wat Mahathat and the palace grounds to Wat Chaiwatthanaram, then the riverside halls of Bang Pa-In.",
+      "country": "Thailand",
+      "image": "/img/guides/ayutthaya-wat-phra-si-sanphet.jpg",
+      "imageAlt": "The three great chedis of Wat Phra Si Sanphet on the old royal palace grounds in Ayutthaya",
+      "guides": [
+        "ayutthaya-wat-mahathat",
+        "ayutthaya-wat-phra-si-sanphet",
+        "ayutthaya-wat-chaiwatthanaram",
+        "ayutthaya-wat-yai-chai-mongkhon",
+        "ayutthaya-wat-ratchaburana-wat-phra-ram",
+        "bang-pa-in-palace"
+      ]
+    },
+    {
+      "id": "phuket-krabi",
+      "href": "/tips/phuket-krabi/",
+      "title": "Phuket, Phang Nga Bay and Krabi",
+      "teaser": "Phuket Old Town and the Big Buddha, Wat Chalong, Phang Nga Bay and James Bond Island, Maya Bay on Phi Phi Leh, then Railay and the Tiger Cave Temple in Krabi.",
+      "country": "Thailand",
+      "image": "/img/guides/maya-bay-phi-phi-leh.jpg",
+      "imageAlt": "A long-tail boat in the turquoise water of Maya Bay, between limestone cliffs on Phi Phi Leh",
+      "guides": [
+        "phuket-old-town-walk",
+        "big-buddha-phuket",
+        "wat-chalong",
+        "phang-nga-bay-james-bond-island",
+        "maya-bay-phi-phi-leh",
+        "railay-phra-nang-walk",
+        "tiger-cave-temple-krabi"
+      ]
     }
   ]
 }
