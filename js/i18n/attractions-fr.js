@@ -4717,5 +4717,411 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Thaïlande",
   "href": "/fr/wat-phra-mahathat-nakhon-si-thammarat/",
   "q": "wat phra mahathat woramahawihan nakhon si thammarat nakhon si thammarat thailand wat phra mahathat woramahawihan, nakhon si thammarat wat phra mahathat woramahawihan thaïlande"
+ },
+ {
+  "title": "Machu Picchu, le parcours classique de la citadelle",
+  "place": "Machu Picchu",
+  "country": "Pérou",
+  "href": "/fr/machu-picchu-classic/",
+  "q": "machu picchu the classic citadel route machu picchu peru machu picchu, the classic citadel route machu picchu, le parcours classique de la citadelle pérou"
+ },
+ {
+  "title": "Huayna Picchu, la montagne au-dessus de Machu Picchu",
+  "place": "Machu Picchu",
+  "country": "Pérou",
+  "href": "/fr/machu-picchu-huayna-picchu/",
+  "q": "huayna picchu the mountain above machu picchu machu picchu peru huayna picchu, the mountain above machu picchu huayna picchu, la montagne au-dessus de machu picchu pérou"
+ },
+ {
+  "title": "La montagne du Machu Picchu",
+  "place": "Machu Picchu",
+  "country": "Pérou",
+  "href": "/fr/machu-picchu-mountain/",
+  "q": "machu picchu mountain machu picchu peru machu picchu mountain la montagne du machu picchu pérou"
+ },
+ {
+  "title": "Le chemin de l’Inca classique vers le Machu Picchu",
+  "place": "Inca Trail",
+  "country": "Pérou",
+  "href": "/fr/inca-trail/",
+  "q": "the classic inca trail to machu picchu inca trail peru the classic inca trail to machu picchu le chemin de l’inca classique vers le machu picchu pérou"
+ },
+ {
+  "title": "Place d’Armes de Cusco",
+  "place": "Cusco",
+  "country": "Pérou",
+  "href": "/fr/plaza-de-armas/",
+  "q": "plaza de armas cusco cusco peru plaza de armas, cusco place d’armes de cusco pérou"
+ },
+ {
+  "title": "Qorikancha et Santo Domingo, Cusco",
+  "place": "Cusco",
+  "country": "Pérou",
+  "href": "/fr/qorikancha/",
+  "q": "qorikancha and santo domingo cusco cusco peru qorikancha and santo domingo, cusco qorikancha et santo domingo, cusco pérou"
+ },
+ {
+  "title": "Sacsayhuamán, Cusco",
+  "place": "Cusco",
+  "country": "Pérou",
+  "href": "/fr/sacsayhuaman/",
+  "q": "sacsayhuamán cusco cusco peru sacsayhuamán, cusco sacsayhuamán, cusco pérou"
+ },
+ {
+  "title": "San Blas, Cusco",
+  "place": "Cusco",
+  "country": "Pérou",
+  "href": "/fr/cusco-san-blas/",
+  "q": "san blas cusco cusco peru san blas, cusco san blas, cusco pérou"
+ },
+ {
+  "title": "Cusco : San Francisco, Santa Clara et San Pedro",
+  "place": "Cusco",
+  "country": "Pérou",
+  "href": "/fr/cusco-san-pedro-san-francisco/",
+  "q": "cusco san francisco santa clara and san pedro cusco peru cusco: san francisco, santa clara and san pedro cusco : san francisco, santa clara et san pedro pérou"
+ },
+ {
+  "title": "Q'enqo, Puka Pukara et Tambomachay",
+  "place": "Cusco",
+  "country": "Pérou",
+  "href": "/fr/qenqo/",
+  "q": "q'enqo puka pukara and tambomachay cusco peru q'enqo, puka pukara and tambomachay q'enqo, puka pukara et tambomachay pérou"
+ },
+ {
+  "title": "Ollantaytambo",
+  "place": "Ollantaytambo",
+  "country": "Pérou",
+  "href": "/fr/ollantaytambo/",
+  "q": "ollantaytambo ollantaytambo peru ollantaytambo ollantaytambo pérou"
+ },
+ {
+  "title": "Pisac",
+  "place": "Pisac",
+  "country": "Pérou",
+  "href": "/fr/pisac/",
+  "q": "pisac pisac peru pisac pisac pérou"
+ },
+ {
+  "title": "Moray, les terrasses circulaires",
+  "place": "Sacred Valley",
+  "country": "Pérou",
+  "href": "/fr/moray/",
+  "q": "moray the circular terraces sacred valley peru moray, the circular terraces moray, les terrasses circulaires pérou"
+ },
+ {
+  "title": "Les salines de Maras",
+  "place": "Maras",
+  "country": "Pérou",
+  "href": "/fr/maras-salt-pans/",
+  "q": "maras salt pans maras peru maras salt pans les salines de maras pérou"
+ },
+ {
+  "title": "Chinchero",
+  "place": "Chinchero",
+  "country": "Pérou",
+  "href": "/fr/chinchero/",
+  "q": "chinchero chinchero peru chinchero chinchero pérou"
+ },
+ {
+  "title": "Andahuaylillas",
+  "place": "Andahuaylillas",
+  "country": "Pérou",
+  "href": "/fr/andahuaylillas/",
+  "q": "andahuaylillas andahuaylillas peru andahuaylillas andahuaylillas pérou"
+ },
+ {
+  "title": "Raqchi",
+  "place": "Raqchi",
+  "country": "Pérou",
+  "href": "/fr/raqchi/",
+  "q": "raqchi raqchi peru raqchi raqchi pérou"
+ },
+ {
+  "title": "Montagne arc-en-ciel (Vinicunca)",
+  "place": "Vinicunca",
+  "country": "Pérou",
+  "href": "/fr/rainbow-mountain-vinicunca/",
+  "q": "rainbow mountain vinicunca vinicunca peru rainbow mountain (vinicunca) montagne arc-en-ciel (vinicunca) pérou"
+ },
+ {
+  "title": "Randonnée du Salkantay",
+  "place": "Salkantay",
+  "country": "Pérou",
+  "href": "/fr/salkantay-trek/",
+  "q": "salkantay trek salkantay peru salkantay trek randonnée du salkantay pérou"
+ },
+ {
+  "title": "Le lac Humantay",
+  "place": "Humantay",
+  "country": "Pérou",
+  "href": "/fr/humantay-lake/",
+  "q": "humantay lake humantay peru humantay lake le lac humantay pérou"
+ },
+ {
+  "title": "Choquequirao",
+  "place": "Choquequirao",
+  "country": "Pérou",
+  "href": "/fr/choquequirao/",
+  "q": "choquequirao choquequirao peru choquequirao choquequirao pérou"
+ },
+ {
+  "title": "La Plaza Mayor de Lima",
+  "place": "Lima",
+  "country": "Pérou",
+  "href": "/fr/lima-plaza-mayor/",
+  "q": "lima's plaza mayor lima peru lima's plaza mayor la plaza mayor de lima pérou"
+ },
+ {
+  "title": "Le couvent de San Francisco, à Lima",
+  "place": "Lima",
+  "country": "Pérou",
+  "href": "/fr/lima-san-francisco/",
+  "q": "the convent of san francisco lima lima peru the convent of san francisco, lima le couvent de san francisco, à lima pérou"
+ },
+ {
+  "title": "Centre historique de Lima",
+  "place": "Lima",
+  "country": "Pérou",
+  "href": "/fr/lima-historic-centre/",
+  "q": "lima historic centre lima peru lima historic centre centre historique de lima pérou"
+ },
+ {
+  "title": "Le musée Larco",
+  "place": "Lima",
+  "country": "Pérou",
+  "href": "/fr/larco/",
+  "q": "the larco museum lima peru the larco museum le musée larco pérou"
+ },
+ {
+  "title": "Huaca Pucllana",
+  "place": "Lima",
+  "country": "Pérou",
+  "href": "/fr/huaca-pucllana/",
+  "q": "huaca pucllana lima peru huaca pucllana huaca pucllana pérou"
+ },
+ {
+  "title": "Pachacamac",
+  "place": "Pachacamac",
+  "country": "Pérou",
+  "href": "/fr/pachacamac/",
+  "q": "pachacamac pachacamac peru pachacamac pachacamac pérou"
+ },
+ {
+  "title": "Barranco",
+  "place": "Lima",
+  "country": "Pérou",
+  "href": "/fr/barranco/",
+  "q": "barranco lima peru barranco barranco pérou"
+ },
+ {
+  "title": "Miraflores",
+  "place": "Lima",
+  "country": "Pérou",
+  "href": "/fr/miraflores/",
+  "q": "miraflores lima peru miraflores miraflores pérou"
+ },
+ {
+  "title": "Musée national d’archéologie, d’anthropologie et d’histoire du Pérou",
+  "place": "Lima",
+  "country": "Pérou",
+  "href": "/fr/museo-nacional-arqueologia-lima/",
+  "q": "museo nacional de arqueología antropología e historia del perú lima peru museo nacional de arqueología, antropología e historia del perú musée national d’archéologie, d’anthropologie et d’histoire du pérou pérou"
+ },
+ {
+  "title": "Musée d’art de Lima, MALI",
+  "place": "Lima",
+  "country": "Pérou",
+  "href": "/fr/mali/",
+  "q": "museo de arte de lima mali lima peru museo de arte de lima (mali) musée d’art de lima, mali pérou"
+ },
+ {
+  "title": "Caral",
+  "place": "Caral",
+  "country": "Pérou",
+  "href": "/fr/caral/",
+  "q": "caral caral peru caral caral pérou"
+ },
+ {
+  "title": "Les lignes de Nasca",
+  "place": "Nasca",
+  "country": "Pérou",
+  "href": "/fr/nasca-lines/",
+  "q": "the nasca lines nasca peru the nasca lines les lignes de nasca pérou"
+ },
+ {
+  "title": "Les îles Ballestas",
+  "place": "Paracas",
+  "country": "Pérou",
+  "href": "/fr/ballestas-islands/",
+  "q": "the ballestas islands paracas peru the ballestas islands les îles ballestas pérou"
+ },
+ {
+  "title": "Réserve nationale de Paracas",
+  "place": "Paracas",
+  "country": "Pérou",
+  "href": "/fr/paracas-national-reserve/",
+  "q": "paracas national reserve paracas peru paracas national reserve réserve nationale de paracas pérou"
+ },
+ {
+  "title": "Huacachina",
+  "place": "Ica",
+  "country": "Pérou",
+  "href": "/fr/huacachina/",
+  "q": "huacachina ica peru huacachina huacachina pérou"
+ },
+ {
+  "title": "Cimetière de Chauchilla",
+  "place": "Nasca",
+  "country": "Pérou",
+  "href": "/fr/chauchilla-cemetery/",
+  "q": "chauchilla cemetery nasca peru chauchilla cemetery cimetière de chauchilla pérou"
+ },
+ {
+  "title": "Arequipa : Plaza de Armas",
+  "place": "Arequipa",
+  "country": "Pérou",
+  "href": "/fr/arequipa-plaza-de-armas/",
+  "q": "arequipa plaza de armas arequipa peru arequipa: plaza de armas arequipa : plaza de armas pérou"
+ },
+ {
+  "title": "Monastère Santa Catalina, Arequipa",
+  "place": "Arequipa",
+  "country": "Pérou",
+  "href": "/fr/santa-catalina-monastery/",
+  "q": "santa catalina monastery arequipa arequipa peru santa catalina monastery, arequipa monastère santa catalina, arequipa pérou"
+ },
+ {
+  "title": "Canyon du Colca",
+  "place": "Colca Canyon",
+  "country": "Pérou",
+  "href": "/fr/colca-canyon/",
+  "q": "colca canyon colca canyon peru colca canyon canyon du colca pérou"
+ },
+ {
+  "title": "Museo Santuarios Andinos",
+  "place": "Arequipa",
+  "country": "Pérou",
+  "href": "/fr/museo-santuarios-andinos/",
+  "q": "museo santuarios andinos arequipa peru museo santuarios andinos museo santuarios andinos pérou"
+ },
+ {
+  "title": "Les îles flottantes des Uros",
+  "place": "Puno",
+  "country": "Pérou",
+  "href": "/fr/uros-floating-islands/",
+  "q": "the uros floating islands puno peru the uros floating islands les îles flottantes des uros pérou"
+ },
+ {
+  "title": "Île de Taquile",
+  "place": "Lake Titicaca",
+  "country": "Pérou",
+  "href": "/fr/taquile-island/",
+  "q": "taquile island lake titicaca peru taquile island île de taquile pérou"
+ },
+ {
+  "title": "Sillustani",
+  "place": "Puno",
+  "country": "Pérou",
+  "href": "/fr/sillustani/",
+  "q": "sillustani puno peru sillustani sillustani pérou"
+ },
+ {
+  "title": "Chan Chan",
+  "place": "Trujillo",
+  "country": "Pérou",
+  "href": "/fr/chan-chan/",
+  "q": "chan chan trujillo peru chan chan chan chan pérou"
+ },
+ {
+  "title": "Huacas de Moche : Huaca de la Luna et Huaca del Sol",
+  "place": "Trujillo",
+  "country": "Pérou",
+  "href": "/fr/huaca-luna-sol/",
+  "q": "huacas de moche huaca de la luna and huaca del sol trujillo peru huacas de moche: huaca de la luna and huaca del sol huacas de moche : huaca de la luna et huaca del sol pérou"
+ },
+ {
+  "title": "Huaca El Brujo",
+  "place": "Trujillo",
+  "country": "Pérou",
+  "href": "/fr/huaca-el-brujo/",
+  "q": "huaca el brujo trujillo peru huaca el brujo huaca el brujo pérou"
+ },
+ {
+  "title": "Musée des Tombes royales de Sipán",
+  "place": "Lambayeque",
+  "country": "Pérou",
+  "href": "/fr/tumbas-reales-sipan/",
+  "q": "royal tombs of sipán museum lambayeque peru royal tombs of sipán museum musée des tombes royales de sipán pérou"
+ },
+ {
+  "title": "Huaca Rajada",
+  "place": "Sipán",
+  "country": "Pérou",
+  "href": "/fr/huaca-rajada/",
+  "q": "huaca rajada sipán peru huaca rajada huaca rajada pérou"
+ },
+ {
+  "title": "Túcume",
+  "place": "Túcume",
+  "country": "Pérou",
+  "href": "/fr/tucume/",
+  "q": "túcume túcume peru túcume túcume pérou"
+ },
+ {
+  "title": "Kuélap",
+  "place": "Kuélap",
+  "country": "Pérou",
+  "href": "/fr/kuelap/",
+  "q": "kuélap kuélap peru kuélap kuélap pérou"
+ },
+ {
+  "title": "Cascade de Gocta",
+  "place": "Gocta",
+  "country": "Pérou",
+  "href": "/fr/gocta-waterfall/",
+  "q": "gocta waterfall gocta peru gocta waterfall cascade de gocta pérou"
+ },
+ {
+  "title": "Cajamarca",
+  "place": "Cajamarca",
+  "country": "Pérou",
+  "href": "/fr/cajamarca/",
+  "q": "cajamarca cajamarca peru cajamarca cajamarca pérou"
+ },
+ {
+  "title": "Laguna 69",
+  "place": "Huaraz",
+  "country": "Pérou",
+  "href": "/fr/laguna-69/",
+  "q": "laguna 69 huaraz peru laguna 69 laguna 69 pérou"
+ },
+ {
+  "title": "Chavín de Huántar",
+  "place": "Chavín de Huántar",
+  "country": "Pérou",
+  "href": "/fr/chavin-de-huantar/",
+  "q": "chavín de huántar chavín de huántar peru chavín de huántar chavín de huántar pérou"
+ },
+ {
+  "title": "Parc national du Manu",
+  "place": "Manu",
+  "country": "Pérou",
+  "href": "/fr/manu-national-park/",
+  "q": "manu national park manu peru manu national park parc national du manu pérou"
+ },
+ {
+  "title": "Tambopata et le lac Sandoval",
+  "place": "Puerto Maldonado",
+  "country": "Pérou",
+  "href": "/fr/tambopata-lake-sandoval/",
+  "q": "tambopata and lake sandoval puerto maldonado peru tambopata and lake sandoval tambopata et le lac sandoval pérou"
+ },
+ {
+  "title": "Iquitos",
+  "place": "Iquitos",
+  "country": "Pérou",
+  "href": "/fr/iquitos/",
+  "q": "iquitos iquitos peru iquitos iquitos pérou"
  }
 ];

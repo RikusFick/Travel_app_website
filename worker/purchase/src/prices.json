@@ -292,6 +292,16 @@
       "free": false
     },
     {
+      "id": "andahuaylillas",
+      "title": "Andahuaylillas",
+      "country": "peru",
+      "place": "Andahuaylillas",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "ang-thong-marine-park-viewpoint",
       "title": "Ang Thong National Marine Park, the Pha Jun viewpoint and Emerald Lake",
       "country": "thailand",
@@ -377,6 +387,16 @@
       "country": "france",
       "place": "Paris",
       "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "arequipa-plaza-de-armas",
+      "title": "Arequipa: Plaza de Armas",
+      "country": "peru",
+      "place": "Arequipa",
+      "stops": 7,
       "price": 2.99,
       "currency": "EUR",
       "free": false
@@ -602,6 +622,16 @@
       "free": true
     },
     {
+      "id": "ballestas-islands",
+      "title": "The Ballestas Islands",
+      "country": "peru",
+      "place": "Paracas",
+      "stops": 5,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "ban-chiang-national-museum",
       "title": "Ban Chiang National Museum and archaeological site",
       "country": "thailand",
@@ -640,6 +670,16 @@
       "price": 1.99,
       "currency": "EUR",
       "free": false
+    },
+    {
+      "id": "barranco",
+      "title": "Barranco",
+      "country": "peru",
+      "place": "Lima",
+      "stops": 5,
+      "price": 0.0,
+      "currency": "EUR",
+      "free": true
     },
     {
       "id": "basilica-cistern",
@@ -902,6 +942,16 @@
       "free": false
     },
     {
+      "id": "cajamarca",
+      "title": "Cajamarca",
+      "country": "peru",
+      "place": "Cajamarca",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "calanques",
       "title": "Calanques of Marseille",
       "country": "france",
@@ -978,6 +1028,16 @@
       "place": "Capri",
       "stops": 9,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "caral",
+      "title": "Caral",
+      "country": "peru",
+      "place": "Caral",
+      "stops": 6,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -1102,6 +1162,16 @@
       "free": false
     },
     {
+      "id": "chan-chan",
+      "title": "Chan Chan",
+      "country": "peru",
+      "place": "Trujillo",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "chania",
       "title": "Chania old town",
       "country": "greece",
@@ -1162,6 +1232,26 @@
       "free": false
     },
     {
+      "id": "chauchilla-cemetery",
+      "title": "Chauchilla Cemetery",
+      "country": "peru",
+      "place": "Nasca",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "chavin-de-huantar",
+      "title": "Chavín de Huántar",
+      "country": "peru",
+      "place": "Chavín de Huántar",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "chefchaouen",
       "title": "Chefchaouen medina",
       "country": "morocco",
@@ -1212,12 +1302,32 @@
       "free": false
     },
     {
+      "id": "chinchero",
+      "title": "Chinchero",
+      "country": "peru",
+      "place": "Chinchero",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "chongqing-hongyadong",
       "title": "Chongqing: Hongyadong",
       "country": "china",
       "place": "Chongqing",
       "stops": 8,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "choquequirao",
+      "title": "Choquequirao",
+      "country": "peru",
+      "place": "Choquequirao",
+      "stops": 5,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -1277,6 +1387,16 @@
       "country": "portugal",
       "place": "Coimbra",
       "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "colca-canyon",
+      "title": "Colca Canyon",
+      "country": "peru",
+      "place": "Colca Canyon",
+      "stops": 8,
       "price": 2.99,
       "currency": "EUR",
       "free": false
@@ -1400,6 +1520,26 @@
       "price": 0.0,
       "currency": "EUR",
       "free": true
+    },
+    {
+      "id": "cusco-san-blas",
+      "title": "San Blas, Cusco",
+      "country": "peru",
+      "place": "Cusco",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "cusco-san-pedro-san-francisco",
+      "title": "Cusco: San Francisco, Santa Clara and San Pedro",
+      "country": "peru",
+      "place": "Cusco",
+      "stops": 4,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
     },
     {
       "id": "d-day-beaches",
@@ -2132,6 +2272,16 @@
       "free": false
     },
     {
+      "id": "gocta-waterfall",
+      "title": "Gocta Waterfall",
+      "country": "peru",
+      "place": "Gocta",
+      "stops": 3,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "gods-window",
       "title": "God's Window",
       "country": "south-africa",
@@ -2522,6 +2672,56 @@
       "free": false
     },
     {
+      "id": "huaca-el-brujo",
+      "title": "Huaca El Brujo",
+      "country": "peru",
+      "place": "Trujillo",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "huaca-luna-sol",
+      "title": "Huacas de Moche: Huaca de la Luna and Huaca del Sol",
+      "country": "peru",
+      "place": "Trujillo",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "huaca-pucllana",
+      "title": "Huaca Pucllana",
+      "country": "peru",
+      "place": "Lima",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "huaca-rajada",
+      "title": "Huaca Rajada",
+      "country": "peru",
+      "place": "Sipán",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "huacachina",
+      "title": "Huacachina",
+      "country": "peru",
+      "place": "Ica",
+      "stops": 4,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "huanglong",
       "title": "Huanglong Scenic Area",
       "country": "china",
@@ -2548,6 +2748,16 @@
       "place": "Lintong, Xi'an",
       "stops": 6,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "humantay-lake",
+      "title": "Humantay Lake",
+      "country": "peru",
+      "place": "Humantay",
+      "stops": 4,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -2592,12 +2802,32 @@
       "free": false
     },
     {
+      "id": "inca-trail",
+      "title": "The Classic Inca Trail to Machu Picchu",
+      "country": "peru",
+      "place": "Inca Trail",
+      "stops": 9,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "invalides",
       "title": "Les Invalides & Musée de l'Armée",
       "country": "france",
       "place": "Paris",
       "stops": 10,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "iquitos",
+      "title": "Iquitos",
+      "country": "peru",
+      "place": "Iquitos",
+      "stops": 6,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -3052,6 +3282,16 @@
       "free": false
     },
     {
+      "id": "kuelap",
+      "title": "Kuélap",
+      "country": "peru",
+      "place": "Kuélap",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "kumano-kodo",
       "title": "Kumano Kodo and the Three Grand Shrines",
       "country": "japan",
@@ -3082,6 +3322,16 @@
       "free": true
     },
     {
+      "id": "laguna-69",
+      "title": "Laguna 69",
+      "country": "peru",
+      "place": "Huaraz",
+      "stops": 4,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "lake-como",
       "title": "Lake Como",
       "country": "italy",
@@ -3098,6 +3348,16 @@
       "place": "Beijing",
       "stops": 8,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "larco",
+      "title": "The Larco Museum",
+      "country": "peru",
+      "place": "Lima",
+      "stops": 9,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -3168,6 +3428,36 @@
       "place": "Lijiang, Yunnan",
       "stops": 8,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "lima-historic-centre",
+      "title": "Lima Historic Centre",
+      "country": "peru",
+      "place": "Lima",
+      "stops": 9,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "lima-plaza-mayor",
+      "title": "Lima's Plaza Mayor",
+      "country": "peru",
+      "place": "Lima",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "lima-san-francisco",
+      "title": "The Convent of San Francisco, Lima",
+      "country": "peru",
+      "place": "Lima",
+      "stops": 8,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -3352,6 +3642,36 @@
       "free": false
     },
     {
+      "id": "machu-picchu-classic",
+      "title": "Machu Picchu, the classic citadel route",
+      "country": "peru",
+      "place": "Machu Picchu",
+      "stops": 10,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "machu-picchu-huayna-picchu",
+      "title": "Huayna Picchu, the mountain above Machu Picchu",
+      "country": "peru",
+      "place": "Machu Picchu",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "machu-picchu-mountain",
+      "title": "Machu Picchu Mountain",
+      "country": "peru",
+      "place": "Machu Picchu",
+      "stops": 5,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "madaba",
       "title": "Madaba",
       "country": "jordan",
@@ -3412,12 +3732,42 @@
       "free": false
     },
     {
+      "id": "mali",
+      "title": "Museo de Arte de Lima (MALI)",
+      "country": "peru",
+      "place": "Lima",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "manu-national-park",
+      "title": "Manu National Park",
+      "country": "peru",
+      "place": "Manu",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "mapungubwe",
       "title": "Mapungubwe",
       "country": "south-africa",
       "place": "Limpopo",
       "stops": 5,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "maras-salt-pans",
+      "title": "Maras Salt Pans",
+      "country": "peru",
+      "place": "Maras",
+      "stops": 6,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -3702,6 +4052,16 @@
       "free": false
     },
     {
+      "id": "miraflores",
+      "title": "Miraflores",
+      "country": "peru",
+      "place": "Lima",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "mirogoj-cemetery",
       "title": "Mirogoj Cemetery",
       "country": "croatia",
@@ -3768,6 +4128,16 @@
       "place": "Sintra",
       "stops": 7,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "moray",
+      "title": "Moray, the circular terraces",
+      "country": "peru",
+      "place": "Sacred Valley",
+      "stops": 6,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -3922,6 +4292,26 @@
       "free": false
     },
     {
+      "id": "museo-nacional-arqueologia-lima",
+      "title": "Museo Nacional de Arqueología, Antropología e Historia del Perú",
+      "country": "peru",
+      "place": "Lima",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "museo-santuarios-andinos",
+      "title": "Museo Santuarios Andinos",
+      "country": "peru",
+      "place": "Arequipa",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "museum-islamic-art",
       "title": "Museum of Islamic Art, Cairo",
       "country": "egypt",
@@ -4018,6 +4408,16 @@
       "place": "Nara",
       "stops": 5,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "nasca-lines",
+      "title": "The Nasca Lines",
+      "country": "peru",
+      "place": "Nasca",
+      "stops": 4,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -4137,6 +4537,16 @@
       "country": "china",
       "place": "Beijing",
       "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "ollantaytambo",
+      "title": "Ollantaytambo",
+      "country": "peru",
+      "place": "Ollantaytambo",
+      "stops": 6,
       "price": 2.99,
       "currency": "EUR",
       "free": false
@@ -4262,6 +4672,16 @@
       "free": false
     },
     {
+      "id": "pachacamac",
+      "title": "Pachacamac",
+      "country": "peru",
+      "place": "Pachacamac",
+      "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "paklenica",
       "title": "Paklenica National Park",
       "country": "croatia",
@@ -4337,6 +4757,16 @@
       "country": "france",
       "place": "Paris",
       "stops": 8,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "paracas-national-reserve",
+      "title": "Paracas National Reserve",
+      "country": "peru",
+      "place": "Paracas",
+      "stops": 4,
       "price": 2.99,
       "currency": "EUR",
       "free": false
@@ -4682,6 +5112,26 @@
       "free": false
     },
     {
+      "id": "pisac",
+      "title": "Pisac",
+      "country": "peru",
+      "place": "Pisac",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "plaza-de-armas",
+      "title": "Plaza de Armas, Cusco",
+      "country": "peru",
+      "place": "Cusco",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "plaza-espana-seville",
       "title": "Plaza de España",
       "country": "spain",
@@ -4852,6 +5302,26 @@
       "free": false
     },
     {
+      "id": "qenqo",
+      "title": "Q'enqo, Puka Pukara and Tambomachay",
+      "country": "peru",
+      "place": "Cusco",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "qorikancha",
+      "title": "Qorikancha and Santo Domingo, Cusco",
+      "country": "peru",
+      "place": "Cusco",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "quai-branly",
       "title": "Musée du quai Branly",
       "country": "france",
@@ -4882,11 +5352,31 @@
       "free": true
     },
     {
+      "id": "rainbow-mountain-vinicunca",
+      "title": "Rainbow Mountain (Vinicunca)",
+      "country": "peru",
+      "place": "Vinicunca",
+      "stops": 5,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "ramesseum",
       "title": "Ramesseum (Mortuary Temple of Ramesses II)",
       "country": "egypt",
       "place": "Luxor",
       "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "raqchi",
+      "title": "Raqchi",
+      "country": "peru",
+      "place": "Raqchi",
+      "stops": 6,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -5292,6 +5782,16 @@
       "free": false
     },
     {
+      "id": "sacsayhuaman",
+      "title": "Sacsayhuamán, Cusco",
+      "country": "peru",
+      "place": "Cusco",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "sagrada-familia",
       "title": "Sagrada Família",
       "country": "spain",
@@ -5352,6 +5852,16 @@
       "free": false
     },
     {
+      "id": "salkantay-trek",
+      "title": "Salkantay Trek",
+      "country": "peru",
+      "place": "Salkantay",
+      "stops": 4,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "salona",
       "title": "Salona (Solin)",
       "country": "croatia",
@@ -5378,6 +5888,16 @@
       "place": "Pattaya",
       "stops": 7,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "santa-catalina-monastery",
+      "title": "Santa Catalina Monastery, Arequipa",
+      "country": "peru",
+      "place": "Arequipa",
+      "stops": 6,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -5627,6 +6147,16 @@
       "country": "italy",
       "place": "Siena",
       "stops": 11,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "sillustani",
+      "title": "Sillustani",
+      "country": "peru",
+      "place": "Puno",
+      "stops": 5,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -5972,11 +6502,31 @@
       "free": false
     },
     {
+      "id": "tambopata-lake-sandoval",
+      "title": "Tambopata and Lake Sandoval",
+      "country": "peru",
+      "place": "Puerto Maldonado",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "taormina",
       "title": "Taormina",
       "country": "italy",
       "place": "Taormina",
       "stops": 8,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "taquile-island",
+      "title": "Taquile Island",
+      "country": "peru",
+      "place": "Lake Titicaca",
+      "stops": 4,
       "price": 2.99,
       "currency": "EUR",
       "free": false
@@ -6182,6 +6732,26 @@
       "free": false
     },
     {
+      "id": "tucume",
+      "title": "Túcume",
+      "country": "peru",
+      "place": "Túcume",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "tumbas-reales-sipan",
+      "title": "Royal Tombs of Sipán Museum",
+      "country": "peru",
+      "place": "Lambayeque",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "turpan",
       "title": "Turpan",
       "country": "china",
@@ -6228,6 +6798,16 @@
       "place": "Aswan",
       "stops": 7,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "uros-floating-islands",
+      "title": "The Uros Floating Islands",
+      "country": "peru",
+      "place": "Puno",
+      "stops": 6,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },

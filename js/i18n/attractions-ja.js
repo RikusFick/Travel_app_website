@@ -4717,5 +4717,411 @@ window.EARWISE_ATTRACTIONS = [
   "country": "タイ",
   "href": "/ja/wat-phra-mahathat-nakhon-si-thammarat/",
   "q": "wat phra mahathat woramahawihan nakhon si thammarat nakhon si thammarat thailand wat phra mahathat woramahawihan, nakhon si thammarat ワット・プラマハタート・ウォラマハーウィハーン タイ"
+ },
+ {
+  "title": "マチュピチュ、城塞の定番コース",
+  "place": "Machu Picchu",
+  "country": "ペルー",
+  "href": "/ja/machu-picchu-classic/",
+  "q": "machu picchu the classic citadel route machu picchu peru machu picchu, the classic citadel route マチュピチュ、城塞の定番コース ペルー"
+ },
+ {
+  "title": "マチュピチュを見下ろすワイナピチュ",
+  "place": "Machu Picchu",
+  "country": "ペルー",
+  "href": "/ja/machu-picchu-huayna-picchu/",
+  "q": "huayna picchu the mountain above machu picchu machu picchu peru huayna picchu, the mountain above machu picchu マチュピチュを見下ろすワイナピチュ ペルー"
+ },
+ {
+  "title": "マチュピチュ山",
+  "place": "Machu Picchu",
+  "country": "ペルー",
+  "href": "/ja/machu-picchu-mountain/",
+  "q": "machu picchu mountain machu picchu peru machu picchu mountain マチュピチュ山 ペルー"
+ },
+ {
+  "title": "マチュピチュへのクラシック・インカ・トレイル",
+  "place": "Inca Trail",
+  "country": "ペルー",
+  "href": "/ja/inca-trail/",
+  "q": "the classic inca trail to machu picchu inca trail peru the classic inca trail to machu picchu マチュピチュへのクラシック・インカ・トレイル ペルー"
+ },
+ {
+  "title": "クスコのアルマス広場",
+  "place": "Cusco",
+  "country": "ペルー",
+  "href": "/ja/plaza-de-armas/",
+  "q": "plaza de armas cusco cusco peru plaza de armas, cusco クスコのアルマス広場 ペルー"
+ },
+ {
+  "title": "クスコのコリカンチャとサント・ドミンゴ",
+  "place": "Cusco",
+  "country": "ペルー",
+  "href": "/ja/qorikancha/",
+  "q": "qorikancha and santo domingo cusco cusco peru qorikancha and santo domingo, cusco クスコのコリカンチャとサント・ドミンゴ ペルー"
+ },
+ {
+  "title": "クスコのサクサイワマン",
+  "place": "Cusco",
+  "country": "ペルー",
+  "href": "/ja/sacsayhuaman/",
+  "q": "sacsayhuamán cusco cusco peru sacsayhuamán, cusco クスコのサクサイワマン ペルー"
+ },
+ {
+  "title": "クスコのサン・ブラス",
+  "place": "Cusco",
+  "country": "ペルー",
+  "href": "/ja/cusco-san-blas/",
+  "q": "san blas cusco cusco peru san blas, cusco クスコのサン・ブラス ペルー"
+ },
+ {
+  "title": "クスコ：サン・フランシスコ、サンタ・クララ、サン・ペドロ",
+  "place": "Cusco",
+  "country": "ペルー",
+  "href": "/ja/cusco-san-pedro-san-francisco/",
+  "q": "cusco san francisco santa clara and san pedro cusco peru cusco: san francisco, santa clara and san pedro クスコ：サン・フランシスコ、サンタ・クララ、サン・ペドロ ペルー"
+ },
+ {
+  "title": "ケンコ、プカ・プカラ、タンボマチャイ",
+  "place": "Cusco",
+  "country": "ペルー",
+  "href": "/ja/qenqo/",
+  "q": "q'enqo puka pukara and tambomachay cusco peru q'enqo, puka pukara and tambomachay ケンコ、プカ・プカラ、タンボマチャイ ペルー"
+ },
+ {
+  "title": "オリャンタイタンボ",
+  "place": "Ollantaytambo",
+  "country": "ペルー",
+  "href": "/ja/ollantaytambo/",
+  "q": "ollantaytambo ollantaytambo peru ollantaytambo オリャンタイタンボ ペルー"
+ },
+ {
+  "title": "ピサック",
+  "place": "Pisac",
+  "country": "ペルー",
+  "href": "/ja/pisac/",
+  "q": "pisac pisac peru pisac ピサック ペルー"
+ },
+ {
+  "title": "モライの円形段々畑",
+  "place": "Sacred Valley",
+  "country": "ペルー",
+  "href": "/ja/moray/",
+  "q": "moray the circular terraces sacred valley peru moray, the circular terraces モライの円形段々畑 ペルー"
+ },
+ {
+  "title": "マラスの塩田",
+  "place": "Maras",
+  "country": "ペルー",
+  "href": "/ja/maras-salt-pans/",
+  "q": "maras salt pans maras peru maras salt pans マラスの塩田 ペルー"
+ },
+ {
+  "title": "チンチェロ",
+  "place": "Chinchero",
+  "country": "ペルー",
+  "href": "/ja/chinchero/",
+  "q": "chinchero chinchero peru chinchero チンチェロ ペルー"
+ },
+ {
+  "title": "アンダワイリリャス",
+  "place": "Andahuaylillas",
+  "country": "ペルー",
+  "href": "/ja/andahuaylillas/",
+  "q": "andahuaylillas andahuaylillas peru andahuaylillas アンダワイリリャス ペルー"
+ },
+ {
+  "title": "ラクチ",
+  "place": "Raqchi",
+  "country": "ペルー",
+  "href": "/ja/raqchi/",
+  "q": "raqchi raqchi peru raqchi ラクチ ペルー"
+ },
+ {
+  "title": "レインボーマウンテン（ビニクンカ）",
+  "place": "Vinicunca",
+  "country": "ペルー",
+  "href": "/ja/rainbow-mountain-vinicunca/",
+  "q": "rainbow mountain vinicunca vinicunca peru rainbow mountain (vinicunca) レインボーマウンテン（ビニクンカ） ペルー"
+ },
+ {
+  "title": "サルカンタイ・トレック",
+  "place": "Salkantay",
+  "country": "ペルー",
+  "href": "/ja/salkantay-trek/",
+  "q": "salkantay trek salkantay peru salkantay trek サルカンタイ・トレック ペルー"
+ },
+ {
+  "title": "ウマンタイ湖",
+  "place": "Humantay",
+  "country": "ペルー",
+  "href": "/ja/humantay-lake/",
+  "q": "humantay lake humantay peru humantay lake ウマンタイ湖 ペルー"
+ },
+ {
+  "title": "チョケキラオ",
+  "place": "Choquequirao",
+  "country": "ペルー",
+  "href": "/ja/choquequirao/",
+  "q": "choquequirao choquequirao peru choquequirao チョケキラオ ペルー"
+ },
+ {
+  "title": "リマのプラサ・マヨール",
+  "place": "Lima",
+  "country": "ペルー",
+  "href": "/ja/lima-plaza-mayor/",
+  "q": "lima's plaza mayor lima peru lima's plaza mayor リマのプラサ・マヨール ペルー"
+ },
+ {
+  "title": "リマのサン・フランシスコ修道院",
+  "place": "Lima",
+  "country": "ペルー",
+  "href": "/ja/lima-san-francisco/",
+  "q": "the convent of san francisco lima lima peru the convent of san francisco, lima リマのサン・フランシスコ修道院 ペルー"
+ },
+ {
+  "title": "リマ歴史地区",
+  "place": "Lima",
+  "country": "ペルー",
+  "href": "/ja/lima-historic-centre/",
+  "q": "lima historic centre lima peru lima historic centre リマ歴史地区 ペルー"
+ },
+ {
+  "title": "ラルコ博物館",
+  "place": "Lima",
+  "country": "ペルー",
+  "href": "/ja/larco/",
+  "q": "the larco museum lima peru the larco museum ラルコ博物館 ペルー"
+ },
+ {
+  "title": "ワカ・プクリャナ",
+  "place": "Lima",
+  "country": "ペルー",
+  "href": "/ja/huaca-pucllana/",
+  "q": "huaca pucllana lima peru huaca pucllana ワカ・プクリャナ ペルー"
+ },
+ {
+  "title": "パチャカマク",
+  "place": "Pachacamac",
+  "country": "ペルー",
+  "href": "/ja/pachacamac/",
+  "q": "pachacamac pachacamac peru pachacamac パチャカマク ペルー"
+ },
+ {
+  "title": "バランコ",
+  "place": "Lima",
+  "country": "ペルー",
+  "href": "/ja/barranco/",
+  "q": "barranco lima peru barranco バランコ ペルー"
+ },
+ {
+  "title": "ミラフローレス",
+  "place": "Lima",
+  "country": "ペルー",
+  "href": "/ja/miraflores/",
+  "q": "miraflores lima peru miraflores ミラフローレス ペルー"
+ },
+ {
+  "title": "ペルー国立考古学・人類学・歴史博物館",
+  "place": "Lima",
+  "country": "ペルー",
+  "href": "/ja/museo-nacional-arqueologia-lima/",
+  "q": "museo nacional de arqueología antropología e historia del perú lima peru museo nacional de arqueología, antropología e historia del perú ペルー国立考古学・人類学・歴史博物館 ペルー"
+ },
+ {
+  "title": "リマ美術館、マリ",
+  "place": "Lima",
+  "country": "ペルー",
+  "href": "/ja/mali/",
+  "q": "museo de arte de lima mali lima peru museo de arte de lima (mali) リマ美術館、マリ ペルー"
+ },
+ {
+  "title": "カラル",
+  "place": "Caral",
+  "country": "ペルー",
+  "href": "/ja/caral/",
+  "q": "caral caral peru caral カラル ペルー"
+ },
+ {
+  "title": "ナスカの地上絵",
+  "place": "Nasca",
+  "country": "ペルー",
+  "href": "/ja/nasca-lines/",
+  "q": "the nasca lines nasca peru the nasca lines ナスカの地上絵 ペルー"
+ },
+ {
+  "title": "バジェスタス諸島",
+  "place": "Paracas",
+  "country": "ペルー",
+  "href": "/ja/ballestas-islands/",
+  "q": "the ballestas islands paracas peru the ballestas islands バジェスタス諸島 ペルー"
+ },
+ {
+  "title": "パラカス国立保護区",
+  "place": "Paracas",
+  "country": "ペルー",
+  "href": "/ja/paracas-national-reserve/",
+  "q": "paracas national reserve paracas peru paracas national reserve パラカス国立保護区 ペルー"
+ },
+ {
+  "title": "ワカチナ",
+  "place": "Ica",
+  "country": "ペルー",
+  "href": "/ja/huacachina/",
+  "q": "huacachina ica peru huacachina ワカチナ ペルー"
+ },
+ {
+  "title": "チャウチリャ墓地",
+  "place": "Nasca",
+  "country": "ペルー",
+  "href": "/ja/chauchilla-cemetery/",
+  "q": "chauchilla cemetery nasca peru chauchilla cemetery チャウチリャ墓地 ペルー"
+ },
+ {
+  "title": "アレキパ：アルマス広場",
+  "place": "Arequipa",
+  "country": "ペルー",
+  "href": "/ja/arequipa-plaza-de-armas/",
+  "q": "arequipa plaza de armas arequipa peru arequipa: plaza de armas アレキパ：アルマス広場 ペルー"
+ },
+ {
+  "title": "アレキパのサンタ・カタリナ修道院",
+  "place": "Arequipa",
+  "country": "ペルー",
+  "href": "/ja/santa-catalina-monastery/",
+  "q": "santa catalina monastery arequipa arequipa peru santa catalina monastery, arequipa アレキパのサンタ・カタリナ修道院 ペルー"
+ },
+ {
+  "title": "コルカ渓谷",
+  "place": "Colca Canyon",
+  "country": "ペルー",
+  "href": "/ja/colca-canyon/",
+  "q": "colca canyon colca canyon peru colca canyon コルカ渓谷 ペルー"
+ },
+ {
+  "title": "アンデス聖地博物館",
+  "place": "Arequipa",
+  "country": "ペルー",
+  "href": "/ja/museo-santuarios-andinos/",
+  "q": "museo santuarios andinos arequipa peru museo santuarios andinos アンデス聖地博物館 ペルー"
+ },
+ {
+  "title": "ウロスの浮島",
+  "place": "Puno",
+  "country": "ペルー",
+  "href": "/ja/uros-floating-islands/",
+  "q": "the uros floating islands puno peru the uros floating islands ウロスの浮島 ペルー"
+ },
+ {
+  "title": "タキーレ島",
+  "place": "Lake Titicaca",
+  "country": "ペルー",
+  "href": "/ja/taquile-island/",
+  "q": "taquile island lake titicaca peru taquile island タキーレ島 ペルー"
+ },
+ {
+  "title": "シユスタニ",
+  "place": "Puno",
+  "country": "ペルー",
+  "href": "/ja/sillustani/",
+  "q": "sillustani puno peru sillustani シユスタニ ペルー"
+ },
+ {
+  "title": "チャンチャン",
+  "place": "Trujillo",
+  "country": "ペルー",
+  "href": "/ja/chan-chan/",
+  "q": "chan chan trujillo peru chan chan チャンチャン ペルー"
+ },
+ {
+  "title": "ワカス・デ・モチェ：月のワカと太陽のワカ",
+  "place": "Trujillo",
+  "country": "ペルー",
+  "href": "/ja/huaca-luna-sol/",
+  "q": "huacas de moche huaca de la luna and huaca del sol trujillo peru huacas de moche: huaca de la luna and huaca del sol ワカス・デ・モチェ：月のワカと太陽のワカ ペルー"
+ },
+ {
+  "title": "ワカ・エル・ブルホ",
+  "place": "Trujillo",
+  "country": "ペルー",
+  "href": "/ja/huaca-el-brujo/",
+  "q": "huaca el brujo trujillo peru huaca el brujo ワカ・エル・ブルホ ペルー"
+ },
+ {
+  "title": "シパン王墓博物館",
+  "place": "Lambayeque",
+  "country": "ペルー",
+  "href": "/ja/tumbas-reales-sipan/",
+  "q": "royal tombs of sipán museum lambayeque peru royal tombs of sipán museum シパン王墓博物館 ペルー"
+ },
+ {
+  "title": "ワカ・ラハダ",
+  "place": "Sipán",
+  "country": "ペルー",
+  "href": "/ja/huaca-rajada/",
+  "q": "huaca rajada sipán peru huaca rajada ワカ・ラハダ ペルー"
+ },
+ {
+  "title": "トゥクメ",
+  "place": "Túcume",
+  "country": "ペルー",
+  "href": "/ja/tucume/",
+  "q": "túcume túcume peru túcume トゥクメ ペルー"
+ },
+ {
+  "title": "クエラップ",
+  "place": "Kuélap",
+  "country": "ペルー",
+  "href": "/ja/kuelap/",
+  "q": "kuélap kuélap peru kuélap クエラップ ペルー"
+ },
+ {
+  "title": "ゴクタの滝",
+  "place": "Gocta",
+  "country": "ペルー",
+  "href": "/ja/gocta-waterfall/",
+  "q": "gocta waterfall gocta peru gocta waterfall ゴクタの滝 ペルー"
+ },
+ {
+  "title": "カハマルカ",
+  "place": "Cajamarca",
+  "country": "ペルー",
+  "href": "/ja/cajamarca/",
+  "q": "cajamarca cajamarca peru cajamarca カハマルカ ペルー"
+ },
+ {
+  "title": "69湖",
+  "place": "Huaraz",
+  "country": "ペルー",
+  "href": "/ja/laguna-69/",
+  "q": "laguna 69 huaraz peru laguna 69 69湖 ペルー"
+ },
+ {
+  "title": "チャビン・デ・ワンタル",
+  "place": "Chavín de Huántar",
+  "country": "ペルー",
+  "href": "/ja/chavin-de-huantar/",
+  "q": "chavín de huántar chavín de huántar peru chavín de huántar チャビン・デ・ワンタル ペルー"
+ },
+ {
+  "title": "マヌー国立公園",
+  "place": "Manu",
+  "country": "ペルー",
+  "href": "/ja/manu-national-park/",
+  "q": "manu national park manu peru manu national park マヌー国立公園 ペルー"
+ },
+ {
+  "title": "タンボパタとサンドバル湖",
+  "place": "Puerto Maldonado",
+  "country": "ペルー",
+  "href": "/ja/tambopata-lake-sandoval/",
+  "q": "tambopata and lake sandoval puerto maldonado peru tambopata and lake sandoval タンボパタとサンドバル湖 ペルー"
+ },
+ {
+  "title": "イキトス",
+  "place": "Iquitos",
+  "country": "ペルー",
+  "href": "/ja/iquitos/",
+  "q": "iquitos iquitos peru iquitos イキトス ペルー"
  }
 ];

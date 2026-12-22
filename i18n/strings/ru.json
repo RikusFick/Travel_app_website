@@ -44,6 +44,8 @@
  "Read along": "Читать текст",
  "All {n} stop pins for this guide are marked.": "Все остановки этого гида ({n}) отмечены на карте.",
  "All {n} stops are marked; some stops share a pin.": "Все остановки ({n}) отмечены; у некоторых общая метка.",
+ "{marked} of {total} stops are marked. Stops without a pin play when you tap them.": "На карте отмечено {marked} из {total} остановок. Остановки без метки запускаются касанием.",
+ "These stops play when you tap them.": "Эти остановки запускаются касанием.",
  "Free": "Бесплатно",
  "This guide is free": "Этот гид бесплатный",
  "Every recorded stop plays here.": "Все записанные остановки звучат здесь.",

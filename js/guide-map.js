@@ -3,7 +3,14 @@
   if (!el || !window.L) return;
   var pins = [];
   try { pins = JSON.parse(el.getAttribute("data-pins") || "[]"); } catch (e) { pins = []; }
-  if (!pins.length) return;
+  pins = pins.filter(function (pin) {
+    return pin && isFinite(Number(pin.lat)) && isFinite(Number(pin.lon));
+  });
+  if (!pins.length) {
+    var frame = el.closest(".map-frame");
+    if (frame) frame.hidden = true;
+    return;
+  }
 
   var SHARE_METERS = 5;
 
