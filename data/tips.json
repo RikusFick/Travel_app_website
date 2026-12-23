@@ -895,6 +895,38 @@
         "railay-phra-nang-walk",
         "tiger-cave-temple-krabi"
       ]
+    },
+    {
+      "id": "machu-picchu",
+      "href": "/tips/machu-picchu/",
+      "title": "Machu Picchu and the Inca Trail",
+      "teaser": "The classic citadel route, the climbs up Huayna Picchu and Machu Picchu Mountain, and the Classic Inca Trail to the Sun Gate.",
+      "country": "Peru",
+      "image": "/img/guides/machu-picchu-classic.jpg",
+      "imageAlt": "Stone terraces and ruins of the Machu Picchu citadel, with mist on the mountainside",
+      "guides": [
+        "machu-picchu-classic",
+        "machu-picchu-huayna-picchu",
+        "machu-picchu-mountain",
+        "inca-trail"
+      ]
+    },
+    {
+      "id": "cusco",
+      "href": "/tips/cusco/",
+      "title": "Inca stone and colonial squares in Cusco",
+      "teaser": "The Plaza de Armas, Qorikancha under Santo Domingo, the zigzag walls of Sacsayhuamán, San Blas, San Francisco and San Pedro, and Q'enqo with Tambomachay.",
+      "country": "Peru",
+      "image": "/img/guides/plaza-de-armas.jpg",
+      "imageAlt": "The Cathedral of Cusco rising above the Plaza de Armas, with crowds in the square",
+      "guides": [
+        "plaza-de-armas",
+        "qorikancha",
+        "sacsayhuaman",
+        "cusco-san-blas",
+        "cusco-san-pedro-san-francisco",
+        "qenqo"
+      ]
     }
   ]
 }
