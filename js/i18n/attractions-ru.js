@@ -5123,5 +5123,334 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Перу",
   "href": "/ru/iquitos/",
   "q": "iquitos iquitos peru iquitos икитос перу"
+ },
+ {
+  "title": "Сиднейский оперный театр, мыс Беннелонг, Сидней",
+  "place": "Sydney",
+  "country": "Австралия",
+  "href": "/ru/sydney-opera-house/",
+  "q": "sydney opera house bennelong point sydney sydney australia sydney opera house, bennelong point, sydney сиднейский оперный театр, мыс беннелонг, сидней австралия"
+ },
+ {
+  "title": "Мост Харбор-Бридж в Сиднее",
+  "place": "Sydney",
+  "country": "Австралия",
+  "href": "/ru/sydney-harbour-bridge/",
+  "q": "sydney harbour bridge sydney australia sydney harbour bridge мост харбор-бридж в сиднее австралия"
+ },
+ {
+  "title": "Исторический район Рокс, Сидней",
+  "place": "Sydney",
+  "country": "Австралия",
+  "href": "/ru/the-rocks-historic-precinct/",
+  "q": "the rocks historic precinct sydney sydney australia the rocks historic precinct, sydney исторический район рокс, сидней австралия"
+ },
+ {
+  "title": "Королевский ботанический сад Сиднея",
+  "place": "Sydney",
+  "country": "Австралия",
+  "href": "/ru/royal-botanic-garden-sydney/",
+  "q": "royal botanic garden sydney sydney australia royal botanic garden sydney королевский ботанический сад сиднея австралия"
+ },
+ {
+  "title": "Бонди-Бич и прибрежная прогулка до Бронти, Сидней",
+  "place": "Sydney",
+  "country": "Австралия",
+  "href": "/ru/bondi-beach-coastal-walk/",
+  "q": "bondi beach and the coastal walk to bronte sydney sydney australia bondi beach and the coastal walk to bronte, sydney бонди-бич и прибрежная прогулка до бронти, сидней австралия"
+ },
+ {
+  "title": "Художественная галерея Нового Южного Уэльса, Домен, Сидней",
+  "place": "Sydney",
+  "country": "Австралия",
+  "href": "/ru/art-gallery-of-nsw/",
+  "q": "art gallery of new south wales the domain sydney sydney australia art gallery of new south wales, the domain, sydney художественная галерея нового южного уэльса, домен, сидней австралия"
+ },
+ {
+  "title": "Австралийский музей, Сидней",
+  "place": "Sydney",
+  "country": "Австралия",
+  "href": "/ru/australian-museum/",
+  "q": "australian museum sydney sydney australia australian museum, sydney австралийский музей, сидней австралия"
+ },
+ {
+  "title": "Казармы Гайд-парка, улица Маккуори, Сидней",
+  "place": "Sydney",
+  "country": "Австралия",
+  "href": "/ru/hyde-park-barracks/",
+  "q": "hyde park barracks macquarie street sydney sydney australia hyde park barracks, macquarie street, sydney казармы гайд-парка, улица маккуори, сидней австралия"
+ },
+ {
+  "title": "Собор Святой Марии, Колледж-стрит, Сидней",
+  "place": "Sydney",
+  "country": "Австралия",
+  "href": "/ru/st-marys-cathedral-sydney/",
+  "q": "st mary's cathedral college street sydney sydney australia st mary's cathedral, college street, sydney собор святой марии, колледж-стрит, сидней австралия"
+ },
+ {
+  "title": "Остров Кокату, Уариама, Сиднейская гавань",
+  "place": "Sydney",
+  "country": "Австралия",
+  "href": "/ru/cockatoo-island/",
+  "q": "cockatoo island wareamah sydney harbour sydney australia cockatoo island, wareamah, sydney harbour остров кокату, уариама, сиднейская гавань австралия"
+ },
+ {
+  "title": "Старый дом губернатора и парк Парраматта",
+  "place": "Parramatta",
+  "country": "Австралия",
+  "href": "/ru/old-government-house-parramatta/",
+  "q": "old government house and parramatta park parramatta parramatta australia old government house and parramatta park, parramatta старый дом губернатора и парк парраматта австралия"
+ },
+ {
+  "title": "Три Сестры и Эхо-Пойнт, Катумба",
+  "place": "Katoomba",
+  "country": "Австралия",
+  "href": "/ru/three-sisters-echo-point/",
+  "q": "three sisters and echo point katoomba katoomba australia three sisters and echo point, katoomba три сестры и эхо-пойнт, катумба австралия"
+ },
+ {
+  "title": "Вокзал Флиндерс-стрит и площадь Федерации, Мельбурн",
+  "place": "Melbourne",
+  "country": "Австралия",
+  "href": "/ru/flinders-street-station-federation-square/",
+  "q": "flinders street station and federation square melbourne melbourne australia flinders street station and federation square, melbourne вокзал флиндерс-стрит и площадь федерации, мельбурн австралия"
+ },
+ {
+  "title": "Королевский ботанический сад Мельбурна",
+  "place": "Melbourne",
+  "country": "Австралия",
+  "href": "/ru/royal-botanic-gardens-melbourne/",
+  "q": "royal botanic gardens melbourne melbourne australia royal botanic gardens melbourne королевский ботанический сад мельбурна австралия"
+ },
+ {
+  "title": "Национальная галерея Виктории, Мельбурн",
+  "place": "Melbourne",
+  "country": "Австралия",
+  "href": "/ru/national-gallery-of-victoria/",
+  "q": "national gallery of victoria melbourne melbourne australia national gallery of victoria, melbourne национальная галерея виктории, мельбурн австралия"
+ },
+ {
+  "title": "Государственная библиотека Виктории, Мельбурн",
+  "place": "Melbourne",
+  "country": "Австралия",
+  "href": "/ru/state-library-victoria/",
+  "q": "state library victoria melbourne melbourne australia state library victoria, melbourne государственная библиотека виктории, мельбурн австралия"
+ },
+ {
+  "title": "Старая мельбурнская тюрьма",
+  "place": "Melbourne",
+  "country": "Австралия",
+  "href": "/ru/old-melbourne-gaol/",
+  "q": "old melbourne gaol melbourne australia old melbourne gaol старая мельбурнская тюрьма австралия"
+ },
+ {
+  "title": "Королевский выставочный павильон и Карлтонские сады, Мельбурн",
+  "place": "Melbourne",
+  "country": "Австралия",
+  "href": "/ru/royal-exhibition-building-carlton-gardens/",
+  "q": "royal exhibition building and carlton gardens melbourne melbourne australia royal exhibition building and carlton gardens, melbourne королевский выставочный павильон и карлтонские сады, мельбурн австралия"
+ },
+ {
+  "title": "Мемориал Памяти, Мельбурн",
+  "place": "Melbourne",
+  "country": "Австралия",
+  "href": "/ru/shrine-of-remembrance/",
+  "q": "shrine of remembrance melbourne melbourne australia shrine of remembrance, melbourne мемориал памяти, мельбурн австралия"
+ },
+ {
+  "title": "Соверен-Хилл, Балларат",
+  "place": "Ballarat",
+  "country": "Австралия",
+  "href": "/ru/sovereign-hill/",
+  "q": "sovereign hill ballarat ballarat australia sovereign hill, ballarat соверен-хилл, балларат австралия"
+ },
+ {
+  "title": "Двенадцать апостолов и ущелье Лох-Ард",
+  "place": "Great Ocean Road",
+  "country": "Австралия",
+  "href": "/ru/twelve-apostles-loch-ard-gorge/",
+  "q": "twelve apostles and loch ard gorge great ocean road australia twelve apostles and loch ard gorge двенадцать апостолов и ущелье лох-ард австралия"
+ },
+ {
+  "title": "Австралийский военный мемориал, Канберра",
+  "place": "Canberra",
+  "country": "Австралия",
+  "href": "/ru/australian-war-memorial/",
+  "q": "australian war memorial canberra canberra australia australian war memorial, canberra австралийский военный мемориал, канберра австралия"
+ },
+ {
+  "title": "Национальная галерея Австралии, Канберра",
+  "place": "Canberra",
+  "country": "Австралия",
+  "href": "/ru/national-gallery-of-australia/",
+  "q": "national gallery of australia canberra canberra australia national gallery of australia, canberra национальная галерея австралии, канберра австралия"
+ },
+ {
+  "title": "Национальный музей Австралии, Канберра",
+  "place": "Canberra",
+  "country": "Австралия",
+  "href": "/ru/national-museum-of-australia/",
+  "q": "national museum of australia canberra canberra australia national museum of australia, canberra национальный музей австралии, канберра австралия"
+ },
+ {
+  "title": "Здание парламента в Канберре",
+  "place": "Canberra",
+  "country": "Австралия",
+  "href": "/ru/parliament-house-canberra/",
+  "q": "parliament house canberra canberra australia parliament house, canberra здание парламента в канберре австралия"
+ },
+ {
+  "title": "Старое здание парламента, Канберра",
+  "place": "Canberra",
+  "country": "Австралия",
+  "href": "/ru/old-parliament-house/",
+  "q": "old parliament house canberra canberra australia old parliament house, canberra старое здание парламента, канберра австралия"
+ },
+ {
+  "title": "Ратуша Брисбена",
+  "place": "Brisbane",
+  "country": "Австралия",
+  "href": "/ru/brisbane-city-hall/",
+  "q": "brisbane city hall brisbane australia brisbane city hall ратуша брисбена австралия"
+ },
+ {
+  "title": "Квагома: Художественная галерея Квинсленда и Галерея современного искусства",
+  "place": "Brisbane",
+  "country": "Австралия",
+  "href": "/ru/qagoma/",
+  "q": "qagoma queensland art gallery and gallery of modern art brisbane australia qagoma: queensland art gallery and gallery of modern art квагома: художественная галерея квинсленда и галерея современного искусства австралия"
+ },
+ {
+  "title": "Ущелье Моссман, национальный парк Дейнтри",
+  "place": "Daintree",
+  "country": "Австралия",
+  "href": "/ru/mossman-gorge/",
+  "q": "mossman gorge daintree national park daintree australia mossman gorge, daintree national park ущелье моссман, национальный парк дейнтри австралия"
+ },
+ {
+  "title": "Музей и художественная галерея Северной территории, Дарвин",
+  "place": "Darwin",
+  "country": "Австралия",
+  "href": "/ru/magnt/",
+  "q": "museum and art gallery of the northern territory darwin darwin australia museum and art gallery of the northern territory, darwin музей и художественная галерея северной территории, дарвин австралия"
+ },
+ {
+  "title": "Гора Крейдл и озеро Дав",
+  "place": "Cradle Mountain",
+  "country": "Австралия",
+  "href": "/ru/cradle-mountain-dove-lake/",
+  "q": "cradle mountain and dove lake cradle mountain australia cradle mountain and dove lake гора крейдл и озеро дав австралия"
+ },
+ {
+  "title": "Мона, Музей старого и нового искусства, Хобарт",
+  "place": "Hobart",
+  "country": "Австралия",
+  "href": "/ru/mona/",
+  "q": "mona museum of old and new art hobart hobart australia mona, museum of old and new art, hobart мона, музей старого и нового искусства, хобарт австралия"
+ },
+ {
+  "title": "Исторический комплекс Порт-Артур",
+  "place": "Port Arthur",
+  "country": "Австралия",
+  "href": "/ru/port-arthur/",
+  "q": "port arthur historic site port arthur australia port arthur historic site исторический комплекс порт-артур австралия"
+ },
+ {
+  "title": "Саламанка-Плейс и Баттери-Пойнт, Хобарт",
+  "place": "Hobart",
+  "country": "Австралия",
+  "href": "/ru/salamanca-place-battery-point/",
+  "q": "salamanca place and battery point hobart hobart australia salamanca place and battery point, hobart саламанка-плейс и баттери-пойнт, хобарт австралия"
+ },
+ {
+  "title": "Женская фабрика Каскейдс в Хобарте",
+  "place": "Hobart",
+  "country": "Австралия",
+  "href": "/ru/cascades-female-factory/",
+  "q": "cascades female factory hobart hobart australia cascades female factory, hobart женская фабрика каскейдс в хобарте австралия"
+ },
+ {
+  "title": "Ущелье Катаракт в Лонсестоне",
+  "place": "Launceston",
+  "country": "Австралия",
+  "href": "/ru/cataract-gorge/",
+  "q": "cataract gorge launceston launceston australia cataract gorge, launceston ущелье катаракт в лонсестоне австралия"
+ },
+ {
+  "title": "Ричмондский мост и тюрьма, Тасмания",
+  "place": "Richmond",
+  "country": "Австралия",
+  "href": "/ru/richmond-bridge-gaol/",
+  "q": "richmond bridge and gaol tasmania richmond australia richmond bridge and gaol, tasmania ричмондский мост и тюрьма, тасмания австралия"
+ },
+ {
+  "title": "Усадьбы Брикендон и Вулмерс в Лонгфорде",
+  "place": "Longford",
+  "country": "Австралия",
+  "href": "/ru/brickendon-woolmers-estates/",
+  "q": "brickendon and woolmers estates longford longford australia brickendon and woolmers estates, longford усадьбы брикендон и вулмерс в лонгфорде австралия"
+ },
+ {
+  "title": "Смотровая площадка Уайнгласс-Бей, Фрейсине",
+  "place": "Freycinet",
+  "country": "Австралия",
+  "href": "/ru/wineglass-bay-lookout/",
+  "q": "wineglass bay lookout freycinet freycinet australia wineglass bay lookout, freycinet смотровая площадка уайнгласс-бей, фрейсине австралия"
+ },
+ {
+  "title": "Ботанический сад Аделаиды",
+  "place": "Adelaide",
+  "country": "Австралия",
+  "href": "/ru/adelaide-botanic-garden/",
+  "q": "adelaide botanic garden adelaide australia adelaide botanic garden ботанический сад аделаиды австралия"
+ },
+ {
+  "title": "Музей Южной Австралии в Аделаиде",
+  "place": "Adelaide",
+  "country": "Австралия",
+  "href": "/ru/south-australian-museum/",
+  "q": "south australian museum adelaide adelaide australia south australian museum, adelaide музей южной австралии в аделаиде австралия"
+ },
+ {
+  "title": "Пещеры Наракурта",
+  "place": "Naracoorte",
+  "country": "Австралия",
+  "href": "/ru/naracoorte-caves/",
+  "q": "naracoorte caves naracoorte australia naracoorte caves пещеры наракурта австралия"
+ },
+ {
+  "title": "Кингс-парк и Ботанический сад в Перте",
+  "place": "Perth",
+  "country": "Австралия",
+  "href": "/ru/kings-park-botanic-garden/",
+  "q": "kings park and botanic garden perth perth australia kings park and botanic garden, perth кингс-парк и ботанический сад в перте австралия"
+ },
+ {
+  "title": "Фримантлская тюрьма",
+  "place": "Fremantle",
+  "country": "Австралия",
+  "href": "/ru/fremantle-prison/",
+  "q": "fremantle prison fremantle australia fremantle prison фримантлская тюрьма австралия"
+ },
+ {
+  "title": "Музей Западной Австралии Була Бардип, Перт",
+  "place": "Perth",
+  "country": "Австралия",
+  "href": "/ru/wa-museum-boola-bardip/",
+  "q": "wa museum boola bardip perth perth australia wa museum boola bardip, perth музей западной австралии була бардип, перт австралия"
+ },
+ {
+  "title": "Остров Роттнест: бухта Томсон",
+  "place": "Rottnest Island",
+  "country": "Австралия",
+  "href": "/ru/rottnest-island-thomson-bay/",
+  "q": "rottnest island thomson bay rottnest island australia rottnest island: thomson bay остров роттнест: бухта томсон австралия"
+ },
+ {
+  "title": "Телеграфная станция Алис-Спрингс",
+  "place": "Alice Springs",
+  "country": "Австралия",
+  "href": "/ru/alice-springs-telegraph-station/",
+  "q": "alice springs telegraph station alice springs australia alice springs telegraph station телеграфная станция алис-спрингс австралия"
  }
 ];

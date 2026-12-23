@@ -381,6 +381,39 @@
   "tagline": "Once supervivientes, madres sin colmillos, un escarabajo con preferencia de paso",
   "title": "Parque Nacional de Elefantes de Addo"
  },
+ "adelaide-botanic-garden": {
+  "stops": {
+   "1": {
+    "line": "Estás en la entrada principal del Jardín Botánico de Adelaida.",
+    "paragraphs": [
+     "Estás en la entrada principal del Jardín Botánico de Adelaida. Aquí se abrió por primera vez un jardín al público en octubre de 1857. Las verjas centrales y laterales y la barandilla se instalaron en junio de 1880. El jardín ocupa tierras tradicionales del pueblo kaurna de las llanuras de Adelaida.",
+     "En 1837, el coronel William Light reservó terreno para un jardín botánico en su plano de la ciudad. En 1854 se eligió este emplazamiento, el quinto del jardín. George Francis fue nombrado primer superintendente al año siguiente.",
+     "George Francis dispuso esta entrada principal para dirigir la vista al lago principal y más allá.",
+     "Una fotografía de hacia 1863 muestra las primeras verjas con el terreno desnudo detrás. Para 1877, aquello había cambiado. Una fotografía de ese año atribuida al segundo director, Richard Schomburgk, muestra la entrada flanqueada por cajas Ward, recipientes de vidrio sellados que servían para llevar plantas vivas por mar.",
+     "Mira ahora las verjas. Sustituyeron una puerta de madera que siempre estaba en reparación. Las verjas y la barandilla de hierro se eligieron del catálogo de precios de los fundidores londinenses Turner and Allen. Las verjas son de hierro fundido y forjado, y la barandilla se apoya en un murete de ladrillo rematado en arenisca labrada. Schomburgk escribió que las verjas nuevas eran de un gusto exquisito y estaban en armonía con el jardín."
+    ],
+    "title": "La entrada principal de North Terrace"
+   },
+   "2": {
+    "line": "Estás frente al invernadero de palmeras.",
+    "title": "El invernadero de palmeras"
+   },
+   "3": {
+    "line": "Estás frente al pabellón del nenúfar gigante del Amazonas.",
+    "title": "El pabellón del nenúfar gigante del Amazonas"
+   },
+   "4": {
+    "line": "Estás en el Museo de Botánica Económica.",
+    "title": "El Museo de Botánica Económica"
+   },
+   "5": {
+    "line": "Estás en el invernadero del Bicentenario.",
+    "title": "El invernadero del Bicentenario"
+   }
+  },
+  "tagline": "Invernaderos victorianos y un museo de plantas útiles",
+  "title": "Jardín Botánico de Adelaida"
+ },
  "aigues-mortes": {
   "stops": {
    "1": {
@@ -1045,6 +1078,41 @@
   },
   "tagline": "Palacios nazaríes y jardines sobre Granada",
   "title": "Alhambra y Generalife"
+ },
+ "alice-springs-telegraph-station": {
+  "stops": {
+   "1": {
+    "line": "Estás en la estación telegráfica de Alice Springs.",
+    "paragraphs": [
+     "Estás en la estación telegráfica de Alice Springs. Es territorio arrernte. Lhere Artepe representa al pueblo arrernte de tres territorios locales. El nombre de la ciudad honra a Alice Todd.",
+     "William Whitfield Mills, topógrafo del Gobierno, encontró y nombró la poza en marzo de 1871 mientras exploraba la cordillera MacDonnell para la línea telegráfica. La poza queda un poco al este de los edificios de la estación.",
+     "En 1888 se trazó cerca un pueblo al que se llamó Stuart. Adoptó oficialmente el nombre de Alice Springs en 1933.",
+     "Aquí vivían familias. En sus memorias, Doris Bradshaw Blackwell cuenta que su familia recorrió más de 300 millas en coche de caballos desde la terminal ferroviaria de Oodnadatta cuando su padre se hizo cargo de la estación.",
+     "Una foto familiar muestra el cumpleaños de Consie Bradshaw aquí en marzo de 1908. La estación tuvo una pista de tenis antes que el pueblo de Stuart.",
+     "En 1980 entró en el Registro del Patrimonio Nacional, y en 2004 el Territorio del Norte la protegió como patrimonio.",
+     "Este lugar ha acogido grandes reuniones. En 2024, el Consejo Central de Tierras celebró aquí su cincuentenario con unas 3.000 personas."
+    ],
+    "title": "El acceso a la reserva"
+   },
+   "2": {
+    "line": "Estás ante la oficina de correos y telégrafos.",
+    "title": "La oficina de correos y telégrafos"
+   },
+   "3": {
+    "line": "Estás entre las dependencias.",
+    "title": "Las dependencias de piedra"
+   },
+   "4": {
+    "line": "Estás frente al cuartel.",
+    "title": "El cuartel"
+   },
+   "5": {
+    "line": "Estás en la sala de baterías.",
+    "title": "La sala de baterías"
+   }
+  },
+  "tagline": "La estación repetidora que conectó Australia con el mundo",
+  "title": "Estación telegráfica de Alice Springs"
  },
  "am-anavilhanas": {
   "stops": {
@@ -1995,6 +2063,47 @@
   "tagline": "Anfiteatro y teatro romanos, y las calles que pintó Van Gogh",
   "title": "Arlés"
  },
+ "art-gallery-of-nsw": {
+  "stops": {
+   "1": {
+    "line": "Estás en la explanada, frente a la fachada de arenisca de la Galería de Arte de Nueva Gales del Sur.",
+    "paragraphs": [
+     "Estás en la explanada, frente a la fachada de arenisca de la Galería de Arte de Nueva Gales del Sur. Deja libres las puertas y los escalones. Este edificio histórico se llama Naala Nura, que significa ver el territorio ancestral.",
+     "La galería nació mucho antes de que se levantara esta fachada. La institución fecha su fundación, como Academia de Arte de Nueva Gales del Sur, en 1871. Mira el pórtico. Tiene seis columnas estriadas, rematadas con capiteles jónicos.",
+     "Mira arriba, hacia el triángulo de piedra llamado frontón. Para colocar allí la última piedra en 1902, alzaron al ministro a cargo de la educación pública por encima de la explanada. Imagínate a un ministro balanceándose sobre las columnas. La fachada de la entrada quedó terminada en febrero de 1909.",
+     "La fachada también ha servido de escenario para el arte. El artista Tatzu Nishi construyó una vez unas habitaciones temporales alrededor de las dos esculturas de la entrada. Una quedó dentro de una sala de estar y la otra en un dormitorio. Las esculturas se llaman The offerings of peace y The offerings of war.",
+     "Mira la arenisca a tu alrededor y fíjate en cómo el edificio se orienta hacia The Domain."
+    ],
+    "title": "La entrada de arenisca de Naala Nura"
+   },
+   "2": {
+    "line": "Estás dentro, frente a un cuadro del puente de la bahía de Sídney en obras.",
+    "title": "La curva del puente"
+   },
+   "3": {
+    "line": "Estás frente a un paisaje francés: Banks of the Marne, de Paul Cézanne.",
+    "title": "Banks of the Marne"
+   },
+   "4": {
+    "line": "Estás en la acera de Art Gallery Road, entre los dos edificios de la galería.",
+    "title": "El recorrido público por Art Gallery Road"
+   },
+   "5": {
+    "line": "Estás en el acceso a Naala Badu, el edificio nuevo.",
+    "title": "El acceso a Naala Badu"
+   },
+   "6": {
+    "line": "Estás en la galería Yiribana.",
+    "title": "Yiribana y Narrbong-galang"
+   },
+   "7": {
+    "line": "Estás cerca de Spirit House, una obra de Lee Mingwei.",
+    "title": "Spirit House"
+   }
+  },
+  "tagline": "Dos edificios, una higuera y arte de distintas épocas",
+  "title": "Galería de Arte de Nueva Gales del Sur, The Domain, Sídney"
+ },
  "aspendos": {
   "stops": {
    "1": {
@@ -2163,6 +2272,86 @@
   },
   "tagline": "Los monasterios de la Montaña Sagrada, vistos desde el mar",
   "title": "Crucero en barco por el Monte Athos"
+ },
+ "australian-museum": {
+  "stops": {
+   "1": {
+    "line": "Estás en el Australian Museum.",
+    "paragraphs": [
+     "Estás en el Australian Museum. El museo fecha su origen en 1827. Empezó como Colonial Museum y tomó el nombre de Australian Museum a mediados de los años treinta del siglo diecinueve.",
+     "El arquitecto colonial Mortimer Lewis dibujó los planos del primer edificio. El museo abrió ese edificio al público en mayo de 1857. La primera sala de exposiciones estaba abarrotada, iluminada por lámparas de gas y una claraboya en el centro.",
+     "El museo ocupaba dos acres al este de Hyde Park. El proyecto era un edificio de dos plantas de estilo neogriego. Un escándalo financiero obligó al arquitecto a dimitir en 1849 y las obras se reanudaron en 1850.",
+     "El museo llegó a tener su propia música. La orquesta de George Strong interpretó por primera vez en público la Catadon Polka en el Royal Victoria Theatre el 23 de enero de 1854.",
+     "El edificio creció por etapas. James Barnet diseñó un edificio mucho más grandioso para reunir un museo, una biblioteca y una galería de arte. Solo se construyó el ala de College Street. Es un edificio de arenisca de tres plantas.",
+     "El escultor local Walter McGill talló sus capiteles. El ala abrió al público en enero de 1868 y triplicó el espacio de exposiciones.",
+     "A principios de los años noventa del siglo diecinueve, añadieron una planta al ala de Lewis para igualarla con la de Barnet. En 1912 se quitaron las columnas originales del interior del ala de Barnet para que no taparan las exposiciones.",
+     "Una ampliación posterior, bautizada con el nombre de su arquitecto Walter Liberty Vernon, añadió espacio para exposiciones y un salón de actos. Abrió en 1910.",
+     "Entre 1959 y 1963 se levantó una ampliación de seis plantas en estilo internacional a lo largo de William Street. Mucho después, un proyecto despejó la gran sala central del museo al retirar un entrepiso.",
+     "El museo llamó Hintze Hall a la sala en honor a su donante y allí celebró la reapertura en noviembre de 2020. Reutilizaron parte de la madera de las obras en las nuevas salas de exposición."
+    ],
+    "title": "La fachada de arenisca"
+   },
+   "2": {
+    "line": "Estás ante el Sydney Shield.",
+    "title": "Sydney Shield"
+   },
+   "3": {
+    "line": "Levanta la vista hacia Dauma y Garom.",
+    "title": "Dauma y Garom"
+   },
+   "4": {
+    "line": "Estás ante Tai Tokelau, una canoa.",
+    "title": "Tai Tokelau"
+   },
+   "5": {
+    "line": "Estás ante una maqueta a tamaño real de un tiranosaurio rex.",
+    "title": "La maqueta del tiranosaurio rex"
+   }
+  },
+  "tagline": "El primer museo de Australia, de las redes fantasma al tiranosaurio",
+  "title": "Australian Museum, Sídney"
+ },
+ "australian-war-memorial": {
+  "stops": {
+   "1": {
+    "line": "Estás en el acceso sur al Australian War Memorial.",
+    "paragraphs": [
+     "Estás en el acceso sur al Australian War Memorial. Frente a ti está la fachada histórica de arenisca, con la cúpula encima. Es un lugar de recuerdo, así que habla en voz baja mientras avanzas.",
+     "El edificio surgió de un concurso de diseño. Dos participantes, Emil Sodersteen y John Crust, se presentaron por separado. Luego les pidieron un diseño conjunto. La primera propuesta de Sodersteen era de estilo art déco, con un Salón de la Memoria abovedado.",
+     "Sodersteen también trazó los primeros planos del recinto en 1936. Fue un encargo distinto del concurso del edificio.",
+     "El primer ministro John Curtin inauguró oficialmente el memorial el Día del Armisticio de 1941.",
+     "Ese día hubo una pequeña anécdota sobre John Crust. El director del memorial, John Treloar, vio que Crust y su esposa no tenían asientos oficiales. Insistió en que se sentaran con los invitados.",
+     "El trabajo de Crust tuvo un epílogo familiar. Uno de sus dibujos apareció entre rollos de planos, cuadernos, fotos, cartas y diarios que guardaba su familia.",
+     "El Anzac Hall, posterior y situado en la parte trasera, usó arenisca de la misma cantera que el edificio original."
+    ],
+    "title": "La fachada del Australian War Memorial"
+   },
+   "2": {
+    "line": "Estás cerca de For our Country, un monumento del jardín de esculturas.",
+    "title": "For our Country, en el jardín de esculturas"
+   },
+   "3": {
+    "line": "Estás en el vestíbulo de la entrada principal.",
+    "title": "El vestíbulo de entrada y Places of Pride"
+   },
+   "4": {
+    "line": "Estás en la entrada conmemorativa.",
+    "title": "Los leones de Menin Gate"
+   },
+   "5": {
+    "line": "Estás en el patio, junto al estanque de la reflexión.",
+    "title": "El estanque de la reflexión y la Llama Eterna"
+   },
+   "6": {
+    "line": "Estás en el claustro junto al registro de honor.",
+    "title": "El registro de honor"
+   },
+   "7": {
+    "line": "Estás en el Salón de la Memoria.",
+    "title": "El Salón de la Memoria y la tumba"
+   }
+  },
+  "tagline": "La fachada, los jardines y el Salón de la Memoria"
  },
  "avanos": {
   "stops": {
@@ -3680,6 +3869,138 @@
   },
   "tagline": "La escalera barroca de los sentidos y las virtudes en Braga"
  },
+ "bondi-beach-coastal-walk": {
+  "stops": {
+   "1": {
+    "line": "Estás en la acera junto a la sede del Bondi Surf Bathers Life Saving Club.",
+    "paragraphs": [
+     "Estás en la acera junto a la sede del Bondi Surf Bathers Life Saving Club. Deja libre la entrada. Busca la placa azul del edificio. Es una placa de Nueva Gales del Sur que recuerda el papel del club en el salvamento organizado en el mar.",
+     "El club ocupa un lugar destacado en esa historia. La autoridad de patrimonio de Nueva Gales del Sur lo describe como el primer club de salvamento marítimo documentado en Australia y lo fecha en febrero de 1907.",
+     "Se formó en una reunión en el Royal Hotel de Bondi Junction. Ese mismo año se fundó la New South Wales Surf Bathing Association.",
+     "Esta playa también fue escenario de la jornada más difícil del club. El Domingo Negro fue una emergencia en el oleaje de Bondi el 6 de febrero de 1938. Cuando empezó el rescate, los socorristas ya estaban reunidos en la playa para una carrera. Aun así, aquel día murieron cinco personas.",
+     "Mientras escuchas, mira el agua y las banderas que marcan la zona de baño."
+    ],
+    "title": "La sede de Surf Bathers y su placa azul"
+   },
+   "10": {
+    "line": "Estás en el paseo, por encima de una poza natural entre las rocas.",
+    "paragraphs": [
+     "Estás en el paseo, por encima de una poza natural entre las rocas. No bajes a las rocas. La marea cambia el nivel del agua en esa poza. Justo al lado queda la piscina marina construida de Bronte Baths. Son dos tipos de piscina distintos.",
+     "Aquí esas pozas tienen un nombre: bogey holes. Antes de que se construyera la piscina marina, la gente se bañaba en las pozas naturales de Bronte. En Bronte había más de una.",
+     "La que está al lado de Bronte Baths se conoció primero como la poza de los hombres. La más conocida, en la propia playa, se preparó primero para mujeres y niños. La gente trabajó para mejorarlas. La poza al norte de Bronte Ocean Pool se amplió en 1905. Luego las tormentas arrastraron grandes bloques de roca otra vez a su interior.",
+     "En 1907, Waverley adjudicó otro contrato para agrandar más la poza.",
+     "Mira hacia las rocas y el agua que entra y sale de la poza."
+    ],
+    "title": "La poza natural de Bronte"
+   },
+   "11": {
+    "line": "Estás en el paseo frente a Bronte Baths.",
+    "paragraphs": [
+     "Estás en el paseo frente a Bronte Baths. Quédate en el paseo; el borde de la piscina no forma parte del recorrido. Es una piscina de mar construida. Se terminó en 1887. Al sur, al final de Bronte Beach, empieza la reserva acuática Bronte-Coogee.",
+     "La piscina original se limpiaba sola. El agua de mar la renovaba de forma natural a través de un hueco en el rompeolas. La forma era irregular y eso complicaba las carreras. En las primeras competiciones hacía falta un tablero para virar y delimitar un recorrido rectangular.",
+     "Las carreras de natación empezaron pronto. En noviembre de 1890, el Waverley Swimming Club celebró uno de los primeros torneos de natación en Bronte Baths. Desde el paseo, recorre la piscina con la mirada hasta el rompeolas que hay detrás. Imagina a los nadadores del club en 1890 compitiendo por llegar al tablero de viraje."
+    ],
+    "title": "Bronte Baths desde fuera"
+   },
+   "2": {
+    "line": "Estás junto al Bondi Pavilion, en el acceso público.",
+    "paragraphs": [
+     "Estás junto al Bondi Pavilion, en el acceso público. Fíjate en la fila de arcos de la fachada. El diseño original tenía arcos de estilo mediterráneo.",
+     "Todo empezó con un concurso. En 1923, el gran proyecto del ayuntamiento de Waverley para mejorar la playa se convirtió en objeto de un concurso de diseño.",
+     "Los arquitectos Robertson y Marks diseñaron el pabellón como parte de su propuesta ganadora para el frente de playa.",
+     "El Bondi Pavilion abrió oficialmente el 21 de diciembre de 1929.",
+     "Con el tiempo, los vecinos quisieron participar en las decisiones sobre su uso. El Bondi Theatre Group se formó para defender que el pabellón se destinara a la comunidad.",
+     "El edificio se ha renovado. Tras la restauración, el pabellón volvió a abrir al público en 2022. Aléjate un poco para ver toda la fachada, desde los arcos hasta el tejado. Luego mira hacia la arena, hacia la playa para la que se hizo el edificio."
+    ],
+    "title": "La explanada del Bondi Pavilion"
+   },
+   "3": {
+    "line": "Estás en el paseo, frente a Bondi Beach.",
+    "paragraphs": [
+     "Estás en el paseo, frente a Bondi Beach. Ponte a un lado para dejar pasar a los demás. En 2008, Bondi Beach entró en la Lista del Patrimonio Nacional de Australia.",
+     "La playa se convirtió pronto en terreno público. En 1882 se estableció en Bondi una reserva pública destinada a la playa. Después llegaron las multitudes.",
+     "El primer servicio regular de tranvía hasta la playa empezó en 1902. En los años treinta, la publicidad llamaba a Bondi Beach el Patio de Juegos del Pacífico.",
+     "Mira el muro costero debajo del paseo. Según el ayuntamiento de Waverley, el arte urbano en Bondi Sea Wall se remonta a los años sesenta. Las pinturas cambian de vez en cuando. Con la reconstrucción del paseo, los peatones también pudieron salir sobre dos espigones de la playa.",
+     "En 2000, la playa se convirtió en sede olímpica. La instalación de competición se montó temporalmente en la arena. Kerri-Ann Pottharst y Natalie Cook ganaron aquí el oro olímpico de vóley playa.",
+     "Bondi también tiene un homenaje en bronce. La escultura Surf Check representa a Pauline Menczer, campeona de surf nacida en Waverley.",
+     "Esta playa también ha conocido el dolor. El 14 de diciembre de 2025, dos pistoleros atacaron una celebración de Janucá en Bondi Beach, y al menos 15 personas fueron asesinadas."
+    ],
+    "title": "El paseo y el muro costero de Bondi"
+   },
+   "4": {
+    "line": "Estás en Notts Avenue, al borde del espacio compartido.",
+    "paragraphs": [
+     "Estás en Notts Avenue, al borde del espacio compartido. Ten cuidado con los coches y mira hacia la piscina de mar. Es la sede de Bondi Icebergs. El club nació en 1929 porque los socorristas de la zona querían mantenerse en forma durante el invierno. En 1930, la piscina marina se amplió hasta los 50 metros.",
+     "Todo giraba en torno a nadar en invierno. Según las antiguas normas, para ser socio de pleno derecho había que nadar tres de cada cuatro domingos durante cinco inviernos.",
+     "El club creció con los años. Tras recibir su licencia en 1960, los socios se mudaron de un cobertizo de chapa a una sede más sólida. Según sus archivos, en 1995 el club empezó a admitir a mujeres. En 2019 celebró su nonagésimo año de natación invernal.",
+     "Mira cómo rompen las olas sobre el muro de la piscina en un día de mar revuelto. Luego imagina a los nadadores en el agua un domingo frío de invierno."
+    ],
+    "title": "Bondi Icebergs desde fuera"
+   },
+   "5": {
+    "line": "Estás en la acera junto a Hunter Park.",
+    "paragraphs": [
+     "Estás en la acera junto a Hunter Park. Aléjate de los escalones y del borde del acantilado. El parque lleva el nombre de David Hunter, antiguo alcalde de Waverley. El parque de esculturas se instaló en 1998.",
+     "Busca las obras repartidas por el parque. Para Life of the Beach, Sasha Reid se inspiró en el carrete de los socorristas.",
+     "A View with a Room, de Linda Bowden, es de 2002.",
+     "Chapel for Sydney, una obra alta de Václav Fiala, está hecha de madera de eucalipto. Waverley la adquirió para este parque.",
+     "El parque también ha albergado un arte más científico. En una edición de Sculpture by the Sea, Turpin y Crawford trabajaron con investigadores del mar. Su obra puso el foco en los esfuerzos por recuperar el alga crayweed bajo el mar.",
+     "Colocaron tres visores aquí en Hunter Park para que la gente desviara la mirada de las esculturas al agua."
+    ],
+    "title": "Hunter Park y sus esculturas"
+   },
+   "6": {
+    "line": "Estás en el cruce del camino por debajo de Marks Park.",
+    "paragraphs": [
+     "Estás en el cruce del camino por debajo de Marks Park. Hace mucho, desde este promontorio se miraba hacia una costa vacía. Una fotografía de hacia 1875 muestra Bondi Beach mirando al norte desde el promontorio sur, cerca del actual Marks Park.",
+     "En el parque hay un monumento llamado Rise. Rinde homenaje a las víctimas y a quienes sobrevivieron a la violencia y al odio contra las personas lesbianas, gais, bisexuales, trans y queer.",
+     "Recuerda a personas agredidas en Sídney por homofobia y transfobia entre los años setenta y noventa. Varias sufrieron las agresiones en los alrededores de Marks Park.",
+     "El monumento tiene seis terrazas. Ese número representa los seis colores de la bandera del Orgullo. Sus escalones invitan a acercarse y pasar un rato allí. Unas placas recuerdan a quienes perdieron la vida y dan cuenta del trabajo de la comunidad en busca de reparación y justicia.",
+     "El monumento nació de un esfuerzo de la comunidad. En 2020, el equipo que lo encargó invitó al público a opinar sobre seis diseños finalistas.",
+     "John Nicholson, de Urban Art Projects, diseñó Rise. El estudio produjo la obra de piedra en su taller de Shanghái.",
+     "El 4 de junio de 2022 se presentó a la comunidad.",
+     "Si visitas el monumento, hazlo en silencio y con respeto."
+    ],
+    "title": "Marks Park y el monumento Rise"
+   },
+   "7": {
+    "line": "Estás en el sendero del acantilado sobre Mackenzies Bay.",
+    "paragraphs": [
+     "Estás en el sendero del acantilado sobre Mackenzies Bay. No salgas del camino. La cala está en el área intermareal protegida de Bondi. Según el servicio de pesca de Nueva Gales del Sur, se protegieron los hábitats rocosos y las especies que viven entre mareas. El ayuntamiento de Waverley describe las pozas y la costa rocosa como hábitat marino. La arena va y viene. Solo hay arena a veces.",
+     "Arriba se practicaba la ganadería. Al extenderse las casas, el ganado lechero de los Mackenzie pastaba por The Boot y Tamarama.",
+     "En el lado del promontorio que mira a Mackenzies Bay, Perce Flanders convirtió una antigua estación de bombeo de Wonderland City en la casa de su familia, Rocky Nook.",
+     "La cala ha atraído a artistas. El fotógrafo Andrew Quilty hizo una serie sobre los rituales cotidianos de quienes se reunían aquí.",
+     "La cala también apareció en Broken Glass and Bluebottles, una exposición del pabellón sobre más de un siglo de cultura local del surf. A la gente le importa esta cala pequeña.",
+     "En 2020, el ayuntamiento de Waverley recibió 471 respuestas a una encuesta en línea sobre una prueba propuesta en la cala."
+    ],
+    "title": "Mackenzies Bay desde el sendero costero"
+   },
+   "8": {
+    "line": "Estás en el sendero del borde oeste de Tamarama Beach Park.",
+    "paragraphs": [
+     "Estás en el sendero del borde oeste de Tamarama Beach Park. Los acantilados de arenisca se alzan a los dos lados del césped y la playa. Esta cala pequeña tuvo un pasado animado.",
+     "En 1887 abrió un acuario aquí, en Tamarama. Después, en 1906, llegó algo mucho mayor.",
+     "William Anderson creó un parque de atracciones llamado Wonderland City, que abrió aquí aquel año. Mira hacia arriba por la hondonada. Allí estaban sus atracciones.",
+     "No a todo el mundo le gustó. Anderson puso una valla entre Wonderland y la playa. Los bañistas de la zona la cortaron. Wonderland City no duró mucho. Ya había cerrado en 1911.",
+     "La playa tenía sus propios socorristas. El Tamarama Surf Life Saving Club sitúa su origen en 1906, el año en que abrió Wonderland. El quiosco y las instalaciones del club ganaron un premio de diseño en 2015. Hasta el agua del parque se aprovecha. El sistema de agua pluvial se diseñó para regar el parque y abastecer sus baños."
+    ],
+    "title": "Tamarama Beach Park y Wonderland City"
+   },
+   "9": {
+    "line": "Estás en el borde de Bronte Park.",
+    "paragraphs": [
+     "Estás en el borde de Bronte Park. Un sendero compartido por peatones y ciclistas une el parque con Bayview Street. El parque se encuentra entre la playa y una hondonada que se abre desde el césped.",
+     "El parque existe porque la gente lo pidió. La presión pública llevó al ayuntamiento de Waverley a conservar parte de la antigua finca Bronte como parque público. Conseguir cómo llegar fue otra batalla.",
+     "En 1908, propietarios y vecinos pidieron un estudio para tender una línea de tranvía desde Bondi Road hacia abajo, y al cabo del tiempo llegaron los tranvías.",
+     "El último tranvía documentado llegó a Bronte en 1960. En el borde sur del parque hay un refugio abierto, revestido con tablas de madera, que se construyó originalmente para el tranvía.",
+     "Hace mucho que el parque es un punto de encuentro. El 9 de febrero de 1966, la Waterside Workers’ Federation celebró aquí un gran pícnic. Mira el césped e imagina aquel pícnic desplegado sobre la hierba."
+    ],
+    "title": "Bronte Park"
+   }
+  },
+  "tagline": "Socorristas, piscinas de mar y acantilados de Bondi a Bronte",
+  "title": "Bondi Beach y el paseo costero hasta Bronte, Sídney"
+ },
  "bordeaux": {
   "stops": {
    "1": {
@@ -3859,6 +4180,44 @@
   "tagline": "La puerta de Braga, su antigua catedral y un palacio rococó",
   "title": "El casco antiguo de Braga"
  },
+ "brickendon-woolmers-estates": {
+  "stops": {
+   "1": {
+    "line": "Estás en Brickendon.",
+    "paragraphs": [
+     "Estás en Brickendon. William Archer se instaló aquí en 1824. Llegó aquel año con 77 ovejas merinas, tres carneros, una vaca y un toro de raza normanda, muchos cerdos y dos sementales.",
+     "Dio a la granja el nombre de un pueblo cercano a su lugar de nacimiento en Hertfordshire, Inglaterra.",
+     "En 2010, Brickendon y Woolmers se incorporaron a los Sitios australianos de presidios, inscritos en la lista del Patrimonio Mundial. La inscripción reconoce la larga trayectoria agrícola del lugar y su vínculo con el sistema que destinaba presos a trabajar para los colonos.",
+     "La familia abrió la finca a los visitantes. La familia Archer la abrió al público para costear el cuidado de los edificios antiguos. William Fulbert Archer crio caballos de tiro aquí y los presentó en exhibiciones.",
+     "William Archer organizó una explotación mixta. En las tierras bajas junto al río Macquarie se cultivaba, y se criaban ovejas y ganado vacuno para obtener lana y carne.",
+     "La casa georgiana data de 1829 a 1830. Unos 30 kilómetros de setos recortados de espino siguen separando los campos y caminos agrícolas. En el siglo diecinueve, entre 45 y 50 hombres trabajaban en la finca."
+    ],
+    "title": "La entrada de Brickendon"
+   },
+   "2": {
+    "line": "Estás en el poblado agrícola de Brickendon.",
+    "title": "El poblado agrícola"
+   },
+   "3": {
+    "line": "Estás en el Convict Farm Walk, entre las dos fincas.",
+    "title": "El cruce del río"
+   },
+   "4": {
+    "line": "Estás frente a la casa de Woolmers.",
+    "title": "La casa de Woolmers"
+   },
+   "5": {
+    "line": "Estás en el cobertizo lanero.",
+    "title": "El cobertizo lanero y la sidrería"
+   },
+   "6": {
+    "line": "Estás en el Jardín Nacional de Rosas.",
+    "title": "El Jardín Nacional de Rosas"
+   }
+  },
+  "tagline": "Dos fincas familiares levantadas con el trabajo de los presos",
+  "title": "Las fincas Brickendon y Woolmers, Longford"
+ },
  "bridge-river-kwai-death-railway": {
   "stops": {
    "1": {
@@ -3936,6 +4295,39 @@
   },
   "tagline": "Villas romanas, un fuerte bizantino y las islas de un estadista",
   "title": "Parque Nacional de Brijuni"
+ },
+ "brisbane-city-hall": {
+  "stops": {
+   "1": {
+    "line": "Estás en la plaza King George, frente al Ayuntamiento de Brisbane.",
+    "paragraphs": [
+     "Estás en la plaza King George, frente al Ayuntamiento de Brisbane. Este espacio abierto se llamó primero Albert Square. Recibió el nombre de King George Square en 1938. Su antigua fuente se trasladó a Wynnum cuando se renovó la plaza.",
+     "En 1939 se aprobaron dos fuentes, pero la Segunda Guerra Mundial las retrasó hasta 1949.",
+     "Más tarde se cerró Albert Street, se construyó un aparcamiento subterráneo y se elevó la plaza hasta el nivel de la entrada principal del Ayuntamiento. La plaza reformada reabrió en 1975. En 2009 terminó otra gran remodelación.",
+     "Mira el caballo y el jinete de bronce y los leones. Surgieron de un concurso de diseño celebrado en toda Australia. Homenajean al rey Jorge Quinto, que había muerto en 1936. Los leones están echados, con la cabeza erguida, en una postura que en heráldica se llama león echado.",
+     "El arquitecto de Perth Reginald Summerhayes ganó el concurso con el escultor Edward Kohler. El monumento fue polémico. Los periódicos avivaron el debate sobre la altura del pedestal y el espacio que quitaba a la multitud.",
+     "La plaza también alberga el conjunto Petrie, un bronce de Stephen Walker de 1988. Se hizo para reconocer a las familias pioneras de Brisbane.",
+     "Esta plaza ha visto grandes multitudes. La gente se reunió en Albert Square durante la huelga general de Brisbane de 1912, antes de que se construyera el Ayuntamiento.",
+     "En 1943, una multitud escuchó por altavoces el discurso de Eleanor Roosevelt fuera del Ayuntamiento. Una foto de 1944 muestra a una multitud que aclama a un desfile aquí.",
+     "Un periódico informó de que la plaza no podía acoger a todos los que llegaron para la Marcha Popular por la Reconciliación. Un cartel de festival anunció incluso un concierto de rock aquí, con White Lightning y Razar."
+    ],
+    "title": "La plaza King George"
+   },
+   "2": {
+    "line": "Estás ante el Ayuntamiento de Brisbane.",
+    "title": "La fachada del Ayuntamiento y la torre del reloj"
+   },
+   "3": {
+    "line": "Estás en el vestíbulo del Ayuntamiento.",
+    "title": "El vestíbulo"
+   },
+   "4": {
+    "line": "Estás en el Museo de Brisbane, en la parte alta del Ayuntamiento.",
+    "title": "El museo y la cúpula"
+   }
+  },
+  "tagline": "Un ayuntamiento de arenisca, su plaza y su cúpula",
+  "title": "El Ayuntamiento de Brisbane"
  },
  "burgos-cathedral": {
   "stops": {
@@ -4525,6 +4917,39 @@
   },
   "tagline": "La Pedrera: la casa ondulada de piedra de Gaudí y su azotea"
  },
+ "cascades-female-factory": {
+  "stops": {
+   "1": {
+    "line": "Estás en la Cascades Female Factory.",
+    "paragraphs": [
+     "Estás en la Cascades Female Factory. Forma parte de los Australian Convict Sites, inscritos como Patrimonio Mundial. Levanta la vista hacia la montaña de atrás. El recinto queda al pie de las laderas de kunanyi, el monte Wellington. Una foto antigua atribuida a Beattie muestra la Factory de cara a la montaña, con la cervecería a lo lejos.",
+     "Más de la mitad de las 25 000 presas enviadas a Australia llegó a la Tierra de Van Diemen, y la mayoría de ellas pasó una temporada aquí.",
+     "El centro se planificó con cuidado. El equipo de diseño quiso marcar y proteger los cimientos antiguos mediante el paisajismo. Curio Projects desarrolló las exposiciones y dirigió su instalación. Durante el proyecto, parte del personal fue destinado temporalmente al Tasmanian Museum and Art Gallery.",
+     "La gente de la zona recuerda el cambio. En 2022, Madeleine Ogilvie dijo en el Parlamento que había vivido mucho tiempo cerca de Cascades y recordaba su transformación desde niña.",
+     "Siguen saliendo historias a la luz. En 2012, una voluntaria llamada Pamela Thorne encontró un viejo libro maltrecho mientras clasificaba libros para una venta en Burnie.",
+     "En julio de 2016, la Factory lanzó un cuaderno de actividades infantiles llamado Factory Tales."
+    ],
+    "title": "El centro de historia e interpretación"
+   },
+   "2": {
+    "line": "Estás en el patio 1.",
+    "title": "Patio 1"
+   },
+   "3": {
+    "line": "Estás en el patio 3.",
+    "title": "Patio 3"
+   },
+   "4": {
+    "line": "Estás en el patio 4.",
+    "title": "Patio 4, la guardería"
+   },
+   "5": {
+    "line": "Estás ante la casa de la supervisora.",
+    "title": "La casa de la supervisora"
+   }
+  },
+  "tagline": "Donde vivían y trabajaban las mujeres presas"
+ },
  "castel-sant-angelo": {
   "stops": {
    "1": {
@@ -4656,6 +5081,40 @@
    }
   },
   "tagline": "Uno de los mayores asentamientos neolíticos jamás hallados"
+ },
+ "cataract-gorge": {
+  "stops": {
+   "1": {
+    "line": "Estás en el puente Kings, a la entrada de la garganta Cataract.",
+    "paragraphs": [
+     "Estás en el puente Kings, a la entrada de la garganta Cataract. Mucho antes del puente, los aborígenes de Tasmania se reunían aquí y todavía describen la garganta como lugar de encuentro.",
+     "Mira el arco de hierro. Sus piezas de hierro forjado se fabricaron en Mánchester y se embarcaron en 1863.",
+     "Salieron de Londres en el bricbarca Syren y llegaron a Launceston el 3 de agosto de 1863 en 555 bultos.",
+     "Nadie había montado antes el arco, pero en Launceston cada pieza encajó a la perfección, como un rompecabezas o un Meccano a tamaño real. Unirlas llevó tres meses y casi 24.000 remaches. El trabajo se hizo en un dique flotante cerca del muelle Market Wharf.",
+     "El 8 de diciembre de 1863 llevaron el arco flotando hasta la garganta en el dique. Tres días después lo giraron hasta colocarlo entre los apoyos de ladrillo. Para estos se usaron unos 80.000 ladrillos.",
+     "El puente abrió el 4 de febrero de 1864, con día festivo para el norte de Tasmania. Un periódico dijo que la vista garganta arriba era tan singular que difícilmente se encontraría otra igual en el mundo. El río se llenó de barcas, y la gente cubrió las laderas.",
+     "El diseñador fue William Doyne. Se había formado en los ferrocarriles ingleses y había ganado premios por dos artículos sobre un puente de hierro que construyó para un ferrocarril inglés.",
+     "En 1904 se añadió un segundo tramo junto al primero, hecho por la fundición de Salisbury en Launceston.",
+     "Al abrir el segundo tramo, el antiguo puente South Esk pasó a llamarse puente Kings.",
+     "Antes se pagaba por entrar. En 1891 se instalaron puertas de peaje en esta entrada, y el acceso costaba un penique. El primer año se recaudaron 243 libras. Eso supone más de 58.000 visitantes. Las puertas y el torno se retiraron en 1951."
+    ],
+    "title": "Puente Kings"
+   },
+   "2": {
+    "line": "Estás en el Cataract Walk.",
+    "title": "El sendero Cataract"
+   },
+   "3": {
+    "line": "Estás en los Cliff Grounds.",
+    "title": "La rotonda de los Cliff Grounds"
+   },
+   "4": {
+    "line": "Estás en First Basin.",
+    "title": "First Basin"
+   }
+  },
+  "tagline": "Un jardín recreativo victoriano en una garganta fluvial",
+  "title": "La garganta Cataract, en Launceston"
  },
  "cathedral-st-domnius-split": {
   "stops": {
@@ -5734,6 +6193,35 @@
   "tagline": "Cuatro siglos de carruajes reales en Belém",
   "title": "Museo Nacional de Carruajes"
  },
+ "cockatoo-island": {
+  "stops": {
+   "1": {
+    "line": "Acabas de bajar del ferry en Cockatoo Island.",
+    "paragraphs": [
+     "Acabas de bajar del ferry en Cockatoo Island. Ve al sendero del centro de visitantes, lejos del embarcadero. La isla tiene un segundo nombre oficial, Wareamah, de origen aborigen, inscrito ante la junta de nombres geográficos de Nueva Gales del Sur. Su recinto de presos forma parte del conjunto de sitios australianos de presidios que son Patrimonio Mundial.",
+     "Esta isla fue un lugar de trabajo. Durante la mayor parte del siglo veinte, miles de trabajadores del astillero llegaban al muelle de la isla y pasaban en fila por la entrada. Junto al muelle, en 1945 se construyó un edificio pequeño llamado Bundy Office. Formaba parte de un sistema de tornos de acceso para los trabajadores. El astillero incluso construyó un ferry de pasajeros de doble proa, el Biloela, para su propio servicio. Durante la Primera Guerra Mundial atracaron aquí casi 2.000 barcos, y para 1919 la plantilla ascendía a 4.085 personas.",
+     "Los muelles cambiaron de sitio con el tiempo. En 1908 trasladaron uno al extremo noreste. Así, los vapores fluviales podían seguir hacia Woolwich sin dar la vuelta.",
+     "El embarcadero del ferry de esta entrada se llama Parramatta Wharf y el antiguo edificio administrativo está cerca. Parramatta Wharf se construyó después de la época de los presos, cuando el astillero funcionaba con mano de obra libre y asalariada.",
+     "Al cerrar el astillero se vendió la maquinaria y se demolieron unos 40 edificios y varios muelles. Tras la época del astillero, la gente defendió el futuro de la isla. En 1995, miembros de la comunidad preocupados fundaron Friends of Cockatoo Island. Tras una larga limpieza, la isla abrió al público en 2007. La Bienal de Sídney celebró aquí una exposición por primera vez en 2008. Mira el muro costero junto al embarcadero. Allí instalaron los Living Seawalls, cuyo diseño imita hábitats naturales para favorecer la vida marina."
+    ],
+    "title": "El embarcadero del ferry y la zona de visitantes"
+   },
+   "2": {
+    "line": "Estás en el Northern Apron, junto a la bahía abierta.",
+    "title": "El frente de agua del Northern Apron"
+   },
+   "3": {
+    "line": "Estás fuera de la boca norte del Túnel 1.",
+    "title": "El acceso al Túnel 1"
+   },
+   "4": {
+    "line": "Estás en el camino oeste, junto a los edificios de piedra del recinto.",
+    "title": "El recinto oeste de los presos, desde fuera"
+   }
+  },
+  "tagline": "Presos, constructores de barcos y una isla con astillero",
+  "title": "Cockatoo Island, Wareamah, bahía de Sídney"
+ },
  "coimbra-university": {
   "stops": {
    "1": {
@@ -6222,6 +6710,40 @@
   },
   "tagline": "Paseo marítimo, oficios antiguos y un palacio de cúpulas",
   "title": "Corniche"
+ },
+ "cradle-mountain-dove-lake": {
+  "stops": {
+   "1": {
+    "line": "Estás en Dove Lake, al pie de Cradle Mountain.",
+    "paragraphs": [
+     "Estás en Dove Lake, al pie de Cradle Mountain. Parks Tasmania reconoce más de 35 000 años de presencia aborigen de Tasmania en la zona de Cradle Mountain. Forma parte del área silvestre de Tasmania, inscrita por primera vez como Patrimonio Mundial en 1982.",
+     "Abarca alrededor de un millón y medio de hectáreas, cerca de una quinta parte de Tasmania. Cumple siete de los diez criterios del Patrimonio Mundial. El servicio de parques cita esta vista, con Dove Lake al pie de la montaña, como ejemplo de un paisaje glacial de excepcional belleza natural.",
+     "Mira hacia la cima. Antes la llamaban Ribbed Rock. Joseph Fossey, topógrafo de la Van Diemen’s Land Company, le dio el nombre de Cradle Mountain.",
+     "El nombre viene de la hendidura en el perfil de esta montaña de 1545 metros, entre la cumbre principal y Little Horn. Arriba hay columnas de dolerita de varios lados. Los glaciares tallaron el lago a sus pies. Aquí, un contorno de metal señala una forma tallada durante la última glaciación.",
+     "El refugio del mirador abrió al público el 30 de enero de 2023. Se construyó con cuidado. El vidrio desde el suelo hasta el techo enmarca la vista del lago y la montaña. La madera clara debía volverse plateada con la intemperie y el hormigón, cubrirse de líquenes. El constructor recuerda que el emplazamiento alpino y remoto complicó las entregas y la planificación de la compleja cubierta. Se usaron plantas de semillas locales para recuperar el terreno de alrededor. Un sistema de control de aire y humedad reduce la condensación interior.",
+     "Hay un nombre que se oye a menudo aquí. Gustav Weindorfer publicó artículos a favor de un parque. En 1910, desde la cumbre, declaró que aquello debía ser un parque nacional para la gente para siempre.",
+     "El servicio de parques atribuye el parque nacional a la visión de Gustav, nacido en Austria, y su esposa Kate.",
+     "Una familiar recordó que su tía bisabuela Kate le señaló Cradle Mountain a Gustav desde Mount Roland durante su luna de miel.",
+     "Él registró las lluvias en el cercano Waldheim desde 1918, y las temperaturas desde 1919. La carretera a Dove Lake llegó mucho más tarde.",
+     "Empieza el circuito en el sentido de las agujas del reloj, según las señales."
+    ],
+    "title": "El mirador cubierto de Dove Lake"
+   },
+   "2": {
+    "line": "Estás en el desvío a Glacier Rock.",
+    "title": "Glacier Rock"
+   },
+   "3": {
+    "line": "Estás en Ballroom Forest.",
+    "title": "Ballroom Forest"
+   },
+   "4": {
+    "line": "Estás cerca del cobertizo de botes de Dove Lake.",
+    "title": "El cobertizo de botes"
+   }
+  },
+  "tagline": "Un lago glacial, bosque lluvioso y un viejo cobertizo",
+  "title": "Cradle Mountain y Dove Lake"
  },
  "cradle-of-humankind": {
   "stops": {
@@ -8881,6 +9403,42 @@
   "tagline": "La antigua Telmessos en Fethiye: teatro, tumbas y castillo",
   "title": "Casco antiguo de Fethiye y la antigua Telmeso"
  },
+ "flinders-street-station-federation-square": {
+  "stops": {
+   "1": {
+    "line": "Estás fuera de Flinders Street Station, en la entrada de Elizabeth Street.",
+    "paragraphs": [
+     "Estás fuera de Flinders Street Station, en la entrada de Elizabeth Street. Mira la torre del reloj. El antiguo reloj ferroviario se instaló en la entrada de Elizabeth Street en 1882 o 1883. El reloj de la torre oeste se restauró más tarde, por primera vez en más de un siglo.",
+     "Mira a lo largo de la fachada. Está hecha en franjas de ladrillo rojo y revoque pintado de color crema. En la restauración acabada en 2018 se limpiaron, repararon y rejuntaron unos 4 millones de ladrillos. Se reemplazaron cuatro esferas de vidrio de la torre.",
+     "La estación tiene mucho movimiento. El operador ferroviario registró más de diecinueve millones de validaciones al entrar en un año, de mediados de 2023 a mediados de 2024.",
+     "Bajo tus pies están los pasos subterráneos de la estación.",
+     "La estación también tiene una historia social. Encima de esta entrada, en la tercera planta, abrió en 1910 una sala de conferencias y conciertos. Formaba parte de la sede del Victorian Railways Institute. Para 1918, los clubes ya organizaban encuentros y bailes en su sala de conciertos.",
+     "A principios de la década de 1930, la sala se convirtió en un salón de baile que abrió en 1934. Durante la Segunda Guerra Mundial se celebraron allí bailes para militares aliados. El último baile tuvo lugar el 10 de septiembre de 1983.",
+     "Más recientemente, Christopher Sutherland y Jess Norman se dieron su primer beso en el fotomatón de la estación, en su primera cita.",
+     "Los artistas han pintado a menudo este edificio."
+    ],
+    "title": "La torre del reloj de Elizabeth Street"
+   },
+   "2": {
+    "line": "Estás en la entrada principal de Flinders Street Station, bajo la cúpula.",
+    "title": "La cúpula y los relojes de salida"
+   },
+   "3": {
+    "line": "Estás en la Main Square de Federation Square.",
+    "title": "La plaza principal de Federation Square"
+   },
+   "4": {
+    "line": "Estás junto al Atrium.",
+    "title": "El Atrium y las fachadas de las galerías"
+   },
+   "5": {
+    "line": "Estás en el paseo alto de Birrarung Marr.",
+    "title": "El paseo alto de Birrarung Marr"
+   }
+  },
+  "tagline": "Los famosos relojes de Melbourne y la plaza de enfrente",
+  "title": "Flinders Street Station y Federation Square, Melbourne"
+ },
  "florence-duomo": {
   "stops": {
    "1": {
@@ -9197,6 +9755,36 @@
   },
   "tagline": "La fortaleza marina de Dubrovnik y su voto de libertad",
   "title": "Fortaleza de Lovrijenac"
+ },
+ "fremantle-prison": {
+  "stops": {
+   "1": {
+    "line": "Estás en la rampa de Fairbairn Street, la antigua subida a la prisión de Fremantle.",
+    "paragraphs": [
+     "Estás en la rampa de Fairbairn Street, la antigua subida a la prisión de Fremantle. Los presos construyeron la primera rampa con escombros de la obra. La calle lleva el nombre de Robert Fairbairn, que era el magistrado residente del pueblo. La rampa fue la primera parte de la prisión que se construyó: una pendiente de inclinación regular, cubierta de caliza, que subía del pueblo al lugar de la obra.",
+     "La rampa está alineada con la portería y, en julio de 1853, ya llegaba a Henderson Street.",
+     "En la década de 1980, la variante de Parry Street la cortó y se perdió el antiguo enlace hacia el pueblo.",
+     "El capitán Edmund Henderson eligió el lugar. Antes de escoger esta cresta de caliza sobre el pueblo, valoró otros lugares, como Mount Eliza, en el actual Kings Park. Estaba cerca del pueblo y del puerto. Aquí arriba llegaban los vientos frescos del mar, que entonces se creía que mantenían alejadas las enfermedades.",
+     "Al pie de la rampa, a lo largo de Henderson Street, se construyeron tres grupos de casas de caliza para los guardianes.",
+     "Antes, una línea de tranvía bajaba de aquí a la comisaría de abastecimiento, en Anglesea Point. Un plano antiguo muestra que dividía los huertos de los presos. Mira la obra de arte público de la rampa. La diseñó Axiom. Es una silueta metálica, de dos piezas, de catorce metros de largo."
+    ],
+    "title": "La rampa de Fairbairn Street"
+   },
+   "2": {
+    "line": "Estás en la portería de la prisión de Fremantle.",
+    "title": "La portería"
+   },
+   "3": {
+    "line": "Estás en el centro de visitantes.",
+    "title": "El centro de visitantes"
+   },
+   "4": {
+    "line": "Estás en el depósito de presos.",
+    "title": "El depósito de presos"
+   }
+  },
+  "tagline": "Una prisión levantada por presos sobre el puerto",
+  "title": "La prisión de Fremantle"
  },
  "fujian-tulou": {
   "stops": {
@@ -11963,6 +12551,59 @@
   "tagline": "El puerto isleño de Venecia, con un teatro de 1612",
   "title": "Hvar"
  },
+ "hyde-park-barracks": {
+  "stops": {
+   "1": {
+    "line": "Estás en calle Macquarie, junto a la entrada principal del Cuartel de Hyde Park.",
+    "paragraphs": [
+     "Estás en calle Macquarie, junto a la entrada principal del Cuartel de Hyde Park. Ponte a un lado para dejar libre el paso. En 2010, el cuartel entró en la Lista del Patrimonio Mundial de la UNESCO como parte de un conjunto de sitios vinculados a los presos.",
+     "Fíjate en las pequeñas garitas a ambos lados de la entrada. Sus dos cúpulas se reconstruyeron a partir de fragmentos del diseño del arquitecto Francis Greenway.",
+     "A principios de los años ochenta, unos arqueólogos que trabajaban en las garitas hallaron trozos de madera de las cúpulas originales. Al restaurar las garitas en 2011, el constructor John Wallis montó primero en el suelo la estructura de la cúpula sur. Eso ayudó al equipo a entender el singular diseño de Greenway.",
+     "El cuartel impresionó desde el principio. Según el museo, hasta algunos adversarios políticos del gobernador Macquarie admiraban la belleza y la solidez del edificio.",
+     "Por estas puertas entraba y salía mucha gente. El museo cuenta que a veces los hombres salían con varios sombreros apilados en la cabeza. Ellos mismos los habían hecho y los llevaban a vender a la ciudad."
+    ],
+    "title": "La entrada de calle Macquarie"
+   },
+   "10": {
+    "line": "Estás fuera, junto al muro sur.",
+    "title": "Monumento australiano a la Gran Hambruna Irlandesa"
+   },
+   "2": {
+    "line": "Estás en el patio de entrada, frente al cuartel.",
+    "title": "El patio, la fachada y el reloj"
+   },
+   "3": {
+    "line": "Estás cerca del inicio del recorrido del museo.",
+    "title": "El inicio de la visita y el patio de recuento"
+   },
+   "4": {
+    "line": "Estás junto a las hamacas.",
+    "title": "La construcción de Sídney y las hamacas"
+   },
+   "5": {
+    "line": "Estás en La expansión de la colonia.",
+    "title": "La expansión de la colonia"
+   },
+   "6": {
+    "line": "Estás en la sección sobre el control de los presos y los objetos hallados bajo el suelo.",
+    "title": "Un control más estricto y los hallazgos bajo el suelo"
+   },
+   "7": {
+    "line": "Estás en la sección del museo dedicada al centro de acogida de mujeres inmigrantes.",
+    "title": "Nuevos comienzos: el centro de acogida de inmigrantes"
+   },
+   "8": {
+    "line": "Estás en la sección del museo dedicada al asilo de Hyde Park.",
+    "title": "Refugio y cuidados: el asilo de Hyde Park"
+   },
+   "9": {
+    "line": "Estás en la sección del museo que cuenta qué fue del cuartel tras el centro de acogida y el asilo.",
+    "title": "El legado y los usos posteriores"
+   }
+  },
+  "tagline": "Presos, inmigrantes y las mujeres del refugio",
+  "title": "Cuartel de Hyde Park, calle Macquarie, Sídney"
+ },
  "ibn-tulun": {
   "stops": {
    "1": {
@@ -13335,6 +13976,43 @@
   },
   "tagline": "El gran bazar de El Cairo, sus cafés y el santuario de Husayn",
   "title": "Jan el-Jalili y al-Husayn"
+ },
+ "kings-park-botanic-garden": {
+  "stops": {
+   "1": {
+    "line": "Estás en el mirador junto a Fraser Avenue, frente a la ciudad y el río.",
+    "paragraphs": [
+     "Estás en el mirador junto a Fraser Avenue, frente a la ciudad y el río. La Biblioteca Estatal conserva una foto de esta vía de hacia 1920. El parque ocupa lo alto de la escarpa de Mount Eliza, sobre la ciudad.",
+     "En 1831, dos años después de que se estableciera la colonia, el teniente gobernador James Stirling y el agrimensor general John Septimus Roe reservaron la mayor parte de estos terrenos para uso público.",
+     "En 1872, el gobernador Frederick Weld y el agrimensor general Malcolm Fraser destinaron 175 hectáreas a parque público. En 1890 se incorporaron más terrenos y el parque se acercó a su superficie actual de 400,6 hectáreas.",
+     "Las obras del parque empezaron en 1892 bajo el jefe de gobierno John Forrest. Se cercó y se pusieron puertas en los dos extremos de una nueva vía, Perth Park Road.",
+     "Algunos tramos son hoy Fraser Avenue, Forrest Drive y Poole Avenue.",
+     "Forrest llamó al terreno The Perth Park en 1895. En 1901 tomó el nombre actual para conmemorar la subida al trono del rey Eduardo Séptimo.",
+     "La vía recibió oficialmente el nombre de Fraser Avenue el 22 de octubre de 1931, en honor a sir Malcolm Fraser.",
+     "Mira los árboles. Son eucaliptos de olor a limón. Antes había eucaliptos de flor roja en la avenida, pero un chancro mató a la mayoría. En 1938 se replantó con eucaliptos de olor a limón. El último árbol de la avenida plantado para el centenario de 1929 no se taló. Se trasladó a otro punto de la avenida.",
+     "El artista Kamsani Bin-Salleh colaboró con los botánicos y jardineros del parque en una obra inspirada en los eucaliptos."
+    ],
+    "title": "El mirador de Fraser Avenue"
+   },
+   "2": {
+    "line": "Estás en el Jardín Botánico de Australia Occidental.",
+    "title": "La entrada del Jardín Botánico"
+   },
+   "3": {
+    "line": "Estás junto al baobab gigante, llamado Gija Jumulu.",
+    "title": "El baobab gigante"
+   },
+   "4": {
+    "line": "Estás al final del paseo de la Federación.",
+    "title": "El paseo de la Federación"
+   },
+   "5": {
+    "line": "Estás en el jardín acuático.",
+    "title": "El jardín acuático"
+   }
+  },
+  "tagline": "Un mirador urbano, un baobab gigante y un paseo entre copas",
+  "title": "Kings Park y Jardín Botánico, Perth"
  },
  "kinkaku-ji": {
   "stops": {
@@ -16039,6 +16717,40 @@
   "tagline": "Un palacio real, una basílica y una biblioteca guardada por murciélagos",
   "title": "Palacio"
  },
+ "magnt": {
+  "stops": {
+   "1": {
+    "line": "Estás en el Museo y Galería de Arte del Territorio del Norte, en Bullocky Point.",
+    "paragraphs": [
+     "Estás en el Museo y Galería de Arte del Territorio del Norte, en Bullocky Point. Está a unos cuatro kilómetros del centro de Darwin. Los larrakia son los propietarios tradicionales del área metropolitana de Darwin.",
+     "Antes del museo, aquí estaba la planta cárnica de Vestey. En junio de 1914, el Gobierno federal contrató a la empresa para construirla y operarla.",
+     "Quedó lista en 1917 y solo funcionó tres años. La antigua planta fue demolida en 1960.",
+     "El museo se creó mediante una ley aprobada en 1966. Su primera sede fue el antiguo ayuntamiento reformado del centro, que antes se llamaba Ayuntamiento de Palmerston. Incluso después de perderse el antiguo edificio en la ciudad, el personal seguía reuniéndose entre las ruinas para charlas a la hora del almuerzo.",
+     "El primer director, Colin Jack-Hinton, asumió el cargo en 1970. Este lugar no se aprobó como sede del nuevo museo hasta que se consideraron otros. Las obras comenzaron aquí en 1979.",
+     "La nueva sede abrió el 10 de septiembre de 1981. La inauguró el gobernador general, sir Zelman Cowen.",
+     "Tomó su nombre actual en 1993.",
+     "El director fundador contó cómo se mostró por toda Australia arte creado en siete campamentos de artistas.",
+     "El museo abarca cultura aborigen, ciencias naturales, historia y arte, con énfasis en el norte y centro de Australia y lugares vecinos. En 1984 creó el Premio Nacional de Arte Aborigen, que aún acoge cada año.",
+     "También gestiona la cárcel de Fannie Bay, Megafauna Central y el Museo de Australia Central en Alice Springs."
+    ],
+    "title": "La entrada del museo"
+   },
+   "2": {
+    "line": "Estás con Sweetheart.",
+    "title": "Sweetheart"
+   },
+   "3": {
+    "line": "Estás en la galería del ciclón Tracy.",
+    "title": "El ciclón Tracy"
+   },
+   "4": {
+    "line": "Estás en la galería marítima.",
+    "title": "La galería marítima"
+   }
+  },
+  "tagline": "El cocodrilo Sweetheart, el ciclón Tracy y barcos antiguos",
+  "title": "Museo y Galería de Arte del Territorio del Norte, Darwin"
+ },
  "majorelle": {
   "stops": {
    "1": {
@@ -17626,6 +18338,39 @@
   "tagline": "Templos budistas en cuevas de la Ruta de la Seda en Dunhuang",
   "title": "Cuevas de Mogao, Dunhuang"
  },
+ "mona": {
+  "stops": {
+   "1": {
+    "line": "Estás en la finca Moorilla, en Mona.",
+    "paragraphs": [
+     "Estás en la finca Moorilla, en Mona. El museo está sobre un cabo de arenisca a orillas del río Derwent. Si llegaste en ferry, subiste los 99 escalones de la escalera de llegada. La escalera está tallada en la piedra. Donde estás es la cubierta del museo, que forma la explanada de la Courtyard House. Por fuera se ven muros de hormigón reticulado, un revestimiento de acero patinable oxidado y terrazas ajardinadas en la cubierta.",
+     "Antes esto era un viñedo. Claudio Alcorso plantó las primeras vides de Moorilla en 1958. El horticultor Don Martin recordaba cómo unos amigos recogían las uvas de Alcorso y hacían vino juntos.",
+     "Alcorso creó aquí un paisaje rural mediterráneo, con una casa de campo, una avenida de álamos y el viñedo.",
+     "Por su sexagésimo aniversario, Moorilla recreó el primer vino de Alcorso, el de 1962. Se pisaron las uvas y se dejaron fermentar con levaduras silvestres.",
+     "Busca arte al aire libre. Cement Truck, de Wim Delvoye, creada para este entorno en 2007, es de acero patinable cortado con láser y mide unos ocho metros. Frente a la entrada de espejos hay una pista de tenis. Le da la vuelta a lo que esperas de una entrada de museo grandiosa."
+    ],
+    "title": "La explanada de Moorilla"
+   },
+   "2": {
+    "line": "Estás en la entrada del museo.",
+    "title": "La entrada de Courtyard House"
+   },
+   "3": {
+    "line": "Estás en The Void, en el fondo del museo.",
+    "title": "The Void"
+   },
+   "4": {
+    "line": "Estás en el túnel Siloam.",
+    "title": "El túnel Siloam"
+   },
+   "5": {
+    "line": "Estás en Pharos.",
+    "title": "Pharos"
+   }
+  },
+  "tagline": "Bajar a la arenisca y volver a la luz",
+  "title": "Mona, Museo de Arte Antiguo y Nuevo, Hobart"
+ },
  "monemvasia": {
   "stops": {
    "1": {
@@ -17856,6 +18601,35 @@
   },
   "tagline": "Las terrazas circulares por encima del Valle Sagrado",
   "title": "Moray, las terrazas circulares"
+ },
+ "mossman-gorge": {
+  "stops": {
+   "1": {
+    "line": "Bienvenido a la garganta de Mossman.",
+    "paragraphs": [
+     "Bienvenido a la garganta de Mossman. Los Kuku Yalanji orientales son los propietarios tradicionales del Parque Nacional Daintree. El personal del parque dice que su territorio se extiende desde las cercanías de Cooktown.",
+     "En 1986, Roy Gibson, un mayor de la comunidad, inició aquí recorridos públicos con guías aborígenes. Unos años después, a Roy se le ocurrió la idea de este lugar en un sueño. En 2013 llevaba más de 20 años albergando esa esperanza para su tierra y su pueblo.",
+     "Roy Gibson y la comunidad aborigen de la garganta de Mossman colaboraron con la Corporación de Tierras Indígenas en el diseño y la construcción del centro. Se alza en tierras compradas mediante el programa de adquisición de tierras de la corporación. Los constructores convirtieron un antiguo cañaveral en este centro para visitantes y de formación.",
+     "Las obras empezaron en 2010. Los constructores acabaron su trabajo en abril de 2012.",
+     "El centro abrió al público en junio de 2012. Cerca del 90 por ciento de su primer personal era indígena.",
+     "La ministra Jenny Macklin lo inauguró oficialmente el 7 de agosto de 2012.",
+     "Tuvo 240.000 visitas durante su primer año. Cameron Buchanan, artista y guía yalanji, creó la imagen de su logotipo.",
+     "Según la entidad gestora, antes del centro había mucho tráfico turístico por las carreteras de acceso a la garganta. Cuando abrió en 2012, el centro tenía una flota de autobuses lanzadera eléctricos.",
+     "También se construyó aquí un centro de formación laboral. Tiene habitaciones donde los jóvenes aprendices indígenas pueden vivir mientras adquieren competencias reconocidas. La guía Angelina Sipi recuerda que llevó a 24 personas en su primera visita guiada, tras pasar de la hostelería a trabajar como guía. En 2013, el centro llegó a emplear hasta a 70 personas indígenas en temporada alta."
+    ],
+    "title": "El centro cultural"
+   },
+   "2": {
+    "line": "Estás en el curso bajo del río.",
+    "title": "El mirador del curso bajo"
+   },
+   "3": {
+    "line": "Estás en el mirador del río Mossman.",
+    "title": "El mirador del río Mossman"
+   }
+  },
+  "tagline": "Selva y río en el territorio de los Kuku Yalanji",
+  "title": "Garganta de Mossman, Parque Nacional Daintree"
  },
  "motovun": {
   "stops": {
@@ -18965,6 +19739,43 @@
   "tagline": "Templos, un Gran Buda y ciervos sagrados en Nara",
   "title": "Parque de Nara: Kōfuku-ji, los ciervos, Tōdai-ji y Kasuga Taisha"
  },
+ "naracoorte-caves": {
+  "stops": {
+   "1": {
+    "line": "Bienvenido a las cuevas de Naracoorte.",
+    "paragraphs": [
+     "Bienvenido a las cuevas de Naracoorte.",
+     "Bajo este suelo hay un registro fósil de al menos 500.000 años, que abarca varias glaciaciones.",
+     "En diciembre de 1994, Naracoorte y Riversleigh se inscribieron juntos en la lista del Patrimonio Mundial.",
+     "La historia de los fósiles es larga. El padre Julian Tenison Woods publicó el primer relato sobre estos fósiles en 1858.",
+     "En 1888, Amandus Zietz cuidaba una colección temprana de fósiles de Naracoorte en el Museo de Australia Meridional.",
+     "En 1969 se descubrió una gran cámara de fósiles en la cueva Victoria. El hallazgo impulsó mucha más investigación. Grant Gartrell y Rod Wells encontraron la cámara al abrirse paso hasta un pasaje oculto mientras buscaban huesos fósiles.",
+     "Todo el depósito de la cueva de los Fósiles de Victoria está en la zona del Patrimonio Mundial.",
+     "Una foto antigua muestra a Rod y Alice Wells recogiendo algunas de las primeras muestras de hueso de la cueva de los Fósiles de Victoria a finales de ese año.",
+     "Un conservador, Ern Maddock, propuso aprovechar el hallazgo para la enseñanza y la ciencia.",
+     "Entre los fósiles está el león marsupial, Thylacoleo carnifex. Tenía más o menos el tamaño de un leopardo.",
+     "El jefe del ejecutivo de Australia Meridional, John Olsen, inauguró oficialmente el Centro de Fósiles Wonambi el 4 de diciembre de 1998.",
+     "El Centro de Fósiles Wonambi recrea un paisaje lleno de animales gigantes. Sus animales animados por ordenador permitían conocer a estas criaturas como algo más que huesos. El artista Stephen Hayter elaboró los primeros modelos robóticos con Rod Wells. Se construyeron en la Universidad Flinders.",
+     "Voluntarios locales ayudan al personal a organizar actividades sobre el lugar declarado Patrimonio Mundial."
+    ],
+    "title": "La zona de visitantes de Wonambi"
+   },
+   "2": {
+    "line": "Caminas por encima del techo de las cuevas.",
+    "title": "El tramo oeste del Roof Top Loop"
+   },
+   "3": {
+    "line": "Esta parada trata de murciélagos.",
+    "title": "Los murciélagos"
+   },
+   "4": {
+    "line": "Estás en el lado este del sendero circular.",
+    "title": "El tramo este del Roof Top Loop"
+   }
+  },
+  "tagline": "Medio millón de años de fósiles bajo tus pies",
+  "title": "Las cuevas de Naracoorte"
+ },
  "nasca-lines": {
   "stops": {
    "1": {
@@ -19063,6 +19874,76 @@
   "tagline": "Máscara de Agamenón, grandes bronces y el mecanismo de Anticitera",
   "title": "Museo Arqueológico Nacional"
  },
+ "national-gallery-of-australia": {
+  "stops": {
+   "1": {
+    "line": "Estás junto a Ouroboros, una escultura de Lindy Lee.",
+    "paragraphs": [
+     "Estás junto a Ouroboros, una escultura de Lindy Lee. La Galería la encargó para celebrar su cuadragésimo aniversario. Quédate en el paseo público, por favor.",
+     "Lindy Lee develó la escultura en octubre de 2024. Mide nueve metros de ancho y más de cuatro de alto. Pesa unas trece toneladas.",
+     "Lee nació en Brisbane, hija de inmigrantes. En su obra explora sus raíces chinas a través del taoísmo y del budismo zen.",
+     "Lindy Lee probó primero un diseño en forma de ocho. Luego, según recordaba, recurrió a la antigua imagen de una serpiente que se traga su propia cola. Esa imagen se llama uróboros. La maqueta inicial de poliestireno llenaba su estudio.",
+     "La escultura es de acero inoxidable reciclado. Para fundirla, vertieron en moldes acero recuperado y reciclado.",
+     "La escultura se construyó en ocho piezas distintas. Cada una exigió cálculos precisos por su forma, peso y estructura en voladizo. Hicieron falta más de 60.000 horas de trabajo.",
+     "También sirvió para formar a trabajadores. Lindy Lee recordaba que algunos soldadores empezaron y terminaron el aprendizaje mientras trabajaban en ella.",
+     "Trasladarla fue todo un trabajo aparte.",
+     "Miles de perforaciones cubren la superficie y dejan pasar haces de luz. Lee imaginaba que Ouroboros latiría con luz de día y de noche. Fíjate en cómo atrapa la luz su superficie."
+    ],
+    "title": "Ouroboros"
+   },
+   "2": {
+    "line": "Estás fuera del edificio de la Galería Nacional.",
+    "title": "El edificio de la Galería"
+   },
+   "3": {
+    "line": "Estás junto a The Aboriginal Memorial.",
+    "title": "The Aboriginal Memorial"
+   },
+   "4": {
+    "line": "Si Blue poles está expuesto, lo tienes delante.",
+    "title": "Blue poles"
+   },
+   "5": {
+    "line": "Si está expuesta, delante de ti hay una figura amarilla y brillante de Jeff Koons.",
+    "title": "Balloon Venus"
+   }
+  },
+  "tagline": "De Ouroboros a Blue poles",
+  "title": "Galería Nacional de Australia, Canberra"
+ },
+ "national-gallery-of-victoria": {
+  "stops": {
+   "1": {
+    "line": "Estás frente a la Galería Nacional de Victoria.",
+    "paragraphs": [
+     "Estás frente a la Galería Nacional de Victoria. Mira la lámina de agua que cae por el vidrio. Es el muro de agua. Los muros que lo rodean son de bloques de piedra azul. Sir Roy Grounds diseñó el edificio y su muro de agua. El vidrio ocupa más de 20 metros de ancho y se divide en nueve paneles. El agua que corre debía suavizar el aspecto severo de la piedra azul.",
+     "La Galería en sí ya tiene muchos años. La Galería Nacional de Victoria se fundó en 1861. Antes de existir este edificio, la colección estaba en la Biblioteca Estatal de Victoria, en Swanston Street.",
+     "Grounds fue nombrado arquitecto de la Galería en 1960. Este edificio de St Kilda Road abrió el 20 de agosto de 1968. Una exposición llamada The Field marcó la inauguración.",
+     "El muro de agua tiene muchos admiradores. Durante la remodelación, el arquitecto Mario Bellini supo cuánto significaba para la gente de Melbourne. Decidió que debía formar parte del nuevo diseño.",
+     "La remodelación de Bellini empezó en 1999 y la Galería reabrió en diciembre de 2003.",
+     "En el vidrio han trabajado varios artistas. En 1984, Keith Haring fue el primer artista en hacer una obra en el muro de agua. Pintó el 21 y el 22 de febrero, por el lado interior del vidrio y con el agua cortada.",
+     "Haring pintaba con su pequeña radio sonando a todo volumen a su lado. Su colega, el artista Kenny Scharf, había decorado la radio.",
+     "En 2004, Barry McGee hizo un mural temporal en el muro de agua para un proyecto artístico de Kaldor.",
+     "El muro significa mucho para los visitantes. El escritor Sami Shah recuerda una visita de sus padres desde Karachi. Hicieron que él y su hija posaran junto al muro de agua. Fueron las únicas fotos que tomaron en aquella visita."
+    ],
+    "title": "El muro de agua y la fachada de piedra azul"
+   },
+   "2": {
+    "line": "Si está expuesto, tienes delante El banquete de Cleopatra, de Giovanni Battista Tiepolo.",
+    "title": "El banquete de Cleopatra"
+   },
+   "3": {
+    "line": "Si está expuesto, tienes delante Vétheuil, de Claude Monet.",
+    "title": "Vétheuil de Monet"
+   },
+   "4": {
+    "line": "Si está expuesto, tienes delante La mujer que llora, de Pablo Picasso.",
+    "title": "La mujer que llora de Picasso"
+   }
+  },
+  "tagline": "El muro de agua, el banquete de Cleopatra, Monet y Picasso",
+  "title": "Galería Nacional de Victoria, Melbourne"
+ },
  "national-museum-bangkok": {
   "stops": {
    "1": {
@@ -19103,6 +19984,40 @@
   },
   "tagline": "El primer museo público de Tailandia, en el antiguo Palacio Frontal",
   "title": "Museo Nacional de Bangkok"
+ },
+ "national-museum-of-australia": {
+  "stops": {
+   "1": {
+    "line": "Estás en la explanada del Museo Nacional de Australia.",
+    "paragraphs": [
+     "Estás en la explanada del Museo Nacional de Australia. El museo se levanta en el territorio de los pueblos Ngunnawal, Ngunawal y Ngambri, en la península de Acton, junto al lago Burley Griffin.",
+     "Delante de ti está el Welcome Wall. Este muro escultórico de espejo fue diseñado por ARM Architecture. Su diseño prolonga uno de los hilos que forman el nudo en el atrio del museo.",
+     "El muro tiene unos 70 metros de acero inoxidable curvo. Los paneles superiores tienen acabado de espejo y los de abajo, acabado satinado.",
+     "Mira el pavimento. En algunos adoquines del People’s Walk están escritos los nombres de familias y seres queridos.",
+     "Amigos del museo pagaron el jardín que te rodea. Los donantes financiaron la plantación que ayudó a convertir la explanada en un jardín de vegetación autóctona. ARM Architecture y TCL Landscape Architecture lo diseñaron con artistas e integrantes de las naciones originarias que acogen el museo.",
+     "El jardín tiene nombre. El museo le dio el nombre de Christina y Trevor Kennedy para agradecer a Trevor la donación de una colección."
+    ],
+    "title": "El Welcome Wall y el Kennedy Garden"
+   },
+   "2": {
+    "line": "Estás bajo el gran lazo.",
+    "title": "El gran lazo y el Main Hall"
+   },
+   "3": {
+    "line": "Estás frente a un esqueleto de dinosaurio.",
+    "title": "El Muttaburrasaurus"
+   },
+   "4": {
+    "line": "Estás en el Garden of Australian Dreams.",
+    "title": "El Garden of Australian Dreams"
+   },
+   "5": {
+    "line": "Estás en la galería Landmarks.",
+    "title": "La galería Landmarks"
+   }
+  },
+  "tagline": "El gran lazo, un dinosaurio, un jardín de sueños y Phar Lap",
+  "title": "Museo Nacional de Australia, Canberra"
  },
  "nice": {
   "stops": {
@@ -19532,6 +20447,112 @@
   },
   "tagline": "La historia de Nubia, del arte rupestre al rescate",
   "title": "Museo Nubio, Asuán"
+ },
+ "old-government-house-parramatta": {
+  "stops": {
+   "1": {
+    "line": "Estás en la acera junto a la portería de George Street, una entrada a Parramatta Park.",
+    "paragraphs": [
+     "Estás en la acera junto a la portería de George Street, una entrada a Parramatta Park. No camines por donde pasan los coches. Esta portería se construyó en 1885. Ocupa el lugar de una casita de piedra de tiempos del gobernador Macquarie.",
+     "La diseñó Gordon McKinnon, arquitecto y perito de la construcción nacido en Escocia. Los constructores locales Hart y Lavors la levantaron.",
+     "Mira las rejas. El hierro forjado es obra de T Forsyth, un herrero local.",
+     "Es una de las seis porterías del parque, que se remontan a los años setenta del siglo diecinueve. Sus estilos van de esta gran portería Tudor a la portería gótica de la calle Macquarie.",
+     "Samuel y Matilda Case fueron los primeros en vivir en la portería nueva, en 1885.",
+     "El parque tuvo un zoológico. Desde 1937, la familia Wyles gestionó el zoo de Parramatta Park. Vivían aquí mismo, en la portería de la entrada de George Street.",
+     "El edificio antiguo tuvo un nuevo uso. Tras la restauración, la antigua casa de los conserjes abrió como cafetería. Las mesas para los clientes quedaron dentro del edificio antiguo. La cocina y el mostrador se instalaron en un pabellón nuevo que añadieron al lado. Fíjate en cómo quedan juntas la parte antigua y la nueva."
+    ],
+    "title": "La portería de George Street"
+   },
+   "2": {
+    "line": "Estás en la acera, frente a un obelisco de piedra.",
+    "title": "Monumento a Lady FitzRoy"
+   },
+   "3": {
+    "line": "Estás del lado de la valla que da al parque, frente a Old Government House.",
+    "title": "Old Government House"
+   },
+   "4": {
+    "line": "Estás en el césped, junto a un pequeño obelisco de piedra.",
+    "title": "Las piedras del observatorio y el obelisco"
+   },
+   "5": {
+    "line": "Estás junto a un pabellón redondo con techo abovedado.",
+    "title": "La casa de baños del gobernador Brisbane"
+   },
+   "6": {
+    "line": "Estás en el cruce por encima de la ladera de The Crescent.",
+    "title": "Monumento de Parramatta a la guerra de los bóeres"
+   }
+  },
+  "tagline": "Gobernadores, astrónomos y monumentos en Parramatta Park",
+  "title": "Old Government House y Parramatta Park, Parramatta"
+ },
+ "old-melbourne-gaol": {
+  "stops": {
+   "1": {
+    "line": "Estás fuera de Old Melbourne Gaol, en Russell Street.",
+    "paragraphs": [
+     "Estás fuera de Old Melbourne Gaol, en Russell Street. El museo reconoce a los Wurundjeri Woiwurrung como Propietarios Tradicionales de este lugar.",
+     "La cárcel forma parte de un conjunto de edificios de piedra azul con una portería, un patio y una capilla. El primer bloque de celdas de Russell Street abrió en 1845. No era el bloque que verás dentro. El City Watch House posterior se construyó donde estaba aquel primer bloque de celdas. Abrió en 1909 como comisaría, donde se presentaban cargos contra las personas y se las retenía.",
+     "La construcción avanzó por etapas entre 1851 y 1864. Los planos suelen atribuirse a Henry Ginn, que dirigía el Departamento de Obras Públicas de la colonia como arquitecto jefe.",
+     "La capilla, el bloque de entrada y lo que queda de los muros se levantaron a principios de la década de 1860.",
+     "Las reformas posteriores se inspiraron en un modelo londinense, Pentonville Prison. La antigua entrada principal no estaba aquí. Era el arco de la portería de Franklin Street.",
+     "Este lugar ha tenido otras vidas. Se derribaron partes de la cárcel para dejar espacio al Working Men’s College. Más adelante, el terreno pasó a formar parte del campus de la universidad RMIT. En una reforma posterior, la explanada y el patio interior se integraron en los espacios abiertos de la universidad.",
+     "En 1957, el edificio entró en el registro patrimonial del National Trust. En 1970, esta entidad reabrió la cárcel como museo penitenciario."
+    ],
+    "title": "La fachada de Russell Street"
+   },
+   "2": {
+    "line": "Estás dentro del bloque de celdas.",
+    "title": "Los tres pisos de celdas"
+   },
+   "3": {
+    "line": "Estás en la exposición sobre Ned Kelly.",
+    "title": "La historia de Ned Kelly"
+   },
+   "4": {
+    "line": "Estás en la exposición sobre las mujeres y niños que estuvieron recluidos aquí.",
+    "title": "Las mujeres y los niños de la cárcel"
+   }
+  },
+  "tagline": "Las celdas, la historia de Kelly y las mujeres y los niños"
+ },
+ "old-parliament-house": {
+  "stops": {
+   "1": {
+    "line": "Estás frente a Old Parliament House.",
+    "paragraphs": [
+     "Estás frente a Old Parliament House. El arquitecto del edificio fue John Smith Murdoch. Debía ser una sede provisional para el Parlamento nacional. Al final, el Parlamento australiano se reunió aquí, en Canberra, desde 1927 hasta 1988.",
+     "Murdoch proyectó un edificio de tres plantas en torno a las dos cámaras que hacen las leyes: la Cámara de Representantes y el Senado. La obra empezó en 1923. Los ladrillos vinieron de la cercana fábrica de ladrillos de Yarralumla y llegaron en un tren ligero. En el interior se usó madera de casi todos los estados, para reflejar el carácter federal del edificio.",
+     "La inauguración de 1927 fue un acontecimiento nacional. Se enviaron entradas para las gradas al aire libre a todo el país. Eran distintas de las invitaciones a los invitados oficiales. Niños de las escuelas vecinas se reunieron en la Telopea Park School y desfilaron hasta la sede del Parlamento.",
+     "El duque de York inauguró el edificio el 9 de mayo de 1927. Él y la duquesa llegaron en un carruaje tirado por caballos, entre los bocinazos de 1500 automóviles.",
+     "El primer ministro Stanley Melbourne Bruce, con sombrero de copa y frac, dio el discurso oficial de bienvenida. A las once, el duque abrió las puertas de entrada con una gran llave de oro de quince quilates.",
+     "Se conserva un noticiario de cine de ese día. En él, Dame Nellie Melba canta en esta escalinata. La inauguración también quedó plasmada en la primera moneda conmemorativa de Australia, un florín.",
+     "Esta escalinata vio otras llegadas famosas. En 1942, el ministro del Ejército Frank Forde recibió aquí al general Douglas MacArthur.",
+     "En 1954, la reina y el duque de Edimburgo recibieron aquí un saludo real de 4000 militares.",
+     "El 11 de noviembre de 1975 ocurrió aquí un hecho célebre. David Smith, secretario del gobernador general, se paró en esta escalinata y leyó en voz alta la orden de disolución del Parlamento.",
+     "Al otro lado de la calle, frente al edificio, está la Embajada Aborigen en Tiendas de Campaña. Una persona que participó en su fundación recuerda que Billy Craigie le dijo a un agente que la embajada seguiría allí hasta que consiguieran derechos sobre la tierra."
+    ],
+    "title": "La escalinata de entrada"
+   },
+   "2": {
+    "line": "Estás junto a los antiguos estudios de la ABC.",
+    "title": "Los estudios de la ABC"
+   },
+   "3": {
+    "line": "Estás en la Cámara de Representantes.",
+    "title": "La Cámara de Representantes"
+   },
+   "4": {
+    "line": "Estás en el King’s Hall.",
+    "title": "El King’s Hall"
+   },
+   "5": {
+    "line": "Estás ante la sala del Senado.",
+    "title": "El Senado"
+   }
+  },
+  "tagline": "Sesenta años de vida parlamentaria, sala por sala"
  },
  "old-summer-palace": {
   "stops": {
@@ -20475,6 +21496,42 @@
    }
   },
   "tagline": "El parque de Gaudí en la colina, con mosaicos y vistas"
+ },
+ "parliament-house-canberra": {
+  "stops": {
+   "1": {
+    "line": "Estás en la explanada de Parliament House.",
+    "paragraphs": [
+     "Estás en la explanada de Parliament House. Mira hacia arriba, al mástil del tejado. Cuatro patas inclinadas de acero inoxidable le dan forma de pirámide.",
+     "El edificio nació de un concurso de arquitectura. El arquitecto Romaldo Giurgola recordaba que sir John Overall le pidió que formara parte del jurado. En vez de eso, decidió presentarse al concurso.",
+     "En la primera fase se presentaron 329 propuestas de 28 países. Los equipos finalistas tuvieron que construir grandes maquetas redondas. Mostraban cómo se adaptaría cada diseño al relieve de Capital Hill. El diseño ganador tomó como punto de partida la forma circular del terreno.",
+     "Ganó el estudio neoyorquino Mitchell, Giurgola and Thorp.",
+     "Más tarde, el primer ministro Malcolm Fraser dio la primera palada en el terreno.",
+     "Bob Hawke colocó la primera piedra. Años después, estuvo presente cuando Isabel Segunda inauguró el edificio, el 9 de mayo de 1988.",
+     "Mira hacia abajo, a la explanada. Su mosaico se inspiró en una pintura de Michael Tjakamarra Nelson. Sobre la entrada está el escudo de armas, hecho de acero. Robin Blau lo fabricó por piezas en su taller de Nueva Gales del Sur para poder trasladarlo a Canberra.",
+     "El pavimento frente a la entrada es de un granito rojo llamado Christmas Bush. Salió de una cantera cerca de Oberon, en Nueva Gales del Sur.",
+     "Las paredes de la fachada están revestidas de mármol Paradise White Carrara, de Italia.",
+     "El edificio ha recibido elogios. En 2013, el Australian Institute of Architects le concedió un National Enduring Architecture Award.",
+     "La explanada también acoge actos. En el trigésimo aniversario del edificio, Aunty Tina Brown, una anciana respetada del pueblo Ngunnawal, dio la bienvenida a los presentes al territorio de su pueblo.",
+     "Pamille Berg coordinó en su día el programa de arte y artesanía para los arquitectos. Para el vigésimo quinto aniversario, escribió y diseñó Interwoven, un libro sobre las obras encargadas para el edificio.",
+     "Para el centenario del Armisticio, voluntarios de Australia y otros países tejieron amapolas a punto y a ganchillo para una exposición."
+    ],
+    "title": "La explanada y el mástil"
+   },
+   "2": {
+    "line": "Estás en el vestíbulo de mármol.",
+    "title": "El vestíbulo de mármol"
+   },
+   "3": {
+    "line": "Estás al borde del Great Hall.",
+    "title": "El Great Hall"
+   },
+   "4": {
+    "line": "Estás junto al Members’ Hall.",
+    "title": "El Members’ Hall"
+   }
+  },
+  "tagline": "La explanada, el vestíbulo y los grandes salones públicos"
  },
  "patara": {
   "stops": {
@@ -22167,6 +23224,61 @@
   },
   "tagline": "Un puente acueducto romano de tres niveles sobre el Gardon"
  },
+ "port-arthur": {
+  "stops": {
+   "1": {
+    "line": "Estás en la orilla de Port Arthur.",
+    "paragraphs": [
+     "Estás en la orilla de Port Arthur. Port Arthur forma parte de los Australian Convict Sites, inscritos como Patrimonio Mundial. Esta parte incluye más de 30 edificios o ruinas grandes construidos por presidiarios. El asentamiento nació en 1830 como un pequeño puesto maderero. Desde 1833 hasta 1877 alojó a reincidentes, presos que habían vuelto a infringir la ley tras llegar a Australia. En la década de 1840, aquí llegó a haber más de 1100 presidiarios.",
+     "El asentamiento dependía del mar. En un plano de 1833 ya se marcaba un embarcadero. El astillero abrió en 1834 y atendía sobre todo a barcos del gobierno.",
+     "Los suministros llegaban por agua.",
+     "Los funcionarios llevaban registros minuciosos. Thomas Lempriere usó un mareógrafo en esta orilla para apuntar cada día el nivel de pleamar y bajamar."
+    ],
+    "title": "La orilla"
+   },
+   "10": {
+    "line": "Estás en la Government Cottage.",
+    "title": "La Government Cottage"
+   },
+   "11": {
+    "line": "Estás en los Government Gardens.",
+    "title": "Los Government Gardens"
+   },
+   "2": {
+    "line": "Estás frente a la Penitenciaría.",
+    "title": "La Penitenciaría"
+   },
+   "3": {
+    "line": "Estás cerca de los juzgados y de la torre de vigilancia.",
+    "title": "La torre de vigilancia y los juzgados"
+   },
+   "4": {
+    "line": "Estás cerca de la casa del comandante.",
+    "title": "La casa del comandante"
+   },
+   "5": {
+    "line": "Estás junto a las ruinas del hospital.",
+    "title": "El hospital"
+   },
+   "6": {
+    "line": "Estás frente al antiguo asilo.",
+    "title": "El antiguo asilo"
+   },
+   "7": {
+    "line": "Estás en la Separate Prison.",
+    "title": "La Separate Prison"
+   },
+   "8": {
+    "line": "Estás en Civil Officers’ Row.",
+    "title": "Civil Officers’ Row"
+   },
+   "9": {
+    "line": "Estás junto a la iglesia.",
+    "title": "La iglesia"
+   }
+  },
+  "tagline": "Una colonia penal y sus muchas vidas"
+ },
  "porto-ribeira": {
   "stops": {
    "1": {
@@ -22596,6 +23708,38 @@
   },
   "tagline": "Una arena romana, un templo a Augusto y una puerta dorada",
   "title": "Arena de Pula y la Pula romana"
+ },
+ "qagoma": {
+  "stops": {
+   "1": {
+    "line": "Estás en la Watermall de la Galería de Arte de Queensland.",
+    "paragraphs": [
+     "Estás en la Watermall de la Galería de Arte de Queensland. La galería se fundó en 1895. Este edificio abrió el 21 de junio de 1982. Su arquitecto, Robin Gibson, diseñó también la entrada de cristal que después se hizo en Stanley Place.",
+     "La primera exposición, en el antiguo ayuntamiento de Queen Street, contaba con 38 cuadros, un busto de mármol y 70 grabados. Los artistas Isaac Walter Jenner y R Godfrey Rivers habían impulsado la creación de una galería estatal.",
+     "El edificio ganó el Premio de Arquitectura Sir Zelman Cowen. En 2015 se lo mencionó en un anuncio estatal sobre patrimonio. El premiado diseño de Gibson data de 1973. Cada espacio sigue una cuadrícula de cuadrados de dos metros y medio de lado.",
+     "La Watermall corre en paralelo al río Brisbane. Recibe luz por unas cúpulas ocultas en el techo que filtran el resplandor del sol. Robert Woodward diseñó sus cascadas de granito y las fuentes Dandelion. Varios artistas han llenado el espacio con grandes obras. La galería describió «Hope sleeping, grand disguise», de David Wilson, como su instalación más compleja hasta entonces.",
+     "En la Trienal de 2002, Yayoi Kusama donó a la galería su «Narcissus Garden».",
+     "Para la Trienal de 2015, Haegue Yang utilizó 1.012 persianas venecianas blancas para reinterpretar el diseño de cubos de Sol LeWitt.",
+     "Ai Weiwei creó para la Watermall la lámpara de araña «Boomerang» y luego se la donó a la galería.",
+     "En la Watermall hay cinco pelícanos de bronce de 1984, obra de Leonard y Kathleen Shillam."
+    ],
+    "title": "La Watermall"
+   },
+   "2": {
+    "line": "Estás en el patio de esculturas.",
+    "title": "El patio de esculturas"
+   },
+   "3": {
+    "line": "Estás en la Galería de Arte Moderno.",
+    "title": "La Galería de Arte Moderno"
+   },
+   "4": {
+    "line": "Estás en el lado de la galería que da al río.",
+    "title": "El césped junto al río"
+   }
+  },
+  "tagline": "Dos galerías junto al río en Brisbane",
+  "title": "QAGOMA: Galería de Arte de Queensland y Galería de Arte Moderno"
  },
  "qaitbay-citadel": {
   "stops": {
@@ -23276,6 +24420,41 @@
    }
   },
   "tagline": "La ciudad medieval amurallada de los caballeros de San Juan"
+ },
+ "richmond-bridge-gaol": {
+  "stops": {
+   "1": {
+    "line": "Estás en la orilla occidental del río Coal, frente al puente de Richmond.",
+    "paragraphs": [
+     "Estás en la orilla occidental del río Coal, frente al puente de Richmond. El registro nacional de patrimonio lo considera el gran puente de arcos de piedra más antiguo que se conserva en Australia. Antes ya había aquí un paso sobre el río. Las obras empezaron en 1823 y el puente quedó terminado en 1825.",
+     "En 1820, el comisionado John Thomas Bigge había recomendado hacer un puente para cruzar el río con seguridad cuando hubiera crecidas. Primero se conoció como Bigges Bridge.",
+     "Lo construyeron presidiarios. Trajeron en carretillas bloques de arenisca del cercano Butcher’s Hill. El mayor Thomas Bell, ingeniero de obras públicas, y William Wilson, supervisor de los canteros, dirigieron los trabajos.",
+     "Busca la placa de patrimonio de la ingeniería. Engineers Australia la colocó en abril de 1991 en el muro de acceso, del lado del pueblo.",
+     "El puente necesita cuidados. Su longevidad depende de revisar y mantener la estructura. Para una inspección bajaron el nivel del río, de modo que los especialistas pudieran examinar bien el puente.",
+     "Mira por uno de los arcos. En fotografías turísticas ha aparecido un campanario enmarcado por un arco. El puente se usa para promocionar el turismo desde la década de 1920 e inspiró a artistas como el fotógrafo Max Dupain.",
+     "En 1925, el ayuntamiento compró una estrecha franja de ribera cerca del extremo occidental. El puente entró en la National Heritage List el 25 de noviembre de 2005. En el desfile por su bicentenario en 2023, estudiantes y grupos comunitarios marcharon junto a los vecinos."
+    ],
+    "title": "El puente de Richmond"
+   },
+   "2": {
+    "line": "Estás fuera del juzgado de Richmond.",
+    "title": "El juzgado"
+   },
+   "3": {
+    "line": "Estás fuera de Oak Lodge.",
+    "title": "Oak Lodge"
+   },
+   "4": {
+    "line": "Estás fuera de St Luke’s Church.",
+    "title": "St Luke’s Church"
+   },
+   "5": {
+    "line": "Estás en Richmond Gaol.",
+    "title": "La cárcel de Richmond"
+   }
+  },
+  "tagline": "Un puente de los presidiarios y un antiguo pueblo colonial",
+  "title": "Puente y cárcel de Richmond, Tasmania"
  },
  "rijeka-trsat": {
   "stops": {
@@ -24382,6 +25561,43 @@
   },
   "tagline": "Un pueblo blanco partido por un tajo y su puente"
  },
+ "rottnest-island-thomson-bay": {
+  "stops": {
+   "1": {
+    "line": "Bienvenido a la isla Rottnest, llamada Wadjemup.",
+    "paragraphs": [
+     "Bienvenido a la isla Rottnest, llamada Wadjemup. La isla es importante para los aborígenes y los isleños del estrecho de Torres de toda Australia Occidental. Entre 1838 y 1931, se trajo aquí a hombres y niños aborígenes presos de toda Australia Occidental; los registros estatales cuentan a más de 3.600 y muchos murieron en la isla.",
+     "Un acto llamado Wadjemup Wirin Bidi incluyó una conmemoración pública en su honor.",
+     "Frente a ti está la bahía Thomson, la primera que ven los viajeros del ferri desde el embarcadero. El poblado se encuentra a unos 20 kilómetros al oeste de Fremantle. Una foto de 1928 muestra botes en un embarcadero, con casitas y el faro de Bathurst Point en la misma vista.",
+     "Rottnest viene del neerlandés para nido de ratas. Se remonta a la expedición de Willem de Vlamingh en la década de 1690, y se entiende que alude a los cuocas.",
+     "Tras medir el terreno en 1830, se propuso fundar aquí un pueblo llamado Kingstown, con 177 solares de un tercio de acre.",
+     "En 1831, Robert Thomson se mudó aquí con su familia desde Fremantle y construyó edificios agrícolas con caliza local.",
+     "El primer embarcadero público se construyó en 1906, al sur del poblado. Antes, pasajeros y mercancías llegaban a tierra en una barcaza de fondo plano.",
+     "Una foto de 1910 muestra a los recién llegados al antiguo Excursionist Jetty, rumbo al poblado en coche y tranvía de caballos. Los vehículos de motor sustituyeron a los tranvías de caballos en 1925.",
+     "Los atraques del embarcadero principal actual llegaron después. Los dos primeros se construyeron en 1962, el tercero en 1968, y el cuarto y el quinto hacia 1977."
+    ],
+    "title": "El embarcadero de la bahía Thomson"
+   },
+   "2": {
+    "line": "Estás en el almacén de sal.",
+    "title": "El almacén de sal"
+   },
+   "3": {
+    "line": "Estás en el Museo Wadjemup.",
+    "title": "El Museo Wadjemup"
+   },
+   "4": {
+    "line": "Estás en el paseo costero de North Thomson.",
+    "title": "El paseo costero de North Thomson"
+   },
+   "5": {
+    "line": "Estás en Bathurst Point, junto a Pinky Beach.",
+    "title": "Bathurst Point"
+   }
+  },
+  "tagline": "El poblado, su pasado carcelario y el faro",
+  "title": "Isla Rottnest: bahía Thomson"
+ },
  "rovinj-old-town": {
   "stops": {
    "1": {
@@ -24426,6 +25642,178 @@
   },
   "tagline": "Una ciudad isla sobre una colina, coronada por santa Eufemia",
   "title": "Rovinj, casco antiguo"
+ },
+ "royal-botanic-garden-sydney": {
+  "stops": {
+   "1": {
+    "line": "Estás en la calle Macquarie, al lado de Palace Garden Gate.",
+    "paragraphs": [
+     "Estás en la calle Macquarie, al lado de Palace Garden Gate. Apártate para dejar pasar a los demás y mira por la entrada. El Royal Botanic Garden Sydney se fundó en 1816. Durante mucho tiempo no tuvo título real.",
+     "La palabra Royal se añadió en 1959.",
+     "El nombre de la entrada recuerda un edificio desaparecido. El 17 de septiembre de 1879, un enorme salón llamado Garden Palace abrió sus puertas para la Exposición Internacional de Sídney. Lo construyeron con madera, ladrillos y láminas de hierro ondulado galvanizado.",
+     "Tras la exposición, el Garden Palace tuvo otros usos. En 1880 acogió a un precursor del museo conocido hoy como Powerhouse. También lo usaron otros grupos públicos y privados.",
+     "Entonces llegó el desastre. En 1882 se incendió el Garden Palace. El Australian Museum perdió en ese incendio casi todas sus colecciones de antropología.",
+     "Al entrar, imagina el enorme salón de exposiciones que solo estuvo en pie unos años, de 1879 a 1882."
+    ],
+    "title": "Palace Garden Gate"
+   },
+   "10": {
+    "line": "Estás cerca de Lion Gate.",
+    "title": "Lion Gate y Lion Gate Lodge"
+   },
+   "11": {
+    "line": "Estás en el sendero cerca de Main Pond.",
+    "title": "Main Pond y la fuente de Venus"
+   },
+   "12": {
+    "line": "Estás en el sendero junto a Farm Cove.",
+    "title": "La orilla de Farm Cove"
+   },
+   "13": {
+    "line": "Estás en lo alto de Fleet Steps.",
+    "title": "Fleet Steps"
+   },
+   "14": {
+    "line": "Estás en el sendero junto a Mrs Macquarie’s Chair.",
+    "title": "Mrs Macquarie’s Chair y Yurong Point"
+   },
+   "2": {
+    "line": "Estás en el sendero junto a los rosales, cerca de un pequeño pabellón de piedra.",
+    "title": "El pabellón del Palace Rose Garden"
+   },
+   "3": {
+    "line": "Estás en el Pioneer Memorial Garden.",
+    "title": "Pioneer Memorial Garden"
+   },
+   "4": {
+    "line": "Estás fuera de The Calyx.",
+    "title": "The Calyx"
+   },
+   "5": {
+    "line": "Estás en el sendero frente al recinto de los helechos.",
+    "title": "Sydney Fernery"
+   },
+   "6": {
+    "line": "Estás junto al panel del Palm Grove, en el cruce de los senderos.",
+    "title": "Palm Grove"
+   },
+   "7": {
+    "line": "Estás en el sendero del acceso norte a Cadi Jam Ora.",
+    "title": "Cadi Jam Ora y el recorrido de historias Gadigal"
+   },
+   "8": {
+    "line": "Estás en el sendero junto a un pino de Wollemi.",
+    "title": "El pino de Wollemi"
+   },
+   "9": {
+    "line": "Estás en Spring Walk, al lado de un largo muro de arenisca.",
+    "title": "Spring Walk y Macquarie Wall"
+   }
+  },
+  "tagline": "Del Garden Palace a Mrs Macquarie’s Chair"
+ },
+ "royal-botanic-gardens-melbourne": {
+  "stops": {
+   "1": {
+    "line": "Estás fuera del Melbourne Observatory.",
+    "paragraphs": [
+     "Estás fuera del Melbourne Observatory. Su historia en este lugar comenzó en 1861. En 2018 entró en la Lista del Patrimonio Nacional como parte del Domain Parkland and Memorial Precinct.",
+     "Los edificios se levantaron entre 1861 y 1863, bajo la supervisión del primer director del observatorio, Robert Ellery. Su función principal era medir la hora con precisión y transmitirla, porque los barcos la necesitaban para navegar con seguridad.",
+     "Los astrónomos trabajaron mucho aquí. Para el tránsito de Venus instalaron estaciones de campo adicionales, por si las nubes estropeaban la vista. El observatorio también instaló dos instrumentos nuevos para el tránsito de 1874, el fotoheliógrafo y el telescopio ecuatorial sur. Robert Ellery, de Melbourne, y Russell, su homólogo de Sydney, pusieron en común los recursos de sus observatorios para un gran mapa estelar, el Catálogo Astrográfico.",
+     "En 1875, el astrónomo real George Biddell Airy dijo que el observatorio había producido el mejor catálogo de estrellas del sur que se había publicado. De 1898 a principios de los años 1930, un equipo de mujeres trabajó aquí en el servicio público, realizando tareas técnicas y matemáticas.",
+     "El observatorio adquirió su gran telescopio en 1869, de la empresa dublinesa de Thomas Grubb. El Gran Telescopio de Melbourne ha pasado por mucho.",
+     "El observatorio cerró en 1945 y el telescopio fue vendido a Mount Stromlo. Tras sufrir daños en los incendios forestales de Canberra, personal y voluntarios de Museums Victoria emprendieron su restauración.",
+     "Las visitas solares del observatorio se diseñaron para explicar la historia y la ciencia de la observación del Sol.",
+     "Hasta los árboles tenían un trabajo. Entraba polvo de St Kilda Road en los instrumentos, así que Mueller proporcionó marri de crecimiento rápido de Australia Occidental y pinos."
+    ],
+    "title": "Melbourne Observatory"
+   },
+   "2": {
+    "line": "Estás en Oak Lawn.",
+    "title": "Oak Lawn y los orígenes de los jardines"
+   },
+   "3": {
+    "line": "Estás en Fern Gully.",
+    "title": "La Fern Gully"
+   },
+   "4": {
+    "line": "Estás en el volcán de Guilfoyle.",
+    "title": "El volcán de Guilfoyle"
+   },
+   "5": {
+    "line": "Estás en el Arid Garden.",
+    "title": "El Arid Garden y la Tecoma Gate"
+   },
+   "6": {
+    "line": "Estás junto al Ornamental Lake.",
+    "title": "El Ornamental Lake"
+   },
+   "7": {
+    "line": "Estás en Long Island.",
+    "title": "Long Island"
+   }
+  },
+  "tagline": "Helechos, un volcán y un lago en el corazón de la ciudad"
+ },
+ "royal-exhibition-building-carlton-gardens": {
+  "stops": {
+   "1": {
+    "line": "Estás al comienzo de la Grand Allée.",
+    "paragraphs": [
+     "Estás al comienzo de la Grand Allée. Esta avenida de plátanos de sombra ofrece la vista principal hacia la cúpula. Todo el jardín forma parte del sitio inscrito como Patrimonio Mundial, no solo el edificio.",
+     "El terreno ya era un jardín antes de las exposiciones. Para la exposición de 1880, el plan paisajístico añadió macizos de flores a ambos lados de esta avenida de plátanos. El primer acceso sur de la avenida era más pequeño. Estaba en diagonal para alinearse con Spring Street.",
+     "Los árboles se salvaron por poco. A principios del siglo veinte alguien propuso quitar uno de cada dos árboles de la avenida. Parece que el plan nunca se ejecutó.",
+     "Fíjate en los senderos curvos que bordean el South Garden."
+    ],
+    "title": "La Grand Allée"
+   },
+   "10": {
+    "line": "Estás en la explanada este.",
+    "title": "La fuente francesa y la entrada este"
+   },
+   "11": {
+    "line": "Estás ante el bebedero Westgarth.",
+    "title": "El bebedero Westgarth"
+   },
+   "12": {
+    "line": "Estás junto al East Lake.",
+    "title": "El East Lake y el Meeting Place"
+   },
+   "2": {
+    "line": "Estás junto al West Lake.",
+    "title": "El West Lake"
+   },
+   "3": {
+    "line": "Estás en la fuente de la Exposición, también llamada fuente Hochgurtel.",
+    "title": "La fuente Hochgurtel"
+   },
+   "4": {
+    "line": "Estás frente al Royal Exhibition Building.",
+    "title": "La fachada sur y la cúpula"
+   },
+   "5": {
+    "line": "Estás en la explanada oeste.",
+    "title": "La explanada oeste y el German Garden"
+   },
+   "6": {
+    "line": "Estás junto a la zona de juegos del North Garden.",
+    "title": "La zona de juegos del North Garden"
+   },
+   "7": {
+    "line": "Estás cerca de la Curator’s Lodge.",
+    "title": "La Curator’s Lodge y las antiguas verjas"
+   },
+   "8": {
+    "line": "Estás en los caminos de olmos, cerca de las pistas de tenis.",
+    "title": "Los caminos de olmos y las pistas de tenis"
+   },
+   "9": {
+    "line": "Estás en la plaza entre el antiguo pabellón y el Melbourne Museum.",
+    "title": "La Museum Plaza"
+   }
+  },
+  "tagline": "Un pabellón y unos jardines del Patrimonio Mundial",
+  "title": "Royal Exhibition Building y Carlton Gardens, Melbourne"
  },
  "royal-palace-madrid": {
   "stops": {
@@ -24971,6 +26359,77 @@
    }
   },
   "tagline": "Piedra dorada, una universidad antigua y dos catedrales"
+ },
+ "salamanca-place-battery-point": {
+  "stops": {
+   "1": {
+    "line": "Estás en Princes Park.",
+    "paragraphs": [
+     "Estás en Princes Park. Este terreno tiene una larga historia. Muy cerca estaba el antiguo semáforo de la ciudad, un mástil de señales. Para 1818 ya se trabajaba aquí en una estación de señales. Las banderas le indicaban a la ciudad de dónde venían los barcos que llegaban a Hobart.",
+     "Este mástil era parte de una cadena de estaciones. La primera de la isla se instaló en Mount Nelson en 1811. El semáforo de la ciudad estaba en Mulgrave Battery, en Castray Esplanade.",
+     "Charles O’Hara Booth, comandante militar en Port Arthur, instaló una línea de estaciones hasta la ciudad que funcionó de 1836 a 1877. Con tiempo despejado, enviar un mensaje corto y recibir respuesta llevaba unos quince minutos.",
+     "Al llegar el telégrafo en 1880, cerró el semáforo de Mount Nelson. Su última señal fue la número 343, que significaba olvidado.",
+     "El parque llegó después. Se creó tras la compra del terreno por el ayuntamiento en 1882. En 1936, la gente de la zona hizo campaña para evitar que derribaran Semaphore Cottage, en el parque.",
+     "Hay arte bajo tus pies. En 2014, para el festival Dark Mofo, Ross Manning creó una instalación bajo el parque. Una luz en movimiento atravesaba prismas de cristal y lanzaba destellos de colores por la sala."
+    ],
+    "title": "Princes Park"
+   },
+   "2": {
+    "line": "Estás en Arthur Circus.",
+    "paragraphs": [
+     "Estás en Arthur Circus. Las primeras casitas se levantaron después de que las parcelas se pusieran en venta en 1847. Acogían a familias trabajadoras ligadas al puerto. Busca una con tejado a cuatro aguas y dinteles de piedra sobre las ventanas. Hay dieciséis casas alrededor del parque circular. Es un raro ejemplo australiano de plaza circular planificada.",
+     "Gran parte de Battery Point surgió de dos primeras concesiones de tierras. Una fue para el reverendo Robert Knopwood, que construyó su casa, Cottage Green, en 1805. En 1829, el vicegobernador George Arthur compró la finca Cottage Green y la compra causó revuelo en la prensa local.",
+     "En las historias familiares sobreviven pequeños detalles.",
+     "Mira la zona verde. Un vecino recordaba que en las décadas de 1930 y 1940 un camino de grava la partía en dos mitades polvorientas.",
+     "En las décadas de 1960 y 1970 hubo enfrentamientos en Battery Point entre promotores y defensores del patrimonio de Hobart. Tras una disputa amarga, ganaron quienes defendían el patrimonio.",
+     "La plaza circular estuvo a punto de perderse. Los planes viales la amenazaban, al igual que a las calles cercanas. En 1979, una respuesta al plan se opuso con firmeza a ensanchar calles a costa de viviendas."
+    ],
+    "title": "Arthur Circus"
+   },
+   "3": {
+    "line": "Estás en Hampden Road, frente a Narryna.",
+    "paragraphs": [
+     "Estás en Hampden Road, frente a Narryna. Andrew Haig construyó esta casa en estilo neogriego. Había comprado este terreno estrecho de dos acres en 1824. Se extendía desde Hampden Road hasta la antigua línea de pleamar. Los investigadores descubrieron que enviaban mujeres deportadas a Haig como sirvientas, directamente de los barcos o de la Cascades Female Factory.",
+     "La casa la diseñó el arquitecto Edward Winch. La fachada tiene cuatro pilastras dóricas que recorren toda su altura. El frente está revestido de piedra labrada, quizá extraída de tierras de Haig en Bellerive, y el núcleo de la casa es de ladrillo.",
+     "Haig no la conservó mucho tiempo. La casa se acabó en octubre de 1840. En abril de 1842, al borde de la quiebra, tuvo que venderla.",
+     "La casa ha tenido muchos usos. Ha sido pensión, hospital y museo. En 1955, unos vecinos de Battery Point la convirtieron en museo de tradiciones populares.",
+     "El museo ha estudiado su colección. Incluye muebles relacionados con el ebanista convicto William Briggs y con William Hamilton y Samuel Joscelyne.",
+     "De esta calle también salió música. En Fusilier Cottage, en Hampden Road, Angus McLeod daba clases de música en casa y dirigía desde allí su Quadrille Band."
+    ],
+    "title": "Hampden Road y Narryna"
+   },
+   "4": {
+    "line": "Estás en Salamanca Place.",
+    "paragraphs": [
+     "Estás en Salamanca Place. Esta hilera de almacenes de arenisca tomó forma junto a New Wharf en las décadas de 1830 y 1840.",
+     "La calle se bautizó en honor de la batalla de Salamanca, librada en 1812. El vicegobernador George Arthur insistió en hacer una carretera y una explanada de muelle junto a la orilla. Ganar terreno al agua llevó treinta años de trabajo de los presos.",
+     "El comerciante Askin Morrison añadió más almacenes aquí en 1853.",
+     "Los almacenes guardaron primero aceite de ballena y mercancías importadas, y luego se convirtieron en fábricas de fruta. Durante gran parte del siglo veinte, cientos de personas trabajaron aquí, muchas de ellas mujeres, haciendo mermeladas, jarabes y fruta en conserva.",
+     "Los almacenes cobraron nueva vida. En 1974, Claudio Alcorso y varios vecinos vieron nuevos usos para los edificios vacíos. Una campaña local ayudó a que el gobierno estatal comprara en 1976 los edificios de antiguas fábricas de mermelada. El Salamanca Arts Centre abrió ese mismo año.",
+     "El Terrapin Puppet Theatre nació en 1981 y usaba salas del centro de arte. Al investigar su historia, Ainslie Macaulay no paraba de encontrar fotos antiguas de un pulpo gigante en el tejado.",
+     "La calle es famosa por su mercado. El Ayuntamiento de Hobart organizó el primer Salamanca Market oficial el 22 de enero de 1972. El mercado suele ocupar todo Salamanca Place.",
+     "Los vendedores tienen sus historias. Andreas y Pamela Marti se conocieron en Canadá, y Andreas trajo su oficio de pastelero a Australia.",
+     "Emma Hope creció en torno al mercado, donde su madre Sue fue una de las primeras vendedoras. Más tarde se hizo cargo del puesto.",
+     "Loretta Olsen dijo que tuvo que cambiar lo que vendía después de que demolieran su taller de cerámica."
+    ],
+    "title": "Salamanca Place"
+   },
+   "5": {
+    "line": "Estás al pie de Kelly’s Steps.",
+    "paragraphs": [
+     "Estás al pie de Kelly’s Steps. El capitán James Kelly mandó construir estos escalones de piedra. Kelly se dedicaba a la caza de ballenas y focas, y tenía propiedades en Battery Point.",
+     "En 1815, rodeó toda la isla en un bote ballenero. Desde 1819 pasó una década como práctico y capitán del puerto en el Derwent. Más tarde lo llamaron padre y fundador de la caza de ballenas en Tasmania.",
+     "Mira hacia arriba, sobre el callejón. Un plano arqueológico registra un puente que unía dos almacenes de piedra con la escalera por encima del callejón, llamado el Puente de los Suspiros.",
+     "Junto a las escaleras están las Kelly Street Offices, diseñadas por Howroyd y Forward.",
+     "La escalera unía las casas con el trabajo. Los vecinos de South Street la usaban para ir a trabajar y para bajar al puerto.",
+     "A los niños les encantaba. Jan Scott recordaba bajar por Kelly’s Steps a oscuras con sus amigos en las décadas de 1950 y 1960, y luego volver a subir corriendo.",
+     "Si te apetece, sube por los escalones a Battery Point, si están abiertos."
+    ],
+    "title": "Kelly’s Steps"
+   }
+  },
+  "tagline": "El viejo Hobart, de la colina de señales al puerto",
+  "title": "Salamanca Place y Battery Point, Hobart"
  },
  "salkantay-trek": {
   "stops": {
@@ -25983,6 +27442,41 @@
   "tagline": "Granjas de techo de paja construidas como manos en oración",
   "title": "Shirakawa-gō y Gokayama"
  },
+ "shrine-of-remembrance": {
+  "stops": {
+   "1": {
+    "line": "Estás en el acceso norte al Shrine of Remembrance.",
+    "paragraphs": [
+     "Estás en el acceso norte al Shrine of Remembrance. Es un lugar de recuerdo, así que habla en voz baja, por favor. El monumento se inauguró oficialmente el 11 de noviembre de 1934.",
+     "El diseño salió de un concurso. Lo ganaron Philip Hudson y James Wardrop. Le pidieron a Paul Montford que modelara en plastilina la escultura de su diseño.",
+     "El diseño une la fachada de un templo griego con un techo en pirámide escalonada. Esa combinación procede de un monumento antiguo, el Mausoleo de Halicarnaso, en Asia Menor. Cada pórtico tiene ocho columnas, y el techo piramidal está revestido de cobre.",
+     "Las familias de los dos arquitectos recuerdan lo mismo: horas y horas de dibujo.",
+     "No todo el mundo quería un santuario conmemorativo. En el debate sobre cómo recordar la guerra, el Gobierno estatal de George Prendergast apoyó en su lugar un hospital conmemorativo.",
+     "El concurso exigía que los arquitectos fueran veteranos de guerra. También lo eran la mayoría de los constructores y obreros. Construyó el monumento Vaughan and Lodge, una empresa de transporte pesado unida al negocio de cantería de cuatro hermanos.",
+     "Mira la piedra. El exterior está revestido de granito de Tynong. Mary Ann Ryan, una geóloga aficionada de la zona, sugirió ese granito al comité del monumento.",
+     "Tras la inauguración soltaron palomas mensajeras desde el monumento. Dieron vueltas por encima antes de volver a casa. Más tarde surgieron problemas. Hacia 1967, los responsables del monumento ya no podían controlar las filtraciones del tejado."
+    ],
+    "title": "El acceso norte"
+   },
+   "2": {
+    "line": "Estás en la explanada.",
+    "title": "La explanada y la Llama Eterna"
+   },
+   "3": {
+    "line": "Estás en la Galería de Medallas.",
+    "title": "La Galería de Medallas"
+   },
+   "4": {
+    "line": "Estás en la cripta.",
+    "title": "Padre e hijo en la cripta"
+   },
+   "5": {
+    "line": "Estás en el santuario.",
+    "title": "La Piedra del Recuerdo"
+   }
+  },
+  "tagline": "El gran monumento de Victoria, por fuera y por dentro"
+ },
  "si-satchanalai-historical-park": {
   "stops": {
    "1": {
@@ -26418,6 +27912,71 @@
   },
   "tagline": "El templo de Poseidón en el acantilado, en la punta del Ática",
   "title": "Templo de Poseidón, Sunión"
+ },
+ "south-australian-museum": {
+  "stops": {
+   "1": {
+    "line": "Estás delante del Museo de Australia Meridional.",
+    "paragraphs": [
+     "Estás delante del Museo de Australia Meridional. Sus orígenes se remontan a una ley de 1856. Su historia comenzó antes en Londres, donde la Asociación Literaria de Australia Meridional se fundó el 29 de agosto de 1834.",
+     "Frederick George Waterhouse fue el primer conservador del Museo del Instituto. El edificio del Instituto abrió el 29 de enero de 1861.",
+     "Wilhelm Haacke sucedió a Waterhouse en 1882 y fue el primer director del museo.",
+     "Pidió el nombre más breve, Museo de Australia Meridional, pero solo se oficializó con una ley de 1939 que entró en vigor en 1940.",
+     "El ala Jervois abrió en 1884 para albergar la biblioteca, la galería de arte y el museo. El proyecto de la década de 1870 preveía una cuarta ala frente a North Terrace, que nunca se construyó.",
+     "El ala este abrió el 8 de diciembre de 1915.",
+     "Mira la fuente de granito. Angela y Hossein Valamanesh basaron su forma en la espina dorsal de un ictiosaurio opalizado, un reptil marino antiguo. Ictiosaurio significa en griego lagarto pez. Las catorce piezas de la fuente se tallaron en granito negro de Adelaida y granito rojo de Calca, y se dispusieron en forma de huevo. El agua brota por un orificio arriba de cada pieza, como la columna vertebral que antes unía los huesos.",
+     "El Ayuntamiento de Adelaida encargó la obra, y el jefe del gobierno estatal, Mike Rann, la presentó el 16 de octubre de 2005.",
+     "Sustituyó la fuente Lavington Bonython, instalada aquí desde 1965.",
+     "En la década de 1960, el museo iluminaba sus esqueletos de ballenas de noche para mostrar sus enormes siluetas a la gente de North Terrace."
+    ],
+    "title": "La explanada"
+   },
+   "2": {
+    "line": "Estás ante los fósiles de Ediacara.",
+    "title": "Los fósiles ediacáricos"
+   },
+   "3": {
+    "line": "Estás ante el calamar gigante.",
+    "title": "El calamar gigante"
+   },
+   "4": {
+    "line": "Estás ante el plesiosaurio Addyman.",
+    "title": "El plesiosaurio Addyman"
+   }
+  },
+  "tagline": "Vida primitiva, un calamar gigante y un reptil marino de ópalo",
+  "title": "Museo de Australia Meridional, Adelaida"
+ },
+ "sovereign-hill": {
+  "stops": {
+   "1": {
+    "line": "Estás en el Chinese Protectorate Camp, el campamento del protectorado chino.",
+    "paragraphs": [
+     "Estás en el Chinese Protectorate Camp, el campamento del protectorado chino. Las normas coloniales intentaron limitar la llegada de personas chinas. La ley colonial de inmigración china de 1855 limitaba el número de personas que podían llegar en cada barco según su tonelaje de carga. El protector de los inmigrantes chinos colaboraba con un intérprete, un escribiente y jefes de grupo, entre otros.",
+     "Muchos hicieron el viaje. Partían de Cantón o Hong Kong y pasaban varios meses en el mar.",
+     "En 1859 ya había más de 40 000 inmigrantes chinos en Victoria, alrededor de uno de cada cinco hombres en los yacimientos. Desde 1855, el gobierno les asignó campamentos, pero muchos siguieron el oro como los demás.",
+     "La gente se opuso. Los peticionarios chinos de Ballarat y Castlemaine defendían que, aun con una tasa menor, se podría pagar a los funcionarios que la recaudaban. Abu Mason, pionero minero de Ballarat, era intérprete y portavoz de la comunidad china y trabajaba para el protector local.",
+     "Fíjate en el templo. Es una recreación. Una tabla del auténtico templo de Golden Point, hoy en el Gold Museum, enumera a los donantes que ayudaron a construirlo en 1859. El museo reconstruyó el campamento con once edificios nuevos.",
+     "Hay vidas que conocemos con detalle. Un buscador de oro llamado Jong Ah Siug dibujó mapas del campamento en su diario sobre los yacimientos de Ballarat.",
+     "El auténtico Golden Point Chinese Village se estableció en 1854 a cargo de un funcionario llamado Foster. Un mapa en acuarela lo muestra en 1856, antes de que Foster cambiara el trazado de las calles.",
+     "La aldea alojaba entre 300 y 1000 mineros chinos a la vez. Su último residente murió en 1910."
+    ],
+    "title": "El Chinese Protectorate Camp"
+   },
+   "2": {
+    "line": "Estás en los yacimientos.",
+    "title": "Los yacimientos"
+   },
+   "3": {
+    "line": "Estás en Main Street.",
+    "title": "Main Street, la imprenta y Correos"
+   },
+   "4": {
+    "line": "Estás frente al Victoria Theatre.",
+    "title": "El Victoria Theatre"
+   }
+  },
+  "tagline": "Un pueblo de la fiebre del oro que vuelve a la vida"
  },
  "soweto-hector-pieterson": {
   "stops": {
@@ -27105,6 +28664,47 @@
   "tagline": "La gran plaza de Venecia y su basílica dorada, con el campanario y la torre del reloj",
   "title": "Plaza y Basílica de San Marcos"
  },
+ "st-marys-cathedral-sydney": {
+  "stops": {
+   "1": {
+    "line": "Estás en un sendero de Hyde Park, frente al largo costado oeste de la catedral de Santa María.",
+    "paragraphs": [
+     "Estás en un sendero de Hyde Park, frente al largo costado oeste de la catedral de Santa María. Si te acercas, usa los pasos señalizados. La catedral está hecha de arenisca local. Su tejado está cubierto de pizarra.",
+     "Fíjate en la longitud del edificio. Tardaron muchas décadas en levantarlo. Su arquitecto fue William Wardell. Tras su muerte, el estudio Hennessy, Hennessy and Co acabó supervisando las obras según sus planos. Mientras se levantaba la primera parte, la comunidad celebró el culto en edificios provisionales de madera y luego en una catedral provisional de ladrillo.",
+     "La piedra antigua necesita cuidados. La cronología patrimonial registra trabajos de conservación en los arbotantes en 2014. Son los brazos de piedra que refuerzan los muros desde fuera.",
+     "Busca una estatua del lado de la calle. Representa a santa Mary MacKillop y se instaló en octubre de 2010. La cronología patrimonial la atribuye al escultor Louis Lauman.",
+     "Si ves la fuente cercana de Hyde Park, tiene una historia sobre la paciencia. Archibald, el hombre que dejó dinero para la fuente, indicó en su testamento que debía invertirse durante siete años antes de empezar las obras."
+    ],
+    "title": "El lado oeste desde Hyde Park"
+   },
+   "2": {
+    "line": "Estás al pie de los escalones del lado sur.",
+    "title": "La explanada sur y las dos agujas"
+   },
+   "3": {
+    "line": "Ya estás dentro, en el pasillo oeste al lado de los bancos.",
+    "title": "La nave y el vía crucis"
+   },
+   "4": {
+    "line": "Estás debajo de la tribuna del órgano en el crucero oeste.",
+    "title": "El órgano del crucero oeste"
+   },
+   "5": {
+    "line": "Estás frente a los bancos, mirando al presbiterio.",
+    "title": "El altar mayor y la gran vidriera norte"
+   },
+   "6": {
+    "line": "Estás en el pasillo este, frente al baptisterio.",
+    "title": "El umbral del baptisterio"
+   },
+   "7": {
+    "line": "Escucha esta parada solo si el personal te ha dejado entrar en la cripta.",
+    "title": "El mosaico de la cripta, si está abierta"
+   }
+  },
+  "tagline": "Agujas de arenisca, vidrieras y una cripta escondida",
+  "title": "Catedral de Santa María, College Street, Sídney"
+ },
  "st-nicholas-fortress-sibenik": {
   "stops": {
    "1": {
@@ -27222,6 +28822,39 @@
   },
   "tagline": "Ocho paradas desde la Avenue of Stars hasta Statue Square",
   "title": "Star Ferry y Victoria Harbour"
+ },
+ "state-library-victoria": {
+  "stops": {
+   "1": {
+    "line": "Estás en la explanada de la Biblioteca Estatal de Victoria.",
+    "paragraphs": [
+     "Estás en la explanada de la Biblioteca Estatal de Victoria. Alza la vista hacia el pórtico. Tiene ocho columnas corintias. Al principio, una cerca de listones rodeaba esta explanada.",
+     "En 1853, el vicegobernador Charles Joseph La Trobe puso en marcha la fundación de la Biblioteca Pública de Melbourne. Joseph Reed ganó el concurso para diseñar el edificio.",
+     "El gobernador sir Charles Hotham colocó la primera piedra el 3 de julio de 1854. Parece que, en obras posteriores de la fachada, la piedra quedó tapada para siempre. El pórtico se terminó en 1870, con lo que se completó el diseño del arquitecto para el centro de la fachada.",
+     "La figura de bronce representa a Redmond Barry, juez y fundador de la biblioteca. James Gilbert modeló la estatua, pero murió y Percival Ball tomó el relevo. A los lados de la estatua hay dos faroles grabados.",
+     "La fachada está revestida con piedra de labra de Tasmania, una arenisca de Kangaroo Head, cerca de Hobart. El escudo de Barry está encima de la puerta. Los de los demás patronos fundadores se colocaron bajo el pórtico, entre las columnas.",
+     "Busca las otras estatuas. San Jorge y el dragón, de Joseph Edgar Boehm, se mostró en la Exposición de Melbourne. La biblioteca también tiene una estatua de Jeanne d’Arc, o Juana de Arco, que ha conservado.",
+     "Mira el suelo. La palabra Library, biblioteca, aparece en pan de oro en una obra de Petrus Spronk. Tiene la forma de un gran fragmento de una biblioteca antigua, enterrado en el pavimento.",
+     "La explanada también ha sido un escenario. En la primavera de 2014, la biblioteca mostró aquí la instalación Grasslands, de Linda Tegg.",
+     "Las bibliotecas tienen sus pequeños problemas. Thomas Bride, el tercer bibliotecario jefe, ideó un plan para que la gente no se llevara el jabón."
+    ],
+    "title": "La explanada"
+   },
+   "2": {
+    "line": "Estás en el Queen’s Hall.",
+    "title": "El Queen’s Hall"
+   },
+   "3": {
+    "line": "Estás bajo la cúpula.",
+    "title": "Bajo la cúpula"
+   },
+   "4": {
+    "line": "Estás en la exposición de Ned Kelly.",
+    "title": "La exposición de Ned Kelly"
+   }
+  },
+  "tagline": "De la explanada a la gran cúpula",
+  "title": "Biblioteca Estatal de Victoria, Melbourne"
  },
  "ston-walls": {
   "stops": {
@@ -27542,6 +29175,100 @@
   },
   "tagline": "Siete jardines y un museo en la ciudad de los jardines",
   "title": "Jardines clásicos de Suzhou"
+ },
+ "sydney-harbour-bridge": {
+  "stops": {
+   "1": {
+    "line": "Estás al pie del puente de la bahía de Sídney, al sur.",
+    "paragraphs": [
+     "Estás al pie del puente de la bahía de Sídney, al sur. Jack Lang, primer ministro de Nueva Gales del Sur, lo inauguró oficialmente el 19 de marzo de 1932. Hubo una sorpresa que se hizo famosa. Francis de Groot cortó la cinta antes que el primer ministro.",
+     "Antes de la inauguración, los niños cruzaron el puente en su propio paseo. Según un noticiario cinematográfico, la lluvia no les quitó la alegría. Fue el Día de los Niños, el 16 de marzo, cuando cruzaron más de 10.000 escolares de 194 escuelas.",
+     "Bajo uno de los arcos del puente en Cumberland Street, Darrell Lea abrió su primera fábrica en 1936."
+    ],
+    "title": "La escalera de Cumberland Street"
+   },
+   "2": {
+    "line": "Estás junto al pilono sureste.",
+    "title": "El pilono sureste"
+   },
+   "3": {
+    "line": "Estás dentro del pilono.",
+    "title": "El territorio de los Gadigal y Windows Through Time"
+   },
+   "4": {
+    "line": "Esta parte cuenta cómo se diseñó el puente.",
+    "title": "Diseñar la historia"
+   },
+   "5": {
+    "line": "Estás en SkyHouse, a unos 87 metros sobre el mar.",
+    "title": "SkyHouse"
+   },
+   "6": {
+    "line": "Estás en la sección de historias del puente.",
+    "title": "Historias del puente y la sala de proyecciones"
+   },
+   "7": {
+    "line": "Estás cruzando el tramo central.",
+    "title": "El tramo central"
+   },
+   "8": {
+    "line": "Estás junto al pilono norte.",
+    "title": "El pilono norte"
+   },
+   "9": {
+    "line": "Estás en Milsons Point.",
+    "title": "Milsons Point"
+   }
+  },
+  "tagline": "Cruza el puente a pie y sube por dentro de un pilono",
+  "title": "Puente de la bahía de Sídney"
+ },
+ "sydney-opera-house": {
+  "stops": {
+   "1": {
+    "line": "Estás en East Circular Quay, junto a una placa incrustada en el suelo.",
+    "paragraphs": [
+     "Estás en East Circular Quay, junto a una placa incrustada en el suelo. Forma parte del Paseo de los Escritores de Sídney, una hilera de placas de latón en la acera. Homenajean a escritores que vivieron en Australia y a otros que solo estuvieron de visita. Las placas se instalaron en 1991. El paseo recorre el muelle hasta la explanada de la Ópera.",
+     "La placa a tus pies está dedicada a May Gibbs. Escribía e ilustraba para niños, y se inspiraba en el paisaje silvestre australiano, sus plantas y sus animales. Uno de sus libros infantiles fue Snugglepot and Cuddlepie. Su primer libro fue About Us, una fantasía infantil sobre los remates de las chimeneas de Londres.",
+     "Más adelante te esperan otros escritores. Una de esas figuras fue Ethel Turner. Dio los últimos retoques a su novela Seven Little Australians sentada en un manzano de su casa. Quédate al lado de las placas, sin pisarlas, para que los demás también puedan leerlas."
+    ],
+    "title": "Paseo de los Escritores de Sídney"
+   },
+   "2": {
+    "line": "Estás en el extremo sur de la explanada, en la zona pavimentada, frente a una alta pared de arenisca.",
+    "title": "El muro Tarpeian"
+   },
+   "3": {
+    "line": "Estás en la explanada, al pie de la Escalinata Monumental.",
+    "title": "La explanada y la placa fundacional"
+   },
+   "4": {
+    "line": "Ya has subido la Escalinata Monumental.",
+    "title": "La Escalinata Monumental y las conchas de la cubierta"
+   },
+   "5": {
+    "line": "Estás en la plataforma de la taquilla, junto a una hilera de placas metálicas en un muro bajo.",
+    "title": "Las placas de los creadores"
+   },
+   "6": {
+    "line": "Estás en el paseo oeste, el camino al aire libre que bordea el edificio por el oeste.",
+    "title": "La columnata oeste"
+   },
+   "7": {
+    "line": "Estás en el paseo norte, el camino curvo del extremo que da al puerto.",
+    "title": "El paseo norte y los muros de vidrio"
+   },
+   "8": {
+    "line": "Estás en el paseo este, del lado del puerto, sin estorbar a quienes caminan.",
+    "title": "El paseo este y el promontorio"
+   },
+   "9": {
+    "line": "Estás en el extremo de Man O’ War Steps que da a tierra, junto al cartel.",
+    "title": "La escalinata Man O’ War Steps"
+   }
+  },
+  "tagline": "Conchas, escalinatas e historias en Bennelong Point",
+  "title": "Ópera de Sídney, Bennelong Point, Sídney"
  },
  "table-mountain": {
   "stops": {
@@ -27909,6 +29636,199 @@
   "tagline": "Los soldados de arcilla que guardan al primer emperador de China",
   "title": "Ejército de Terracota, Xi'an"
  },
+ "the-rocks-historic-precinct": {
+  "stops": {
+   "1": {
+    "line": "Estás en el camino junto al césped, frente a un edificio alargado de arenisca.",
+    "paragraphs": [
+     "Estás en el camino junto al césped, frente a un edificio alargado de arenisca. Mantente bien alejado del borde del muelle. Este lugar tiene un nombre anterior a The Rocks. Uno de sus nombres es Tallawoladah. Está en el territorio de los Gadigal.",
+     "La ensenada que tienes delante también tiene un nombre gadigal: Warrane, el lugar que los británicos llamaron Sydney Cove.",
+     "Mira ahora el edificio al otro lado del césped. En su lugar estuvo el almacén de intendencia. Allí se guardaban y repartían las provisiones que alimentaban a la colonia en sus primeros tiempos. Por allí pasaban alimentos, herramientas y suministros, justo al borde del agua.",
+     "El edificio actual se levantó para la Junta de Servicios Marítimos, que administraba el puerto. El Museo de Arte Contemporáneo abrió en este edificio en noviembre de 1991. Así, un lugar que alimentó a una colonia se convirtió en un espacio para el arte."
+    ],
+    "title": "Tallawoladah y First Fleet Park"
+   },
+   "10": {
+    "line": "Estás en Gloucester Street, ante la tienda de la esquina, arriba de los escalones.",
+    "paragraphs": [
+     "Estás en Gloucester Street, ante la tienda de la esquina, arriba de los escalones. Esta hilera de casas de ladrillo es Susannah Place, construida en 1844. Mira el perfil de los tejados. Los muros que separan las casas sobresalen por encima del tejado. Servían para evitar que el fuego pasara de una vivienda a otra.",
+     "La casa de la esquina tiene escaparates anchos que dan a la calle. Mira las palabras pintadas del lado de Gloucester Street. Incluyen la lista de productos de Hugo Youngein, con tabaco, cigarros y bebidas para el verano. Más tarde se recreó la tienda de Clara y Hugo Youngein a partir de los recuerdos de uno de sus hijos.",
+     "La vida aquí era sencilla y se hacía en familia. Fred Hughes recordaba a su familia jugando a las cartas en la mesa de la cocina del número 58 de Gloucester Street, a la luz de una lámpara de queroseno. La calle fue cambiando a su alrededor. Cuando se elevó Gloucester Street en 1911, se construyó un muro de contención frente a Susannah Place."
+    ],
+    "title": "Susannah Place y Cumberland Place"
+   },
+   "11": {
+    "line": "Estás en Nurses Walk, un paso pavimentado entre Harrington Street y George Street.",
+    "paragraphs": [
+     "Estás en Nurses Walk, un paso pavimentado entre Harrington Street y George Street. Apártate de las puertas.",
+     "El paso recibió su nombre en 1977 en honor al personal de enfermería del hospital colonial de The Rocks.",
+     "Parte de aquel hospital era un edificio prefabricado que se envió a la colonia por barco.",
+     "La antigua comisaría cercana ocupa parte del solar del primer hospital. Se quitó parte de su patio de ejercicio para abrir este paso.",
+     "Los cirujanos del hospital dejaron testimonios escritos. Una carta redescubierta de John White, uno de los primeros cirujanos, es mucho más sombría que su diario publicado.",
+     "Aquí también se recuerda al personal de enfermería. En Surgeons Court, junto a Nurses Walk, un banco y una placa homenajean a Lucy Osburn.",
+     "Fue la primera supervisora jefa de enfermería del Sydney Hospital.",
+     "El barrio está bordeado por otros edificios. En 1880, Thomas Playfair mandó construir la casa adosada del número 121 de George Street, junto al espacio abierto llamado Bakehouse Place.",
+     "El paso también ha servido a artistas. Rochelle Haley hizo una obra temporal en Surgeons Court con formas tomadas de la arquitectura del propio patio."
+    ],
+    "title": "Nurses Walk"
+   },
+   "12": {
+    "line": "Estás en el extremo de George Street de un callejón muy estrecho.",
+    "paragraphs": [
+     "Estás en el extremo de George Street de un callejón muy estrecho. Deja pasar a la gente y luego mira hacia dentro. Este callejón empedrado une George Street con Harrington Street. Se llama Suez Canal, como la famosa vía de agua de Egipto.",
+     "En los registros de la propiedad figuró con un nombre más sencillo, Harrington Place.",
+     "Las casas de aquí cuentan una historia de hacinamiento. William Reynolds y su vecino Michael Gannon construyeron muchas viviendas en la zona.",
+     "Según una historia escrita por Melissa Holmes, Reynolds apiñó pequeñas casas de alquiler en lo que entonces se llamaba Reynolds’ Lane, el callejón que tienes delante. Era parte de un auge de la construcción ante la escasez de viviendas.",
+     "No todas envejecieron bien. En 1863, una tasación describió las pequeñas casas del callejón como vacías y muy deterioradas. Aun así, el callejón sobrevivió. The Rocks Discovery Museum incluye Suez Canal entre los pocos callejones que resistieron las demoliciones de principios del siglo veinte. Mira a lo largo del callejón desde aquí, sin bloquear el paso."
+    ],
+    "title": "Suez Canal"
+   },
+   "13": {
+    "line": "Estás en George Street, frente a una hilera de locales de fachada estrecha.",
+    "paragraphs": [
+     "Estás en George Street, frente a una hilera de locales de fachada estrecha. El conjunto se llama Unwin’s Stores. En edificios de este tipo había comercios y negocios en la planta baja y también viviendas.",
+     "Un médico mostró cómo funcionaba. En los números 77 a 79 de George Street, el doctor Frederick Mackellar tenía la consulta abajo y vivía arriba.",
+     "Esta hilera tiene una larga historia ligada a China. Hay constancia de negocios chinos aquí desde mediados del siglo diecinueve.",
+     "El negocio que fundó Lo King Nam suministraba alimentos frescos y provisiones a barcos que comerciaban entre Australia y China.",
+     "Jasper Ung Quoy era el gerente de Tin War and Chin Fook, en el número 79 de George Street.",
+     "Mira de cerca ahora las fachadas de madera de los comercios. Se reconstruyeron en buena parte en 1974 y otra vez en 1990. Lo que ves es una reconstrucción cuidadosa de una fachada urbana más antigua."
+    ],
+    "title": "Unwin’s Stores en George Street"
+   },
+   "14": {
+    "line": "Estás en Kendall Lane, delante de The Rocks Discovery Museum.",
+    "paragraphs": [
+     "Estás en Kendall Lane, delante de The Rocks Discovery Museum. El museo ocupa un conjunto de edificios antiguos a los que se dio un nuevo uso. El callejón toma su nombre del molino harinero a vapor y la fábrica de galletas de Lawrence Kendall, que funcionaron aquí desde los años sesenta del siglo diecinueve.",
+     "Mira la fachada. Parte de ella es una sección reconstruida de una antigua casita. Esa casa estuvo vinculada con William Samson, un estibador. Un contorno pintado marca el sitio de la antigua chimenea.",
+     "El lugar tiene muchas capas de historia. Lee Quan y Hong On Jang dirigieron más tarde una pensión para viajeros chinos en el solar de la antigua casa de Samson.",
+     "En una excavación de la casita en 1990, Jane Lydon identificó ollas de cocina y frascos de medicinas. Los vio como indicios de que las prácticas tradicionales chinas perduraron aquí.",
+     "Los almacenes de al lado tuvieron una etapa industrial. Las actividades de fabricación y almacenamiento de Stanton Catchlove dejaron maquinaria en los almacenes Raphael y Mackellar."
+    ],
+    "title": "Kendall Lane y la fachada del museo"
+   },
+   "15": {
+    "line": "Estás en Argyle Street, frente a un conjunto de almacenes antiguos.",
+    "paragraphs": [
+     "Estás en Argyle Street, frente a un conjunto de almacenes antiguos. Son los Argyle Stores. Aduanas utilizaba parte del conjunto. En depósitos aduaneros como estos se guardaban las mercancías hasta que pasaban la aduana.",
+     "Lo último que se construyó fue el Cleland Bond Store. William Dingle decidió construirlo para ampliar el espacio de almacenamiento. El registro patrimonial señala que de los antiguos almacenes comerciales se conserva un elevador hidráulico.",
+     "Con el tiempo, los almacenes encontraron otro uso. Según el relato de la familia Brokensha, el arquitecto Milo Dunphy, que alquilaba allí una oficina, ayudó a planear la transformación en el Argyle Arts Centre. Los artesanos iban a mostrar sus técnicas en directo. Patricia Phillips recordaba que la multitud lo hizo imposible. Al final, los artesanos se limitaron a exponer y vender sus trabajos.",
+     "En 2005 hubo otro cambio. Durante una reforma, Kane Constructions vació el interior e instaló ascensores, escaleras mecánicas y servicios. Los antiguos depósitos aduaneros se adaptaron otra vez."
+    ],
+    "title": "Argyle Stores y los almacenes de aduanas"
+   },
+   "16": {
+    "line": "Estás en un rellano de Foundation Park y miras hacia unos muros bajos.",
+    "paragraphs": [
+     "Estás en un rellano de Foundation Park y miras hacia unos muros bajos. Ten cuidado en los escalones y desniveles. Son los restos de casas que se construyeron en una ladera de arenisca. Las casas se demolieron hace mucho. Las plantas eran pequeñas, algunas con solo dos habitaciones.",
+     "Una foto de 1901 muestra lo apretadas que estaban las casas en la ladera. El pie de foto explica que los tejados de las casas de abajo servían de patio trasero a las de arriba.",
+     "Los artistas han ayudado a traer las ruinas de vuelta a la memoria. Peter Cole hizo una escultura llamada Ghost Houses para interpretarlas. Un esqueleto de acero marca el contorno de una antigua casa adosada. Es independiente de las reproducciones de muebles colocadas entre las ruinas.",
+     "También hubo científicos que estudiaron el lugar. En 1990, la sociedad arqueológica informó de que Peter Graves, de la Universidad de Sídney, había examinado al microscopio materiales de construcción de las casas.",
+     "El parque en sí ha recibido elogios. En 1996, el diseño de Foundation Park de la Sydney Cove Authority recibió un Award of Merit del Instituto Australiano de Arquitectos Paisajistas."
+    ],
+    "title": "Foundation Park"
+   },
+   "17": {
+    "line": "Estás en Playfair Street, cerca de la esquina de Atherden Street.",
+    "paragraphs": [
+     "Estás en Playfair Street, cerca de la esquina de Atherden Street. Si hay tránsito del mercado, mantente al margen y mira las fachadas de las casas adosadas. Estas casas siguen aquí porque hubo gente que luchó por ellas.",
+     "En su día se planteó remodelar The Rocks y el conflicto llegó a esta calle. Las demoliciones empezaron aquí en Playfair Street. Los vecinos se organizaron para resistir. Nita McRae ayudó a dirigir su campaña.",
+     "Los vecinos buscaron aliados. Pidieron ayuda al sindicato Builders Labourers Federation. Jack Mundey fue un dirigente sindical que participó en la campaña. El sindicato se negó a aportar trabajadores para los proyectos afectados por los Green Bans. Sin trabajadores, las demoliciones no pudieron seguir.",
+     "Los vecinos no solo dijeron que no. Prepararon sus propias contrapropuestas para la zona. Querían un futuro para The Rocks en el que se quedaran sus casas antiguas y su gente.",
+     "Mira una vez más estas fachadas, las de las casas que estuvieron en el centro de aquel conflicto."
+    ],
+    "title": "Playfair Street y los Green Bans"
+   },
+   "2": {
+    "line": "Estás en George Street, frente a un pub de nombre famoso: Fortune of War.",
+    "paragraphs": [
+     "Estás en George Street, frente a un pub de nombre famoso: Fortune of War. Quédate en la acera y mira al otro lado. La fachada es de ladrillo y pertenece a un edificio posterior del mismo solar.",
+     "El Fortune of War afirma que se remonta a 1828, cuando lo fundó el exconvicto Samuel Terry.",
+     "Sin embargo, el primer titular de la licencia del que hay constancia fue John Boreham, en 1830.",
+     "Mira las fachadas de al lado. Los edificios junto al pub incluyen comercios. En una remodelación en 1984, las plantas superiores de los números 139 a 141 de George Street se unieron en parte a los hoteles. A pie de calle, la fachada comercial siguió dividida en dos tiendas distintas.",
+     "George Street guarda más historias de pubs. Un carnicero y concejal llamado James Chapman levantó el edificio que después se llamó Orient Hotel.",
+     "El Russell Hotel abrió en 1887 con otro nombre, el de Port Jackson Hotel. Más tarde se convirtió en un hotel residencial llamado The Russell."
+    ],
+    "title": "Pubs y comercios de George Street"
+   },
+   "3": {
+    "line": "Estás en la explanada, frente a una casita de arenisca, del lado del puerto.",
+    "paragraphs": [
+     "Estás en la explanada, frente a una casita de arenisca, del lado del puerto. Es Cadmans Cottage, construida en 1816. Cuando era nueva, el agua llegaba casi hasta sus paredes. Imagina cómo el agua del puerto casi lamía la puerta.",
+     "Lleva el nombre de John Cadman, un patrón de embarcación al servicio del gobierno. La casita era una base para las embarcaciones oficiales que transportaban gente y mercancías por el puerto. Más tarde, la policía portuaria la usó como comisaría. También sirvió a los marineros como parte de un servicio que les proporcionaba alojamiento.",
+     "Cadman vivió aquí en familia. Cuando se casó con Elizabeth Mortimer, ella ya tenía dos hijas. Los cuatro hicieron de la casita su hogar.",
+     "El edificio ha necesitado cuidados para sobrevivir. Los trabajos de conservación comenzaron en 1987. El servicio de parques colocó tejas nuevas de madera en la casa principal y reconstruyó un tejado de pizarra sobre el anexo sur.",
+     "Ahora levanta la vista hacia George Street. Allí hay otro edificio, Sailors’ Home, en los números 106 a 108 de George Street. Daba habitación y comida tanto a marineros como a aprendices. El ala de los años veinte del siglo veinte fue posible gracias a una donación privada de William Carrs."
+    ],
+    "title": "Cadmans Cottage y Sailors’ Home"
+   },
+   "4": {
+    "line": "Estás en el extremo de Hickson Road que da a George Street, frente a un edificio con una torre alta.",
+    "paragraphs": [
+     "Estás en el extremo de Hickson Road que da a George Street, frente a un edificio con una torre alta. Fue la sede de la Australasian Steam Navigation Company. Lo diseñó el arquitecto William Wardell y se construyó en 1884 y 1885.",
+     "Era un edificio pensado para trabajar. Su diseño combinaba oficinas y almacenes. Mira a lo largo de la fachada y quizá notes que no todos sus tramos tienen la misma longitud. Por fuera es de piedra y ladrillo de varios colores, con remates de piedra en los hastiales.",
+     "La torre es lo que se ve desde la orilla. Se añadió más tarde. Dentro había un depósito de hierro con agua de reserva para combatir incendios. La compañía no conservó el lugar mucho tiempo. El gobierno se hizo cargo de sus muelles en 1887 y del edificio en 1889.",
+     "El edificio también tuvo una breve etapa como museo abierto al público. Albergó la exposición Story of Sydney, que abrió y cerró en el plazo de aproximadamente un año. Más allá quizá veas una chimenea alta. Pertenece al solar del antiguo Mining Museum, al lado."
+    ],
+    "title": "La torre de la compañía de vapores"
+   },
+   "5": {
+    "line": "Estás en el paseo de Campbells Cove, frente a una hilera de almacenes de arenisca.",
+    "paragraphs": [
+     "Estás en el paseo de Campbells Cove, frente a una hilera de almacenes de arenisca. Los Campbell’s Stores formaban parte de un conjunto de muelles y depósitos. Fíjate en el perfil del tejado. Está formado por módulos a dos aguas, uno tras otro. Más tarde, los almacenes ganaron altura al añadirse una planta. Detrás se ven los Metcalfe Bond Stores.",
+     "Busca la placa junto a los almacenes. Dice que Robert Campbell se casó con Sophia Palmer en 1801.",
+     "Al año siguiente, él construyó Wharf House un poco más al sur.",
+     "Según el Museo Marítimo Nacional de Australia, una ponchera china de porcelana del siglo diecinueve muestra la vida en esta ensenada. En ella aparece el almacén de Campbell.",
+     "Tanto los almacenes como la orilla se han remodelado. Durante una reforma, los constructores dijeron haber encontrado pizarra nueva para el tejado en la misma cantera de Gales que suministró la original. Quienes diseñaron el paseo lo rebajaron hasta un metro. Así volvieron a acercar los almacenes al puerto."
+    ],
+    "title": "Campbells Cove y sus almacenes"
+   },
+   "6": {
+    "line": "Estás en el parque bajo el acceso sur al puente de la bahía de Sídney.",
+    "paragraphs": [
+     "Estás en el parque bajo el acceso sur al puente de la bahía de Sídney. Este promontorio se llama Dawes Point, y también se conoce como Tar-ra. No entres en los restos de la antigua batería. Son vestigios arqueológicos de la batería colonial que hubo aquí.",
+     "El promontorio lleva el nombre de un científico. William Dawes fue el astrónomo de la Primera Flota. Instaló un observatorio en este promontorio. Observaba el tiempo y también las estrellas. Tomaba mediciones a lo largo del día, al amanecer, al atardecer y entre esas horas.",
+     "Dawes también dejó constancia de la lengua. Sus cuadernos conservan fragmentos de conversaciones reales, no solo listas de palabras sueltas. Nos dejan entrever cómo hablaba la gente aquí en los primeros años de la colonia.",
+     "En 2022, Place Management de Nueva Gales del Sur hizo una consulta pública sobre los espacios de la zona, incluida una sesión de diseño participativo para el lado este de Dawes Point Park. Mira primero el puente sobre ti y luego el agua desde el promontorio."
+    ],
+    "title": "Dawes Point, Tar-ra"
+   },
+   "7": {
+    "line": "Estás en Argyle Place, frente a la verja de una iglesia de arenisca.",
+    "paragraphs": [
+     "Estás en Argyle Place, frente a la verja de una iglesia de arenisca. Es Garrison Church, cuyo nombre es Holy Trinity. Su apodo viene de los regimientos que asistían aquí a los servicios religiosos.",
+     "Se construyó porque otra iglesia estaba llena. Ya no quedaban asientos en St Philip’s Church y hacía falta otra iglesia. La primera piedra de Holy Trinity se colocó en 1840.",
+     "La iglesia creció poco a poco. Según la Organ Music Society, el órgano se construyó hacia 1847 y se instaló en la primera mitad de 1848. La iglesia también fundó una escuela. Empezó en salas alquiladas cerca de aquí, hasta que se construyó un salón para alojarla.",
+     "Las ventanas guardan historias personales. La mayoría de las vidrieras fueron donadas por feligreses de la zona en memoria de sus familiares. Desde la verja se ve cómo la iglesia queda al borde del pueblo antiguo, frente al espacio abierto de Argyle Place."
+    ],
+    "title": "Garrison Church y Argyle Place"
+   },
+   "8": {
+    "line": "Estás al pie de Argyle Stairs, en la acera.",
+    "paragraphs": [
+     "Estás al pie de Argyle Stairs, en la acera. No entres en la calzada y mira el profundo corte en la roca. Es el Argyle Cut. Antes había aquí una cresta de arenisca que dividía Argyle Street en dos tramos, a dos alturas.",
+     "La solución fue abrir paso a través de la roca. Los presos empezaron a abrir el corte a mano. Más tarde se usaron explosivos para terminar la obra. La nueva vía volvió a unir los tramos de calle que la cresta separaba. Un grabado de 1865 del Archivo Municipal de Sídney lo llama New Cut.",
+     "La piedra no se desperdició. La arenisca que se extrajo del corte se reutilizó en edificios del barrio, entre ellos partes de los Argyle Stores. Así que puede haber trozos de esa cresta en las paredes cercanas.",
+     "Mira hacia el puente que cruza el corte. En 1911 y 1912 se cambió el trazado de las calles. Los pasos de Gloucester Street y Cumberland Street sobre el corte se sustituyeron por un único puente en Cumberland Street.",
+     "El corte también ha inspirado a artistas.",
+     "Hacia 1902, Sydney Long lo pintó con las antiguas Playfair Stairs, mirando de este a oeste.",
+     "Las Argyle Stairs a tu lado suben a Cumberland Street."
+    ],
+    "title": "Argyle Cut y la escalera"
+   },
+   "9": {
+    "line": "Estás en Cribbs Lane, junto a los viejos cimientos de The Big Dig.",
+    "paragraphs": [
+     "Estás en Cribbs Lane, junto a los viejos cimientos de The Big Dig. Usa el callejón solo si está abierto. Durante años, esta manzana fue un aparcamiento. Luego, en 1994, comenzaron grandes excavaciones. Según el equipo arqueológico de la excavación, participaron arqueólogos, especialistas, estudiantes, cientos de voluntarios y miles de visitantes.",
+     "Lo que sacaron a la luz fueron viviendas. Entre los restos hay cimientos de casas. También encontraron juguetes infantiles, huellas de la vida en familia. Más tarde se levantaron nuevos edificios sobre los restos para que los cimientos quedaran donde se encontraron.",
+     "El callejón lleva el nombre de un hombre que vivió aquí. George Cribb fue un preso que tuvo una carnicería en este solar. Suministraba carne a los barcos. Al final tuvo que abandonar y vender su propiedad para pagar sus deudas. Su nombre se quedó.",
+     "Un plano de 1838 es el primer mapa oficial conocido que muestra el nombre Cribbs Lane, entre Cumberland Street y Gloucester Street."
+    ],
+    "title": "The Big Dig y sus callejones"
+   }
+  },
+  "tagline": "Callejones, almacenes e historias del viejo Sídney",
+  "title": "Barrio histórico de The Rocks, Sídney"
+ },
  "thessaloniki": {
   "stops": {
    "1": {
@@ -27999,6 +29919,37 @@
   },
   "tagline": "La ciudad de los fantasmas, tres gargantas y la gran presa, por el río",
   "title": "Crucero por las Tres Gargantas del Yangtsé"
+ },
+ "three-sisters-echo-point": {
+  "stops": {
+   "1": {
+    "line": "Estás en la pasarela que pasa por encima de Katoomba Cascades.",
+    "paragraphs": [
+     "Estás en la pasarela que pasa por encima de Katoomba Cascades. Quédate en la pasarela y no pises las rocas. Hace mucho que la gente visita esta reserva. En 1880, vecinos de Sídney presentaron una petición a la Asamblea Legislativa de Nueva Gales del Sur. Pedían una reserva aquí, en Katoomba Falls.",
+     "El arroyo de abajo es el río Kedumba. Forma estas cascadas y sigue hasta precipitarse por el borde del acantilado en Katoomba Falls. Una guía turística de 1887 decía que el arroyo bajaba por tres cascadas y caía luego 1400 pies hasta el valle.",
+     "La gente llegaba en tren y a pie. Un pequeño tramo cercano formaba parte de un camino pensado para que los turistas pudieran ir a pie directamente desde la estación de Katoomba hasta las cascadas.",
+     "El paseo en el que estás tiene nombre. En octubre de 1934, el ministro del estado Eric S Spooner inauguró el primer tramo de Prince Henry Cliff Walk.",
+     "Las cascadas son un motivo fotográfico desde hace mucho.",
+     "También se han visto de noche. En 1932 probaron focos en Katoomba Cascades y en Echo Point. Imagina el agua al caer iluminada contra el monte oscuro.",
+     "Ten cuidado en los escalones y no salgas del sendero."
+    ],
+    "title": "El acceso a Katoomba Cascades"
+   },
+   "2": {
+    "line": "Estás en Lady Darley Lookout, al borde del valle de Jamison.",
+    "title": "Lady Darley Lookout"
+   },
+   "3": {
+    "line": "Estás en la terraza principal de Echo Point.",
+    "title": "La terraza principal de Echo Point"
+   },
+   "4": {
+    "line": "Estás en el mirador inferior, por debajo de la terraza principal.",
+    "title": "Queen Elizabeth Lookout"
+   }
+  },
+  "tagline": "Acantilados, miradores y postales sobre el valle de Jamison",
+  "title": "Three Sisters y Echo Point, Katoomba"
  },
  "tiananmen-square": {
   "stops": {
@@ -28719,6 +30670,47 @@
    }
   },
   "tagline": "Ruinas de la Ruta de la Seda, cuevas y pozos karez en torno a Turpan"
+ },
+ "twelve-apostles-loch-ard-gorge": {
+  "stops": {
+   "1": {
+    "line": "Estás en el jardín de bienvenida, junto al centro de visitantes.",
+    "paragraphs": [
+     "Estás en el jardín de bienvenida, junto al centro de visitantes. La Eastern Maar Aboriginal Corporation eligió su nombre, Keerray Woorroong. Así se llaman tanto el territorio tradicional como la lengua de aquí. El conocimiento de los Eastern Maar contribuyó al diseño y a las historias que se cuentan por todo el lugar.",
+     "Mira los jardines que te rodean. Están plantados con especies autóctonas. Sus diseñadores combinaron ideas de matorral costero, pastizal y bosque abierto. Busca al Kooyang, la anguila de aleta corta, que recorre el paisaje como una obra de arte tejida.",
+     "Fíjate en los bancos. Su madera de mirto procede de un bosque antiguo de Tasmania inundado por una presa hidroeléctrica.",
+     "A finales del siglo diecinueve se protegió por primera vez esta costa por su paisaje. El Port Campbell National Park se declaró oficialmente el 5 de mayo de 1964.",
+     "Si el mirador de la azotea está abierto, sube por el acceso señalizado."
+    ],
+    "title": "El jardín de bienvenida"
+   },
+   "2": {
+    "line": "Estás en la azotea del centro de visitantes.",
+    "title": "El mirador de la azotea"
+   },
+   "3": {
+    "line": "Estás en Saddle Lookout.",
+    "title": "El mirador Saddle Lookout"
+   },
+   "4": {
+    "line": "Estás en la plataforma principal, mirando los Twelve Apostles.",
+    "title": "Los Twelve Apostles"
+   },
+   "5": {
+    "line": "Estás en lo alto de Loch Ard Gorge.",
+    "title": "Loch Ard Gorge"
+   },
+   "6": {
+    "line": "Estás en el mirador Tom and Eva.",
+    "title": "El mirador Tom and Eva"
+   },
+   "7": {
+    "line": "Estás en el mirador Poombeeyt Koontapool, sobre el Blowhole.",
+    "title": "El Blowhole"
+   }
+  },
+  "tagline": "Farallones, un naufragio y el océano Austral",
+  "title": "Twelve Apostles y Loch Ard Gorge"
  },
  "udayas": {
   "stops": {
@@ -29619,6 +31611,48 @@
   },
   "tagline": "Una ciudad romana de aceite de oliva y mosaicos al pie del Zerhun"
  },
+ "wa-museum-boola-bardip": {
+  "stops": {
+   "1": {
+    "line": "Estás en el Museo Boola Bardip de Australia Occidental.",
+    "paragraphs": [
+     "Estás en el Museo Boola Bardip de Australia Occidental. El Centro de Lengua Noongar Boodjar tradujo su nombre, y lo aprobaron los mayores whadjuk nyoongar de más autoridad. El museo está en territorio del pueblo whadjuk nyoongar.",
+     "Mira arriba, al voladizo que se extiende sobre Hackett Hall. Está hecho de acero estructural. En marzo de 2018 se izó una estructura de acero de 45 metros de largo y 30 toneladas para completar el armazón. En el doble acristalamiento hay una malla tejida que refleja el sol intenso sin quitarle transparencia al vidrio.",
+     "El director Alec Coles dijo que los arquitectos, Hassell y OMA, se inspiraron en las rocas de Australia Occidental.",
+     "Al cerrar la antigua cárcel de Perth, aquí se pasó a construir un museo, una galería de arte y una biblioteca.",
+     "El museo nació en 1891 como Museo Geológico, y guardaba sus muestras de rocas en la antigua cárcel de Perth. Las obras restauraron cuatro edificios protegidos, entre ellos la cárcel, de la década de 1850, y la galería de arte original, de 1908.",
+     "El nuevo museo abrió el 21 de noviembre de 2020. Mark McGowan, jefe del gobierno estatal, lo inauguró oficialmente."
+    ],
+    "title": "La entrada por el City Room"
+   },
+   "2": {
+    "line": "Estás en Hackett Hall.",
+    "title": "Hackett Hall y la ballena azul"
+   },
+   "3": {
+    "line": "Estás en Reflections.",
+    "title": "La galería Reflections"
+   },
+   "4": {
+    "line": "Estás en Origins.",
+    "title": "La galería Origins"
+   },
+   "5": {
+    "line": "Estás en Changes.",
+    "title": "La galería Changes"
+   },
+   "6": {
+    "line": "Estás en Wild Life.",
+    "title": "La galería Wild Life"
+   },
+   "7": {
+    "line": "Estás en Connections.",
+    "title": "La galería Connections"
+   }
+  },
+  "tagline": "Una ballena azul, meteoritos y un loro nocturno",
+  "title": "Museo Boola Bardip de Australia Occidental, Perth"
+ },
  "wadi-el-hitan": {
   "stops": {
    "1": {
@@ -30335,6 +32369,39 @@
   },
   "tagline": "Gigantes de tiza tallados en un mar desaparecido",
   "title": "Parque Nacional del Desierto Blanco, Farafra"
+ },
+ "wineglass-bay-lookout": {
+  "stops": {
+   "1": {
+    "line": "Estás al inicio de los senderos del Freycinet National Park.",
+    "paragraphs": [
+     "Estás al inicio de los senderos del Freycinet National Park. De este aparcamiento también sale el Freycinet Peninsula Circuit, más largo. Ese recorrido atraviesa toda la península en tres días. Desde aquí, otro sendero compartido pasa por matorral costero y bosque hasta Ranger Creek. Toma el camino señalizado hacia el mirador. Es una subida empinada de unos 1,3 kilómetros por trayecto, con bancos para descansar. Puede haber tramos cortos de fuerte pendiente, terreno irregular y muchas escaleras.",
+     "Este parque es antiguo. La península de Freycinet y Schouten Island se declararon reservas de caza en enero de 1906.",
+     "En 1916, Freycinet y Mount Field se convirtieron en los primeros parques nacionales de Tasmania.",
+     "Las Friendly Beaches se incorporaron al parque en 1992.",
+     "El parque pertenece al territorio de la nación Oyster Bay.",
+     "Se cree que el explorador Nicolas Baudin puso nombre a la península en honor a Louis de Freycinet, integrante de su expedición, aunque quizá se refiriera a su hermano Henri o a ambos.",
+     "Con el tiempo la península dio sustento a balleneros, mineros de estaño y carbón, y agricultores. De todos quedan rastros: pozos abandonados, cabañas y emplazamientos de campamentos balleneros.",
+     "En 1934, unos canteros italianos abrieron una cantera de granito cerca de The Fisheries, que cerró en los años setenta.",
+     "El granito de Freycinet se usó en edificios como el New Parliament House de Canberra.",
+     "Empieza la subida."
+    ],
+    "title": "El aparcamiento de los senderos"
+   },
+   "2": {
+    "line": "Estás en Coles Bay Lookout.",
+    "title": "Coles Bay Lookout"
+   },
+   "3": {
+    "line": "Estás en el collado entre Mount Amos y Mount Mayson.",
+    "title": "El collado"
+   },
+   "4": {
+    "line": "Estás en Wineglass Bay Lookout.",
+    "title": "Wineglass Bay Lookout"
+   }
+  },
+  "tagline": "Sube por los Hazards hacia la famosa bahía de Tasmania"
  },
  "winelands": {
   "stops": {

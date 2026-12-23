@@ -5123,5 +5123,334 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Peru",
   "href": "/de/iquitos/",
   "q": "iquitos iquitos peru iquitos iquitos peru"
+ },
+ {
+  "title": "Sydney Opera House, Bennelong Point, Sydney",
+  "place": "Sydney",
+  "country": "Australien",
+  "href": "/de/sydney-opera-house/",
+  "q": "sydney opera house bennelong point sydney sydney australia sydney opera house, bennelong point, sydney sydney opera house, bennelong point, sydney australien"
+ },
+ {
+  "title": "Sydney Harbour Bridge",
+  "place": "Sydney",
+  "country": "Australien",
+  "href": "/de/sydney-harbour-bridge/",
+  "q": "sydney harbour bridge sydney australia sydney harbour bridge sydney harbour bridge australien"
+ },
+ {
+  "title": "Das historische Viertel The Rocks, Sydney",
+  "place": "Sydney",
+  "country": "Australien",
+  "href": "/de/the-rocks-historic-precinct/",
+  "q": "the rocks historic precinct sydney sydney australia the rocks historic precinct, sydney das historische viertel the rocks, sydney australien"
+ },
+ {
+  "title": "Royal Botanic Garden Sydney",
+  "place": "Sydney",
+  "country": "Australien",
+  "href": "/de/royal-botanic-garden-sydney/",
+  "q": "royal botanic garden sydney sydney australia royal botanic garden sydney royal botanic garden sydney australien"
+ },
+ {
+  "title": "Bondi Beach und der Küstenweg nach Bronte, Sydney",
+  "place": "Sydney",
+  "country": "Australien",
+  "href": "/de/bondi-beach-coastal-walk/",
+  "q": "bondi beach and the coastal walk to bronte sydney sydney australia bondi beach and the coastal walk to bronte, sydney bondi beach und der küstenweg nach bronte, sydney australien"
+ },
+ {
+  "title": "Art Gallery of New South Wales, The Domain, Sydney",
+  "place": "Sydney",
+  "country": "Australien",
+  "href": "/de/art-gallery-of-nsw/",
+  "q": "art gallery of new south wales the domain sydney sydney australia art gallery of new south wales, the domain, sydney art gallery of new south wales, the domain, sydney australien"
+ },
+ {
+  "title": "Australian Museum, Sydney",
+  "place": "Sydney",
+  "country": "Australien",
+  "href": "/de/australian-museum/",
+  "q": "australian museum sydney sydney australia australian museum, sydney australian museum, sydney australien"
+ },
+ {
+  "title": "Hyde Park Barracks, Macquarie Street, Sydney",
+  "place": "Sydney",
+  "country": "Australien",
+  "href": "/de/hyde-park-barracks/",
+  "q": "hyde park barracks macquarie street sydney sydney australia hyde park barracks, macquarie street, sydney hyde park barracks, macquarie street, sydney australien"
+ },
+ {
+  "title": "St Mary’s Cathedral, College Street, Sydney",
+  "place": "Sydney",
+  "country": "Australien",
+  "href": "/de/st-marys-cathedral-sydney/",
+  "q": "st mary's cathedral college street sydney sydney australia st mary's cathedral, college street, sydney st mary’s cathedral, college street, sydney australien"
+ },
+ {
+  "title": "Cockatoo Island, Wareamah, Hafen von Sydney",
+  "place": "Sydney",
+  "country": "Australien",
+  "href": "/de/cockatoo-island/",
+  "q": "cockatoo island wareamah sydney harbour sydney australia cockatoo island, wareamah, sydney harbour cockatoo island, wareamah, hafen von sydney australien"
+ },
+ {
+  "title": "Old Government House und Parramatta Park, Parramatta",
+  "place": "Parramatta",
+  "country": "Australien",
+  "href": "/de/old-government-house-parramatta/",
+  "q": "old government house and parramatta park parramatta parramatta australia old government house and parramatta park, parramatta old government house und parramatta park, parramatta australien"
+ },
+ {
+  "title": "Three Sisters und Echo Point, Katoomba",
+  "place": "Katoomba",
+  "country": "Australien",
+  "href": "/de/three-sisters-echo-point/",
+  "q": "three sisters and echo point katoomba katoomba australia three sisters and echo point, katoomba three sisters und echo point, katoomba australien"
+ },
+ {
+  "title": "Flinders Street Station und Federation Square, Melbourne",
+  "place": "Melbourne",
+  "country": "Australien",
+  "href": "/de/flinders-street-station-federation-square/",
+  "q": "flinders street station and federation square melbourne melbourne australia flinders street station and federation square, melbourne flinders street station und federation square, melbourne australien"
+ },
+ {
+  "title": "Royal Botanic Gardens Melbourne",
+  "place": "Melbourne",
+  "country": "Australien",
+  "href": "/de/royal-botanic-gardens-melbourne/",
+  "q": "royal botanic gardens melbourne melbourne australia royal botanic gardens melbourne royal botanic gardens melbourne australien"
+ },
+ {
+  "title": "Nationalgalerie von Victoria, Melbourne",
+  "place": "Melbourne",
+  "country": "Australien",
+  "href": "/de/national-gallery-of-victoria/",
+  "q": "national gallery of victoria melbourne melbourne australia national gallery of victoria, melbourne nationalgalerie von victoria, melbourne australien"
+ },
+ {
+  "title": "State Library Victoria, Melbourne",
+  "place": "Melbourne",
+  "country": "Australien",
+  "href": "/de/state-library-victoria/",
+  "q": "state library victoria melbourne melbourne australia state library victoria, melbourne state library victoria, melbourne australien"
+ },
+ {
+  "title": "Old Melbourne Gaol",
+  "place": "Melbourne",
+  "country": "Australien",
+  "href": "/de/old-melbourne-gaol/",
+  "q": "old melbourne gaol melbourne australia old melbourne gaol old melbourne gaol australien"
+ },
+ {
+  "title": "Royal Exhibition Building und Carlton Gardens, Melbourne",
+  "place": "Melbourne",
+  "country": "Australien",
+  "href": "/de/royal-exhibition-building-carlton-gardens/",
+  "q": "royal exhibition building and carlton gardens melbourne melbourne australia royal exhibition building and carlton gardens, melbourne royal exhibition building und carlton gardens, melbourne australien"
+ },
+ {
+  "title": "Shrine of Remembrance, Melbourne",
+  "place": "Melbourne",
+  "country": "Australien",
+  "href": "/de/shrine-of-remembrance/",
+  "q": "shrine of remembrance melbourne melbourne australia shrine of remembrance, melbourne shrine of remembrance, melbourne australien"
+ },
+ {
+  "title": "Sovereign Hill, Ballarat",
+  "place": "Ballarat",
+  "country": "Australien",
+  "href": "/de/sovereign-hill/",
+  "q": "sovereign hill ballarat ballarat australia sovereign hill, ballarat sovereign hill, ballarat australien"
+ },
+ {
+  "title": "Twelve Apostles und Loch Ard Gorge",
+  "place": "Great Ocean Road",
+  "country": "Australien",
+  "href": "/de/twelve-apostles-loch-ard-gorge/",
+  "q": "twelve apostles and loch ard gorge great ocean road australia twelve apostles and loch ard gorge twelve apostles und loch ard gorge australien"
+ },
+ {
+  "title": "Australian War Memorial, Canberra",
+  "place": "Canberra",
+  "country": "Australien",
+  "href": "/de/australian-war-memorial/",
+  "q": "australian war memorial canberra canberra australia australian war memorial, canberra australian war memorial, canberra australien"
+ },
+ {
+  "title": "Australische Nationalgalerie, Canberra",
+  "place": "Canberra",
+  "country": "Australien",
+  "href": "/de/national-gallery-of-australia/",
+  "q": "national gallery of australia canberra canberra australia national gallery of australia, canberra australische nationalgalerie, canberra australien"
+ },
+ {
+  "title": "Nationalmuseum Australiens, Canberra",
+  "place": "Canberra",
+  "country": "Australien",
+  "href": "/de/national-museum-of-australia/",
+  "q": "national museum of australia canberra canberra australia national museum of australia, canberra nationalmuseum australiens, canberra australien"
+ },
+ {
+  "title": "Parliament House, Canberra",
+  "place": "Canberra",
+  "country": "Australien",
+  "href": "/de/parliament-house-canberra/",
+  "q": "parliament house canberra canberra australia parliament house, canberra parliament house, canberra australien"
+ },
+ {
+  "title": "Old Parliament House, Canberra",
+  "place": "Canberra",
+  "country": "Australien",
+  "href": "/de/old-parliament-house/",
+  "q": "old parliament house canberra canberra australia old parliament house, canberra old parliament house, canberra australien"
+ },
+ {
+  "title": "Das Rathaus von Brisbane",
+  "place": "Brisbane",
+  "country": "Australien",
+  "href": "/de/brisbane-city-hall/",
+  "q": "brisbane city hall brisbane australia brisbane city hall das rathaus von brisbane australien"
+ },
+ {
+  "title": "QAGOMA: Queensland Art Gallery und Gallery of Modern Art",
+  "place": "Brisbane",
+  "country": "Australien",
+  "href": "/de/qagoma/",
+  "q": "qagoma queensland art gallery and gallery of modern art brisbane australia qagoma: queensland art gallery and gallery of modern art qagoma: queensland art gallery und gallery of modern art australien"
+ },
+ {
+  "title": "Mossman Gorge im Daintree-Nationalpark",
+  "place": "Daintree",
+  "country": "Australien",
+  "href": "/de/mossman-gorge/",
+  "q": "mossman gorge daintree national park daintree australia mossman gorge, daintree national park mossman gorge im daintree-nationalpark australien"
+ },
+ {
+  "title": "Museum und Kunstgalerie des Nordterritoriums, Darwin",
+  "place": "Darwin",
+  "country": "Australien",
+  "href": "/de/magnt/",
+  "q": "museum and art gallery of the northern territory darwin darwin australia museum and art gallery of the northern territory, darwin museum und kunstgalerie des nordterritoriums, darwin australien"
+ },
+ {
+  "title": "Cradle Mountain und Dove Lake",
+  "place": "Cradle Mountain",
+  "country": "Australien",
+  "href": "/de/cradle-mountain-dove-lake/",
+  "q": "cradle mountain and dove lake cradle mountain australia cradle mountain and dove lake cradle mountain und dove lake australien"
+ },
+ {
+  "title": "Mona, Museum of Old and New Art, Hobart",
+  "place": "Hobart",
+  "country": "Australien",
+  "href": "/de/mona/",
+  "q": "mona museum of old and new art hobart hobart australia mona, museum of old and new art, hobart mona, museum of old and new art, hobart australien"
+ },
+ {
+  "title": "Port Arthur Historic Site",
+  "place": "Port Arthur",
+  "country": "Australien",
+  "href": "/de/port-arthur/",
+  "q": "port arthur historic site port arthur australia port arthur historic site port arthur historic site australien"
+ },
+ {
+  "title": "Salamanca Place und Battery Point, Hobart",
+  "place": "Hobart",
+  "country": "Australien",
+  "href": "/de/salamanca-place-battery-point/",
+  "q": "salamanca place and battery point hobart hobart australia salamanca place and battery point, hobart salamanca place und battery point, hobart australien"
+ },
+ {
+  "title": "Cascades Female Factory, Hobart",
+  "place": "Hobart",
+  "country": "Australien",
+  "href": "/de/cascades-female-factory/",
+  "q": "cascades female factory hobart hobart australia cascades female factory, hobart cascades female factory, hobart australien"
+ },
+ {
+  "title": "Die Cataract Gorge bei Launceston",
+  "place": "Launceston",
+  "country": "Australien",
+  "href": "/de/cataract-gorge/",
+  "q": "cataract gorge launceston launceston australia cataract gorge, launceston die cataract gorge bei launceston australien"
+ },
+ {
+  "title": "Richmond Bridge und Richmond Gaol, Tasmanien",
+  "place": "Richmond",
+  "country": "Australien",
+  "href": "/de/richmond-bridge-gaol/",
+  "q": "richmond bridge and gaol tasmania richmond australia richmond bridge and gaol, tasmania richmond bridge und richmond gaol, tasmanien australien"
+ },
+ {
+  "title": "Die Landgüter Brickendon und Woolmers in Longford",
+  "place": "Longford",
+  "country": "Australien",
+  "href": "/de/brickendon-woolmers-estates/",
+  "q": "brickendon and woolmers estates longford longford australia brickendon and woolmers estates, longford die landgüter brickendon und woolmers in longford australien"
+ },
+ {
+  "title": "Wineglass Bay Lookout, Freycinet",
+  "place": "Freycinet",
+  "country": "Australien",
+  "href": "/de/wineglass-bay-lookout/",
+  "q": "wineglass bay lookout freycinet freycinet australia wineglass bay lookout, freycinet wineglass bay lookout, freycinet australien"
+ },
+ {
+  "title": "Der Botanische Garten von Adelaide",
+  "place": "Adelaide",
+  "country": "Australien",
+  "href": "/de/adelaide-botanic-garden/",
+  "q": "adelaide botanic garden adelaide australia adelaide botanic garden der botanische garten von adelaide australien"
+ },
+ {
+  "title": "Das South Australian Museum in Adelaide",
+  "place": "Adelaide",
+  "country": "Australien",
+  "href": "/de/south-australian-museum/",
+  "q": "south australian museum adelaide adelaide australia south australian museum, adelaide das south australian museum in adelaide australien"
+ },
+ {
+  "title": "Die Höhlen von Naracoorte",
+  "place": "Naracoorte",
+  "country": "Australien",
+  "href": "/de/naracoorte-caves/",
+  "q": "naracoorte caves naracoorte australia naracoorte caves die höhlen von naracoorte australien"
+ },
+ {
+  "title": "Kings Park und Botanischer Garten in Perth",
+  "place": "Perth",
+  "country": "Australien",
+  "href": "/de/kings-park-botanic-garden/",
+  "q": "kings park and botanic garden perth perth australia kings park and botanic garden, perth kings park und botanischer garten in perth australien"
+ },
+ {
+  "title": "Das Gefängnis von Fremantle",
+  "place": "Fremantle",
+  "country": "Australien",
+  "href": "/de/fremantle-prison/",
+  "q": "fremantle prison fremantle australia fremantle prison das gefängnis von fremantle australien"
+ },
+ {
+  "title": "WA Museum Boola Bardip in Perth",
+  "place": "Perth",
+  "country": "Australien",
+  "href": "/de/wa-museum-boola-bardip/",
+  "q": "wa museum boola bardip perth perth australia wa museum boola bardip, perth wa museum boola bardip in perth australien"
+ },
+ {
+  "title": "Rottnest Island: Thomson Bay",
+  "place": "Rottnest Island",
+  "country": "Australien",
+  "href": "/de/rottnest-island-thomson-bay/",
+  "q": "rottnest island thomson bay rottnest island australia rottnest island: thomson bay rottnest island: thomson bay australien"
+ },
+ {
+  "title": "Telegrafenstation Alice Springs",
+  "place": "Alice Springs",
+  "country": "Australien",
+  "href": "/de/alice-springs-telegraph-station/",
+  "q": "alice springs telegraph station alice springs australia alice springs telegraph station telegrafenstation alice springs australien"
  }
 ];
