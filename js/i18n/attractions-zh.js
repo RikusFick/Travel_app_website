@@ -5123,5 +5123,334 @@ window.EARWISE_ATTRACTIONS = [
   "country": "秘鲁",
   "href": "/zh/iquitos/",
   "q": "iquitos iquitos peru iquitos 伊基托斯 秘鲁"
+ },
+ {
+  "title": "悉尼贝尼朗角的悉尼歌剧院",
+  "place": "Sydney",
+  "country": "澳大利亚",
+  "href": "/zh/sydney-opera-house/",
+  "q": "sydney opera house bennelong point sydney sydney australia sydney opera house, bennelong point, sydney 悉尼贝尼朗角的悉尼歌剧院 澳大利亚"
+ },
+ {
+  "title": "悉尼海港大桥",
+  "place": "Sydney",
+  "country": "澳大利亚",
+  "href": "/zh/sydney-harbour-bridge/",
+  "q": "sydney harbour bridge sydney australia sydney harbour bridge 悉尼海港大桥 澳大利亚"
+ },
+ {
+  "title": "悉尼岩石区历史街区",
+  "place": "Sydney",
+  "country": "澳大利亚",
+  "href": "/zh/the-rocks-historic-precinct/",
+  "q": "the rocks historic precinct sydney sydney australia the rocks historic precinct, sydney 悉尼岩石区历史街区 澳大利亚"
+ },
+ {
+  "title": "悉尼皇家植物园",
+  "place": "Sydney",
+  "country": "澳大利亚",
+  "href": "/zh/royal-botanic-garden-sydney/",
+  "q": "royal botanic garden sydney sydney australia royal botanic garden sydney 悉尼皇家植物园 澳大利亚"
+ },
+ {
+  "title": "悉尼邦迪海滩与布朗蒂海岸步道",
+  "place": "Sydney",
+  "country": "澳大利亚",
+  "href": "/zh/bondi-beach-coastal-walk/",
+  "q": "bondi beach and the coastal walk to bronte sydney sydney australia bondi beach and the coastal walk to bronte, sydney 悉尼邦迪海滩与布朗蒂海岸步道 澳大利亚"
+ },
+ {
+  "title": "悉尼领地公园的新南威尔士美术馆",
+  "place": "Sydney",
+  "country": "澳大利亚",
+  "href": "/zh/art-gallery-of-nsw/",
+  "q": "art gallery of new south wales the domain sydney sydney australia art gallery of new south wales, the domain, sydney 悉尼领地公园的新南威尔士美术馆 澳大利亚"
+ },
+ {
+  "title": "悉尼澳大利亚博物馆",
+  "place": "Sydney",
+  "country": "澳大利亚",
+  "href": "/zh/australian-museum/",
+  "q": "australian museum sydney sydney australia australian museum, sydney 悉尼澳大利亚博物馆 澳大利亚"
+ },
+ {
+  "title": "悉尼麦格理街海德公园军营",
+  "place": "Sydney",
+  "country": "澳大利亚",
+  "href": "/zh/hyde-park-barracks/",
+  "q": "hyde park barracks macquarie street sydney sydney australia hyde park barracks, macquarie street, sydney 悉尼麦格理街海德公园军营 澳大利亚"
+ },
+ {
+  "title": "悉尼学院街圣玛利亚主教座堂",
+  "place": "Sydney",
+  "country": "澳大利亚",
+  "href": "/zh/st-marys-cathedral-sydney/",
+  "q": "st mary's cathedral college street sydney sydney australia st mary's cathedral, college street, sydney 悉尼学院街圣玛利亚主教座堂 澳大利亚"
+ },
+ {
+  "title": "悉尼港鹦鹉岛，瓦里阿马",
+  "place": "Sydney",
+  "country": "澳大利亚",
+  "href": "/zh/cockatoo-island/",
+  "q": "cockatoo island wareamah sydney harbour sydney australia cockatoo island, wareamah, sydney harbour 悉尼港鹦鹉岛，瓦里阿马 澳大利亚"
+ },
+ {
+  "title": "帕拉马塔旧总督府与帕拉马塔公园",
+  "place": "Parramatta",
+  "country": "澳大利亚",
+  "href": "/zh/old-government-house-parramatta/",
+  "q": "old government house and parramatta park parramatta parramatta australia old government house and parramatta park, parramatta 帕拉马塔旧总督府与帕拉马塔公园 澳大利亚"
+ },
+ {
+  "title": "卡通巴三姐妹峰与回声角",
+  "place": "Katoomba",
+  "country": "澳大利亚",
+  "href": "/zh/three-sisters-echo-point/",
+  "q": "three sisters and echo point katoomba katoomba australia three sisters and echo point, katoomba 卡通巴三姐妹峰与回声角 澳大利亚"
+ },
+ {
+  "title": "墨尔本弗林德斯街车站和联邦广场",
+  "place": "Melbourne",
+  "country": "澳大利亚",
+  "href": "/zh/flinders-street-station-federation-square/",
+  "q": "flinders street station and federation square melbourne melbourne australia flinders street station and federation square, melbourne 墨尔本弗林德斯街车站和联邦广场 澳大利亚"
+ },
+ {
+  "title": "墨尔本皇家植物园",
+  "place": "Melbourne",
+  "country": "澳大利亚",
+  "href": "/zh/royal-botanic-gardens-melbourne/",
+  "q": "royal botanic gardens melbourne melbourne australia royal botanic gardens melbourne 墨尔本皇家植物园 澳大利亚"
+ },
+ {
+  "title": "墨尔本维多利亚州国家美术馆",
+  "place": "Melbourne",
+  "country": "澳大利亚",
+  "href": "/zh/national-gallery-of-victoria/",
+  "q": "national gallery of victoria melbourne melbourne australia national gallery of victoria, melbourne 墨尔本维多利亚州国家美术馆 澳大利亚"
+ },
+ {
+  "title": "墨尔本维多利亚州立图书馆",
+  "place": "Melbourne",
+  "country": "澳大利亚",
+  "href": "/zh/state-library-victoria/",
+  "q": "state library victoria melbourne melbourne australia state library victoria, melbourne 墨尔本维多利亚州立图书馆 澳大利亚"
+ },
+ {
+  "title": "墨尔本旧监狱",
+  "place": "Melbourne",
+  "country": "澳大利亚",
+  "href": "/zh/old-melbourne-gaol/",
+  "q": "old melbourne gaol melbourne australia old melbourne gaol 墨尔本旧监狱 澳大利亚"
+ },
+ {
+  "title": "墨尔本皇家展览馆和卡尔顿花园",
+  "place": "Melbourne",
+  "country": "澳大利亚",
+  "href": "/zh/royal-exhibition-building-carlton-gardens/",
+  "q": "royal exhibition building and carlton gardens melbourne melbourne australia royal exhibition building and carlton gardens, melbourne 墨尔本皇家展览馆和卡尔顿花园 澳大利亚"
+ },
+ {
+  "title": "墨尔本战争纪念馆",
+  "place": "Melbourne",
+  "country": "澳大利亚",
+  "href": "/zh/shrine-of-remembrance/",
+  "q": "shrine of remembrance melbourne melbourne australia shrine of remembrance, melbourne 墨尔本战争纪念馆 澳大利亚"
+ },
+ {
+  "title": "巴拉瑞特主权山",
+  "place": "Ballarat",
+  "country": "澳大利亚",
+  "href": "/zh/sovereign-hill/",
+  "q": "sovereign hill ballarat ballarat australia sovereign hill, ballarat 巴拉瑞特主权山 澳大利亚"
+ },
+ {
+  "title": "十二使徒岩与洛克阿德峡谷",
+  "place": "Great Ocean Road",
+  "country": "澳大利亚",
+  "href": "/zh/twelve-apostles-loch-ard-gorge/",
+  "q": "twelve apostles and loch ard gorge great ocean road australia twelve apostles and loch ard gorge 十二使徒岩与洛克阿德峡谷 澳大利亚"
+ },
+ {
+  "title": "堪培拉澳大利亚战争纪念馆",
+  "place": "Canberra",
+  "country": "澳大利亚",
+  "href": "/zh/australian-war-memorial/",
+  "q": "australian war memorial canberra canberra australia australian war memorial, canberra 堪培拉澳大利亚战争纪念馆 澳大利亚"
+ },
+ {
+  "title": "堪培拉澳大利亚国家美术馆",
+  "place": "Canberra",
+  "country": "澳大利亚",
+  "href": "/zh/national-gallery-of-australia/",
+  "q": "national gallery of australia canberra canberra australia national gallery of australia, canberra 堪培拉澳大利亚国家美术馆 澳大利亚"
+ },
+ {
+  "title": "堪培拉澳大利亚国家博物馆",
+  "place": "Canberra",
+  "country": "澳大利亚",
+  "href": "/zh/national-museum-of-australia/",
+  "q": "national museum of australia canberra canberra australia national museum of australia, canberra 堪培拉澳大利亚国家博物馆 澳大利亚"
+ },
+ {
+  "title": "堪培拉国会大厦",
+  "place": "Canberra",
+  "country": "澳大利亚",
+  "href": "/zh/parliament-house-canberra/",
+  "q": "parliament house canberra canberra australia parliament house, canberra 堪培拉国会大厦 澳大利亚"
+ },
+ {
+  "title": "堪培拉旧议会大厦",
+  "place": "Canberra",
+  "country": "澳大利亚",
+  "href": "/zh/old-parliament-house/",
+  "q": "old parliament house canberra canberra australia old parliament house, canberra 堪培拉旧议会大厦 澳大利亚"
+ },
+ {
+  "title": "布里斯班市政厅",
+  "place": "Brisbane",
+  "country": "澳大利亚",
+  "href": "/zh/brisbane-city-hall/",
+  "q": "brisbane city hall brisbane australia brisbane city hall 布里斯班市政厅 澳大利亚"
+ },
+ {
+  "title": "夸戈玛：昆士兰美术馆与现代美术馆",
+  "place": "Brisbane",
+  "country": "澳大利亚",
+  "href": "/zh/qagoma/",
+  "q": "qagoma queensland art gallery and gallery of modern art brisbane australia qagoma: queensland art gallery and gallery of modern art 夸戈玛：昆士兰美术馆与现代美术馆 澳大利亚"
+ },
+ {
+  "title": "丹特里国家公园莫斯曼峡谷",
+  "place": "Daintree",
+  "country": "澳大利亚",
+  "href": "/zh/mossman-gorge/",
+  "q": "mossman gorge daintree national park daintree australia mossman gorge, daintree national park 丹特里国家公园莫斯曼峡谷 澳大利亚"
+ },
+ {
+  "title": "达尔文北领地博物馆和美术馆",
+  "place": "Darwin",
+  "country": "澳大利亚",
+  "href": "/zh/magnt/",
+  "q": "museum and art gallery of the northern territory darwin darwin australia museum and art gallery of the northern territory, darwin 达尔文北领地博物馆和美术馆 澳大利亚"
+ },
+ {
+  "title": "摇篮山与鸽子湖",
+  "place": "Cradle Mountain",
+  "country": "澳大利亚",
+  "href": "/zh/cradle-mountain-dove-lake/",
+  "q": "cradle mountain and dove lake cradle mountain australia cradle mountain and dove lake 摇篮山与鸽子湖 澳大利亚"
+ },
+ {
+  "title": "霍巴特莫纳新旧艺术博物馆",
+  "place": "Hobart",
+  "country": "澳大利亚",
+  "href": "/zh/mona/",
+  "q": "mona museum of old and new art hobart hobart australia mona, museum of old and new art, hobart 霍巴特莫纳新旧艺术博物馆 澳大利亚"
+ },
+ {
+  "title": "亚瑟港历史遗址",
+  "place": "Port Arthur",
+  "country": "澳大利亚",
+  "href": "/zh/port-arthur/",
+  "q": "port arthur historic site port arthur australia port arthur historic site 亚瑟港历史遗址 澳大利亚"
+ },
+ {
+  "title": "霍巴特萨拉曼卡广场与炮台角",
+  "place": "Hobart",
+  "country": "澳大利亚",
+  "href": "/zh/salamanca-place-battery-point/",
+  "q": "salamanca place and battery point hobart hobart australia salamanca place and battery point, hobart 霍巴特萨拉曼卡广场与炮台角 澳大利亚"
+ },
+ {
+  "title": "霍巴特卡斯凯兹女子工场",
+  "place": "Hobart",
+  "country": "澳大利亚",
+  "href": "/zh/cascades-female-factory/",
+  "q": "cascades female factory hobart hobart australia cascades female factory, hobart 霍巴特卡斯凯兹女子工场 澳大利亚"
+ },
+ {
+  "title": "朗塞斯顿的卡塔拉克特峡谷",
+  "place": "Launceston",
+  "country": "澳大利亚",
+  "href": "/zh/cataract-gorge/",
+  "q": "cataract gorge launceston launceston australia cataract gorge, launceston 朗塞斯顿的卡塔拉克特峡谷 澳大利亚"
+ },
+ {
+  "title": "塔斯马尼亚里士满桥与旧监狱",
+  "place": "Richmond",
+  "country": "澳大利亚",
+  "href": "/zh/richmond-bridge-gaol/",
+  "q": "richmond bridge and gaol tasmania richmond australia richmond bridge and gaol, tasmania 塔斯马尼亚里士满桥与旧监狱 澳大利亚"
+ },
+ {
+  "title": "朗福德的布里肯登庄园与伍尔默斯庄园",
+  "place": "Longford",
+  "country": "澳大利亚",
+  "href": "/zh/brickendon-woolmers-estates/",
+  "q": "brickendon and woolmers estates longford longford australia brickendon and woolmers estates, longford 朗福德的布里肯登庄园与伍尔默斯庄园 澳大利亚"
+ },
+ {
+  "title": "弗雷西内酒杯湾观景台",
+  "place": "Freycinet",
+  "country": "澳大利亚",
+  "href": "/zh/wineglass-bay-lookout/",
+  "q": "wineglass bay lookout freycinet freycinet australia wineglass bay lookout, freycinet 弗雷西内酒杯湾观景台 澳大利亚"
+ },
+ {
+  "title": "阿德莱德植物园",
+  "place": "Adelaide",
+  "country": "澳大利亚",
+  "href": "/zh/adelaide-botanic-garden/",
+  "q": "adelaide botanic garden adelaide australia adelaide botanic garden 阿德莱德植物园 澳大利亚"
+ },
+ {
+  "title": "阿德莱德的南澳大利亚博物馆",
+  "place": "Adelaide",
+  "country": "澳大利亚",
+  "href": "/zh/south-australian-museum/",
+  "q": "south australian museum adelaide adelaide australia south australian museum, adelaide 阿德莱德的南澳大利亚博物馆 澳大利亚"
+ },
+ {
+  "title": "纳拉库特洞穴",
+  "place": "Naracoorte",
+  "country": "澳大利亚",
+  "href": "/zh/naracoorte-caves/",
+  "q": "naracoorte caves naracoorte australia naracoorte caves 纳拉库特洞穴 澳大利亚"
+ },
+ {
+  "title": "珀斯国王公园与植物园",
+  "place": "Perth",
+  "country": "澳大利亚",
+  "href": "/zh/kings-park-botanic-garden/",
+  "q": "kings park and botanic garden perth perth australia kings park and botanic garden, perth 珀斯国王公园与植物园 澳大利亚"
+ },
+ {
+  "title": "弗里曼特尔监狱",
+  "place": "Fremantle",
+  "country": "澳大利亚",
+  "href": "/zh/fremantle-prison/",
+  "q": "fremantle prison fremantle australia fremantle prison 弗里曼特尔监狱 澳大利亚"
+ },
+ {
+  "title": "珀斯的西澳大利亚布拉巴迪普博物馆",
+  "place": "Perth",
+  "country": "澳大利亚",
+  "href": "/zh/wa-museum-boola-bardip/",
+  "q": "wa museum boola bardip perth perth australia wa museum boola bardip, perth 珀斯的西澳大利亚布拉巴迪普博物馆 澳大利亚"
+ },
+ {
+  "title": "罗特尼斯特岛的汤姆森湾",
+  "place": "Rottnest Island",
+  "country": "澳大利亚",
+  "href": "/zh/rottnest-island-thomson-bay/",
+  "q": "rottnest island thomson bay rottnest island australia rottnest island: thomson bay 罗特尼斯特岛的汤姆森湾 澳大利亚"
+ },
+ {
+  "title": "爱丽斯泉电报站",
+  "place": "Alice Springs",
+  "country": "澳大利亚",
+  "href": "/zh/alice-springs-telegraph-station/",
+  "q": "alice springs telegraph station alice springs australia alice springs telegraph station 爱丽斯泉电报站 澳大利亚"
  }
 ];

@@ -5123,5 +5123,334 @@ window.EARWISE_ATTRACTIONS = [
   "country": "पेरू",
   "href": "/hi/iquitos/",
   "q": "iquitos iquitos peru iquitos इकितोस पेरू"
+ },
+ {
+  "title": "सिडनी ओपेरा हाउस, बेनेलॉन्ग पॉइंट, सिडनी",
+  "place": "Sydney",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/sydney-opera-house/",
+  "q": "sydney opera house bennelong point sydney sydney australia sydney opera house, bennelong point, sydney सिडनी ओपेरा हाउस, बेनेलॉन्ग पॉइंट, सिडनी ऑस्ट्रेलिया"
+ },
+ {
+  "title": "सिडनी हार्बर ब्रिज",
+  "place": "Sydney",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/sydney-harbour-bridge/",
+  "q": "sydney harbour bridge sydney australia sydney harbour bridge सिडनी हार्बर ब्रिज ऑस्ट्रेलिया"
+ },
+ {
+  "title": "द रॉक्स का ऐतिहासिक इलाका, सिडनी",
+  "place": "Sydney",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/the-rocks-historic-precinct/",
+  "q": "the rocks historic precinct sydney sydney australia the rocks historic precinct, sydney द रॉक्स का ऐतिहासिक इलाका, सिडनी ऑस्ट्रेलिया"
+ },
+ {
+  "title": "रॉयल बोटैनिक गार्डन सिडनी",
+  "place": "Sydney",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/royal-botanic-garden-sydney/",
+  "q": "royal botanic garden sydney sydney australia royal botanic garden sydney रॉयल बोटैनिक गार्डन सिडनी ऑस्ट्रेलिया"
+ },
+ {
+  "title": "बॉन्डी बीच और ब्रॉन्टी तक तटीय सैर, सिडनी",
+  "place": "Sydney",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/bondi-beach-coastal-walk/",
+  "q": "bondi beach and the coastal walk to bronte sydney sydney australia bondi beach and the coastal walk to bronte, sydney बॉन्डी बीच और ब्रॉन्टी तक तटीय सैर, सिडनी ऑस्ट्रेलिया"
+ },
+ {
+  "title": "न्यू साउथ वेल्स की कला दीर्घा, द डोमेन, सिडनी",
+  "place": "Sydney",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/art-gallery-of-nsw/",
+  "q": "art gallery of new south wales the domain sydney sydney australia art gallery of new south wales, the domain, sydney न्यू साउथ वेल्स की कला दीर्घा, द डोमेन, सिडनी ऑस्ट्रेलिया"
+ },
+ {
+  "title": "ऑस्ट्रेलियाई संग्रहालय, सिडनी",
+  "place": "Sydney",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/australian-museum/",
+  "q": "australian museum sydney sydney australia australian museum, sydney ऑस्ट्रेलियाई संग्रहालय, सिडनी ऑस्ट्रेलिया"
+ },
+ {
+  "title": "हाइड पार्क बैरक्स, मैक्वेरी स्ट्रीट, सिडनी",
+  "place": "Sydney",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/hyde-park-barracks/",
+  "q": "hyde park barracks macquarie street sydney sydney australia hyde park barracks, macquarie street, sydney हाइड पार्क बैरक्स, मैक्वेरी स्ट्रीट, सिडनी ऑस्ट्रेलिया"
+ },
+ {
+  "title": "सेंट मेरीज़ कैथेड्रल, कॉलेज स्ट्रीट, सिडनी",
+  "place": "Sydney",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/st-marys-cathedral-sydney/",
+  "q": "st mary's cathedral college street sydney sydney australia st mary's cathedral, college street, sydney सेंट मेरीज़ कैथेड्रल, कॉलेज स्ट्रीट, सिडनी ऑस्ट्रेलिया"
+ },
+ {
+  "title": "कॉकटू द्वीप, वारेआमा, सिडनी बंदरगाह",
+  "place": "Sydney",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/cockatoo-island/",
+  "q": "cockatoo island wareamah sydney harbour sydney australia cockatoo island, wareamah, sydney harbour कॉकटू द्वीप, वारेआमा, सिडनी बंदरगाह ऑस्ट्रेलिया"
+ },
+ {
+  "title": "ओल्ड गवर्नमेंट हाउस और पैरामैटा पार्क, पैरामैटा",
+  "place": "Parramatta",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/old-government-house-parramatta/",
+  "q": "old government house and parramatta park parramatta parramatta australia old government house and parramatta park, parramatta ओल्ड गवर्नमेंट हाउस और पैरामैटा पार्क, पैरामैटा ऑस्ट्रेलिया"
+ },
+ {
+  "title": "थ्री सिस्टर्स और एको पॉइंट, कटूम्बा",
+  "place": "Katoomba",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/three-sisters-echo-point/",
+  "q": "three sisters and echo point katoomba katoomba australia three sisters and echo point, katoomba थ्री सिस्टर्स और एको पॉइंट, कटूम्बा ऑस्ट्रेलिया"
+ },
+ {
+  "title": "फ़्लिंडर्स स्ट्रीट स्टेशन और फ़ेडरेशन स्क्वेयर, मेलबर्न",
+  "place": "Melbourne",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/flinders-street-station-federation-square/",
+  "q": "flinders street station and federation square melbourne melbourne australia flinders street station and federation square, melbourne फ़्लिंडर्स स्ट्रीट स्टेशन और फ़ेडरेशन स्क्वेयर, मेलबर्न ऑस्ट्रेलिया"
+ },
+ {
+  "title": "रॉयल बॉटैनिक गार्डन्स मेलबर्न",
+  "place": "Melbourne",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/royal-botanic-gardens-melbourne/",
+  "q": "royal botanic gardens melbourne melbourne australia royal botanic gardens melbourne रॉयल बॉटैनिक गार्डन्स मेलबर्न ऑस्ट्रेलिया"
+ },
+ {
+  "title": "विक्टोरिया की राष्ट्रीय गैलरी, मेलबर्न",
+  "place": "Melbourne",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/national-gallery-of-victoria/",
+  "q": "national gallery of victoria melbourne melbourne australia national gallery of victoria, melbourne विक्टोरिया की राष्ट्रीय गैलरी, मेलबर्न ऑस्ट्रेलिया"
+ },
+ {
+  "title": "विक्टोरिया राज्य पुस्तकालय, मेलबर्न",
+  "place": "Melbourne",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/state-library-victoria/",
+  "q": "state library victoria melbourne melbourne australia state library victoria, melbourne विक्टोरिया राज्य पुस्तकालय, मेलबर्न ऑस्ट्रेलिया"
+ },
+ {
+  "title": "मेलबर्न की पुरानी जेल",
+  "place": "Melbourne",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/old-melbourne-gaol/",
+  "q": "old melbourne gaol melbourne australia old melbourne gaol मेलबर्न की पुरानी जेल ऑस्ट्रेलिया"
+ },
+ {
+  "title": "रॉयल एग्ज़िबिशन बिल्डिंग और कार्लटन गार्डन्स, मेलबर्न",
+  "place": "Melbourne",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/royal-exhibition-building-carlton-gardens/",
+  "q": "royal exhibition building and carlton gardens melbourne melbourne australia royal exhibition building and carlton gardens, melbourne रॉयल एग्ज़िबिशन बिल्डिंग और कार्लटन गार्डन्स, मेलबर्न ऑस्ट्रेलिया"
+ },
+ {
+  "title": "श्राइन ऑफ़ रिमेम्ब्रन्स, मेलबर्न",
+  "place": "Melbourne",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/shrine-of-remembrance/",
+  "q": "shrine of remembrance melbourne melbourne australia shrine of remembrance, melbourne श्राइन ऑफ़ रिमेम्ब्रन्स, मेलबर्न ऑस्ट्रेलिया"
+ },
+ {
+  "title": "सॉवरिन हिल, बैलारैट",
+  "place": "Ballarat",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/sovereign-hill/",
+  "q": "sovereign hill ballarat ballarat australia sovereign hill, ballarat सॉवरिन हिल, बैलारैट ऑस्ट्रेलिया"
+ },
+ {
+  "title": "ट्वेल्व अपॉसल्स और लॉक आर्ड गॉर्ज",
+  "place": "Great Ocean Road",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/twelve-apostles-loch-ard-gorge/",
+  "q": "twelve apostles and loch ard gorge great ocean road australia twelve apostles and loch ard gorge ट्वेल्व अपॉसल्स और लॉक आर्ड गॉर्ज ऑस्ट्रेलिया"
+ },
+ {
+  "title": "ऑस्ट्रेलियाई युद्ध स्मारक, कैनबरा",
+  "place": "Canberra",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/australian-war-memorial/",
+  "q": "australian war memorial canberra canberra australia australian war memorial, canberra ऑस्ट्रेलियाई युद्ध स्मारक, कैनबरा ऑस्ट्रेलिया"
+ },
+ {
+  "title": "ऑस्ट्रेलिया की राष्ट्रीय गैलरी, कैनबरा",
+  "place": "Canberra",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/national-gallery-of-australia/",
+  "q": "national gallery of australia canberra canberra australia national gallery of australia, canberra ऑस्ट्रेलिया की राष्ट्रीय गैलरी, कैनबरा ऑस्ट्रेलिया"
+ },
+ {
+  "title": "ऑस्ट्रेलिया का राष्ट्रीय संग्रहालय, कैनबरा",
+  "place": "Canberra",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/national-museum-of-australia/",
+  "q": "national museum of australia canberra canberra australia national museum of australia, canberra ऑस्ट्रेलिया का राष्ट्रीय संग्रहालय, कैनबरा ऑस्ट्रेलिया"
+ },
+ {
+  "title": "कैनबरा का संसद भवन",
+  "place": "Canberra",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/parliament-house-canberra/",
+  "q": "parliament house canberra canberra australia parliament house, canberra कैनबरा का संसद भवन ऑस्ट्रेलिया"
+ },
+ {
+  "title": "कैनबरा का पुराना संसद भवन",
+  "place": "Canberra",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/old-parliament-house/",
+  "q": "old parliament house canberra canberra australia old parliament house, canberra कैनबरा का पुराना संसद भवन ऑस्ट्रेलिया"
+ },
+ {
+  "title": "ब्रिस्बेन का नगर भवन",
+  "place": "Brisbane",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/brisbane-city-hall/",
+  "q": "brisbane city hall brisbane australia brisbane city hall ब्रिस्बेन का नगर भवन ऑस्ट्रेलिया"
+ },
+ {
+  "title": "क्वागोमा: क्वीन्सलैंड कला दीर्घा और आधुनिक कला दीर्घा",
+  "place": "Brisbane",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/qagoma/",
+  "q": "qagoma queensland art gallery and gallery of modern art brisbane australia qagoma: queensland art gallery and gallery of modern art क्वागोमा: क्वीन्सलैंड कला दीर्घा और आधुनिक कला दीर्घा ऑस्ट्रेलिया"
+ },
+ {
+  "title": "मॉसमन गॉर्ज, डेनट्री राष्ट्रीय उद्यान",
+  "place": "Daintree",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/mossman-gorge/",
+  "q": "mossman gorge daintree national park daintree australia mossman gorge, daintree national park मॉसमन गॉर्ज, डेनट्री राष्ट्रीय उद्यान ऑस्ट्रेलिया"
+ },
+ {
+  "title": "उत्तरी प्रदेश का संग्रहालय और कला दीर्घा, डार्विन",
+  "place": "Darwin",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/magnt/",
+  "q": "museum and art gallery of the northern territory darwin darwin australia museum and art gallery of the northern territory, darwin उत्तरी प्रदेश का संग्रहालय और कला दीर्घा, डार्विन ऑस्ट्रेलिया"
+ },
+ {
+  "title": "क्रेडल माउंटेन और डव लेक",
+  "place": "Cradle Mountain",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/cradle-mountain-dove-lake/",
+  "q": "cradle mountain and dove lake cradle mountain australia cradle mountain and dove lake क्रेडल माउंटेन और डव लेक ऑस्ट्रेलिया"
+ },
+ {
+  "title": "मोना, पुरानी और नई कला का संग्रहालय, होबार्ट",
+  "place": "Hobart",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/mona/",
+  "q": "mona museum of old and new art hobart hobart australia mona, museum of old and new art, hobart मोना, पुरानी और नई कला का संग्रहालय, होबार्ट ऑस्ट्रेलिया"
+ },
+ {
+  "title": "पोर्ट आर्थर ऐतिहासिक स्थल",
+  "place": "Port Arthur",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/port-arthur/",
+  "q": "port arthur historic site port arthur australia port arthur historic site पोर्ट आर्थर ऐतिहासिक स्थल ऑस्ट्रेलिया"
+ },
+ {
+  "title": "सालामांका प्लेस और बैटरी पॉइंट, होबार्ट",
+  "place": "Hobart",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/salamanca-place-battery-point/",
+  "q": "salamanca place and battery point hobart hobart australia salamanca place and battery point, hobart सालामांका प्लेस और बैटरी पॉइंट, होबार्ट ऑस्ट्रेलिया"
+ },
+ {
+  "title": "कैस्केड्स फ़ीमेल फ़ैक्टरी, होबार्ट",
+  "place": "Hobart",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/cascades-female-factory/",
+  "q": "cascades female factory hobart hobart australia cascades female factory, hobart कैस्केड्स फ़ीमेल फ़ैक्टरी, होबार्ट ऑस्ट्रेलिया"
+ },
+ {
+  "title": "लॉन्सेस्टन की कैटरैक्ट गॉर्ज",
+  "place": "Launceston",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/cataract-gorge/",
+  "q": "cataract gorge launceston launceston australia cataract gorge, launceston लॉन्सेस्टन की कैटरैक्ट गॉर्ज ऑस्ट्रेलिया"
+ },
+ {
+  "title": "रिचमंड का पुल और जेल, तस्मानिया",
+  "place": "Richmond",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/richmond-bridge-gaol/",
+  "q": "richmond bridge and gaol tasmania richmond australia richmond bridge and gaol, tasmania रिचमंड का पुल और जेल, तस्मानिया ऑस्ट्रेलिया"
+ },
+ {
+  "title": "लॉन्गफ़र्ड की ब्रिकेंडन और वुलमर्स फ़ार्म एस्टेट",
+  "place": "Longford",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/brickendon-woolmers-estates/",
+  "q": "brickendon and woolmers estates longford longford australia brickendon and woolmers estates, longford लॉन्गफ़र्ड की ब्रिकेंडन और वुलमर्स फ़ार्म एस्टेट ऑस्ट्रेलिया"
+ },
+ {
+  "title": "वाइनग्लास बे व्यू पॉइंट, फ़्रेसीनेट",
+  "place": "Freycinet",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/wineglass-bay-lookout/",
+  "q": "wineglass bay lookout freycinet freycinet australia wineglass bay lookout, freycinet वाइनग्लास बे व्यू पॉइंट, फ़्रेसीनेट ऑस्ट्रेलिया"
+ },
+ {
+  "title": "एडिलेड बॉटैनिक गार्डन",
+  "place": "Adelaide",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/adelaide-botanic-garden/",
+  "q": "adelaide botanic garden adelaide australia adelaide botanic garden एडिलेड बॉटैनिक गार्डन ऑस्ट्रेलिया"
+ },
+ {
+  "title": "दक्षिण ऑस्ट्रेलिया संग्रहालय, एडिलेड",
+  "place": "Adelaide",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/south-australian-museum/",
+  "q": "south australian museum adelaide adelaide australia south australian museum, adelaide दक्षिण ऑस्ट्रेलिया संग्रहालय, एडिलेड ऑस्ट्रेलिया"
+ },
+ {
+  "title": "नैराकूर्ट की गुफाएँ",
+  "place": "Naracoorte",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/naracoorte-caves/",
+  "q": "naracoorte caves naracoorte australia naracoorte caves नैराकूर्ट की गुफाएँ ऑस्ट्रेलिया"
+ },
+ {
+  "title": "पर्थ का किंग्स पार्क और वनस्पति उद्यान",
+  "place": "Perth",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/kings-park-botanic-garden/",
+  "q": "kings park and botanic garden perth perth australia kings park and botanic garden, perth पर्थ का किंग्स पार्क और वनस्पति उद्यान ऑस्ट्रेलिया"
+ },
+ {
+  "title": "फ्रीमैंटल की जेल",
+  "place": "Fremantle",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/fremantle-prison/",
+  "q": "fremantle prison fremantle australia fremantle prison फ्रीमैंटल की जेल ऑस्ट्रेलिया"
+ },
+ {
+  "title": "पर्थ का बूला बार्डिप संग्रहालय",
+  "place": "Perth",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/wa-museum-boola-bardip/",
+  "q": "wa museum boola bardip perth perth australia wa museum boola bardip, perth पर्थ का बूला बार्डिप संग्रहालय ऑस्ट्रेलिया"
+ },
+ {
+  "title": "रॉटनेस्ट द्वीप: थॉमसन बे",
+  "place": "Rottnest Island",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/rottnest-island-thomson-bay/",
+  "q": "rottnest island thomson bay rottnest island australia rottnest island: thomson bay रॉटनेस्ट द्वीप: थॉमसन बे ऑस्ट्रेलिया"
+ },
+ {
+  "title": "ऐलिस स्प्रिंग्स टेलीग्राफ़ स्टेशन",
+  "place": "Alice Springs",
+  "country": "ऑस्ट्रेलिया",
+  "href": "/hi/alice-springs-telegraph-station/",
+  "q": "alice springs telegraph station alice springs australia alice springs telegraph station ऐलिस स्प्रिंग्स टेलीग्राफ़ स्टेशन ऑस्ट्रेलिया"
  }
 ];

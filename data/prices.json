@@ -72,6 +72,16 @@
       "free": false
     },
     {
+      "id": "adelaide-botanic-garden",
+      "title": "Adelaide Botanic Garden",
+      "country": "australia",
+      "place": "Adelaide",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "aigues-mortes",
       "title": "Aigues-Mortes",
       "country": "france",
@@ -188,6 +198,16 @@
       "place": "Granada",
       "stops": 9,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "alice-springs-telegraph-station",
+      "title": "Alice Springs Telegraph Station",
+      "country": "australia",
+      "place": "Alice Springs",
+      "stops": 5,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -412,6 +432,16 @@
       "free": false
     },
     {
+      "id": "art-gallery-of-nsw",
+      "title": "Art Gallery of New South Wales, The Domain, Sydney",
+      "country": "australia",
+      "place": "Sydney",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "aspendos",
       "title": "Aspendos",
       "country": "turkey",
@@ -440,6 +470,26 @@
       "price": 0.0,
       "currency": "EUR",
       "free": true
+    },
+    {
+      "id": "australian-museum",
+      "title": "Australian Museum, Sydney",
+      "country": "australia",
+      "place": "Sydney",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "australian-war-memorial",
+      "title": "Australian War Memorial, Canberra",
+      "country": "australia",
+      "place": "Canberra",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
     },
     {
       "id": "avanos",
@@ -842,6 +892,16 @@
       "free": false
     },
     {
+      "id": "bondi-beach-coastal-walk",
+      "title": "Bondi Beach and the coastal walk to Bronte, Sydney",
+      "country": "australia",
+      "place": "Sydney",
+      "stops": 11,
+      "price": 0.0,
+      "currency": "EUR",
+      "free": true
+    },
+    {
       "id": "bordeaux",
       "title": "Bordeaux",
       "country": "france",
@@ -892,6 +952,16 @@
       "free": false
     },
     {
+      "id": "brickendon-woolmers-estates",
+      "title": "Brickendon and Woolmers Estates, Longford",
+      "country": "australia",
+      "place": "Longford",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "bridge-river-kwai-death-railway",
       "title": "Bridge over the River Kwai and the Death Railway",
       "country": "thailand",
@@ -907,6 +977,16 @@
       "country": "croatia",
       "place": "Fažana, Istria",
       "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "brisbane-city-hall",
+      "title": "Brisbane City Hall",
+      "country": "australia",
+      "place": "Brisbane",
+      "stops": 4,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -1072,6 +1152,16 @@
       "free": false
     },
     {
+      "id": "cascades-female-factory",
+      "title": "Cascades Female Factory, Hobart",
+      "country": "australia",
+      "place": "Hobart",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "castel-sant-angelo",
       "title": "Castel Sant'Angelo",
       "country": "italy",
@@ -1107,6 +1197,16 @@
       "country": "turkey",
       "place": "Çumra",
       "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "cataract-gorge",
+      "title": "Cataract Gorge, Launceston",
+      "country": "australia",
+      "place": "Launceston",
+      "stops": 4,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -1382,6 +1482,16 @@
       "free": false
     },
     {
+      "id": "cockatoo-island",
+      "title": "Cockatoo Island, Wareamah, Sydney Harbour",
+      "country": "australia",
+      "place": "Sydney",
+      "stops": 4,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "coimbra-university",
       "title": "University of Coimbra",
       "country": "portugal",
@@ -1500,6 +1610,16 @@
       "price": 0.0,
       "currency": "EUR",
       "free": true
+    },
+    {
+      "id": "cradle-mountain-dove-lake",
+      "title": "Cradle Mountain and Dove Lake",
+      "country": "australia",
+      "place": "Cradle Mountain",
+      "stops": 4,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
     },
     {
       "id": "cradle-of-humankind",
@@ -2082,6 +2202,16 @@
       "free": true
     },
     {
+      "id": "flinders-street-station-federation-square",
+      "title": "Flinders Street Station and Federation Square, Melbourne",
+      "country": "australia",
+      "place": "Melbourne",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "florence-duomo",
       "title": "Florence Cathedral",
       "country": "italy",
@@ -2128,6 +2258,16 @@
       "place": "Dubrovnik",
       "stops": 7,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "fremantle-prison",
+      "title": "Fremantle Prison",
+      "country": "australia",
+      "place": "Fremantle",
+      "stops": 4,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -2772,6 +2912,16 @@
       "free": false
     },
     {
+      "id": "hyde-park-barracks",
+      "title": "Hyde Park Barracks, Macquarie Street, Sydney",
+      "country": "australia",
+      "place": "Sydney",
+      "stops": 10,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "ibn-tulun",
       "title": "Mosque of Ibn Tulun",
       "country": "egypt",
@@ -3088,6 +3238,16 @@
       "place": "Cairo",
       "stops": 6,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "kings-park-botanic-garden",
+      "title": "Kings Park and Botanic Garden, Perth",
+      "country": "australia",
+      "place": "Perth",
+      "stops": 5,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -3702,6 +3862,16 @@
       "free": false
     },
     {
+      "id": "magnt",
+      "title": "Museum and Art Gallery of the Northern Territory, Darwin",
+      "country": "australia",
+      "place": "Darwin",
+      "stops": 4,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "majorelle",
       "title": "Jardin Majorelle, Marrakech",
       "country": "morocco",
@@ -4092,6 +4262,16 @@
       "free": false
     },
     {
+      "id": "mona",
+      "title": "Mona, Museum of Old and New Art, Hobart",
+      "country": "australia",
+      "place": "Hobart",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "monemvasia",
       "title": "Monemvasia",
       "country": "greece",
@@ -4138,6 +4318,16 @@
       "place": "Sacred Valley",
       "stops": 6,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "mossman-gorge",
+      "title": "Mossman Gorge, Daintree National Park",
+      "country": "australia",
+      "place": "Daintree",
+      "stops": 3,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -4412,6 +4602,16 @@
       "free": false
     },
     {
+      "id": "naracoorte-caves",
+      "title": "Naracoorte Caves",
+      "country": "australia",
+      "place": "Naracoorte",
+      "stops": 4,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "nasca-lines",
       "title": "The Nasca Lines",
       "country": "peru",
@@ -4432,11 +4632,41 @@
       "free": false
     },
     {
+      "id": "national-gallery-of-australia",
+      "title": "National Gallery of Australia, Canberra",
+      "country": "australia",
+      "place": "Canberra",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "national-gallery-of-victoria",
+      "title": "National Gallery of Victoria, Melbourne",
+      "country": "australia",
+      "place": "Melbourne",
+      "stops": 4,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "national-museum-bangkok",
       "title": "National Museum Bangkok",
       "country": "thailand",
       "place": "Bangkok",
       "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "national-museum-of-australia",
+      "title": "National Museum of Australia, Canberra",
+      "country": "australia",
+      "place": "Canberra",
+      "stops": 5,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -4527,6 +4757,36 @@
       "country": "egypt",
       "place": "Aswan",
       "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "old-government-house-parramatta",
+      "title": "Old Government House and Parramatta Park, Parramatta",
+      "country": "australia",
+      "place": "Parramatta",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "old-melbourne-gaol",
+      "title": "Old Melbourne Gaol",
+      "country": "australia",
+      "place": "Melbourne",
+      "stops": 4,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "old-parliament-house",
+      "title": "Old Parliament House, Canberra",
+      "country": "australia",
+      "place": "Canberra",
+      "stops": 5,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -4778,6 +5038,16 @@
       "place": "Barcelona",
       "stops": 6,
       "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "parliament-house-canberra",
+      "title": "Parliament House, Canberra",
+      "country": "australia",
+      "place": "Canberra",
+      "stops": 4,
+      "price": 1.99,
       "currency": "EUR",
       "free": false
     },
@@ -5172,6 +5442,16 @@
       "free": false
     },
     {
+      "id": "port-arthur",
+      "title": "Port Arthur Historic Site",
+      "country": "australia",
+      "place": "Port Arthur",
+      "stops": 11,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "porto-ribeira",
       "title": "Porto Ribeira",
       "country": "portugal",
@@ -5267,6 +5547,16 @@
       "country": "croatia",
       "place": "Pula",
       "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "qagoma",
+      "title": "QAGOMA: Queensland Art Gallery and Gallery of Modern Art",
+      "country": "australia",
+      "place": "Brisbane",
+      "stops": 4,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -5437,6 +5727,16 @@
       "country": "greece",
       "place": "Rhodes",
       "stops": 10,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "richmond-bridge-gaol",
+      "title": "Richmond Bridge and Gaol, Tasmania",
+      "country": "australia",
+      "place": "Richmond",
+      "stops": 5,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -5702,11 +6002,51 @@
       "free": false
     },
     {
+      "id": "rottnest-island-thomson-bay",
+      "title": "Rottnest Island: Thomson Bay",
+      "country": "australia",
+      "place": "Rottnest Island",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "rovinj-old-town",
       "title": "Rovinj Old Town",
       "country": "croatia",
       "place": "Rovinj",
       "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "royal-botanic-garden-sydney",
+      "title": "Royal Botanic Garden Sydney",
+      "country": "australia",
+      "place": "Sydney",
+      "stops": 14,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "royal-botanic-gardens-melbourne",
+      "title": "Royal Botanic Gardens Melbourne",
+      "country": "australia",
+      "place": "Melbourne",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "royal-exhibition-building-carlton-gardens",
+      "title": "Royal Exhibition Building and Carlton Gardens, Melbourne",
+      "country": "australia",
+      "place": "Melbourne",
+      "stops": 12,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -5850,6 +6190,16 @@
       "price": 1.99,
       "currency": "EUR",
       "free": false
+    },
+    {
+      "id": "salamanca-place-battery-point",
+      "title": "Salamanca Place and Battery Point, Hobart",
+      "country": "australia",
+      "place": "Hobart",
+      "stops": 5,
+      "price": 0.0,
+      "currency": "EUR",
+      "free": true
     },
     {
       "id": "salkantay-trek",
@@ -6112,6 +6462,16 @@
       "free": false
     },
     {
+      "id": "shrine-of-remembrance",
+      "title": "Shrine of Remembrance, Melbourne",
+      "country": "australia",
+      "place": "Melbourne",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "si-satchanalai-historical-park",
       "title": "Si Satchanalai Historical Park",
       "country": "thailand",
@@ -6216,6 +6576,26 @@
       "title": "Temple of Poseidon, Sounion",
       "country": "greece",
       "place": "Sounion",
+      "stops": 4,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "south-australian-museum",
+      "title": "South Australian Museum, Adelaide",
+      "country": "australia",
+      "place": "Adelaide",
+      "stops": 4,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "sovereign-hill",
+      "title": "Sovereign Hill, Ballarat",
+      "country": "australia",
+      "place": "Ballarat",
       "stops": 4,
       "price": 1.99,
       "currency": "EUR",
@@ -6372,6 +6752,16 @@
       "free": false
     },
     {
+      "id": "st-marys-cathedral-sydney",
+      "title": "St Mary's Cathedral, College Street, Sydney",
+      "country": "australia",
+      "place": "Sydney",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "st-nicholas-fortress-sibenik",
       "title": "St Nicholas Fortress, Šibenik",
       "country": "croatia",
@@ -6397,6 +6787,16 @@
       "country": "china",
       "place": "Hong Kong",
       "stops": 8,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "state-library-victoria",
+      "title": "State Library Victoria, Melbourne",
+      "country": "australia",
+      "place": "Melbourne",
+      "stops": 4,
       "price": 1.99,
       "currency": "EUR",
       "free": false
@@ -6477,6 +6877,26 @@
       "country": "china",
       "place": "Suzhou, Jiangsu",
       "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "sydney-harbour-bridge",
+      "title": "Sydney Harbour Bridge",
+      "country": "australia",
+      "place": "Sydney",
+      "stops": 9,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "sydney-opera-house",
+      "title": "Sydney Opera House, Bennelong Point, Sydney",
+      "country": "australia",
+      "place": "Sydney",
+      "stops": 9,
       "price": 2.99,
       "currency": "EUR",
       "free": false
@@ -6582,6 +7002,16 @@
       "free": false
     },
     {
+      "id": "the-rocks-historic-precinct",
+      "title": "The Rocks historic precinct, Sydney",
+      "country": "australia",
+      "place": "Sydney",
+      "stops": 17,
+      "price": 0.0,
+      "currency": "EUR",
+      "free": true
+    },
+    {
       "id": "thessaloniki",
       "title": "Thessaloniki",
       "country": "greece",
@@ -6598,6 +7028,16 @@
       "place": "Yangtze River, Chongqing to Yichang",
       "stops": 7,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "three-sisters-echo-point",
+      "title": "Three Sisters and Echo Point, Katoomba",
+      "country": "australia",
+      "place": "Katoomba",
+      "stops": 4,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -6758,6 +7198,16 @@
       "place": "Turpan, Xinjiang",
       "stops": 8,
       "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "twelve-apostles-loch-ard-gorge",
+      "title": "Twelve Apostles and Loch Ard Gorge",
+      "country": "australia",
+      "place": "Great Ocean Road",
+      "stops": 7,
+      "price": 2.99,
       "currency": "EUR",
       "free": false
     },
@@ -6952,6 +7402,16 @@
       "free": false
     },
     {
+      "id": "wa-museum-boola-bardip",
+      "title": "WA Museum Boola Bardip, Perth",
+      "country": "australia",
+      "place": "Perth",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
       "id": "wadi-el-hitan",
       "title": "Wadi El-Hitan (Valley of the Whales), Fayoum",
       "country": "egypt",
@@ -7137,6 +7597,16 @@
       "country": "egypt",
       "place": "Farafra",
       "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "wineglass-bay-lookout",
+      "title": "Wineglass Bay Lookout, Freycinet",
+      "country": "australia",
+      "place": "Freycinet",
+      "stops": 4,
       "price": 1.99,
       "currency": "EUR",
       "free": false
