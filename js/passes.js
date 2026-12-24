@@ -28,25 +28,40 @@
 
   function guidesText(n) {
     var cat = pluralCategory(n);
-    var key = cat === "one" ? "Includes {n} guide" : cat === "few" ? "Includes {n} guides (few)" : cat === "many" ? "Includes {n} guides (many)" : "Includes {n} guides";
-    var out = T(key, { n: n });
-    if (out === key) out = T(n === 1 ? "Includes {n} guide" : "Includes {n} guides", { n: n });
+    var out;
+    if (cat === "one") out = T("Includes {n} guide", { n: n });
+    else if (cat === "few") out = T("Includes {n} guides (few)", { n: n });
+    else if (cat === "many") out = T("Includes {n} guides (many)", { n: n });
+    else out = T("Includes {n} guides", { n: n });
+    if (out === "Includes {n} guide" || out === "Includes {n} guides" || out === "Includes {n} guides (few)" || out === "Includes {n} guides (many)") {
+      out = T(n === 1 ? "Includes {n} guide" : "Includes {n} guides", { n: n });
+    }
     return out;
   }
 
   function shortGuidesText(n) {
     var cat = pluralCategory(n);
-    var key = cat === "one" ? "{n} guide" : cat === "few" ? "{n} guides (few)" : cat === "many" ? "{n} guides (many)" : "{n} guides";
-    var out = T(key, { n: n });
-    if (out === key) out = T(n === 1 ? "{n} guide" : "{n} guides", { n: n });
+    var out;
+    if (cat === "one") out = T("{n} guide", { n: n });
+    else if (cat === "few") out = T("{n} guides (few)", { n: n });
+    else if (cat === "many") out = T("{n} guides (many)", { n: n });
+    else out = T("{n} guides", { n: n });
+    if (out === "{n} guide" || out === "{n} guides" || out === "{n} guides (few)" || out === "{n} guides (many)") {
+      out = T(n === 1 ? "{n} guide" : "{n} guides", { n: n });
+    }
     return out;
   }
 
   function freeText(n) {
     var cat = pluralCategory(n);
-    var key = cat === "one" ? "+ {n} free guide" : cat === "few" ? "+ {n} free guides (few)" : cat === "many" ? "+ {n} free guides (many)" : "+ {n} free guides";
-    var out = T(key, { n: n });
-    if (out === key) out = T(n === 1 ? "+ {n} free guide" : "+ {n} free guides", { n: n });
+    var out;
+    if (cat === "one") out = T("+ {n} free guide", { n: n });
+    else if (cat === "few") out = T("+ {n} free guides (few)", { n: n });
+    else if (cat === "many") out = T("+ {n} free guides (many)", { n: n });
+    else out = T("+ {n} free guides", { n: n });
+    if (out === "+ {n} free guide" || out === "+ {n} free guides" || out === "+ {n} free guides (few)" || out === "+ {n} free guides (many)") {
+      out = T(n === 1 ? "+ {n} free guide" : "+ {n} free guides", { n: n });
+    }
     return out;
   }
 
