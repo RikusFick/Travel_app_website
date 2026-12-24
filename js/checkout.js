@@ -89,6 +89,22 @@
     return workerBase() + path;
   }
 
+  function passQuery(kind, id) {
+    return (kind === "region" ? "region=" : "pass=") + encodeURIComponent(id);
+  }
+
+  function passTitle(kind, id, catalog) {
+    catalog = catalog || (window.earwisePurchases && window.earwisePurchases.catalog && window.earwisePurchases.catalog());
+    if (kind === "region") {
+      const row = catalog && catalog.regionPasses && catalog.regionPasses[id];
+      const lang = document.documentElement.getAttribute("data-lang") || "en";
+      const name = (row && row.names && (row.names[lang] || row.names.en)) || id;
+      return T("All of {region}", { region: name });
+    }
+    const country = String(id || "").replace(/-/g, " ").replace(/\b\w/g, function (ch) { return ch.toUpperCase(); });
+    return T("All of {country}", { country: country });
+  }
+
   async function audioInfo(guideId) {
     const dataEl = document.getElementById("earwise-audio");
     let current = {};
@@ -135,6 +151,8 @@
       btn.classList.add("is-owned");
     }
     const mine = siteHref("my-guides.html");
+    const charge = document.getElementById("charge-note");
+    if (charge) charge.hidden = true;
     setNote(T("Play every stop here."));
     setStatus(T("You own this guide.") + ' <a href="' + mine + '">' + T("My guides") + "</a>");
   }
@@ -317,6 +335,154 @@
     return titleEl ? titleEl.textContent.replace(/\s+audio guide$/i, "").trim() : pageGuideId();
   }
 
+  function setPassNote(box, text, isError) {
+    if (!box) return;
+    let el = box.querySelector(".pass-box-status");
+    if (!el) {
+      el = document.createElement("p");
+      el.className = "pass-box-status";
+      el.setAttribute("role", "status");
+      box.appendChild(el);
+    }
+    el.hidden = !text;
+    el.classList.toggle("is-error", !!isError);
+    el.innerHTML = text || "";
+  }
+
+  async function startPassBuy(kind, id, title, box) {
+    if (buying) return;
+    buying = true;
+    const btn = box && box.querySelector(".pass-buy-btn");
+    if (btn) btn.disabled = true;
+    let paid = false;
+    function release() {
+      buying = false;
+      if (btn) btn.disabled = false;
+    }
+    const auth = window.earwiseAuth;
+    if (auth && auth.ready) await auth.ready();
+    const user = auth && auth.currentUser && auth.currentUser();
+    if (!user) {
+      release();
+      location.href = accountUrl();
+      return;
+    }
+    if (!paystackConfigured()) {
+      setPassNote(box, T("Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set."), true);
+      release();
+      return;
+    }
+    const cfg = window.EARWISE_PAYSTACK;
+    const token = auth.idToken ? await auth.idToken() : null;
+    if (!token) {
+      release();
+      location.href = accountUrl();
+      return;
+    }
+    setPassNote(box, T("Preparing checkout…"));
+    var quote;
+    try {
+      const res = await fetch(workerUrl("/quote"), {
+        method: "POST",
+        headers: {
+          Accept: "application/json",
+          "Content-Type": "application/json",
+          Authorization: "Bearer " + token
+        },
+        body: JSON.stringify({ kind: kind, id: id })
+      });
+      quote = await res.json().catch(function () { return {}; });
+      if (!res.ok || !quote.ok || !quote.reference || !quote.amount) {
+        setPassNote(box, (quote && quote.message) || T("Checkout could not start. Try again."), true);
+        release();
+        return;
+      }
+    } catch (err) {
+      setPassNote(box, T("Checkout could not start. Check your connection and try again."), true);
+      release();
+      return;
+    }
+    try {
+      await loadPaystack();
+    } catch (err) {
+      setPassNote(box, T("Could not open Paystack. Check your connection and try again."), true);
+      release();
+      return;
+    }
+    const handler = window.PaystackPop.setup({
+      key: cfg.publicKey,
+      email: user.email,
+      amount: quote.amount,
+      currency: quote.currency || "ZAR",
+      ref: quote.reference,
+      metadata: {
+        custom_fields: [],
+        kind: kind,
+        id: id,
+        uid: user.uid,
+        title: title || id
+      },
+      callback: function (response) {
+        paid = true;
+        verifyPassAndUnlock(kind, id, title, response && response.reference, box);
+      },
+      onClose: function () {
+        if (!paid) {
+          const fail = siteHref("purchase-failed.html") + "?" + passQuery(kind, id);
+          setPassNote(box, T("Payment was not completed. Try again, or <a href=\"{url}\">see what to do</a>.", { url: fail }), true);
+          release();
+        }
+      }
+    });
+    setPassNote(box, "");
+    handler.openIframe();
+  }
+
+  async function verifyPassAndUnlock(kind, id, title, reference, box) {
+    setPassNote(box, T("Confirming your payment…"));
+    const auth = window.earwiseAuth;
+    const token = auth && auth.idToken ? await auth.idToken() : null;
+    const fail = siteHref("purchase-failed.html") + "?" + passQuery(kind, id);
+    if (!token || !reference) {
+      setPassNote(box, T("Payment could not be confirmed.") + ' <a href="' + fail + '">' + T("Try again") + "</a>.", true);
+      buying = false;
+      const btn = box && box.querySelector(".pass-buy-btn");
+      if (btn) btn.disabled = false;
+      return;
+    }
+    try {
+      const res = await fetch(workerUrl("/verify"), {
+        method: "POST",
+        headers: {
+          Accept: "application/json",
+          "Content-Type": "application/json",
+          Authorization: "Bearer " + token
+        },
+        body: JSON.stringify({ reference: reference, kind: kind, id: id })
+      });
+      const json = await res.json().catch(function () { return {}; });
+      if (!res.ok || !json.ok) {
+        setPassNote(box, ((json && json.message) || T("Payment could not be confirmed.")) + ' <a href="' + fail + '">' + T("Try again") + "</a>.", true);
+        buying = false;
+        const btn = box && box.querySelector(".pass-buy-btn");
+        if (btn) btn.disabled = false;
+        return;
+      }
+      if (window.earwisePurchases && window.earwisePurchases.rememberPass) {
+        window.earwisePurchases.rememberPass(kind, id, json.purchase || { id: id, kind: kind, title: title, reference: reference });
+      }
+      if (window.earwisePasses && window.earwisePasses.refresh) window.earwisePasses.refresh();
+      const done = siteHref("purchase-success.html") + "?" + passQuery(kind, id) + "&reference=" + encodeURIComponent(reference);
+      setPassNote(box, T("Payment received.") + ' <a href="' + done + '">' + T("View receipt") + "</a>");
+      buying = false;
+    } catch (err) {
+      setPassNote(box, T("Payment could not be confirmed.") + ' <a href="' + fail + '">' + T("Try again") + "</a>.", true);
+      buying = false;
+      const btn = box && box.querySelector(".pass-buy-btn");
+      if (btn) btn.disabled = false;
+    }
+  }
+
   function showFree(block) {
     block.classList.add("buy-free");
     ["buy-btn", "test-mode-note", "charge-note"].forEach(function (id) {
@@ -385,6 +551,20 @@
     }
   }
 
+  function coveredGuidesFromEntitlements() {
+    const purchases = window.earwisePurchases;
+    const ents = purchases && purchases.entitlements ? purchases.entitlements() : { guides: (purchases && purchases.list && purchases.list()) || {} };
+    const catalog = purchases && purchases.catalog && purchases.catalog();
+    const cover = window.earwisePassCoverage;
+    const guides = Object.assign({}, ents.guides || {});
+    if (cover && catalog) {
+      cover.coveredGuideIds(ents, catalog).forEach(function (id) {
+        if (!guides[id]) guides[id] = { guideId: id, coveredByPass: true };
+      });
+    }
+    return { guides: guides, passes: ents.passes || {}, regions: ents.regions || {}, catalog: catalog };
+  }
+
   function fillMyGuides() {
     const list = document.getElementById("my-guide-list");
     if (!list) return;
@@ -404,16 +584,18 @@
       window.earwisePurchases.hydrate((user && user.uid) || (hint && hint.uid));
     }
     list.hidden = false;
-    const guides = (window.earwisePurchases && window.earwisePurchases.list()) || {};
+    const packed = coveredGuidesFromEntitlements();
+    const guides = packed.guides;
     const ids = Object.keys(guides);
+    const passCount = Object.keys(packed.passes).length + Object.keys(packed.regions).length;
     const fresh = window.earwisePurchases && window.earwisePurchases.isFresh && window.earwisePurchases.isFresh();
-    if (!ids.length) {
+    if (!ids.length && !passCount) {
       if (!fresh && !(window.earwiseSession && window.earwiseSession.renderGuideList)) {
         list.innerHTML = "<p class=\"muted\">" + T("Loading your guides…") + "</p>";
         return;
       }
       if (window.earwiseSession && window.earwiseSession.renderGuideList && fresh) {
-        window.earwiseSession.renderGuideList(list, {});
+        window.earwiseSession.renderGuideList(list, {}, packed);
         return;
       }
       if (!fresh) {
@@ -422,7 +604,7 @@
       }
     }
     if (window.earwiseSession && window.earwiseSession.renderGuideList) {
-      window.earwiseSession.renderGuideList(list, guides);
+      window.earwiseSession.renderGuideList(list, guides, packed);
       return;
     }
     list.innerHTML = "<ul class=\"my-guide-links\">" + ids.map(function (id) {
@@ -495,13 +677,20 @@
     if (!root) return;
     const params = new URLSearchParams(location.search);
     const guideId = params.get("guide") || "";
+    const passId = params.get("pass") || "";
+    const regionId = params.get("region") || "";
+    const passKind = regionId ? "region" : (passId ? "pass" : "");
+    const itemId = regionId || passId || guideId;
     const reference = params.get("reference") || "";
     const failed = root.getAttribute("data-kind") === "failed";
     await loadPriceCatalog();
+    if (window.earwisePurchases && window.earwisePurchases.loadCatalog) await window.earwisePurchases.loadCatalog();
     const row = priceById && priceById[guideId];
-    const title = (row && row.title) || guideId || "this guide";
-    const play = guideId ? (window.earwisePath ? window.earwisePath("/" + encodeURIComponent(guideId) + "/") : "/" + encodeURIComponent(guideId) + "/") : "guides/";
-    const buy = guideId ? (play + "#buy-btn") : "guides/";
+    const title = passKind ? passTitle(passKind, itemId) : ((row && row.title) || guideId || "this guide");
+    const play = passKind
+      ? (window.earwisePath ? window.earwisePath("/guides/" + encodeURIComponent((passKind === "region" && window.earwisePurchases && window.earwisePurchases.catalog() && window.earwisePurchases.catalog().regionPasses[itemId] && window.earwisePurchases.catalog().regionPasses[itemId].country) || itemId) + "/") : "/guides/")
+      : (guideId ? (window.earwisePath ? window.earwisePath("/" + encodeURIComponent(guideId) + "/") : "/" + encodeURIComponent(guideId) + "/") : "guides/");
+    const buy = passKind ? play : (guideId ? (play + "#buy-btn") : "guides/");
     function show(html) {
       root.innerHTML = html;
       bindReceiptPhoto(root);
@@ -517,7 +706,7 @@
         body: T("You weren't charged. You can try again whenever you're ready."),
         actions:
           '<a class="btn" href="' + buy + '">' + T("Try again") + '</a>' +
-          '<a class="btn btn-ghost" href="' + play + '">' + T("Back to the guide") + '</a>',
+          '<a class="btn btn-ghost" href="' + play + '">' + (passKind ? T("Back to the guides") : T("Back to the guide")) + '</a>',
         extra: preview + '<p class="fine">' + T("Need a hand?") + ' <a href="mailto:hello@getearwise.com">hello@getearwise.com</a></p>'
       });
     }
@@ -528,7 +717,7 @@
         heading: T("You're all set"),
         body: body,
         actions:
-          '<a class="btn" href="' + play + '">' + T("Play it") + '</a>' +
+          '<a class="btn" href="' + play + '">' + (passKind ? T("See the guides") : T("Play it")) + '</a>' +
           '<a class="btn btn-ghost" href="' + siteHref("my-guides.html") + '">' + T("My guides") + '</a>'
       });
     }
@@ -537,7 +726,7 @@
       return;
     }
     if (!reference) {
-      show(successCard(T("Open the guide to start listening.")));
+      show(successCard(passKind ? T("Open a guide from this pass to start listening.") : T("Open the guide to start listening.")));
       return;
     }
     const auth = window.earwiseAuth;
@@ -550,7 +739,7 @@
         guideId: guideId,
         title: title,
         heading: T("Log in to finish"),
-        body: T("Log in so we can unlock this guide on this device."),
+        body: passKind ? T("Log in so we can unlock this pass on this device.") : T("Log in so we can unlock this guide on this device."),
         actions: '<a class="btn" href="' + siteHref("account.html") + "?next=" + encodeURIComponent(next) + '">' + T("Log in") + '</a>'
       }));
       return;
@@ -559,15 +748,21 @@
       const res = await fetch(workerUrl("/verify"), {
         method: "POST",
         headers: { Accept: "application/json", "Content-Type": "application/json", Authorization: "Bearer " + token },
-        body: JSON.stringify({ reference: reference, guideId: guideId })
+        body: JSON.stringify(passKind ? { reference: reference, kind: passKind, id: itemId } : { reference: reference, guideId: guideId })
       });
       const json = await res.json().catch(function () { return {}; });
       if (!res.ok || !json.ok) {
         show(failedCard());
         return;
       }
-      if (window.earwisePurchases) window.earwisePurchases.remember(guideId, json.purchase || { guideId: guideId, title: title, reference: reference });
-      show(successCard(T("{title} is ready to play.", { title: escText(title) })));
+      if (passKind) {
+        if (window.earwisePurchases && window.earwisePurchases.rememberPass) {
+          window.earwisePurchases.rememberPass(passKind, itemId, json.purchase || { id: itemId, kind: passKind, title: title, reference: reference });
+        }
+      } else if (window.earwisePurchases) {
+        window.earwisePurchases.remember(guideId, json.purchase || { guideId: guideId, title: title, reference: reference });
+      }
+      show(successCard(passKind ? T("{title} is ready.", { title: escText(title) }) : T("{title} is ready to play.", { title: escText(title) })));
     } catch (err) {
       show(failedCard());
     }
@@ -582,6 +777,11 @@
     fillMyGuides();
     hookAuth();
   }
+
+  window.earwiseCheckout = {
+    buyPass: startPassBuy,
+    passTitle: passTitle
+  };
 
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", start);

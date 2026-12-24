@@ -414,5 +414,15 @@
  "Available in the Earwise app.": "可在 Earwise 应用中购买。",
  "{n} guide": "{n} 个导览",
  "{n} guides": "{n} 个导览",
- "save {pct}%": "节省 {pct}%"
+ "save {pct}%": "节省 {pct}%",
+ "Also in the Earwise app": "也可在 Earwise 应用中使用",
+ "Owned": "已购买",
+ "Country pass": "国家通行证",
+ "Region pass": "地区通行证",
+ "See the guides": "查看导览",
+ "Back to the guides": "返回导览",
+ "Log in so we can unlock this pass on this device.": "请登录，以便我们在此设备上解锁此通行证。",
+ "{title} is ready.": "{title} 已就绪。",
+ "Open a guide from this pass to start listening.": "打开此通行证中的导览即可开始收听。",
+ "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "结账尚未接通。仍需设置 Paystack 公钥和购买 Worker 网址。"
 }
