@@ -402,5 +402,17 @@
  "About this place": "この場所について",
  "About us": "私たちについて",
  "This article is in English.": "この記事は英語です。",
- "Read the article": "記事を読む"
+ "Read the article": "記事を読む",
+ "All of {country}": "{country}の全ガイド",
+ "All of {region}": "{region}すべて",
+ "Includes {n} guide": "ガイド{n}件を含む",
+ "Includes {n} guides": "ガイド{n}件を含む",
+ "worth {price} if bought separately": "個別に購入すると{price}",
+ "you save {pct}%": "{pct}%お得",
+ "+ {n} free guide": "+ 無料ガイド{n}件",
+ "+ {n} free guides": "+ 無料ガイド{n}件",
+ "Available in the Earwise app.": "Earwiseアプリで購入できます。",
+ "{n} guide": "ガイド{n}件",
+ "{n} guides": "ガイド{n}件",
+ "save {pct}%": "{pct}%お得"
 }

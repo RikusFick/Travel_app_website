@@ -402,5 +402,17 @@
  "About this place": "Sobre este local",
  "About us": "Sobre nós",
  "This article is in English.": "Este artigo está em inglês.",
- "Read the article": "Ler o artigo"
+ "Read the article": "Ler o artigo",
+ "All of {country}": "Todo {country}",
+ "All of {region}": "Todo {region}",
+ "Includes {n} guide": "Inclui {n} guia",
+ "Includes {n} guides": "Inclui {n} guias",
+ "worth {price} if bought separately": "no valor de {price} se comprados separadamente",
+ "you save {pct}%": "poupa {pct}%",
+ "+ {n} free guide": "+ {n} guia grátis",
+ "+ {n} free guides": "+ {n} guias grátis",
+ "Available in the Earwise app.": "Disponível na app Earwise.",
+ "{n} guide": "{n} guia",
+ "{n} guides": "{n} guias",
+ "save {pct}%": "poupa {pct}%"
 }

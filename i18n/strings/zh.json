@@ -402,5 +402,17 @@
  "About this place": "关于这个地方",
  "About us": "关于我们",
  "This article is in English.": "本文为英文。",
- "Read the article": "阅读文章"
+ "Read the article": "阅读文章",
+ "All of {country}": "{country}全部导览",
+ "All of {region}": "{region}全部",
+ "Includes {n} guide": "包含 {n} 个导览",
+ "Includes {n} guides": "包含 {n} 个导览",
+ "worth {price} if bought separately": "单独购买价值 {price}",
+ "you save {pct}%": "节省 {pct}%",
+ "+ {n} free guide": "+ {n} 个免费导览",
+ "+ {n} free guides": "+ {n} 个免费导览",
+ "Available in the Earwise app.": "可在 Earwise 应用中购买。",
+ "{n} guide": "{n} 个导览",
+ "{n} guides": "{n} 个导览",
+ "save {pct}%": "节省 {pct}%"
 }
