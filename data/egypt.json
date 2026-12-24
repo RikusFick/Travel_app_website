@@ -166,8 +166,8 @@
     "region": "cairo-giza",
     "stops": 8,
     "minutes": 12,
-    "price": 1.99,
-    "priceLabel": "€1.99"
+    "price": 0,
+    "priceLabel": "Free"
   },
   {
     "id": "coptic-museum",
@@ -266,8 +266,8 @@
     "region": "luxor",
     "stops": 6,
     "minutes": 12,
-    "price": 1.99,
-    "priceLabel": "€1.99"
+    "price": 0,
+    "priceLabel": "Free"
   },
   {
     "id": "luxor-museum",
@@ -446,8 +446,8 @@
     "region": "aswan",
     "stops": 10,
     "minutes": 15,
-    "price": 1.99,
-    "priceLabel": "€1.99"
+    "price": 0,
+    "priceLabel": "Free"
   },
   {
     "id": "nubian-museum",

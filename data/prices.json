@@ -507,9 +507,9 @@
       "country": "egypt",
       "place": "Luxor",
       "stops": 6,
-      "price": 1.99,
+      "price": 0.0,
       "currency": "EUR",
-      "free": false
+      "free": true
     },
     {
       "id": "avila",
@@ -1567,9 +1567,9 @@
       "country": "egypt",
       "place": "Cairo",
       "stops": 8,
-      "price": 1.99,
+      "price": 0.0,
       "currency": "EUR",
-      "free": false
+      "free": true
     },
     {
       "id": "coptic-museum",
@@ -2037,9 +2037,9 @@
       "country": "egypt",
       "place": "Aswan",
       "stops": 10,
-      "price": 1.99,
+      "price": 0.0,
       "currency": "EUR",
-      "free": false
+      "free": true
     },
     {
       "id": "emei-shan",
