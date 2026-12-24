@@ -411,5 +411,8 @@
  "you save {pct}%": "{pct}%お得",
  "+ {n} free guide": "+ 無料ガイド{n}件",
  "+ {n} free guides": "+ 無料ガイド{n}件",
- "Available in the Earwise app.": "Earwiseアプリで購入できます。"
+ "Available in the Earwise app.": "Earwiseアプリで購入できます。",
+ "{n} guide": "ガイド{n}件",
+ "{n} guides": "ガイド{n}件",
+ "save {pct}%": "{pct}%お得"
 }

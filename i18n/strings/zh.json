@@ -411,5 +411,8 @@
  "you save {pct}%": "节省 {pct}%",
  "+ {n} free guide": "+ {n} 个免费导览",
  "+ {n} free guides": "+ {n} 个免费导览",
- "Available in the Earwise app.": "可在 Earwise 应用中购买。"
+ "Available in the Earwise app.": "可在 Earwise 应用中购买。",
+ "{n} guide": "{n} 个导览",
+ "{n} guides": "{n} 个导览",
+ "save {pct}%": "节省 {pct}%"
 }

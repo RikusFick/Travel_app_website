@@ -415,5 +415,10 @@
  "+ {n} free guides (few)": "+ {n} бесплатных гида",
  "+ {n} free guides (many)": "+ {n} бесплатных гидов",
  "+ {n} free guides": "+ {n} бесплатных гида",
- "Available in the Earwise app.": "Доступно в приложении Earwise."
+ "Available in the Earwise app.": "Доступно в приложении Earwise.",
+ "{n} guide": "{n} гид",
+ "{n} guides (few)": "{n} гида",
+ "{n} guides (many)": "{n} гидов",
+ "{n} guides": "{n} гида",
+ "save {pct}%": "экономия {pct}%"
 }

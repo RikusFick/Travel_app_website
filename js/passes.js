@@ -34,6 +34,14 @@
     return out;
   }
 
+  function shortGuidesText(n) {
+    var cat = pluralCategory(n);
+    var key = cat === "one" ? "{n} guide" : cat === "few" ? "{n} guides (few)" : cat === "many" ? "{n} guides (many)" : "{n} guides";
+    var out = T(key, { n: n });
+    if (out === key) out = T(n === 1 ? "{n} guide" : "{n} guides", { n: n });
+    return out;
+  }
+
   function freeText(n) {
     var cat = pluralCategory(n);
     var key = cat === "one" ? "+ {n} free guide" : cat === "few" ? "+ {n} free guides (few)" : cat === "many" ? "+ {n} free guides (many)" : "+ {n} free guides";
@@ -54,9 +62,9 @@
     worth = Math.round(worth * 100) / 100;
     if (!paid || !(worth > 0) || !(passPrice < worth)) return null;
     var pct = Math.floor(((worth - passPrice) / worth) * 100 + 1e-9);
-    var parts = [guidesText(paid), T("worth {price} if bought separately", { price: euro(worth) }), T("you save {pct}%", { pct: pct })];
-    var text = parts.join(" · ");
-    if (free > 0) text += " · " + freeText(free);
+    // Short version on the country page boxes (Rikus, 24 Dec 2026): "29 guides · save 60%".
+    // paid, worth and free are still worked out the same way as the full deal line.
+    var text = shortGuidesText(paid) + " · " + T("save {pct}%", { pct: pct });
     return { text: text, paid: paid, free: free, worth: worth, pct: pct };
   }
 

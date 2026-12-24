@@ -411,5 +411,8 @@
  "you save {pct}%": "आप {pct}% बचाते हैं",
  "+ {n} free guide": "+ {n} मुफ़्त गाइड",
  "+ {n} free guides": "+ {n} मुफ़्त गाइड",
- "Available in the Earwise app.": "Earwise ऐप में उपलब्ध।"
+ "Available in the Earwise app.": "Earwise ऐप में उपलब्ध।",
+ "{n} guide": "{n} गाइड",
+ "{n} guides": "{n} गाइड",
+ "save {pct}%": "{pct}% की बचत"
 }

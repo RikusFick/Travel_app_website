@@ -411,5 +411,8 @@
  "you save {pct}%": "risparmi il {pct}%",
  "+ {n} free guide": "+ {n} guida gratuita",
  "+ {n} free guides": "+ {n} guide gratuite",
- "Available in the Earwise app.": "Disponibile nell'app Earwise."
+ "Available in the Earwise app.": "Disponibile nell'app Earwise.",
+ "{n} guide": "{n} guida",
+ "{n} guides": "{n} guide",
+ "save {pct}%": "risparmia il {pct}%"
 }
