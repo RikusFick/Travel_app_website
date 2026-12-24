@@ -402,5 +402,18 @@
  "About this place": "Об этом месте",
  "About us": "О нас",
  "This article is in English.": "Эта статья на английском языке.",
- "Read the article": "Читать статью"
+ "Read the article": "Читать статью",
+ "All of {country}": "Вся страна: {country}",
+ "All of {region}": "Весь регион: {region}",
+ "Includes {n} guide": "Включает {n} гид",
+ "Includes {n} guides (few)": "Включает {n} гида",
+ "Includes {n} guides (many)": "Включает {n} гидов",
+ "Includes {n} guides": "Включает {n} гида",
+ "worth {price} if bought separately": "стоимость по отдельности {price}",
+ "you save {pct}%": "вы экономите {pct}%",
+ "+ {n} free guide": "+ {n} бесплатный гид",
+ "+ {n} free guides (few)": "+ {n} бесплатных гида",
+ "+ {n} free guides (many)": "+ {n} бесплатных гидов",
+ "+ {n} free guides": "+ {n} бесплатных гида",
+ "Available in the Earwise app.": "Доступно в приложении Earwise."
 }

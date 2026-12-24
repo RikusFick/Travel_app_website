@@ -402,5 +402,14 @@
  "About this place": "इस जगह के बारे में",
  "About us": "हमारे बारे में",
  "This article is in English.": "यह लेख अंग्रेज़ी में है।",
- "Read the article": "लेख पढ़ें"
+ "Read the article": "लेख पढ़ें",
+ "All of {country}": "पूरा {country}",
+ "All of {region}": "पूरा {region}",
+ "Includes {n} guide": "इसमें {n} गाइड शामिल है",
+ "Includes {n} guides": "इसमें {n} गाइड शामिल हैं",
+ "worth {price} if bought separately": "अलग-अलग खरीदने पर कीमत {price}",
+ "you save {pct}%": "आप {pct}% बचाते हैं",
+ "+ {n} free guide": "+ {n} मुफ़्त गाइड",
+ "+ {n} free guides": "+ {n} मुफ़्त गाइड",
+ "Available in the Earwise app.": "Earwise ऐप में उपलब्ध।"
 }

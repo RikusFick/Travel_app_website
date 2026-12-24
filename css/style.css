@@ -2010,3 +2010,30 @@ a.tips-card:hover { border-color: color-mix(in srgb, var(--teal) 45%, var(--line
   .tips-read a { grid-template-columns: 140px 1fr; min-height: 120px; }
   .tips-read .body { padding: 16px 16px 16px 0; }
 }
+
+/* Pass preview: country and region pass boxes with the deal line (24 Dec 2026). */
+.pass-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  background: var(--bg);
+  padding: 14px 18px;
+  margin: 0 0 18px;
+}
+.pass-box-country { border-color: var(--teal); background: var(--soft); margin-top: 4px; }
+.pass-box-region { margin: 0 0 14px; padding: 12px 16px; }
+.grid-cards > .pass-box-region { grid-column: 1 / -1; margin: 4px 0 6px; }
+.pass-box-copy { flex: 1; min-width: 0; }
+.pass-box-title { margin: 0; font-weight: 800; font-size: 18px; }
+.pass-box-region .pass-box-title { font-size: 16px; }
+.pass-box-deal { margin: 3px 0 0; color: var(--text); font-size: 15px; font-weight: 600; }
+.pass-box-note { margin: 3px 0 0; color: var(--secondary); font-size: 13px; }
+.pass-box-price { margin: 0; font-weight: 800; font-size: 20px; color: var(--teal); white-space: nowrap; }
+body.is-filtering .pass-box { display: none; }
+@media (max-width: 480px) {
+  .pass-box { padding: 12px 14px; gap: 10px; }
+  .pass-box-deal { font-size: 14px; }
+  .pass-box-price { font-size: 18px; }
+}
