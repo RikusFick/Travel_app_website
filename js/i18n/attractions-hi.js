@@ -5452,5 +5452,355 @@ window.EARWISE_ATTRACTIONS = [
   "country": "ऑस्ट्रेलिया",
   "href": "/hi/alice-springs-telegraph-station/",
   "q": "alice springs telegraph station alice springs australia alice springs telegraph station ऐलिस स्प्रिंग्स टेलीग्राफ़ स्टेशन ऑस्ट्रेलिया"
+ },
+ {
+  "title": "लंदन टावर",
+  "place": "London",
+  "country": "इंग्लैंड",
+  "href": "/hi/tower-of-london/",
+  "q": "tower of london london england tower of london लंदन टावर इंग्लैंड"
+ },
+ {
+  "title": "वेस्टमिंस्टर एबी",
+  "place": "London",
+  "country": "इंग्लैंड",
+  "href": "/hi/westminster-abbey/",
+  "q": "westminster abbey london england westminster abbey वेस्टमिंस्टर एबी इंग्लैंड"
+ },
+ {
+  "title": "ब्रिटिश म्यूज़ियम",
+  "place": "London",
+  "country": "इंग्लैंड",
+  "href": "/hi/british-museum/",
+  "q": "the british museum london england the british museum ब्रिटिश म्यूज़ियम इंग्लैंड"
+ },
+ {
+  "title": "सेंट पॉल्स कैथेड्रल",
+  "place": "London",
+  "country": "इंग्लैंड",
+  "href": "/hi/st-pauls-cathedral/",
+  "q": "st paul's cathedral london england st paul's cathedral सेंट पॉल्स कैथेड्रल इंग्लैंड"
+ },
+ {
+  "title": "संसद भवन और बिग बेन",
+  "place": "London",
+  "country": "इंग्लैंड",
+  "href": "/hi/houses-of-parliament-big-ben/",
+  "q": "the palace of westminster and big ben london england the palace of westminster and big ben संसद भवन और बिग बेन इंग्लैंड"
+ },
+ {
+  "title": "नेशनल गैलरी और ट्राफ़लगार स्क्वायर",
+  "place": "London",
+  "country": "इंग्लैंड",
+  "href": "/hi/national-gallery-trafalgar-square/",
+  "q": "the national gallery and trafalgar square london england the national gallery and trafalgar square नेशनल गैलरी और ट्राफ़लगार स्क्वायर इंग्लैंड"
+ },
+ {
+  "title": "प्राकृतिक इतिहास संग्रहालय",
+  "place": "London",
+  "country": "इंग्लैंड",
+  "href": "/hi/natural-history-museum/",
+  "q": "the natural history museum london england the natural history museum प्राकृतिक इतिहास संग्रहालय इंग्लैंड"
+ },
+ {
+  "title": "टावर ब्रिज",
+  "place": "London",
+  "country": "इंग्लैंड",
+  "href": "/hi/tower-bridge/",
+  "q": "tower bridge london england tower bridge टावर ब्रिज इंग्लैंड"
+ },
+ {
+  "title": "बकिंघम पैलेस और द मॉल",
+  "place": "London",
+  "country": "इंग्लैंड",
+  "href": "/hi/buckingham-palace/",
+  "q": "buckingham palace and the mall london england buckingham palace and the mall बकिंघम पैलेस और द मॉल इंग्लैंड"
+ },
+ {
+  "title": "हैम्पटन कोर्ट पैलेस",
+  "place": "Hampton Court",
+  "country": "इंग्लैंड",
+  "href": "/hi/hampton-court-palace/",
+  "q": "hampton court palace hampton court england hampton court palace हैम्पटन कोर्ट पैलेस इंग्लैंड"
+ },
+ {
+  "title": "समुद्री ग्रीनविच",
+  "place": "Greenwich",
+  "country": "इंग्लैंड",
+  "href": "/hi/maritime-greenwich/",
+  "q": "maritime greenwich greenwich england maritime greenwich समुद्री ग्रीनविच इंग्लैंड"
+ },
+ {
+  "title": "क्यू का शाही वनस्पति उद्यान",
+  "place": "Kew",
+  "country": "इंग्लैंड",
+  "href": "/hi/kew-gardens/",
+  "q": "royal botanic gardens, kew kew england royal botanic gardens, kew क्यू का शाही वनस्पति उद्यान इंग्लैंड"
+ },
+ {
+  "title": "विक्टोरिया एंड अल्बर्ट म्यूज़ियम",
+  "place": "London",
+  "country": "इंग्लैंड",
+  "href": "/hi/victoria-and-albert-museum/",
+  "q": "victoria and albert museum london england victoria and albert museum विक्टोरिया एंड अल्बर्ट म्यूज़ियम इंग्लैंड"
+ },
+ {
+  "title": "चर्चिल वॉर रूम्स",
+  "place": "London",
+  "country": "इंग्लैंड",
+  "href": "/hi/churchill-war-rooms/",
+  "q": "churchill war rooms london england churchill war rooms चर्चिल वॉर रूम्स इंग्लैंड"
+ },
+ {
+  "title": "केंसिंगटन पैलेस",
+  "place": "London",
+  "country": "इंग्लैंड",
+  "href": "/hi/kensington-palace/",
+  "q": "kensington palace london england kensington palace केंसिंगटन पैलेस इंग्लैंड"
+ },
+ {
+  "title": "शेक्सपियर्स ग्लोब",
+  "place": "London",
+  "country": "इंग्लैंड",
+  "href": "/hi/shakespeares-globe/",
+  "q": "shakespeare's globe london england shakespeare's globe शेक्सपियर्स ग्लोब इंग्लैंड"
+ },
+ {
+  "title": "टेट मॉडर्न",
+  "place": "London",
+  "country": "इंग्लैंड",
+  "href": "/hi/tate-modern/",
+  "q": "tate modern london england tate modern टेट मॉडर्न इंग्लैंड"
+ },
+ {
+  "title": "कैंटरबरी कैथेड्रल",
+  "place": "Canterbury",
+  "country": "इंग्लैंड",
+  "href": "/hi/canterbury-cathedral/",
+  "q": "canterbury cathedral canterbury england canterbury cathedral कैंटरबरी कैथेड्रल इंग्लैंड"
+ },
+ {
+  "title": "डोवर कैसल और सफेद चट्टानें",
+  "place": "Dover",
+  "country": "इंग्लैंड",
+  "href": "/hi/dover-castle-white-cliffs/",
+  "q": "dover castle and the white cliffs dover england dover castle and the white cliffs डोवर कैसल और सफेद चट्टानें इंग्लैंड"
+ },
+ {
+  "title": "लीड्स कैसल",
+  "place": "Leeds Castle",
+  "country": "इंग्लैंड",
+  "href": "/hi/leeds-castle/",
+  "q": "leeds castle leeds castle england leeds castle लीड्स कैसल इंग्लैंड"
+ },
+ {
+  "title": "ब्राइटन का रॉयल पवेलियन",
+  "place": "Brighton",
+  "country": "इंग्लैंड",
+  "href": "/hi/brighton-royal-pavilion/",
+  "q": "the royal pavilion, brighton brighton england the royal pavilion, brighton ब्राइटन का रॉयल पवेलियन इंग्लैंड"
+ },
+ {
+  "title": "पोर्ट्समाउथ का ऐतिहासिक जहाज़ी कारख़ाना",
+  "place": "Portsmouth",
+  "country": "इंग्लैंड",
+  "href": "/hi/portsmouth-hms-victory-dockyard/",
+  "q": "portsmouth historic dockyard portsmouth england portsmouth historic dockyard पोर्ट्समाउथ का ऐतिहासिक जहाज़ी कारख़ाना इंग्लैंड"
+ },
+ {
+  "title": "विंडसर कैसल",
+  "place": "Windsor",
+  "country": "इंग्लैंड",
+  "href": "/hi/windsor-castle/",
+  "q": "windsor castle windsor england windsor castle विंडसर कैसल इंग्लैंड"
+ },
+ {
+  "title": "स्टोनहेंज",
+  "place": "Stonehenge",
+  "country": "इंग्लैंड",
+  "href": "/hi/stonehenge/",
+  "q": "stonehenge stonehenge england stonehenge स्टोनहेंज इंग्लैंड"
+ },
+ {
+  "title": "बाथ के रोमन स्नानघर",
+  "place": "Bath",
+  "country": "इंग्लैंड",
+  "href": "/hi/roman-baths-bath/",
+  "q": "roman baths, bath bath england roman baths, bath बाथ के रोमन स्नानघर इंग्लैंड"
+ },
+ {
+  "title": "सैलिसबरी कैथेड्रल",
+  "place": "Salisbury",
+  "country": "इंग्लैंड",
+  "href": "/hi/salisbury-cathedral/",
+  "q": "salisbury cathedral salisbury england salisbury cathedral सैलिसबरी कैथेड्रल इंग्लैंड"
+ },
+ {
+  "title": "एवेबरी",
+  "place": "Avebury",
+  "country": "इंग्लैंड",
+  "href": "/hi/avebury/",
+  "q": "avebury avebury england avebury एवेबरी इंग्लैंड"
+ },
+ {
+  "title": "जुरैसिक तट: ललवर्थ और डर्डल डोर",
+  "place": "Lulworth",
+  "country": "इंग्लैंड",
+  "href": "/hi/jurassic-coast-lulworth-durdle-door/",
+  "q": "jurassic coast: lulworth and durdle door lulworth england jurassic coast: lulworth and durdle door जुरैसिक तट: ललवर्थ और डर्डल डोर इंग्लैंड"
+ },
+ {
+  "title": "सेंट माइकल्स माउंट",
+  "place": "St Michael's Mount",
+  "country": "इंग्लैंड",
+  "href": "/hi/st-michaels-mount/",
+  "q": "st michael's mount st michael's mount england st michael's mount सेंट माइकल्स माउंट इंग्लैंड"
+ },
+ {
+  "title": "ईडन प्रोजेक्ट",
+  "place": "The Eden Project",
+  "country": "इंग्लैंड",
+  "href": "/hi/eden-project/",
+  "q": "the eden project the eden project england the eden project ईडन प्रोजेक्ट इंग्लैंड"
+ },
+ {
+  "title": "टिंटागेल किला",
+  "place": "Tintagel",
+  "country": "इंग्लैंड",
+  "href": "/hi/tintagel-castle/",
+  "q": "tintagel castle tintagel england tintagel castle टिंटागेल किला इंग्लैंड"
+ },
+ {
+  "title": "ब्रुनेल का एसएस ग्रेट ब्रिटेन",
+  "place": "Bristol",
+  "country": "इंग्लैंड",
+  "href": "/hi/ss-great-britain/",
+  "q": "brunel's ss great britain bristol england brunel's ss great britain ब्रुनेल का एसएस ग्रेट ब्रिटेन इंग्लैंड"
+ },
+ {
+  "title": "ऑक्सफ़र्ड: पुस्तकालय, रंगशाला और टॉम टावर",
+  "place": "Oxford",
+  "country": "इंग्लैंड",
+  "href": "/hi/oxford-colleges-walk/",
+  "q": "oxford: libraries, theatre and tom tower oxford england oxford: libraries, theatre and tom tower ऑक्सफ़र्ड: पुस्तकालय, रंगशाला और टॉम टावर इंग्लैंड"
+ },
+ {
+  "title": "कैंब्रिज: किंग्स कॉलेज और द बैक्स",
+  "place": "Cambridge",
+  "country": "इंग्लैंड",
+  "href": "/hi/cambridge-kings-college-walk/",
+  "q": "cambridge: king's college and the backs cambridge england cambridge: king's college and the backs कैंब्रिज: किंग्स कॉलेज और द बैक्स इंग्लैंड"
+ },
+ {
+  "title": "ब्लेंहेम पैलेस",
+  "place": "Blenheim Palace",
+  "country": "इंग्लैंड",
+  "href": "/hi/blenheim-palace/",
+  "q": "blenheim palace blenheim palace england blenheim palace ब्लेंहेम पैलेस इंग्लैंड"
+ },
+ {
+  "title": "शेक्सपियर का स्ट्रैटफ़र्ड-अपॉन-एवन",
+  "place": "Stratford-upon-Avon",
+  "country": "इंग्लैंड",
+  "href": "/hi/stratford-shakespeares-birthplace/",
+  "q": "shakespeare's stratford-upon-avon stratford-upon-avon england shakespeare's stratford-upon-avon शेक्सपियर का स्ट्रैटफ़र्ड-अपॉन-एवन इंग्लैंड"
+ },
+ {
+  "title": "वारविक कैसल",
+  "place": "Warwick",
+  "country": "इंग्लैंड",
+  "href": "/hi/warwick-castle/",
+  "q": "warwick castle warwick england warwick castle वारविक कैसल इंग्लैंड"
+ },
+ {
+  "title": "चैट्सवर्थ हाउस",
+  "place": "Chatsworth House",
+  "country": "इंग्लैंड",
+  "href": "/hi/chatsworth-house/",
+  "q": "chatsworth house chatsworth house england chatsworth house चैट्सवर्थ हाउस इंग्लैंड"
+ },
+ {
+  "title": "आयरनब्रिज गॉर्ज",
+  "place": "Ironbridge",
+  "country": "इंग्लैंड",
+  "href": "/hi/ironbridge-gorge/",
+  "q": "ironbridge gorge ironbridge england ironbridge gorge आयरनब्रिज गॉर्ज इंग्लैंड"
+ },
+ {
+  "title": "यॉर्क मिंस्टर",
+  "place": "York",
+  "country": "इंग्लैंड",
+  "href": "/hi/york-minster/",
+  "q": "york minster york england york minster यॉर्क मिंस्टर इंग्लैंड"
+ },
+ {
+  "title": "यॉर्क की दीवारें और शैम्बल्स",
+  "place": "York",
+  "country": "इंग्लैंड",
+  "href": "/hi/york-walls-shambles-walk/",
+  "q": "york walls and the shambles york england york walls and the shambles यॉर्क की दीवारें और शैम्बल्स इंग्लैंड"
+ },
+ {
+  "title": "फाउंटेन्स एबी और स्टडली रॉयल",
+  "place": "Studley Royal",
+  "country": "इंग्लैंड",
+  "href": "/hi/fountains-abbey-studley-royal/",
+  "q": "fountains abbey and studley royal studley royal england fountains abbey and studley royal फाउंटेन्स एबी और स्टडली रॉयल इंग्लैंड"
+ },
+ {
+  "title": "व्हिटबी एबी",
+  "place": "Whitby",
+  "country": "इंग्लैंड",
+  "href": "/hi/whitby-abbey/",
+  "q": "whitby abbey whitby england whitby abbey व्हिटबी एबी इंग्लैंड"
+ },
+ {
+  "title": "डरहम कैथेड्रल और किला",
+  "place": "Durham",
+  "country": "इंग्लैंड",
+  "href": "/hi/durham-cathedral-castle/",
+  "q": "durham cathedral and castle durham england durham cathedral and castle डरहम कैथेड्रल और किला इंग्लैंड"
+ },
+ {
+  "title": "हाउस्टेड्स में हेड्रियन की दीवार",
+  "place": "Housesteads",
+  "country": "इंग्लैंड",
+  "href": "/hi/hadrians-wall-housesteads/",
+  "q": "hadrian's wall at housesteads housesteads england hadrian's wall at housesteads हाउस्टेड्स में हेड्रियन की दीवार इंग्लैंड"
+ },
+ {
+  "title": "लिंडिसफ़ार्न, पवित्र द्वीप",
+  "place": "Lindisfarne",
+  "country": "इंग्लैंड",
+  "href": "/hi/lindisfarne-holy-island/",
+  "q": "lindisfarne, holy island lindisfarne england lindisfarne, holy island लिंडिसफ़ार्न, पवित्र द्वीप इंग्लैंड"
+ },
+ {
+  "title": "एल्निक कैसल",
+  "place": "Alnwick",
+  "country": "इंग्लैंड",
+  "href": "/hi/alnwick-castle/",
+  "q": "alnwick castle alnwick england alnwick castle एल्निक कैसल इंग्लैंड"
+ },
+ {
+  "title": "लेक डिस्ट्रिक्ट: विंडरमियर और ग्रासमियर",
+  "place": "Lake District",
+  "country": "इंग्लैंड",
+  "href": "/hi/lake-district-grasmere-windermere/",
+  "q": "lake district: windermere and grasmere lake district england lake district: windermere and grasmere लेक डिस्ट्रिक्ट: विंडरमियर और ग्रासमियर इंग्लैंड"
+ },
+ {
+  "title": "लिवरपूल: रॉयल अल्बर्ट डॉक",
+  "place": "Liverpool",
+  "country": "इंग्लैंड",
+  "href": "/hi/liverpool-royal-albert-dock/",
+  "q": "liverpool: royal albert dock liverpool england liverpool: royal albert dock लिवरपूल: रॉयल अल्बर्ट डॉक इंग्लैंड"
+ },
+ {
+  "title": "चेस्टर की दीवारें और रोज़",
+  "place": "Chester",
+  "country": "इंग्लैंड",
+  "href": "/hi/chester-walls-rows-walk/",
+  "q": "chester walls and rows chester england chester walls and rows चेस्टर की दीवारें और रोज़ इंग्लैंड"
  }
 ];

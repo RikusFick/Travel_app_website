@@ -5452,5 +5452,355 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Australia",
   "href": "/it/alice-springs-telegraph-station/",
   "q": "alice springs telegraph station alice springs australia alice springs telegraph station stazione telegrafica di alice springs australia"
+ },
+ {
+  "title": "Torre di Londra",
+  "place": "London",
+  "country": "Inghilterra",
+  "href": "/it/tower-of-london/",
+  "q": "tower of london london england tower of london torre di londra inghilterra"
+ },
+ {
+  "title": "Westminster Abbey",
+  "place": "London",
+  "country": "Inghilterra",
+  "href": "/it/westminster-abbey/",
+  "q": "westminster abbey london england westminster abbey westminster abbey inghilterra"
+ },
+ {
+  "title": "British Museum",
+  "place": "London",
+  "country": "Inghilterra",
+  "href": "/it/british-museum/",
+  "q": "the british museum london england the british museum british museum inghilterra"
+ },
+ {
+  "title": "Cattedrale di San Paolo",
+  "place": "London",
+  "country": "Inghilterra",
+  "href": "/it/st-pauls-cathedral/",
+  "q": "st paul's cathedral london england st paul's cathedral cattedrale di san paolo inghilterra"
+ },
+ {
+  "title": "Parlamento e Big Ben",
+  "place": "London",
+  "country": "Inghilterra",
+  "href": "/it/houses-of-parliament-big-ben/",
+  "q": "the palace of westminster and big ben london england the palace of westminster and big ben parlamento e big ben inghilterra"
+ },
+ {
+  "title": "National Gallery e Trafalgar Square",
+  "place": "London",
+  "country": "Inghilterra",
+  "href": "/it/national-gallery-trafalgar-square/",
+  "q": "the national gallery and trafalgar square london england the national gallery and trafalgar square national gallery e trafalgar square inghilterra"
+ },
+ {
+  "title": "Museo di storia naturale",
+  "place": "London",
+  "country": "Inghilterra",
+  "href": "/it/natural-history-museum/",
+  "q": "the natural history museum london england the natural history museum museo di storia naturale inghilterra"
+ },
+ {
+  "title": "Tower Bridge",
+  "place": "London",
+  "country": "Inghilterra",
+  "href": "/it/tower-bridge/",
+  "q": "tower bridge london england tower bridge tower bridge inghilterra"
+ },
+ {
+  "title": "Buckingham Palace e The Mall",
+  "place": "London",
+  "country": "Inghilterra",
+  "href": "/it/buckingham-palace/",
+  "q": "buckingham palace and the mall london england buckingham palace and the mall buckingham palace e the mall inghilterra"
+ },
+ {
+  "title": "Hampton Court Palace",
+  "place": "Hampton Court",
+  "country": "Inghilterra",
+  "href": "/it/hampton-court-palace/",
+  "q": "hampton court palace hampton court england hampton court palace hampton court palace inghilterra"
+ },
+ {
+  "title": "Greenwich marittima",
+  "place": "Greenwich",
+  "country": "Inghilterra",
+  "href": "/it/maritime-greenwich/",
+  "q": "maritime greenwich greenwich england maritime greenwich greenwich marittima inghilterra"
+ },
+ {
+  "title": "Orti botanici reali di Kew",
+  "place": "Kew",
+  "country": "Inghilterra",
+  "href": "/it/kew-gardens/",
+  "q": "royal botanic gardens, kew kew england royal botanic gardens, kew orti botanici reali di kew inghilterra"
+ },
+ {
+  "title": "Victoria and Albert Museum",
+  "place": "London",
+  "country": "Inghilterra",
+  "href": "/it/victoria-and-albert-museum/",
+  "q": "victoria and albert museum london england victoria and albert museum victoria and albert museum inghilterra"
+ },
+ {
+  "title": "Churchill War Rooms",
+  "place": "London",
+  "country": "Inghilterra",
+  "href": "/it/churchill-war-rooms/",
+  "q": "churchill war rooms london england churchill war rooms churchill war rooms inghilterra"
+ },
+ {
+  "title": "Palazzo di Kensington",
+  "place": "London",
+  "country": "Inghilterra",
+  "href": "/it/kensington-palace/",
+  "q": "kensington palace london england kensington palace palazzo di kensington inghilterra"
+ },
+ {
+  "title": "Shakespeare’s Globe",
+  "place": "London",
+  "country": "Inghilterra",
+  "href": "/it/shakespeares-globe/",
+  "q": "shakespeare's globe london england shakespeare's globe shakespeare’s globe inghilterra"
+ },
+ {
+  "title": "Tate Modern",
+  "place": "London",
+  "country": "Inghilterra",
+  "href": "/it/tate-modern/",
+  "q": "tate modern london england tate modern tate modern inghilterra"
+ },
+ {
+  "title": "Cattedrale di Canterbury",
+  "place": "Canterbury",
+  "country": "Inghilterra",
+  "href": "/it/canterbury-cathedral/",
+  "q": "canterbury cathedral canterbury england canterbury cathedral cattedrale di canterbury inghilterra"
+ },
+ {
+  "title": "Il castello di Dover e le Bianche Scogliere",
+  "place": "Dover",
+  "country": "Inghilterra",
+  "href": "/it/dover-castle-white-cliffs/",
+  "q": "dover castle and the white cliffs dover england dover castle and the white cliffs il castello di dover e le bianche scogliere inghilterra"
+ },
+ {
+  "title": "Castello di Leeds",
+  "place": "Leeds Castle",
+  "country": "Inghilterra",
+  "href": "/it/leeds-castle/",
+  "q": "leeds castle leeds castle england leeds castle castello di leeds inghilterra"
+ },
+ {
+  "title": "Il Royal Pavilion di Brighton",
+  "place": "Brighton",
+  "country": "Inghilterra",
+  "href": "/it/brighton-royal-pavilion/",
+  "q": "the royal pavilion, brighton brighton england the royal pavilion, brighton il royal pavilion di brighton inghilterra"
+ },
+ {
+  "title": "Arsenale storico di Portsmouth",
+  "place": "Portsmouth",
+  "country": "Inghilterra",
+  "href": "/it/portsmouth-hms-victory-dockyard/",
+  "q": "portsmouth historic dockyard portsmouth england portsmouth historic dockyard arsenale storico di portsmouth inghilterra"
+ },
+ {
+  "title": "Castello di Windsor",
+  "place": "Windsor",
+  "country": "Inghilterra",
+  "href": "/it/windsor-castle/",
+  "q": "windsor castle windsor england windsor castle castello di windsor inghilterra"
+ },
+ {
+  "title": "Stonehenge",
+  "place": "Stonehenge",
+  "country": "Inghilterra",
+  "href": "/it/stonehenge/",
+  "q": "stonehenge stonehenge england stonehenge stonehenge inghilterra"
+ },
+ {
+  "title": "Terme Romane di Bath",
+  "place": "Bath",
+  "country": "Inghilterra",
+  "href": "/it/roman-baths-bath/",
+  "q": "roman baths, bath bath england roman baths, bath terme romane di bath inghilterra"
+ },
+ {
+  "title": "Cattedrale di Salisbury",
+  "place": "Salisbury",
+  "country": "Inghilterra",
+  "href": "/it/salisbury-cathedral/",
+  "q": "salisbury cathedral salisbury england salisbury cathedral cattedrale di salisbury inghilterra"
+ },
+ {
+  "title": "Avebury",
+  "place": "Avebury",
+  "country": "Inghilterra",
+  "href": "/it/avebury/",
+  "q": "avebury avebury england avebury avebury inghilterra"
+ },
+ {
+  "title": "Costa giurassica: Lulworth e Durdle Door",
+  "place": "Lulworth",
+  "country": "Inghilterra",
+  "href": "/it/jurassic-coast-lulworth-durdle-door/",
+  "q": "jurassic coast: lulworth and durdle door lulworth england jurassic coast: lulworth and durdle door costa giurassica: lulworth e durdle door inghilterra"
+ },
+ {
+  "title": "St Michael’s Mount",
+  "place": "St Michael's Mount",
+  "country": "Inghilterra",
+  "href": "/it/st-michaels-mount/",
+  "q": "st michael's mount st michael's mount england st michael's mount st michael’s mount inghilterra"
+ },
+ {
+  "title": "L’Eden Project",
+  "place": "The Eden Project",
+  "country": "Inghilterra",
+  "href": "/it/eden-project/",
+  "q": "the eden project the eden project england the eden project l’eden project inghilterra"
+ },
+ {
+  "title": "Castello di Tintagel",
+  "place": "Tintagel",
+  "country": "Inghilterra",
+  "href": "/it/tintagel-castle/",
+  "q": "tintagel castle tintagel england tintagel castle castello di tintagel inghilterra"
+ },
+ {
+  "title": "La SS Great Britain di Brunel",
+  "place": "Bristol",
+  "country": "Inghilterra",
+  "href": "/it/ss-great-britain/",
+  "q": "brunel's ss great britain bristol england brunel's ss great britain la ss great britain di brunel inghilterra"
+ },
+ {
+  "title": "Oxford: biblioteche, teatro e Tom Tower",
+  "place": "Oxford",
+  "country": "Inghilterra",
+  "href": "/it/oxford-colleges-walk/",
+  "q": "oxford: libraries, theatre and tom tower oxford england oxford: libraries, theatre and tom tower oxford: biblioteche, teatro e tom tower inghilterra"
+ },
+ {
+  "title": "Cambridge: King’s College e The Backs",
+  "place": "Cambridge",
+  "country": "Inghilterra",
+  "href": "/it/cambridge-kings-college-walk/",
+  "q": "cambridge: king's college and the backs cambridge england cambridge: king's college and the backs cambridge: king’s college e the backs inghilterra"
+ },
+ {
+  "title": "Blenheim Palace",
+  "place": "Blenheim Palace",
+  "country": "Inghilterra",
+  "href": "/it/blenheim-palace/",
+  "q": "blenheim palace blenheim palace england blenheim palace blenheim palace inghilterra"
+ },
+ {
+  "title": "La Stratford-upon-Avon di Shakespeare",
+  "place": "Stratford-upon-Avon",
+  "country": "Inghilterra",
+  "href": "/it/stratford-shakespeares-birthplace/",
+  "q": "shakespeare's stratford-upon-avon stratford-upon-avon england shakespeare's stratford-upon-avon la stratford-upon-avon di shakespeare inghilterra"
+ },
+ {
+  "title": "Castello di Warwick",
+  "place": "Warwick",
+  "country": "Inghilterra",
+  "href": "/it/warwick-castle/",
+  "q": "warwick castle warwick england warwick castle castello di warwick inghilterra"
+ },
+ {
+  "title": "Chatsworth House",
+  "place": "Chatsworth House",
+  "country": "Inghilterra",
+  "href": "/it/chatsworth-house/",
+  "q": "chatsworth house chatsworth house england chatsworth house chatsworth house inghilterra"
+ },
+ {
+  "title": "La gola di Ironbridge",
+  "place": "Ironbridge",
+  "country": "Inghilterra",
+  "href": "/it/ironbridge-gorge/",
+  "q": "ironbridge gorge ironbridge england ironbridge gorge la gola di ironbridge inghilterra"
+ },
+ {
+  "title": "York Minster",
+  "place": "York",
+  "country": "Inghilterra",
+  "href": "/it/york-minster/",
+  "q": "york minster york england york minster york minster inghilterra"
+ },
+ {
+  "title": "Le mura di York e gli Shambles",
+  "place": "York",
+  "country": "Inghilterra",
+  "href": "/it/york-walls-shambles-walk/",
+  "q": "york walls and the shambles york england york walls and the shambles le mura di york e gli shambles inghilterra"
+ },
+ {
+  "title": "L’abbazia di Fountains e Studley Royal",
+  "place": "Studley Royal",
+  "country": "Inghilterra",
+  "href": "/it/fountains-abbey-studley-royal/",
+  "q": "fountains abbey and studley royal studley royal england fountains abbey and studley royal l’abbazia di fountains e studley royal inghilterra"
+ },
+ {
+  "title": "Abbazia di Whitby",
+  "place": "Whitby",
+  "country": "Inghilterra",
+  "href": "/it/whitby-abbey/",
+  "q": "whitby abbey whitby england whitby abbey abbazia di whitby inghilterra"
+ },
+ {
+  "title": "La cattedrale e il castello di Durham",
+  "place": "Durham",
+  "country": "Inghilterra",
+  "href": "/it/durham-cathedral-castle/",
+  "q": "durham cathedral and castle durham england durham cathedral and castle la cattedrale e il castello di durham inghilterra"
+ },
+ {
+  "title": "Il vallo di Adriano a Housesteads",
+  "place": "Housesteads",
+  "country": "Inghilterra",
+  "href": "/it/hadrians-wall-housesteads/",
+  "q": "hadrian's wall at housesteads housesteads england hadrian's wall at housesteads il vallo di adriano a housesteads inghilterra"
+ },
+ {
+  "title": "Lindisfarne, Isola Santa",
+  "place": "Lindisfarne",
+  "country": "Inghilterra",
+  "href": "/it/lindisfarne-holy-island/",
+  "q": "lindisfarne, holy island lindisfarne england lindisfarne, holy island lindisfarne, isola santa inghilterra"
+ },
+ {
+  "title": "Castello di Alnwick",
+  "place": "Alnwick",
+  "country": "Inghilterra",
+  "href": "/it/alnwick-castle/",
+  "q": "alnwick castle alnwick england alnwick castle castello di alnwick inghilterra"
+ },
+ {
+  "title": "Lake District: Windermere e Grasmere",
+  "place": "Lake District",
+  "country": "Inghilterra",
+  "href": "/it/lake-district-grasmere-windermere/",
+  "q": "lake district: windermere and grasmere lake district england lake district: windermere and grasmere lake district: windermere e grasmere inghilterra"
+ },
+ {
+  "title": "Liverpool: Royal Albert Dock",
+  "place": "Liverpool",
+  "country": "Inghilterra",
+  "href": "/it/liverpool-royal-albert-dock/",
+  "q": "liverpool: royal albert dock liverpool england liverpool: royal albert dock liverpool: royal albert dock inghilterra"
+ },
+ {
+  "title": "Mura e Rows di Chester",
+  "place": "Chester",
+  "country": "Inghilterra",
+  "href": "/it/chester-walls-rows-walk/",
+  "q": "chester walls and rows chester england chester walls and rows mura e rows di chester inghilterra"
  }
 ];
