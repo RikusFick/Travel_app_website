@@ -1,6 +1,11 @@
 /* Earwise purchase Worker: verify Paystack (test or live), save entitlements
    against a Firebase Auth user, and tell the website/app what that account owns.
-   Secrets stay in Worker env — never in the static site. */
+   Secrets stay in Worker env — never in the static site.
+   TODO: production Worker version 8ede0565 also has handleDeleteAccount and
+   POST /account/delete. That source is not in this repo, and the website
+   account page currently deletes the Firebase user in the browser rather than
+   calling /account/delete. Do not redeploy this Worker from the repo until
+   that live route is copied back in, or the production delete path will drop. */
 import prices from "./prices.json";
 import currencyRules from "./currency.json";
 import { handleIapVerify, handleAppleNotification, handleGoogleRtdn, pollGoogleVoided } from "./iap.js";
@@ -705,6 +710,7 @@ export default {
       if (request.method === "POST" && (path === "/webhook" || path.endsWith("/webhook"))) {
         return await handleWebhook(request, env);
       }
+      /* TODO: live Worker also serves POST /account/delete via handleDeleteAccount. */
       return json(request, { ok: false, message: "Not found." }, 404);
     } catch (err) {
       return json(request, { ok: false, message: "Server error." }, 500);

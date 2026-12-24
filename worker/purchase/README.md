@@ -46,3 +46,7 @@ Deployed to `https://earwise-purchase.earwise.workers.dev`. Paystack live webhoo
 6. In the Paystack dashboard (live mode), set the webhook URL to `https://<worker>/webhook` if you want the backup path.
 
 Never put the Paystack secret key, a Firebase service account, or `CLOUDFLARE_API_TOKEN` in this repo or in website HTML.
+
+## Account deletion on the live Worker
+
+Production Worker version `8ede0565` includes `handleDeleteAccount` and `POST /account/delete`. Those are not in this repo yet. The website account page currently removes the Firebase sign-in in the browser and does not call `/account/delete`. Do not redeploy this Worker from the repo until the live `/account/delete` handler is copied back in.
