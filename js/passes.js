@@ -91,7 +91,6 @@
     copy.appendChild(el("p", "pass-box-note", T("Also in the Earwise app")));
     b.appendChild(copy);
     var buy = el("div", "pass-box-buy");
-    buy.appendChild(el("p", "pass-box-price", euro(price)));
     if (owned(kind, id)) {
       var ownedEl = el("p", "pass-box-owned", T("Owned"));
       buy.appendChild(ownedEl);
