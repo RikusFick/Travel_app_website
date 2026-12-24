@@ -927,6 +927,48 @@
         "cusco-san-pedro-san-francisco",
         "qenqo"
       ]
+    },
+    {
+      "id": "sydney",
+      "href": "/tips/sydney/",
+      "title": "Sydney Harbour, Bondi and the Blue Mountains",
+      "teaser": "The Opera House, Harbour Bridge, The Rocks, Royal Botanic Garden and Cockatoo Island, Bondi Beach and the coastal walk to Bronte, and the Three Sisters at Echo Point.",
+      "country": "Australia",
+      "image": "/img/guides/sydney-opera-house.jpg",
+      "imageAlt": "Sydney Opera House, Bennelong Point, Sydney",
+      "guides": [
+        "sydney-opera-house",
+        "sydney-harbour-bridge",
+        "the-rocks-historic-precinct",
+        "royal-botanic-garden-sydney",
+        "cockatoo-island",
+        "bondi-beach-coastal-walk",
+        "three-sisters-echo-point",
+        "hyde-park-barracks",
+        "st-marys-cathedral-sydney",
+        "australian-museum",
+        "art-gallery-of-nsw"
+      ]
+    },
+    {
+      "id": "melbourne",
+      "href": "/tips/melbourne/",
+      "title": "Melbourne, Sovereign Hill and the Twelve Apostles",
+      "teaser": "Flinders Street Station and Federation Square, the State Library, the NGV, Old Melbourne Gaol, the Exhibition Building, the Botanic Gardens and the Shrine, then Sovereign Hill and the Twelve Apostles.",
+      "country": "Australia",
+      "image": "/img/guides/flinders-street-station-federation-square.jpg",
+      "imageAlt": "Flinders Street Station and Federation Square, Melbourne",
+      "guides": [
+        "flinders-street-station-federation-square",
+        "state-library-victoria",
+        "national-gallery-of-victoria",
+        "old-melbourne-gaol",
+        "royal-exhibition-building-carlton-gardens",
+        "royal-botanic-gardens-melbourne",
+        "shrine-of-remembrance",
+        "sovereign-hill",
+        "twelve-apostles-loch-ard-gorge"
+      ]
     }
   ]
 }
