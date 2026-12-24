@@ -414,5 +414,15 @@
  "Available in the Earwise app.": "Earwiseアプリで購入できます。",
  "{n} guide": "ガイド{n}件",
  "{n} guides": "ガイド{n}件",
- "save {pct}%": "{pct}%お得"
+ "save {pct}%": "{pct}%お得",
+ "Also in the Earwise app": "Earwiseアプリでも利用できます",
+ "Owned": "購入済み",
+ "Country pass": "国パス",
+ "Region pass": "地域パス",
+ "See the guides": "ガイドを見る",
+ "Back to the guides": "ガイド一覧に戻る",
+ "Log in so we can unlock this pass on this device.": "この端末でパスを解除できるよう、ログインしてください。",
+ "{title} is ready.": "{title}の準備ができました。",
+ "Open a guide from this pass to start listening.": "このパスのガイドを開いて再生を始めてください。",
+ "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "チェックアウトはまだ接続されていません。Paystackの公開キーと購入WorkerのURLを設定する必要があります。"
 }

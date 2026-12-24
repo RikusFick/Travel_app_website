@@ -420,5 +420,15 @@
  "{n} guides (few)": "{n} гида",
  "{n} guides (many)": "{n} гидов",
  "{n} guides": "{n} гида",
- "save {pct}%": "экономия {pct}%"
+ "save {pct}%": "экономия {pct}%",
+ "Also in the Earwise app": "Также в приложении Earwise",
+ "Owned": "Куплено",
+ "Country pass": "Пасс страны",
+ "Region pass": "Пасс региона",
+ "See the guides": "Смотреть гиды",
+ "Back to the guides": "Назад к гидам",
+ "Log in so we can unlock this pass on this device.": "Войдите, чтобы мы могли открыть этот пасс на этом устройстве.",
+ "{title} is ready.": "{title} готов.",
+ "Open a guide from this pass to start listening.": "Откройте гид из этого пасса, чтобы начать слушать.",
+ "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "Оплата ещё не подключена. Нужно указать открытый ключ Paystack и URL Worker для покупок."
 }

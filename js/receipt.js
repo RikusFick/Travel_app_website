@@ -12,14 +12,27 @@
     });
   }
 
+  function queryItem() {
+    var params = new URLSearchParams(location.search);
+    var region = String(params.get("region") || "").trim();
+    var pass = String(params.get("pass") || "").trim();
+    var guide = String(params.get("guide") || "").trim();
+    if (region) return { kind: "region", id: region };
+    if (pass) return { kind: "pass", id: pass };
+    return { kind: "guide", id: guide };
+  }
+
   function guideId() {
-    return String(new URLSearchParams(location.search).get("guide") || "").trim();
+    return queryItem().id;
   }
 
   function loginHref() {
     var next = window.earwisePath ? window.earwisePath("/receipt.html") : "/receipt.html";
-    var id = guideId();
-    if (id) next += "?guide=" + encodeURIComponent(id);
+    var item = queryItem();
+    if (item.id) {
+      var key = item.kind === "region" ? "region" : item.kind === "pass" ? "pass" : "guide";
+      next += "?" + key + "=" + encodeURIComponent(item.id);
+    }
     return "account.html?next=" + encodeURIComponent(next);
   }
 
@@ -124,24 +137,33 @@
       showSignIn();
       return;
     }
-    if (!guideId()) {
+    var item = queryItem();
+    if (!item.id) {
       showMissing();
       return;
     }
     var purchases = window.earwisePurchases;
     var guides = {};
+    var passes = {};
+    var regions = {};
     try {
       if (purchases && purchases.hydrate) purchases.hydrate();
       if (purchases && purchases.list) guides = purchases.list() || {};
+      if (purchases && purchases.listPasses) passes = purchases.listPasses() || {};
+      if (purchases && purchases.listRegions) regions = purchases.listRegions() || {};
       if (purchases && purchases.load) {
         var data = await purchases.load();
         guides = (data && data.guides) || (purchases.list && purchases.list()) || guides;
+        passes = (data && data.passes) || (purchases.listPasses && purchases.listPasses()) || passes;
+        regions = (data && data.regions) || (purchases.listRegions && purchases.listRegions()) || regions;
       }
     } catch (err) {
       setStatus('<p class="muted">' + T("We could not load this receipt just now.") + ' <a href="account.html">' + T("Back to account") + '</a></p>');
       return;
     }
-    var row = findPurchase(guides, guideId());
+    var row = item.kind === "pass" ? findPurchase(passes, item.id)
+      : item.kind === "region" ? findPurchase(regions, item.id)
+      : findPurchase(guides, item.id);
     if (!row) {
       showMissing();
       return;

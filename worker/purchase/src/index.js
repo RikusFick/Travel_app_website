@@ -4,6 +4,7 @@
 import prices from "./prices.json";
 import currencyRules from "./currency.json";
 import { handleIapVerify, handleAppleNotification, handleGoogleRtdn, pollGoogleVoided } from "./iap.js";
+import { lookupPass, guideCoveredBy } from "./passes.js";
 
 const SITE_ORIGINS = [
   "https://getearwise.com",
@@ -156,11 +157,22 @@ function quoteMacMessage(parts) {
   return ["v1", parts.guideId, String(parts.eurCents), String(parts.amount), String(parts.rateMicros), parts.uid, String(parts.exp)].join("|");
 }
 
+function passQuoteMacMessage(parts) {
+  return ["v1", parts.kind, parts.id, String(parts.eurCents), String(parts.amount), String(parts.rateMicros), parts.uid, String(parts.exp)].join("|");
+}
+
 async function signQuoteReference(env, parts) {
   const secret = env.QUOTE_SIGNING_KEY;
   if (!secret) return null;
   const mac = (await hmacSha256Hex(secret, quoteMacMessage(parts))).slice(0, 16);
   return ["ewq1", parts.guideId, String(parts.amount), String(parts.eurCents), String(parts.rateMicros), String(parts.exp), mac].join(".");
+}
+
+async function signPassQuoteReference(env, parts) {
+  const secret = env.QUOTE_SIGNING_KEY;
+  if (!secret) return null;
+  const mac = (await hmacSha256Hex(secret, passQuoteMacMessage(parts))).slice(0, 16);
+  return ["ewp1", parts.kind, parts.id, String(parts.amount), String(parts.eurCents), String(parts.rateMicros), String(parts.exp), mac].join(".");
 }
 
 async function parseSignedQuote(env, reference, uid) {
@@ -196,6 +208,41 @@ async function parseSignedQuote(env, reference, uid) {
   };
 }
 
+async function parseSignedPassQuote(env, reference, uid) {
+  const secret = env.QUOTE_SIGNING_KEY;
+  const text = String(reference || "");
+  const m = text.match(/^ewp1\.(pass|region)\.([a-z0-9-]+)\.(\d+)\.(\d+)\.(\d+)\.(\d+)\.([0-9a-f]{16})$/i);
+  if (!secret || !m || !uid) return null;
+  const parts = {
+    kind: m[1].toLowerCase(),
+    id: m[2],
+    amount: Number(m[3]),
+    eurCents: Number(m[4]),
+    rateMicros: Number(m[5]),
+    exp: Number(m[6]),
+    uid: String(uid)
+  };
+  if (!parts.amount || !parts.eurCents || !parts.rateMicros || !parts.exp) return null;
+  if (parts.exp < Math.floor(Date.now() / 1000)) return null;
+  const expected = (await hmacSha256Hex(secret, passQuoteMacMessage(parts))).slice(0, 16);
+  if (!timingSafeEqual(expected, m[7].toLowerCase())) return null;
+  const catalog = lookupPass(parts.kind, parts.id);
+  return {
+    uid: parts.uid,
+    kind: parts.kind,
+    id: parts.id,
+    title: catalog && catalog.title,
+    eurPrice: parts.eurCents / 100,
+    amount: parts.amount,
+    currency: CHARGE_CURRENCY,
+    rate: parts.rateMicros / 1e6,
+    rateDate: "",
+    rateSource: "",
+    signed: true,
+    exp: parts.exp
+  };
+}
+
 async function loadQuote(env, reference, ctx) {
   const raw = await env.ENTITLEMENTS.get("quote:" + reference);
   if (raw) {
@@ -204,10 +251,14 @@ async function loadQuote(env, reference, ctx) {
     } catch (err) { /* try signed quote */ }
   }
   const uid = ctx && ctx.uid;
+  const signedPass = await parseSignedPassQuote(env, reference, uid);
+  if (signedPass) return signedPass;
   const signed = await parseSignedQuote(env, reference, uid);
   if (signed) return signed;
   const token = ctx && (ctx.token || (ctx.metadata && (ctx.metadata.quote || ctx.metadata.quoteRef)));
   if (token && token !== reference) {
+    const fromPassToken = await parseSignedPassQuote(env, token, uid);
+    if (fromPassToken) return fromPassToken;
     const fromToken = await parseSignedQuote(env, token, uid);
     if (fromToken) return fromToken;
   }
@@ -269,6 +320,19 @@ async function writePurchase(env, uid, purchase) {
   current.updatedAt = new Date().toISOString();
   await env.ENTITLEMENTS.put("user:" + uid, JSON.stringify(current));
   return current.guides[purchase.guideId];
+}
+
+async function writePassPurchase(env, uid, purchase) {
+  const bucket = purchase.kind === "region" ? "regions" : "passes";
+  const current = await readEntitlements(env, uid);
+  const existing = current[bucket][purchase.id];
+  if (existing && existing.reference && existing.reference === purchase.reference) {
+    return existing;
+  }
+  current[bucket][purchase.id] = purchase;
+  current.updatedAt = new Date().toISOString();
+  await env.ENTITLEMENTS.put("user:" + uid, JSON.stringify(current));
+  return current[bucket][purchase.id];
 }
 
 async function verifyPaystack(reference, env) {
@@ -334,6 +398,62 @@ function purchaseFromTx(tx, expected, quote) {
   };
 }
 
+function passPurchaseFromTx(tx, expected, quote) {
+  const meta = tx.metadata || {};
+  const kind = (quote && quote.kind) || expected.kind || meta.kind;
+  const id = (quote && quote.id) || expected.id || meta.id;
+  if (kind !== "pass" && kind !== "region") return { ok: false, message: "Missing pass." };
+  if (!id) return { ok: false, message: "Missing pass." };
+  if (String(tx.status).toLowerCase() !== "success") {
+    return { ok: false, message: "Payment is not complete." };
+  }
+  if (!quote) {
+    return { ok: false, message: "This checkout expired. Please try again." };
+  }
+  if (expected.uid && quote.uid && quote.uid !== expected.uid) {
+    return { ok: false, message: "This payment belongs to a different account." };
+  }
+  if (expected.uid && meta.uid && meta.uid !== expected.uid) {
+    return { ok: false, message: "This payment belongs to a different account." };
+  }
+  if (quote.kind && quote.kind !== kind) {
+    return { ok: false, message: "Payment does not match this pass." };
+  }
+  if (quote.id && quote.id !== id) {
+    return { ok: false, message: "Payment does not match this pass." };
+  }
+  const catalog = lookupPass(kind, id);
+  if (!catalog) {
+    return { ok: false, message: "Unknown pass." };
+  }
+  const txCurrency = String(tx.currency || "").toUpperCase();
+  if (txCurrency && txCurrency !== CHARGE_CURRENCY) {
+    return { ok: false, message: "Payment currency does not match." };
+  }
+  if (Number(tx.amount) !== Number(quote.amount)) {
+    return { ok: false, message: "Payment amount does not match the quoted price." };
+  }
+  return {
+    ok: true,
+    purchase: {
+      id: id,
+      kind: kind,
+      title: catalog.title,
+      source: "paystack",
+      reference: tx.reference,
+      amount: tx.amount,
+      sourceAmount: catalog.eurPrice,
+      sourceCurrency: "EUR",
+      currency: txCurrency || CHARGE_CURRENCY,
+      rate: quote.rate,
+      rateDate: quote.rateDate || "",
+      rateSource: quote.rateSource || "",
+      purchasedAt: tx.paid_at || new Date().toISOString(),
+      test: String(tx.domain || "") === "test" || String(expected.secretHint || "").indexOf("sk_test_") === 0
+    }
+  };
+}
+
 async function handleQuote(request, env) {
   const user = await lookupFirebaseUser(bearer(request), env);
   if (!user) return json(request, { ok: false, message: "Please sign in and try again." }, 401);
@@ -342,6 +462,38 @@ async function handleQuote(request, env) {
     body = await request.json();
   } catch (err) {
     return json(request, { ok: false, message: "Invalid request." }, 400);
+  }
+  const kind = String((body && body.kind) || "").trim();
+  const itemId = String((body && body.id) || "").trim();
+  if (kind === "pass" || kind === "region") {
+    const catalog = lookupPass(kind, itemId);
+    if (!catalog) return json(request, { ok: false, message: "Unknown pass." }, 400);
+    const fx = await getDailyRate(env);
+    const amount = zarCents(catalog.eurPrice, fx.rate);
+    if (!amount || amount < 100) {
+      return json(request, { ok: false, message: "Could not price this pass." }, 500);
+    }
+    const eurCents = Math.round(Number(catalog.eurPrice) * 100);
+    const rateMicros = Math.round(Number(fx.rate) * 1e6);
+    const exp = Math.floor(Date.now() / 1000) + QUOTE_TTL;
+    const reference = await signPassQuoteReference(env, {
+      kind: kind,
+      id: itemId,
+      amount: amount,
+      eurCents: eurCents,
+      rateMicros: rateMicros,
+      uid: user.uid,
+      exp: exp
+    });
+    if (!reference) {
+      return json(request, { ok: false, message: "Checkout could not be prepared." }, 500);
+    }
+    return json(request, {
+      ok: true,
+      reference: reference,
+      amount: amount,
+      currency: CHARGE_CURRENCY
+    });
   }
   const guideId = String((body && body.guideId) || "").trim();
   if (!guideId) return json(request, { ok: false, message: "Missing guide." }, 400);
@@ -387,10 +539,23 @@ async function handleVerify(request, env) {
   }
   const reference = String((body && body.reference) || "").trim();
   const guideId = String((body && body.guideId) || "").trim();
+  const kind = String((body && body.kind) || "").trim();
+  const itemId = String((body && body.id) || "").trim();
   if (!reference) return json(request, { ok: false, message: "Missing payment reference." }, 400);
   const verified = await verifyPaystack(reference, env);
   if (!verified.ok) return json(request, { ok: false, message: verified.message }, 400);
   const quote = await loadQuote(env, reference, { uid: user.uid, token: body && body.quote });
+  if ((quote && (quote.kind === "pass" || quote.kind === "region")) || kind === "pass" || kind === "region") {
+    const built = passPurchaseFromTx(verified.tx, {
+      uid: user.uid,
+      kind: kind || (quote && quote.kind),
+      id: itemId || (quote && quote.id),
+      secretHint: env.PAYSTACK_SECRET_KEY || ""
+    }, quote);
+    if (!built.ok) return json(request, { ok: false, message: built.message }, 400);
+    const saved = await writePassPurchase(env, user.uid, built.purchase);
+    return json(request, { ok: true, purchase: saved });
+  }
   const built = purchaseFromTx(verified.tx, {
     uid: user.uid,
     guideId: guideId,
@@ -418,7 +583,7 @@ async function handleScript(request, env) {
     const user = await lookupFirebaseUser(bearer(request), env);
     if (!user) return json(request, { ok: false, message: "Please sign in." }, 401);
     const entitlements = await readEntitlements(env, user.uid);
-    if (!entitlements.guides || !entitlements.guides[guideId]) {
+    if (!guideCoveredBy(entitlements, guideId)) {
       return json(request, { ok: false, message: "This guide is not on your account." }, 403);
     }
   }
@@ -475,6 +640,17 @@ async function handleWebhook(request, env) {
   const uid = meta.uid || "";
   const quote = await loadQuote(env, tx.reference || "", { uid: uid, metadata: meta });
   const account = (quote && quote.uid) || uid;
+  if ((quote && (quote.kind === "pass" || quote.kind === "region")) || meta.kind === "pass" || meta.kind === "region") {
+    const built = passPurchaseFromTx(tx, {
+      uid: account,
+      kind: (quote && quote.kind) || meta.kind,
+      id: (quote && quote.id) || meta.id,
+      secretHint: env.PAYSTACK_SECRET_KEY || ""
+    }, quote);
+    if (!built.ok || !account) return json(request, { ok: false, message: built.message || "Missing account." }, 400);
+    const saved = await writePassPurchase(env, account, built.purchase);
+    return json(request, { ok: true, purchase: saved });
+  }
   const built = purchaseFromTx(tx, {
     uid: account,
     guideId: (quote && quote.guideId) || meta.guideId,

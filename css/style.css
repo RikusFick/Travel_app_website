@@ -2031,9 +2031,21 @@ a.tips-card:hover { border-color: color-mix(in srgb, var(--teal) 45%, var(--line
 .pass-box-deal { margin: 3px 0 0; color: var(--text); font-size: 15px; font-weight: 600; }
 .pass-box-note { margin: 3px 0 0; color: var(--secondary); font-size: 13px; }
 .pass-box-price { margin: 0; font-weight: 800; font-size: 20px; color: var(--teal); white-space: nowrap; }
+.pass-box-buy { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; flex: 0 0 auto; }
+.pass-box-buy .btn { white-space: nowrap; }
+.pass-box-owned { margin: 0; font-weight: 800; color: var(--teal); }
+.pass-box-charge { margin: 0; }
+.pass-box-status { margin: 8px 0 0; font-size: 14px; }
+.pass-box-status.is-error { color: #b42318; }
+.pass-box.is-owned { border-color: var(--teal); }
 body.is-filtering .pass-box { display: none; }
+.my-pass-list { display: grid; gap: 12px; margin: 0 0 22px; }
+.my-pass-card { border: 1px solid var(--teal); background: var(--soft); border-radius: var(--r-card); padding: 14px 16px; }
+.my-pass-card h2 { margin: 0 0 4px; font-size: 18px; }
+.my-pass-card .fine { margin: 0 0 10px; }
 @media (max-width: 480px) {
-  .pass-box { padding: 12px 14px; gap: 10px; }
+  .pass-box { padding: 12px 14px; gap: 10px; flex-wrap: wrap; }
   .pass-box-deal { font-size: 14px; }
   .pass-box-price { font-size: 18px; }
+  .pass-box-buy { width: 100%; align-items: stretch; }
 }

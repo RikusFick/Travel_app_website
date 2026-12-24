@@ -1,6 +1,5 @@
-/* Pass preview: country and region pass boxes with the deal line on country pages.
-   Preview only: the website cannot sell passes yet, so the boxes show the price and
-   the deal, and point to the app, where passes are bought.
+/* Country and region pass boxes on country pages: name, price, deal line, Buy.
+   Checkout uses the same sign-in then Paystack flow as a single guide.
    Numbers come from /data/passes.json (generated from the app pricing and catalog). */
 (function () {
   var T = function (s, v) { return window.earwiseT ? window.earwiseT(s, v) : fill(s, v); };
@@ -10,6 +9,7 @@
   }
   function lang() { return document.documentElement.getAttribute("data-lang") || "en"; }
   var INTL = { zh: "zh-Hans" };
+  var catalog = null;
 
   function countryFromPath() {
     var parts = location.pathname.replace(/\/+$/, "").split("/").filter(Boolean);
@@ -62,8 +62,6 @@
     worth = Math.round(worth * 100) / 100;
     if (!paid || !(worth > 0) || !(passPrice < worth)) return null;
     var pct = Math.floor(((worth - passPrice) / worth) * 100 + 1e-9);
-    // Short version on the country page boxes (Rikus, 24 Dec 2026): "29 guides · save 60%".
-    // paid, worth and free are still worked out the same way as the full deal line.
     var text = shortGuidesText(paid) + " · " + T("save {pct}%", { pct: pct });
     return { text: text, paid: paid, free: free, worth: worth, pct: pct };
   }
@@ -75,15 +73,48 @@
     return e;
   }
 
-  function box(kind, title, price, d, note) {
+  function buyKind(kind) {
+    return kind === "region" ? "region" : "pass";
+  }
+
+  function owned(kind, id) {
+    return !!(window.earwisePurchases && window.earwisePurchases.ownsPass && window.earwisePurchases.ownsPass(buyKind(kind), id));
+  }
+
+  function box(kind, id, title, price, d) {
     var b = el("div", "pass-box pass-box-" + kind);
     b.setAttribute("data-pass-kind", kind);
+    b.setAttribute("data-pass-id", id);
     var copy = el("div", "pass-box-copy");
     copy.appendChild(el("p", "pass-box-title", title));
     copy.appendChild(el("p", "pass-box-deal", d.text));
-    if (note) copy.appendChild(el("p", "pass-box-note", note));
+    copy.appendChild(el("p", "pass-box-note", T("Also in the Earwise app")));
     b.appendChild(copy);
-    b.appendChild(el("p", "pass-box-price", euro(price)));
+    var buy = el("div", "pass-box-buy");
+    buy.appendChild(el("p", "pass-box-price", euro(price)));
+    if (owned(kind, id)) {
+      var ownedEl = el("p", "pass-box-owned", T("Owned"));
+      buy.appendChild(ownedEl);
+      b.classList.add("is-owned");
+    } else {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "btn pass-buy-btn";
+      btn.textContent = T("Buy — {price}", { price: euro(price) });
+      btn.addEventListener("click", function () {
+        if (window.earwiseCheckout && window.earwiseCheckout.buyPass) {
+          window.earwiseCheckout.buyPass(buyKind(kind), id, title, b);
+        } else {
+          var account = (window.earwiseSession && window.earwiseSession.accountHref && window.earwiseSession.accountHref()) || "account.html";
+          var next = location.pathname + location.search + location.hash;
+          var sep = account.indexOf("?") >= 0 ? "&" : "?";
+          location.href = account + sep + "next=" + encodeURIComponent(next);
+        }
+      });
+      buy.appendChild(btn);
+      buy.appendChild(el("p", "fine pass-box-charge", T("Billed in ZAR")));
+    }
+    b.appendChild(buy);
     return b;
   }
 
@@ -92,14 +123,19 @@
     return (r && r.names && (r.names[lang()] || r.names.en)) || rid;
   }
 
+  function clearBoxes() {
+    Array.prototype.forEach.call(document.querySelectorAll(".pass-box"), function (node) { node.remove(); });
+  }
+
   function render(data) {
+    catalog = data;
+    clearBoxes();
     var country = countryFromPath();
     var pass = data.countryPasses[country];
     if (!country || !pass) return;
     var main = document.querySelector("main .wrap") || document.querySelector("main");
     if (!main) return;
     var ids = Object.keys(data.guideCountry).filter(function (id) { return data.guideCountry[id] === country; });
-    // Only guides that are on this page count (keeps the count equal to what visitors see).
     var onPage = {};
     Array.prototype.forEach.call(document.querySelectorAll("a.guide-card[href]"), function (a) {
       var slug = (a.getAttribute("href") || "").split("?")[0].split("#")[0].replace(/\/+$/, "").split("/").pop();
@@ -110,12 +146,11 @@
     var d = deal(data, ids, Number(pass.EUR));
     if (d) {
       var title = T("All of {country}", { country: countryTitle(country, h1) });
-      var cb = box("country", title, Number(pass.EUR), d, T("Available in the Earwise app."));
+      var cb = box("country", country, title, Number(pass.EUR), d);
       var anchor = main.querySelector("form.search") || h1;
       if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(cb, anchor.nextSibling);
     }
 
-    // Region passes: one box per region, placed before the first guide card of that region.
     var cards = Array.prototype.slice.call(document.querySelectorAll("a.guide-card[href]"));
     var seen = {};
     var byRegion = {};
@@ -129,7 +164,7 @@
       if (!rp || rp.country !== country) return;
       var rd = deal(data, byRegion[rid] || [], Number(rp.price.EUR));
       if (!rd) return;
-      var rb = box("region", T("All of {region}", { region: regionName(data, rid) }), Number(rp.price.EUR), rd, T("Available in the Earwise app."));
+      var rb = box("region", rid, T("All of {region}", { region: regionName(data, rid) }), Number(rp.price.EUR), rd);
       var section = a.closest("section.region-block");
       var grid = a.closest(".grid-cards");
       var firstInGrid = grid && grid.querySelector("a.guide-card") === a;
@@ -145,13 +180,39 @@
     return name || country.charAt(0).toUpperCase() + country.slice(1).replace(/-/g, " ");
   }
 
+  function refresh() {
+    if (catalog) render(catalog);
+  }
+
   function start() {
     if (!countryFromPath()) return;
-    fetch("/data/passes.json", { headers: { Accept: "application/json" } })
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (data) { if (data) render(data); })
+    var dataTask = fetch("/data/passes.json", { headers: { Accept: "application/json" } })
+      .then(function (r) { return r.ok ? r.json() : null; });
+    var ownTask = (window.earwisePurchases && window.earwisePurchases.load)
+      ? window.earwisePurchases.load().catch(function () { return null; })
+      : Promise.resolve();
+    Promise.all([dataTask, ownTask])
+      .then(function (pair) { if (pair[0]) render(pair[0]); })
       .catch(function () { /* no pass boxes if the data cannot load */ });
+    var auth = window.earwiseAuth;
+    if (auth && auth.onUser) {
+      auth.onUser(function () {
+        var load = window.earwisePurchases && window.earwisePurchases.load;
+        (load ? load() : Promise.resolve()).then(refresh).catch(refresh);
+      });
+    } else {
+      window.addEventListener("earwise-auth-ready", function () {
+        if (window.earwiseAuth && window.earwiseAuth.onUser) {
+          window.earwiseAuth.onUser(function () {
+            var load = window.earwisePurchases && window.earwisePurchases.load;
+            (load ? load() : Promise.resolve()).then(refresh).catch(refresh);
+          });
+        }
+      }, { once: true });
+    }
   }
+
+  window.earwisePasses = { refresh: refresh };
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();

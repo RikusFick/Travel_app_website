@@ -124,13 +124,17 @@
     if (!stored || typeof stored !== "object") return null;
     var guides = stored.guides && typeof stored.guides === "object" ? stored.guides : null;
     if (!guides) return null;
-    return { guides: guides, updatedAt: stored.updatedAt || 0 };
+    var passes = stored.passes && typeof stored.passes === "object" ? stored.passes : {};
+    var regions = stored.regions && typeof stored.regions === "object" ? stored.regions : {};
+    return { guides: guides, passes: passes, regions: regions, updatedAt: stored.updatedAt || 0 };
   }
 
   function writeMe(uid, payload) {
     if (!uid || !payload) return;
     var guides = payload.guides && typeof payload.guides === "object" ? payload.guides : {};
-    writeJson(meKey(uid), { guides: guides, updatedAt: Date.now() });
+    var passes = payload.passes && typeof payload.passes === "object" ? payload.passes : {};
+    var regions = payload.regions && typeof payload.regions === "object" ? payload.regions : {};
+    writeJson(meKey(uid), { guides: guides, passes: passes, regions: regions, updatedAt: Date.now() });
   }
 
   function accountHref() {
@@ -299,11 +303,47 @@
     return catalogPromise;
   }
 
-  function renderGuideList(list, guides) {
+  function passCards(packed) {
+    packed = packed || {};
+    var catalog = packed.catalog || {};
+    var lang = document.documentElement.getAttribute("data-lang") || "en";
+    var cards = [];
+    Object.keys(packed.passes || {}).forEach(function (id) {
+      var rec = packed.passes[id] || {};
+      var title = rec.title && rec.title !== id ? rec.title : T("All of {country}", { country: countryName(id) });
+      var href = window.earwisePath ? window.earwisePath("/guides/" + encodeURIComponent(id) + "/") : "/guides/" + encodeURIComponent(id) + "/";
+      cards.push(
+        '<article class="my-pass-card">' +
+        "<h2>" + esc(title) + "</h2>" +
+        '<p class="fine">' + T("Country pass") + " · " + T("Owned") + "</p>" +
+        '<a class="btn" href="' + href + '">' + T("See the guides") + "</a></article>"
+      );
+    });
+    Object.keys(packed.regions || {}).forEach(function (id) {
+      var rec = packed.regions[id] || {};
+      var row = catalog.regionPasses && catalog.regionPasses[id];
+      var name = (row && row.names && (row.names[lang] || row.names.en)) || rec.title || id;
+      var title = rec.title && rec.title.indexOf("All of") === 0 ? rec.title : T("All of {region}", { region: name });
+      var country = (row && row.country) || "";
+      var href = country
+        ? (window.earwisePath ? window.earwisePath("/guides/" + encodeURIComponent(country) + "/") : "/guides/" + encodeURIComponent(country) + "/")
+        : (window.earwisePath ? window.earwisePath("/guides/") : "/guides/");
+      cards.push(
+        '<article class="my-pass-card">' +
+        "<h2>" + esc(title) + "</h2>" +
+        '<p class="fine">' + T("Region pass") + " · " + T("Owned") + "</p>" +
+        '<a class="btn" href="' + href + '">' + T("See the guides") + "</a></article>"
+      );
+    });
+    return cards.length ? '<div class="my-pass-list">' + cards.join("") + "</div>" : "";
+  }
+
+  function renderGuideList(list, guides, packed) {
     var ids = Object.keys(guides || {});
     var strip = document.getElementById("next-strip");
     if (strip) strip.hidden = false;
-    if (!ids.length) {
+    var passHtml = passCards(packed);
+    if (!ids.length && !passHtml) {
       list.innerHTML =
         '<div class="empty-guides">' +
         "<p><strong>" + T("Nothing here yet.") + "</strong></p>" +
@@ -311,8 +351,12 @@
         '<a class="btn" href="guides/">' + T("Browse guides") + '</a></div>';
       return;
     }
+    if (!ids.length) {
+      list.innerHTML = passHtml;
+      return;
+    }
     loadCatalog().then(function (catalog) {
-      list.innerHTML = ids.map(function (id) {
+      list.innerHTML = passHtml + ids.map(function (id) {
         var rec = guides[id] || {};
         var meta = catalog[id] || {};
         var title = rec.title || meta.title || id;
@@ -359,11 +403,12 @@
     if (!list) return;
     var stored = readMe(hint.uid);
     var guides = stored && stored.guides ? stored.guides : null;
+    var packed = stored ? { passes: stored.passes || {}, regions: stored.regions || {} } : null;
     list.hidden = false;
-    if (guides && Object.keys(guides).length) {
-      renderGuideList(list, guides);
+    if (guides && (Object.keys(guides).length || (packed && (Object.keys(packed.passes).length || Object.keys(packed.regions).length)))) {
+      renderGuideList(list, guides, packed);
     } else if (guides) {
-      renderGuideList(list, {});
+      renderGuideList(list, {}, packed);
     } else {
       list.innerHTML = "<p class=\"muted\">" + T("Loading your guides…") + "</p>";
     }

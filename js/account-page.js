@@ -175,25 +175,61 @@ const T = function (s, v) { return window.earwiseT ? window.earwiseT(s, v) : s; 
   function receiptHref(row) {
     const id = (row && (row.id || row.guideId)) || "";
     if (!id) return "";
+    if (row && row.kind === "region") return "receipt.html?region=" + encodeURIComponent(id);
+    if (row && (row.kind === "pass" || row.passId)) return "receipt.html?pass=" + encodeURIComponent(id);
     return "receipt.html?guide=" + encodeURIComponent(id);
   }
 
-  function renderPurchases(guides) {
-    const root = $("purchaseList");
-    if (!root) return;
-    const rows = Object.keys(guides || {}).map(function (id) {
+  function purchaseRows(guides, passes, regions) {
+    const rows = [];
+    Object.keys(guides || {}).forEach(function (id) {
       const row = guides[id] || {};
-      return {
+      rows.push({
         id: row.guideId || id,
+        kind: "guide",
         title: row.title || id,
         purchasedAt: row.purchasedAt || row.createdAt || "",
         amount: row.amount,
         currency: row.currency,
-        receipt: receiptHref(row)
-      };
-    }).sort(function (a, b) {
+        href: window.earwisePath ? window.earwisePath("/" + (row.guideId || id) + "/") : "/" + (row.guideId || id) + "/",
+        receipt: receiptHref({ id: row.guideId || id, kind: "guide" })
+      });
+    });
+    Object.keys(passes || {}).forEach(function (id) {
+      const row = passes[id] || {};
+      rows.push({
+        id: row.id || id,
+        kind: "pass",
+        title: row.title || T("All of {country}", { country: id }),
+        purchasedAt: row.purchasedAt || row.createdAt || "",
+        amount: row.amount,
+        currency: row.currency,
+        href: window.earwisePath ? window.earwisePath("/guides/" + id + "/") : "/guides/" + id + "/",
+        receipt: receiptHref({ id: row.id || id, kind: "pass" })
+      });
+    });
+    Object.keys(regions || {}).forEach(function (id) {
+      const row = regions[id] || {};
+      rows.push({
+        id: row.id || id,
+        kind: "region",
+        title: row.title || T("All of {region}", { region: id }),
+        purchasedAt: row.purchasedAt || row.createdAt || "",
+        amount: row.amount,
+        currency: row.currency,
+        href: "guides/",
+        receipt: receiptHref({ id: row.id || id, kind: "region" })
+      });
+    });
+    return rows.sort(function (a, b) {
       return String(b.purchasedAt).localeCompare(String(a.purchasedAt));
     });
+  }
+
+  function renderPurchases(guides, passes, regions) {
+    const root = $("purchaseList");
+    if (!root) return;
+    const rows = purchaseRows(guides, passes, regions);
     if (!rows.length) {
       root.innerHTML = '<p class="muted">' + T("You have not bought any guides yet.") + ' <a href="guides/">' + T("Browse guides") + '</a></p>';
       return;
@@ -203,8 +239,11 @@ const T = function (s, v) { return window.earwiseT ? window.earwiseT(s, v) : s; 
       const receipt = row.receipt
         ? ' <a class="purchase-receipt" href="' + esc(row.receipt) + '">' + T("Receipt") + '</a>'
         : "";
-      return '<li><a class="purchase-item" href="' + esc(window.earwisePath ? window.earwisePath("/" + row.id + "/") : "/" + row.id + "/") + '">' +
-        '<img src="/img/guides/' + esc(row.id) + '.jpg" alt="" width="96" height="64" onerror="this.remove()">' +
+      const img = row.kind === "guide"
+        ? '<img src="/img/guides/' + esc(row.id) + '.jpg" alt="" width="96" height="64" onerror="this.remove()">'
+        : "";
+      return '<li><a class="purchase-item" href="' + esc(row.href) + '">' +
+        img +
         '<span><strong>' + esc(row.title) + "</strong>" +
         (meta ? '<span class="fine">' + esc(meta) + "</span>" : "") +
         "</span></a>" + receipt + "</li>";
@@ -220,10 +259,14 @@ const T = function (s, v) { return window.earwiseT ? window.earwiseT(s, v) : s; 
     }
     try {
       if (purchases.hydrate) purchases.hydrate();
-      if (purchases.list) renderPurchases(purchases.list());
+      if (purchases.list) renderPurchases(purchases.list(), purchases.listPasses && purchases.listPasses(), purchases.listRegions && purchases.listRegions());
       if (purchases.load) {
         const data = await purchases.load();
-        renderPurchases((data && data.guides) || (purchases.list && purchases.list()) || {});
+        renderPurchases(
+          (data && data.guides) || (purchases.list && purchases.list()) || {},
+          (data && data.passes) || (purchases.listPasses && purchases.listPasses()) || {},
+          (data && data.regions) || (purchases.listRegions && purchases.listRegions()) || {}
+        );
       }
     } catch (err) {
       if (root && !root.querySelector(".purchase-list")) {

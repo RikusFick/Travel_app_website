@@ -414,5 +414,15 @@
  "Available in the Earwise app.": "In der Earwise-App erhältlich.",
  "{n} guide": "{n} Guide",
  "{n} guides": "{n} Guides",
- "save {pct}%": "{pct} % Ersparnis"
+ "save {pct}%": "{pct} % Ersparnis",
+ "Also in the Earwise app": "Auch in der Earwise-App",
+ "Owned": "Gekauft",
+ "Country pass": "Länderpass",
+ "Region pass": "Regionspass",
+ "See the guides": "Guides ansehen",
+ "Back to the guides": "Zurück zu den Guides",
+ "Log in so we can unlock this pass on this device.": "Melden Sie sich an, damit wir diesen Pass auf diesem Gerät freischalten können.",
+ "{title} is ready.": "{title} ist bereit.",
+ "Open a guide from this pass to start listening.": "Öffnen Sie einen Guide aus diesem Pass, um mit dem Hören zu beginnen.",
+ "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "Der Bezahlvorgang ist noch nicht verbunden. Der öffentliche Paystack-Schlüssel und die Kauf-Worker-URL müssen noch gesetzt werden."
 }
