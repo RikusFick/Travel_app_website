@@ -5452,5 +5452,355 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Австралия",
   "href": "/ru/alice-springs-telegraph-station/",
   "q": "alice springs telegraph station alice springs australia alice springs telegraph station телеграфная станция алис-спрингс австралия"
+ },
+ {
+  "title": "Тауэр",
+  "place": "London",
+  "country": "Англия",
+  "href": "/ru/tower-of-london/",
+  "q": "tower of london london england tower of london тауэр англия"
+ },
+ {
+  "title": "Вестминстерское аббатство",
+  "place": "London",
+  "country": "Англия",
+  "href": "/ru/westminster-abbey/",
+  "q": "westminster abbey london england westminster abbey вестминстерское аббатство англия"
+ },
+ {
+  "title": "Британский музей",
+  "place": "London",
+  "country": "Англия",
+  "href": "/ru/british-museum/",
+  "q": "the british museum london england the british museum британский музей англия"
+ },
+ {
+  "title": "Собор Святого Павла",
+  "place": "London",
+  "country": "Англия",
+  "href": "/ru/st-pauls-cathedral/",
+  "q": "st paul's cathedral london england st paul's cathedral собор святого павла англия"
+ },
+ {
+  "title": "Парламент и Биг-Бен",
+  "place": "London",
+  "country": "Англия",
+  "href": "/ru/houses-of-parliament-big-ben/",
+  "q": "the palace of westminster and big ben london england the palace of westminster and big ben парламент и биг-бен англия"
+ },
+ {
+  "title": "Национальная галерея и Трафальгарская площадь",
+  "place": "London",
+  "country": "Англия",
+  "href": "/ru/national-gallery-trafalgar-square/",
+  "q": "the national gallery and trafalgar square london england the national gallery and trafalgar square национальная галерея и трафальгарская площадь англия"
+ },
+ {
+  "title": "Музей естествознания",
+  "place": "London",
+  "country": "Англия",
+  "href": "/ru/natural-history-museum/",
+  "q": "the natural history museum london england the natural history museum музей естествознания англия"
+ },
+ {
+  "title": "Тауэрский мост",
+  "place": "London",
+  "country": "Англия",
+  "href": "/ru/tower-bridge/",
+  "q": "tower bridge london england tower bridge тауэрский мост англия"
+ },
+ {
+  "title": "Букингемский дворец и Мэлл",
+  "place": "London",
+  "country": "Англия",
+  "href": "/ru/buckingham-palace/",
+  "q": "buckingham palace and the mall london england buckingham palace and the mall букингемский дворец и мэлл англия"
+ },
+ {
+  "title": "Хэмптон-корт",
+  "place": "Hampton Court",
+  "country": "Англия",
+  "href": "/ru/hampton-court-palace/",
+  "q": "hampton court palace hampton court england hampton court palace хэмптон-корт англия"
+ },
+ {
+  "title": "Морской Гринвич",
+  "place": "Greenwich",
+  "country": "Англия",
+  "href": "/ru/maritime-greenwich/",
+  "q": "maritime greenwich greenwich england maritime greenwich морской гринвич англия"
+ },
+ {
+  "title": "Королевские ботанические сады Кью",
+  "place": "Kew",
+  "country": "Англия",
+  "href": "/ru/kew-gardens/",
+  "q": "royal botanic gardens, kew kew england royal botanic gardens, kew королевские ботанические сады кью англия"
+ },
+ {
+  "title": "Музей Виктории и Альберта",
+  "place": "London",
+  "country": "Англия",
+  "href": "/ru/victoria-and-albert-museum/",
+  "q": "victoria and albert museum london england victoria and albert museum музей виктории и альберта англия"
+ },
+ {
+  "title": "Военные кабинеты Черчилля",
+  "place": "London",
+  "country": "Англия",
+  "href": "/ru/churchill-war-rooms/",
+  "q": "churchill war rooms london england churchill war rooms военные кабинеты черчилля англия"
+ },
+ {
+  "title": "Кенсингтонский дворец",
+  "place": "London",
+  "country": "Англия",
+  "href": "/ru/kensington-palace/",
+  "q": "kensington palace london england kensington palace кенсингтонский дворец англия"
+ },
+ {
+  "title": "Театр «Глобус» Шекспира",
+  "place": "London",
+  "country": "Англия",
+  "href": "/ru/shakespeares-globe/",
+  "q": "shakespeare's globe london england shakespeare's globe театр «глобус» шекспира англия"
+ },
+ {
+  "title": "Тейт Модерн",
+  "place": "London",
+  "country": "Англия",
+  "href": "/ru/tate-modern/",
+  "q": "tate modern london england tate modern тейт модерн англия"
+ },
+ {
+  "title": "Кентерберийский собор",
+  "place": "Canterbury",
+  "country": "Англия",
+  "href": "/ru/canterbury-cathedral/",
+  "q": "canterbury cathedral canterbury england canterbury cathedral кентерберийский собор англия"
+ },
+ {
+  "title": "Дуврский замок и Белые скалы",
+  "place": "Dover",
+  "country": "Англия",
+  "href": "/ru/dover-castle-white-cliffs/",
+  "q": "dover castle and the white cliffs dover england dover castle and the white cliffs дуврский замок и белые скалы англия"
+ },
+ {
+  "title": "Замок Лидс",
+  "place": "Leeds Castle",
+  "country": "Англия",
+  "href": "/ru/leeds-castle/",
+  "q": "leeds castle leeds castle england leeds castle замок лидс англия"
+ },
+ {
+  "title": "Королевский павильон в Брайтоне",
+  "place": "Brighton",
+  "country": "Англия",
+  "href": "/ru/brighton-royal-pavilion/",
+  "q": "the royal pavilion, brighton brighton england the royal pavilion, brighton королевский павильон в брайтоне англия"
+ },
+ {
+  "title": "Историческая верфь Портсмута",
+  "place": "Portsmouth",
+  "country": "Англия",
+  "href": "/ru/portsmouth-hms-victory-dockyard/",
+  "q": "portsmouth historic dockyard portsmouth england portsmouth historic dockyard историческая верфь портсмута англия"
+ },
+ {
+  "title": "Виндзорский замок",
+  "place": "Windsor",
+  "country": "Англия",
+  "href": "/ru/windsor-castle/",
+  "q": "windsor castle windsor england windsor castle виндзорский замок англия"
+ },
+ {
+  "title": "Стоунхендж",
+  "place": "Stonehenge",
+  "country": "Англия",
+  "href": "/ru/stonehenge/",
+  "q": "stonehenge stonehenge england stonehenge стоунхендж англия"
+ },
+ {
+  "title": "Римские бани в Бате",
+  "place": "Bath",
+  "country": "Англия",
+  "href": "/ru/roman-baths-bath/",
+  "q": "roman baths, bath bath england roman baths, bath римские бани в бате англия"
+ },
+ {
+  "title": "Солсберийский собор",
+  "place": "Salisbury",
+  "country": "Англия",
+  "href": "/ru/salisbury-cathedral/",
+  "q": "salisbury cathedral salisbury england salisbury cathedral солсберийский собор англия"
+ },
+ {
+  "title": "Эйвбери",
+  "place": "Avebury",
+  "country": "Англия",
+  "href": "/ru/avebury/",
+  "q": "avebury avebury england avebury эйвбери англия"
+ },
+ {
+  "title": "Юрское побережье: Лулуорт и Дёрдл-Дор",
+  "place": "Lulworth",
+  "country": "Англия",
+  "href": "/ru/jurassic-coast-lulworth-durdle-door/",
+  "q": "jurassic coast: lulworth and durdle door lulworth england jurassic coast: lulworth and durdle door юрское побережье: лулуорт и дёрдл-дор англия"
+ },
+ {
+  "title": "Сент-Майклс-Маунт",
+  "place": "St Michael's Mount",
+  "country": "Англия",
+  "href": "/ru/st-michaels-mount/",
+  "q": "st michael's mount st michael's mount england st michael's mount сент-майклс-маунт англия"
+ },
+ {
+  "title": "Проект «Эдем»",
+  "place": "The Eden Project",
+  "country": "Англия",
+  "href": "/ru/eden-project/",
+  "q": "the eden project the eden project england the eden project проект «эдем» англия"
+ },
+ {
+  "title": "Замок Тинтагель",
+  "place": "Tintagel",
+  "country": "Англия",
+  "href": "/ru/tintagel-castle/",
+  "q": "tintagel castle tintagel england tintagel castle замок тинтагель англия"
+ },
+ {
+  "title": "Пароход «Грейт Бритен» Брюнеля",
+  "place": "Bristol",
+  "country": "Англия",
+  "href": "/ru/ss-great-britain/",
+  "q": "brunel's ss great britain bristol england brunel's ss great britain пароход «грейт бритен» брюнеля англия"
+ },
+ {
+  "title": "Оксфорд: библиотеки, театр и башня Том",
+  "place": "Oxford",
+  "country": "Англия",
+  "href": "/ru/oxford-colleges-walk/",
+  "q": "oxford: libraries, theatre and tom tower oxford england oxford: libraries, theatre and tom tower оксфорд: библиотеки, театр и башня том англия"
+ },
+ {
+  "title": "Кембридж: Кингс-колледж и Бэкс",
+  "place": "Cambridge",
+  "country": "Англия",
+  "href": "/ru/cambridge-kings-college-walk/",
+  "q": "cambridge: king's college and the backs cambridge england cambridge: king's college and the backs кембридж: кингс-колледж и бэкс англия"
+ },
+ {
+  "title": "Бленхеймский дворец",
+  "place": "Blenheim Palace",
+  "country": "Англия",
+  "href": "/ru/blenheim-palace/",
+  "q": "blenheim palace blenheim palace england blenheim palace бленхеймский дворец англия"
+ },
+ {
+  "title": "Стратфорд-апон-Эйвон Шекспира",
+  "place": "Stratford-upon-Avon",
+  "country": "Англия",
+  "href": "/ru/stratford-shakespeares-birthplace/",
+  "q": "shakespeare's stratford-upon-avon stratford-upon-avon england shakespeare's stratford-upon-avon стратфорд-апон-эйвон шекспира англия"
+ },
+ {
+  "title": "Уорикский замок",
+  "place": "Warwick",
+  "country": "Англия",
+  "href": "/ru/warwick-castle/",
+  "q": "warwick castle warwick england warwick castle уорикский замок англия"
+ },
+ {
+  "title": "Чатсуэрт-хаус",
+  "place": "Chatsworth House",
+  "country": "Англия",
+  "href": "/ru/chatsworth-house/",
+  "q": "chatsworth house chatsworth house england chatsworth house чатсуэрт-хаус англия"
+ },
+ {
+  "title": "Ущелье Айронбридж",
+  "place": "Ironbridge",
+  "country": "Англия",
+  "href": "/ru/ironbridge-gorge/",
+  "q": "ironbridge gorge ironbridge england ironbridge gorge ущелье айронбридж англия"
+ },
+ {
+  "title": "Йоркский собор",
+  "place": "York",
+  "country": "Англия",
+  "href": "/ru/york-minster/",
+  "q": "york minster york england york minster йоркский собор англия"
+ },
+ {
+  "title": "Стены Йорка и улица Шемблс",
+  "place": "York",
+  "country": "Англия",
+  "href": "/ru/york-walls-shambles-walk/",
+  "q": "york walls and the shambles york england york walls and the shambles стены йорка и улица шемблс англия"
+ },
+ {
+  "title": "Аббатство Фаунтинс и Стадли-Ройал",
+  "place": "Studley Royal",
+  "country": "Англия",
+  "href": "/ru/fountains-abbey-studley-royal/",
+  "q": "fountains abbey and studley royal studley royal england fountains abbey and studley royal аббатство фаунтинс и стадли-ройал англия"
+ },
+ {
+  "title": "Уитбийское аббатство",
+  "place": "Whitby",
+  "country": "Англия",
+  "href": "/ru/whitby-abbey/",
+  "q": "whitby abbey whitby england whitby abbey уитбийское аббатство англия"
+ },
+ {
+  "title": "Даремский собор и замок",
+  "place": "Durham",
+  "country": "Англия",
+  "href": "/ru/durham-cathedral-castle/",
+  "q": "durham cathedral and castle durham england durham cathedral and castle даремский собор и замок англия"
+ },
+ {
+  "title": "Вал Адриана у Хаустедса",
+  "place": "Housesteads",
+  "country": "Англия",
+  "href": "/ru/hadrians-wall-housesteads/",
+  "q": "hadrian's wall at housesteads housesteads england hadrian's wall at housesteads вал адриана у хаустедса англия"
+ },
+ {
+  "title": "Линдисфарн, Святой остров",
+  "place": "Lindisfarne",
+  "country": "Англия",
+  "href": "/ru/lindisfarne-holy-island/",
+  "q": "lindisfarne, holy island lindisfarne england lindisfarne, holy island линдисфарн, святой остров англия"
+ },
+ {
+  "title": "Замок Алник",
+  "place": "Alnwick",
+  "country": "Англия",
+  "href": "/ru/alnwick-castle/",
+  "q": "alnwick castle alnwick england alnwick castle замок алник англия"
+ },
+ {
+  "title": "Озёрный край: Уиндермир и Грасмир",
+  "place": "Lake District",
+  "country": "Англия",
+  "href": "/ru/lake-district-grasmere-windermere/",
+  "q": "lake district: windermere and grasmere lake district england lake district: windermere and grasmere озёрный край: уиндермир и грасмир англия"
+ },
+ {
+  "title": "Ливерпуль: Королевский Альберт-док",
+  "place": "Liverpool",
+  "country": "Англия",
+  "href": "/ru/liverpool-royal-albert-dock/",
+  "q": "liverpool: royal albert dock liverpool england liverpool: royal albert dock ливерпуль: королевский альберт-док англия"
+ },
+ {
+  "title": "Стены и галереи Честера",
+  "place": "Chester",
+  "country": "Англия",
+  "href": "/ru/chester-walls-rows-walk/",
+  "q": "chester walls and rows chester england chester walls and rows стены и галереи честера англия"
  }
 ];

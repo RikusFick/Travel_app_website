@@ -5452,5 +5452,355 @@ window.EARWISE_ATTRACTIONS = [
   "country": "オーストラリア",
   "href": "/ja/alice-springs-telegraph-station/",
   "q": "alice springs telegraph station alice springs australia alice springs telegraph station アリススプリングス電信局 オーストラリア"
+ },
+ {
+  "title": "ロンドン塔",
+  "place": "London",
+  "country": "イングランド",
+  "href": "/ja/tower-of-london/",
+  "q": "tower of london london england tower of london ロンドン塔 イングランド"
+ },
+ {
+  "title": "ウェストミンスター寺院",
+  "place": "London",
+  "country": "イングランド",
+  "href": "/ja/westminster-abbey/",
+  "q": "westminster abbey london england westminster abbey ウェストミンスター寺院 イングランド"
+ },
+ {
+  "title": "大英博物館",
+  "place": "London",
+  "country": "イングランド",
+  "href": "/ja/british-museum/",
+  "q": "the british museum london england the british museum 大英博物館 イングランド"
+ },
+ {
+  "title": "セントポール大聖堂",
+  "place": "London",
+  "country": "イングランド",
+  "href": "/ja/st-pauls-cathedral/",
+  "q": "st paul's cathedral london england st paul's cathedral セントポール大聖堂 イングランド"
+ },
+ {
+  "title": "国会議事堂とビッグベン",
+  "place": "London",
+  "country": "イングランド",
+  "href": "/ja/houses-of-parliament-big-ben/",
+  "q": "the palace of westminster and big ben london england the palace of westminster and big ben 国会議事堂とビッグベン イングランド"
+ },
+ {
+  "title": "ナショナル・ギャラリーとトラファルガー広場",
+  "place": "London",
+  "country": "イングランド",
+  "href": "/ja/national-gallery-trafalgar-square/",
+  "q": "the national gallery and trafalgar square london england the national gallery and trafalgar square ナショナル・ギャラリーとトラファルガー広場 イングランド"
+ },
+ {
+  "title": "自然史博物館",
+  "place": "London",
+  "country": "イングランド",
+  "href": "/ja/natural-history-museum/",
+  "q": "the natural history museum london england the natural history museum 自然史博物館 イングランド"
+ },
+ {
+  "title": "タワーブリッジ",
+  "place": "London",
+  "country": "イングランド",
+  "href": "/ja/tower-bridge/",
+  "q": "tower bridge london england tower bridge タワーブリッジ イングランド"
+ },
+ {
+  "title": "バッキンガム宮殿とザ・マル",
+  "place": "London",
+  "country": "イングランド",
+  "href": "/ja/buckingham-palace/",
+  "q": "buckingham palace and the mall london england buckingham palace and the mall バッキンガム宮殿とザ・マル イングランド"
+ },
+ {
+  "title": "ハンプトン・コート宮殿",
+  "place": "Hampton Court",
+  "country": "イングランド",
+  "href": "/ja/hampton-court-palace/",
+  "q": "hampton court palace hampton court england hampton court palace ハンプトン・コート宮殿 イングランド"
+ },
+ {
+  "title": "海事都市グリニッジ",
+  "place": "Greenwich",
+  "country": "イングランド",
+  "href": "/ja/maritime-greenwich/",
+  "q": "maritime greenwich greenwich england maritime greenwich 海事都市グリニッジ イングランド"
+ },
+ {
+  "title": "キュー王立植物園",
+  "place": "Kew",
+  "country": "イングランド",
+  "href": "/ja/kew-gardens/",
+  "q": "royal botanic gardens, kew kew england royal botanic gardens, kew キュー王立植物園 イングランド"
+ },
+ {
+  "title": "ヴィクトリア・アンド・アルバート博物館",
+  "place": "London",
+  "country": "イングランド",
+  "href": "/ja/victoria-and-albert-museum/",
+  "q": "victoria and albert museum london england victoria and albert museum ヴィクトリア・アンド・アルバート博物館 イングランド"
+ },
+ {
+  "title": "チャーチル戦争博物館",
+  "place": "London",
+  "country": "イングランド",
+  "href": "/ja/churchill-war-rooms/",
+  "q": "churchill war rooms london england churchill war rooms チャーチル戦争博物館 イングランド"
+ },
+ {
+  "title": "ケンジントン宮殿",
+  "place": "London",
+  "country": "イングランド",
+  "href": "/ja/kensington-palace/",
+  "q": "kensington palace london england kensington palace ケンジントン宮殿 イングランド"
+ },
+ {
+  "title": "シェイクスピアズ・グローブ",
+  "place": "London",
+  "country": "イングランド",
+  "href": "/ja/shakespeares-globe/",
+  "q": "shakespeare's globe london england shakespeare's globe シェイクスピアズ・グローブ イングランド"
+ },
+ {
+  "title": "テート・モダン",
+  "place": "London",
+  "country": "イングランド",
+  "href": "/ja/tate-modern/",
+  "q": "tate modern london england tate modern テート・モダン イングランド"
+ },
+ {
+  "title": "カンタベリー大聖堂",
+  "place": "Canterbury",
+  "country": "イングランド",
+  "href": "/ja/canterbury-cathedral/",
+  "q": "canterbury cathedral canterbury england canterbury cathedral カンタベリー大聖堂 イングランド"
+ },
+ {
+  "title": "ドーバー城と白い崖",
+  "place": "Dover",
+  "country": "イングランド",
+  "href": "/ja/dover-castle-white-cliffs/",
+  "q": "dover castle and the white cliffs dover england dover castle and the white cliffs ドーバー城と白い崖 イングランド"
+ },
+ {
+  "title": "リーズ城",
+  "place": "Leeds Castle",
+  "country": "イングランド",
+  "href": "/ja/leeds-castle/",
+  "q": "leeds castle leeds castle england leeds castle リーズ城 イングランド"
+ },
+ {
+  "title": "ブライトンのロイヤル・パビリオン",
+  "place": "Brighton",
+  "country": "イングランド",
+  "href": "/ja/brighton-royal-pavilion/",
+  "q": "the royal pavilion, brighton brighton england the royal pavilion, brighton ブライトンのロイヤル・パビリオン イングランド"
+ },
+ {
+  "title": "ポーツマス歴史造船所",
+  "place": "Portsmouth",
+  "country": "イングランド",
+  "href": "/ja/portsmouth-hms-victory-dockyard/",
+  "q": "portsmouth historic dockyard portsmouth england portsmouth historic dockyard ポーツマス歴史造船所 イングランド"
+ },
+ {
+  "title": "ウィンザー城",
+  "place": "Windsor",
+  "country": "イングランド",
+  "href": "/ja/windsor-castle/",
+  "q": "windsor castle windsor england windsor castle ウィンザー城 イングランド"
+ },
+ {
+  "title": "ストーンヘンジ",
+  "place": "Stonehenge",
+  "country": "イングランド",
+  "href": "/ja/stonehenge/",
+  "q": "stonehenge stonehenge england stonehenge ストーンヘンジ イングランド"
+ },
+ {
+  "title": "バースのローマン・バス",
+  "place": "Bath",
+  "country": "イングランド",
+  "href": "/ja/roman-baths-bath/",
+  "q": "roman baths, bath bath england roman baths, bath バースのローマン・バス イングランド"
+ },
+ {
+  "title": "ソールズベリー大聖堂",
+  "place": "Salisbury",
+  "country": "イングランド",
+  "href": "/ja/salisbury-cathedral/",
+  "q": "salisbury cathedral salisbury england salisbury cathedral ソールズベリー大聖堂 イングランド"
+ },
+ {
+  "title": "エイヴベリー",
+  "place": "Avebury",
+  "country": "イングランド",
+  "href": "/ja/avebury/",
+  "q": "avebury avebury england avebury エイヴベリー イングランド"
+ },
+ {
+  "title": "ジュラシック・コースト：ラルワースとダードル・ドア",
+  "place": "Lulworth",
+  "country": "イングランド",
+  "href": "/ja/jurassic-coast-lulworth-durdle-door/",
+  "q": "jurassic coast: lulworth and durdle door lulworth england jurassic coast: lulworth and durdle door ジュラシック・コースト：ラルワースとダードル・ドア イングランド"
+ },
+ {
+  "title": "セント・マイケルズ・マウント",
+  "place": "St Michael's Mount",
+  "country": "イングランド",
+  "href": "/ja/st-michaels-mount/",
+  "q": "st michael's mount st michael's mount england st michael's mount セント・マイケルズ・マウント イングランド"
+ },
+ {
+  "title": "エデン・プロジェクト",
+  "place": "The Eden Project",
+  "country": "イングランド",
+  "href": "/ja/eden-project/",
+  "q": "the eden project the eden project england the eden project エデン・プロジェクト イングランド"
+ },
+ {
+  "title": "ティンタジェル城",
+  "place": "Tintagel",
+  "country": "イングランド",
+  "href": "/ja/tintagel-castle/",
+  "q": "tintagel castle tintagel england tintagel castle ティンタジェル城 イングランド"
+ },
+ {
+  "title": "ブルネルの蒸気船グレート・ブリテン号",
+  "place": "Bristol",
+  "country": "イングランド",
+  "href": "/ja/ss-great-britain/",
+  "q": "brunel's ss great britain bristol england brunel's ss great britain ブルネルの蒸気船グレート・ブリテン号 イングランド"
+ },
+ {
+  "title": "オックスフォード：図書館、劇場、トム・タワー",
+  "place": "Oxford",
+  "country": "イングランド",
+  "href": "/ja/oxford-colleges-walk/",
+  "q": "oxford: libraries, theatre and tom tower oxford england oxford: libraries, theatre and tom tower オックスフォード：図書館、劇場、トム・タワー イングランド"
+ },
+ {
+  "title": "ケンブリッジ：キングス・カレッジとバックス",
+  "place": "Cambridge",
+  "country": "イングランド",
+  "href": "/ja/cambridge-kings-college-walk/",
+  "q": "cambridge: king's college and the backs cambridge england cambridge: king's college and the backs ケンブリッジ：キングス・カレッジとバックス イングランド"
+ },
+ {
+  "title": "ブレナム宮殿",
+  "place": "Blenheim Palace",
+  "country": "イングランド",
+  "href": "/ja/blenheim-palace/",
+  "q": "blenheim palace blenheim palace england blenheim palace ブレナム宮殿 イングランド"
+ },
+ {
+  "title": "シェイクスピアのストラトフォード・アポン・エイヴォン",
+  "place": "Stratford-upon-Avon",
+  "country": "イングランド",
+  "href": "/ja/stratford-shakespeares-birthplace/",
+  "q": "shakespeare's stratford-upon-avon stratford-upon-avon england shakespeare's stratford-upon-avon シェイクスピアのストラトフォード・アポン・エイヴォン イングランド"
+ },
+ {
+  "title": "ウォリック城",
+  "place": "Warwick",
+  "country": "イングランド",
+  "href": "/ja/warwick-castle/",
+  "q": "warwick castle warwick england warwick castle ウォリック城 イングランド"
+ },
+ {
+  "title": "チャッツワース・ハウス",
+  "place": "Chatsworth House",
+  "country": "イングランド",
+  "href": "/ja/chatsworth-house/",
+  "q": "chatsworth house chatsworth house england chatsworth house チャッツワース・ハウス イングランド"
+ },
+ {
+  "title": "アイアンブリッジ渓谷",
+  "place": "Ironbridge",
+  "country": "イングランド",
+  "href": "/ja/ironbridge-gorge/",
+  "q": "ironbridge gorge ironbridge england ironbridge gorge アイアンブリッジ渓谷 イングランド"
+ },
+ {
+  "title": "ヨーク・ミンスター",
+  "place": "York",
+  "country": "イングランド",
+  "href": "/ja/york-minster/",
+  "q": "york minster york england york minster ヨーク・ミンスター イングランド"
+ },
+ {
+  "title": "ヨークの城壁とシャンブルズ",
+  "place": "York",
+  "country": "イングランド",
+  "href": "/ja/york-walls-shambles-walk/",
+  "q": "york walls and the shambles york england york walls and the shambles ヨークの城壁とシャンブルズ イングランド"
+ },
+ {
+  "title": "ファウンテンズ修道院とスタッドリー・ロイヤル",
+  "place": "Studley Royal",
+  "country": "イングランド",
+  "href": "/ja/fountains-abbey-studley-royal/",
+  "q": "fountains abbey and studley royal studley royal england fountains abbey and studley royal ファウンテンズ修道院とスタッドリー・ロイヤル イングランド"
+ },
+ {
+  "title": "ウィットビー修道院",
+  "place": "Whitby",
+  "country": "イングランド",
+  "href": "/ja/whitby-abbey/",
+  "q": "whitby abbey whitby england whitby abbey ウィットビー修道院 イングランド"
+ },
+ {
+  "title": "ダラム大聖堂とダラム城",
+  "place": "Durham",
+  "country": "イングランド",
+  "href": "/ja/durham-cathedral-castle/",
+  "q": "durham cathedral and castle durham england durham cathedral and castle ダラム大聖堂とダラム城 イングランド"
+ },
+ {
+  "title": "ハウステッズのハドリアヌスの長城",
+  "place": "Housesteads",
+  "country": "イングランド",
+  "href": "/ja/hadrians-wall-housesteads/",
+  "q": "hadrian's wall at housesteads housesteads england hadrian's wall at housesteads ハウステッズのハドリアヌスの長城 イングランド"
+ },
+ {
+  "title": "リンディスファーン、ホーリーアイランド",
+  "place": "Lindisfarne",
+  "country": "イングランド",
+  "href": "/ja/lindisfarne-holy-island/",
+  "q": "lindisfarne, holy island lindisfarne england lindisfarne, holy island リンディスファーン、ホーリーアイランド イングランド"
+ },
+ {
+  "title": "アルニック城",
+  "place": "Alnwick",
+  "country": "イングランド",
+  "href": "/ja/alnwick-castle/",
+  "q": "alnwick castle alnwick england alnwick castle アルニック城 イングランド"
+ },
+ {
+  "title": "湖水地方：ウィンダミアとグラスミア",
+  "place": "Lake District",
+  "country": "イングランド",
+  "href": "/ja/lake-district-grasmere-windermere/",
+  "q": "lake district: windermere and grasmere lake district england lake district: windermere and grasmere 湖水地方：ウィンダミアとグラスミア イングランド"
+ },
+ {
+  "title": "リヴァプール：ロイヤル・アルバート・ドック",
+  "place": "Liverpool",
+  "country": "イングランド",
+  "href": "/ja/liverpool-royal-albert-dock/",
+  "q": "liverpool: royal albert dock liverpool england liverpool: royal albert dock リヴァプール：ロイヤル・アルバート・ドック イングランド"
+ },
+ {
+  "title": "チェスターの城壁とロウズ",
+  "place": "Chester",
+  "country": "イングランド",
+  "href": "/ja/chester-walls-rows-walk/",
+  "q": "chester walls and rows chester england chester walls and rows チェスターの城壁とロウズ イングランド"
  }
 ];

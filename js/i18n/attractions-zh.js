@@ -5452,5 +5452,355 @@ window.EARWISE_ATTRACTIONS = [
   "country": "澳大利亚",
   "href": "/zh/alice-springs-telegraph-station/",
   "q": "alice springs telegraph station alice springs australia alice springs telegraph station 爱丽斯泉电报站 澳大利亚"
+ },
+ {
+  "title": "伦敦塔",
+  "place": "London",
+  "country": "英格兰",
+  "href": "/zh/tower-of-london/",
+  "q": "tower of london london england tower of london 伦敦塔 英格兰"
+ },
+ {
+  "title": "威斯敏斯特教堂",
+  "place": "London",
+  "country": "英格兰",
+  "href": "/zh/westminster-abbey/",
+  "q": "westminster abbey london england westminster abbey 威斯敏斯特教堂 英格兰"
+ },
+ {
+  "title": "大英博物馆",
+  "place": "London",
+  "country": "英格兰",
+  "href": "/zh/british-museum/",
+  "q": "the british museum london england the british museum 大英博物馆 英格兰"
+ },
+ {
+  "title": "圣保罗大教堂",
+  "place": "London",
+  "country": "英格兰",
+  "href": "/zh/st-pauls-cathedral/",
+  "q": "st paul's cathedral london england st paul's cathedral 圣保罗大教堂 英格兰"
+ },
+ {
+  "title": "议会大厦与大本钟",
+  "place": "London",
+  "country": "英格兰",
+  "href": "/zh/houses-of-parliament-big-ben/",
+  "q": "the palace of westminster and big ben london england the palace of westminster and big ben 议会大厦与大本钟 英格兰"
+ },
+ {
+  "title": "国家美术馆与特拉法加广场",
+  "place": "London",
+  "country": "英格兰",
+  "href": "/zh/national-gallery-trafalgar-square/",
+  "q": "the national gallery and trafalgar square london england the national gallery and trafalgar square 国家美术馆与特拉法加广场 英格兰"
+ },
+ {
+  "title": "自然历史博物馆",
+  "place": "London",
+  "country": "英格兰",
+  "href": "/zh/natural-history-museum/",
+  "q": "the natural history museum london england the natural history museum 自然历史博物馆 英格兰"
+ },
+ {
+  "title": "塔桥",
+  "place": "London",
+  "country": "英格兰",
+  "href": "/zh/tower-bridge/",
+  "q": "tower bridge london england tower bridge 塔桥 英格兰"
+ },
+ {
+  "title": "白金汉宫与林荫大道",
+  "place": "London",
+  "country": "英格兰",
+  "href": "/zh/buckingham-palace/",
+  "q": "buckingham palace and the mall london england buckingham palace and the mall 白金汉宫与林荫大道 英格兰"
+ },
+ {
+  "title": "汉普顿宫",
+  "place": "Hampton Court",
+  "country": "英格兰",
+  "href": "/zh/hampton-court-palace/",
+  "q": "hampton court palace hampton court england hampton court palace 汉普顿宫 英格兰"
+ },
+ {
+  "title": "海事格林尼治",
+  "place": "Greenwich",
+  "country": "英格兰",
+  "href": "/zh/maritime-greenwich/",
+  "q": "maritime greenwich greenwich england maritime greenwich 海事格林尼治 英格兰"
+ },
+ {
+  "title": "邱园皇家植物园",
+  "place": "Kew",
+  "country": "英格兰",
+  "href": "/zh/kew-gardens/",
+  "q": "royal botanic gardens, kew kew england royal botanic gardens, kew 邱园皇家植物园 英格兰"
+ },
+ {
+  "title": "维多利亚和阿尔伯特博物馆",
+  "place": "London",
+  "country": "英格兰",
+  "href": "/zh/victoria-and-albert-museum/",
+  "q": "victoria and albert museum london england victoria and albert museum 维多利亚和阿尔伯特博物馆 英格兰"
+ },
+ {
+  "title": "丘吉尔战时内阁办公室",
+  "place": "London",
+  "country": "英格兰",
+  "href": "/zh/churchill-war-rooms/",
+  "q": "churchill war rooms london england churchill war rooms 丘吉尔战时内阁办公室 英格兰"
+ },
+ {
+  "title": "肯辛顿宫",
+  "place": "London",
+  "country": "英格兰",
+  "href": "/zh/kensington-palace/",
+  "q": "kensington palace london england kensington palace 肯辛顿宫 英格兰"
+ },
+ {
+  "title": "莎士比亚环球剧场",
+  "place": "London",
+  "country": "英格兰",
+  "href": "/zh/shakespeares-globe/",
+  "q": "shakespeare's globe london england shakespeare's globe 莎士比亚环球剧场 英格兰"
+ },
+ {
+  "title": "泰特现代美术馆",
+  "place": "London",
+  "country": "英格兰",
+  "href": "/zh/tate-modern/",
+  "q": "tate modern london england tate modern 泰特现代美术馆 英格兰"
+ },
+ {
+  "title": "坎特伯雷大教堂",
+  "place": "Canterbury",
+  "country": "英格兰",
+  "href": "/zh/canterbury-cathedral/",
+  "q": "canterbury cathedral canterbury england canterbury cathedral 坎特伯雷大教堂 英格兰"
+ },
+ {
+  "title": "多佛城堡与白崖",
+  "place": "Dover",
+  "country": "英格兰",
+  "href": "/zh/dover-castle-white-cliffs/",
+  "q": "dover castle and the white cliffs dover england dover castle and the white cliffs 多佛城堡与白崖 英格兰"
+ },
+ {
+  "title": "利兹城堡",
+  "place": "Leeds Castle",
+  "country": "英格兰",
+  "href": "/zh/leeds-castle/",
+  "q": "leeds castle leeds castle england leeds castle 利兹城堡 英格兰"
+ },
+ {
+  "title": "布赖顿皇家行宫",
+  "place": "Brighton",
+  "country": "英格兰",
+  "href": "/zh/brighton-royal-pavilion/",
+  "q": "the royal pavilion, brighton brighton england the royal pavilion, brighton 布赖顿皇家行宫 英格兰"
+ },
+ {
+  "title": "朴次茅斯历史船坞",
+  "place": "Portsmouth",
+  "country": "英格兰",
+  "href": "/zh/portsmouth-hms-victory-dockyard/",
+  "q": "portsmouth historic dockyard portsmouth england portsmouth historic dockyard 朴次茅斯历史船坞 英格兰"
+ },
+ {
+  "title": "温莎城堡",
+  "place": "Windsor",
+  "country": "英格兰",
+  "href": "/zh/windsor-castle/",
+  "q": "windsor castle windsor england windsor castle 温莎城堡 英格兰"
+ },
+ {
+  "title": "巨石阵",
+  "place": "Stonehenge",
+  "country": "英格兰",
+  "href": "/zh/stonehenge/",
+  "q": "stonehenge stonehenge england stonehenge 巨石阵 英格兰"
+ },
+ {
+  "title": "巴斯罗马浴场",
+  "place": "Bath",
+  "country": "英格兰",
+  "href": "/zh/roman-baths-bath/",
+  "q": "roman baths, bath bath england roman baths, bath 巴斯罗马浴场 英格兰"
+ },
+ {
+  "title": "索尔兹伯里大教堂",
+  "place": "Salisbury",
+  "country": "英格兰",
+  "href": "/zh/salisbury-cathedral/",
+  "q": "salisbury cathedral salisbury england salisbury cathedral 索尔兹伯里大教堂 英格兰"
+ },
+ {
+  "title": "埃夫伯里",
+  "place": "Avebury",
+  "country": "英格兰",
+  "href": "/zh/avebury/",
+  "q": "avebury avebury england avebury 埃夫伯里 英格兰"
+ },
+ {
+  "title": "侏罗纪海岸：拉尔沃思与杜德尔门",
+  "place": "Lulworth",
+  "country": "英格兰",
+  "href": "/zh/jurassic-coast-lulworth-durdle-door/",
+  "q": "jurassic coast: lulworth and durdle door lulworth england jurassic coast: lulworth and durdle door 侏罗纪海岸：拉尔沃思与杜德尔门 英格兰"
+ },
+ {
+  "title": "圣迈克尔山",
+  "place": "St Michael's Mount",
+  "country": "英格兰",
+  "href": "/zh/st-michaels-mount/",
+  "q": "st michael's mount st michael's mount england st michael's mount 圣迈克尔山 英格兰"
+ },
+ {
+  "title": "伊甸园项目",
+  "place": "The Eden Project",
+  "country": "英格兰",
+  "href": "/zh/eden-project/",
+  "q": "the eden project the eden project england the eden project 伊甸园项目 英格兰"
+ },
+ {
+  "title": "廷塔杰尔城堡",
+  "place": "Tintagel",
+  "country": "英格兰",
+  "href": "/zh/tintagel-castle/",
+  "q": "tintagel castle tintagel england tintagel castle 廷塔杰尔城堡 英格兰"
+ },
+ {
+  "title": "布鲁内尔的大不列颠号蒸汽船",
+  "place": "Bristol",
+  "country": "英格兰",
+  "href": "/zh/ss-great-britain/",
+  "q": "brunel's ss great britain bristol england brunel's ss great britain 布鲁内尔的大不列颠号蒸汽船 英格兰"
+ },
+ {
+  "title": "牛津：图书馆、剧场和汤姆塔",
+  "place": "Oxford",
+  "country": "英格兰",
+  "href": "/zh/oxford-colleges-walk/",
+  "q": "oxford: libraries, theatre and tom tower oxford england oxford: libraries, theatre and tom tower 牛津：图书馆、剧场和汤姆塔 英格兰"
+ },
+ {
+  "title": "剑桥：国王学院与后园",
+  "place": "Cambridge",
+  "country": "英格兰",
+  "href": "/zh/cambridge-kings-college-walk/",
+  "q": "cambridge: king's college and the backs cambridge england cambridge: king's college and the backs 剑桥：国王学院与后园 英格兰"
+ },
+ {
+  "title": "布伦海姆宫",
+  "place": "Blenheim Palace",
+  "country": "英格兰",
+  "href": "/zh/blenheim-palace/",
+  "q": "blenheim palace blenheim palace england blenheim palace 布伦海姆宫 英格兰"
+ },
+ {
+  "title": "莎士比亚的埃文河畔斯特拉特福",
+  "place": "Stratford-upon-Avon",
+  "country": "英格兰",
+  "href": "/zh/stratford-shakespeares-birthplace/",
+  "q": "shakespeare's stratford-upon-avon stratford-upon-avon england shakespeare's stratford-upon-avon 莎士比亚的埃文河畔斯特拉特福 英格兰"
+ },
+ {
+  "title": "沃里克城堡",
+  "place": "Warwick",
+  "country": "英格兰",
+  "href": "/zh/warwick-castle/",
+  "q": "warwick castle warwick england warwick castle 沃里克城堡 英格兰"
+ },
+ {
+  "title": "查茨沃斯庄园",
+  "place": "Chatsworth House",
+  "country": "英格兰",
+  "href": "/zh/chatsworth-house/",
+  "q": "chatsworth house chatsworth house england chatsworth house 查茨沃斯庄园 英格兰"
+ },
+ {
+  "title": "铁桥峡谷",
+  "place": "Ironbridge",
+  "country": "英格兰",
+  "href": "/zh/ironbridge-gorge/",
+  "q": "ironbridge gorge ironbridge england ironbridge gorge 铁桥峡谷 英格兰"
+ },
+ {
+  "title": "约克大教堂",
+  "place": "York",
+  "country": "英格兰",
+  "href": "/zh/york-minster/",
+  "q": "york minster york england york minster 约克大教堂 英格兰"
+ },
+ {
+  "title": "约克城墙与肉铺街",
+  "place": "York",
+  "country": "英格兰",
+  "href": "/zh/york-walls-shambles-walk/",
+  "q": "york walls and the shambles york england york walls and the shambles 约克城墙与肉铺街 英格兰"
+ },
+ {
+  "title": "喷泉修道院与斯塔德利皇家园林",
+  "place": "Studley Royal",
+  "country": "英格兰",
+  "href": "/zh/fountains-abbey-studley-royal/",
+  "q": "fountains abbey and studley royal studley royal england fountains abbey and studley royal 喷泉修道院与斯塔德利皇家园林 英格兰"
+ },
+ {
+  "title": "惠特比修道院",
+  "place": "Whitby",
+  "country": "英格兰",
+  "href": "/zh/whitby-abbey/",
+  "q": "whitby abbey whitby england whitby abbey 惠特比修道院 英格兰"
+ },
+ {
+  "title": "达勒姆大教堂与城堡",
+  "place": "Durham",
+  "country": "英格兰",
+  "href": "/zh/durham-cathedral-castle/",
+  "q": "durham cathedral and castle durham england durham cathedral and castle 达勒姆大教堂与城堡 英格兰"
+ },
+ {
+  "title": "豪斯特兹的哈德良长城",
+  "place": "Housesteads",
+  "country": "英格兰",
+  "href": "/zh/hadrians-wall-housesteads/",
+  "q": "hadrian's wall at housesteads housesteads england hadrian's wall at housesteads 豪斯特兹的哈德良长城 英格兰"
+ },
+ {
+  "title": "林迪斯法恩，圣岛",
+  "place": "Lindisfarne",
+  "country": "英格兰",
+  "href": "/zh/lindisfarne-holy-island/",
+  "q": "lindisfarne, holy island lindisfarne england lindisfarne, holy island 林迪斯法恩，圣岛 英格兰"
+ },
+ {
+  "title": "阿尼克城堡",
+  "place": "Alnwick",
+  "country": "英格兰",
+  "href": "/zh/alnwick-castle/",
+  "q": "alnwick castle alnwick england alnwick castle 阿尼克城堡 英格兰"
+ },
+ {
+  "title": "湖区：温德米尔与格拉斯米尔",
+  "place": "Lake District",
+  "country": "英格兰",
+  "href": "/zh/lake-district-grasmere-windermere/",
+  "q": "lake district: windermere and grasmere lake district england lake district: windermere and grasmere 湖区：温德米尔与格拉斯米尔 英格兰"
+ },
+ {
+  "title": "利物浦：皇家阿尔伯特码头",
+  "place": "Liverpool",
+  "country": "英格兰",
+  "href": "/zh/liverpool-royal-albert-dock/",
+  "q": "liverpool: royal albert dock liverpool england liverpool: royal albert dock 利物浦：皇家阿尔伯特码头 英格兰"
+ },
+ {
+  "title": "切斯特城墙与骑楼",
+  "place": "Chester",
+  "country": "英格兰",
+  "href": "/zh/chester-walls-rows-walk/",
+  "q": "chester walls and rows chester england chester walls and rows 切斯特城墙与骑楼 英格兰"
  }
 ];

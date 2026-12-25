@@ -1114,6 +1114,35 @@
   "tagline": "A estação repetidora que ligou a Austrália ao mundo",
   "title": "Estação Telegráfica de Alice Springs"
  },
+ "alnwick-castle": {
+  "stops": {
+   "1": {
+    "line": "Alnwick guarda uma antiga travessia do rio Aln, onde o barão normando Ivo de Vesci, de Vassy na Normandia, ergueu a primeira fortaleza por volta de 1096.",
+    "paragraphs": [
+     "Alnwick guarda uma antiga travessia do rio Aln, onde o barão normando Ivo de Vesci, de Vassy na Normandia, ergueu a primeira fortaleza por volta de 1096. Antes dos Percy, John de Vesci herdou a baronia de Alnwick e vastas terras em Northumberland e Yorkshire em 1253, após a morte do pai na Gasconha. No início do século catorze os Percy compraram Alnwick, que desde então pertence à família. No coração do amplo pátio fica o núcleo medieval, ligado às alas externas por construções de passagem, numa planta moldada por novecentos anos de defesa de fronteira e vida ducal. Henry de Percy e seu filho fizeram dele uma fortaleza de fronteira com torres e muralha. Os Percy faziam reis no norte: Henry Percy, primeiro conde de Northumberland, se levantou contra Ricardo Segundo e ajudou a destroná-lo; depois, com seu filho Harry Hotspur, voltou-se contra Henrique Quarto, que venceu Hotspur na batalha de Shrewsbury. Uma torre pequena no leste do castelo ainda tem seu nome: Cadeira de Hotspur."
+    ],
+    "title": "Hotspur e os Percy"
+   },
+   "2": {
+    "line": "A fronteira escocesa fica a apenas 30 quilômetros.",
+    "title": "Uma fortaleza de fronteira"
+   },
+   "3": {
+    "line": "Milhares de prisioneiros capturados em Dunbar em 1650 ficaram presos aqui.",
+    "title": "De fortaleza a palácio"
+   },
+   "4": {
+    "line": "Em mais de sessenta anos de cinema, estes muros normandos e vitorianos apareceram como cortes reais e castelos.",
+    "title": "Nas telas e em casa"
+   },
+   "5": {
+    "line": "O primeiro jardim foi traçado em 1750.",
+    "title": "O Jardim de Alnwick"
+   }
+  },
+  "tagline": "A fortaleza de fronteira dos Percy, nove séculos depois",
+  "title": "Castelo de Alnwick"
+ },
  "am-anavilhanas": {
   "stops": {
    "1": {
@@ -2384,6 +2413,34 @@
    }
   },
   "tagline": "Vila de oleiros nas margens do Rio Vermelho"
+ },
+ "avebury": {
+  "stops": {
+   "1": {
+    "line": "Avebury é um recinto neolítico com três círculos de pedras e uma aldeia no meio.",
+    "paragraphs": [
+     "Avebury é um recinto neolítico com três círculos de pedras e uma aldeia no meio. Antes do século dezoito, a avenida de Shap, no norte, era o único monumento pré-histórico comparável conhecido, e os primeiros antiquários britânicos vieram direto para cá.",
+     "Construções e reformas continuaram por séculos, de cerca de 2850 a 2200 antes de Cristo. O recinto é um grande talude com um fosso por dentro e mais de um quilômetro de perímetro. Perto estão monumentos mais antigos: Silbury Hill, Windmill Hill e o túmulo alongado de West Kennet. Duas avenidas de pedras eretas levavam a outros locais cerimoniais, as avenidas de West Kennet e Beckhampton. Os monumentos foram enfim abandonados por volta de 1800 antes de Cristo. Em 1986, Avebury e Stonehenge foram inscritos juntos como Patrimônio Mundial.",
+     "No início do Neolítico, carvalhais densos cobriam Avebury e as colinas próximas; nos séculos seguintes, recuaram, dando lugar a campos abertos. Os arqueólogos Mark Gillings e Joshua Pollard sugerem que o significado cerimonial talvez venha do fim do Mesolítico: apontam um buraco perto da entrada sul que abrigou um grande poste de madeira. O pré-historiador Mike Parker Pearson observou que as pedras foram erguidas na mesma época que a vizinha Silbury Hill e as obras monumentais de Stonehenge e Durrington Walls.",
+     "Caçadores-coletores do Mesolítico tardio frequentavam Avebury: uma concentração de sílex trabalhado a 300 metros a oeste sugere um acampamento de talhe usado durante várias semanas. Construir nessa escala dependia de uma economia agrícola sedentária estabelecida entre 4000 e 3500 antes de Cristo; séculos depois, de 3500 a 3300 antes de Cristo, as comunidades passaram dos túmulos com câmaras aos grandes círculos de madeira e pedra.",
+     "O contorno é um pouco irregular e mede 347,4 metros de diâmetro. Como o pólen se conserva mal nos solos calcários, os melhores indícios do ambiente antigo vêm de conchas fossilizadas de caracóis, pois espécies diferentes vivem em ambientes diferentes. O arqueólogo Aubrey Burl defendia que o conjunto não foi planejado como um todo, mas cresceu com projetos de épocas diversas; a crista do talude é desigual. Caroline Malone sugeriu que equipes independentes cavaram trechos vizinhos, enquanto arqueólogos posteriores viram a irregularidade como característica neolítica original."
+    ],
+    "title": "O grande recinto"
+   },
+   "2": {
+    "line": "Nenhum círculo de pedras do mundo é maior que este.",
+    "title": "O círculo externo"
+   },
+   "3": {
+    "line": "No começo da Idade Média, uma aldeia começou a crescer ao redor do recinto e avançou para dentro dele.",
+    "title": "Uma aldeia no círculo"
+   },
+   "4": {
+    "line": "Nos séculos dezessete e dezoito, os antiquários John Aubrey e depois William Stukeley registraram boa parte do sítio.",
+    "title": "A Avebury de Keiller"
+   }
+  },
+  "tagline": "O maior círculo de pedras do mundo, com uma aldeia dentro"
  },
  "avenue-of-sphinxes": {
   "stops": {
@@ -3735,6 +3792,38 @@
   "tagline": "A torre de sutras de Xuanzang na Chang'an dos Tang",
   "title": "Grande Pagode do Ganso Selvagem e Templo Daci'en"
  },
+ "blenheim-palace": {
+  "stops": {
+   "1": {
+    "line": "O palácio foi a recompensa do país ao militar John Churchill, feito duque de Marlborough, por derrotar os exércitos francês e bávaro em 1704.",
+    "paragraphs": [
+     "O palácio foi a recompensa do país ao militar John Churchill, feito duque de Marlborough, por derrotar os exércitos francês e bávaro em 1704. A rainha Ana deu a ele o domínio real de Woodstock para construir. No inverno de 1704 para 1705, o duque contratou sir John Vanbrugh. A pedra fundamental foi lançada em 18 de junho de 1705. Nicholas Hawksmoor resolveu muitos detalhes naqueles anos. A pedra do parque não era boa para construir, então veio de Burford e Taynton. No verão de 1706, 136 carroceiros estavam nas estradas. Uma fonte data a obra de 1705 a 1722; outra, até 1724. Logo após a pedra fundamental, já chegavam curiosos. Em agosto de 1705, Vanbrugh calculava cerca de 1500 operários no local. Mais de 20 pedreiras abasteceram a obra, as mais distantes em Portland, Plymouth e Ross-on-Wye. Materiais e estátuas subiam o Tamisa de barcaça desde Londres com frequência.",
+     "A casa era chamada de Blenheim Castle. A batalha que ela celebra foi em 13 de agosto de 1704, perto da aldeia de Blenheim, na Baviera. Marlborough combateu ao lado do príncipe Eugênio de Saboia contra as forças francesas e bávaras do marechal Tallard, feito prisioneiro. O coronel Daniel Parke levou a notícia da vitória a Londres. Cavalgou oito dias para entregar a Sarah Churchill um bilhete no verso da conta de uma hospedaria. Além da propriedade, a rainha Ana concedeu 240 000 libras para a obra. John Churchill vinha da pequena nobreza rural de Devon. Casou com Sarah Jennings em 1678 e conquistou o ducado em 1702 por seu comando militar. A duquesa esperava contratar sir Christopher Wren, mas o duque escolheu sir John Vanbrugh, dramaturgo que virou arquiteto, após encontrá-lo por acaso no teatro. A ele se devem os imponentes mirantes de pedra que recortam o céu.",
+     "Em 1892, o ducado estava quase falido. O nono duque herdou a propriedade e conseguiu os fundos que salvaram Blenheim e o patrimônio da família.",
+     "A ascensão de John Churchill ganhou impulso em novembro de 1688, quando Guilherme de Orange desembarcou na Inglaterra e Churchill seguiu a cavalo com cerca de 400 oficiais e soldados para se juntar a ele em Axminster. O primeiro duque era soldado, não homem rico. A maior parte de sua fortuna foi para concluir estas paredes, deixando os Marlborough modestos para uma família ducal.",
+     "O nono duque conseguiu o resgate ao se casar com a herdeira americana Consuelo Vanderbilt após duras negociações com seus pais divorciados, Alva e William Kissam Vanderbilt. Assinou o acordo financeiro na sacristia da St Thomas Church, em Nova York, logo após os votos de casamento."
+    ],
+    "title": "O grande pátio"
+   },
+   "2": {
+    "line": "A construção foi difícil.",
+    "title": "O Grande Salão"
+   },
+   "3": {
+    "line": "Achille Duchêne projetou estes terraços entre 1925 e 1930, depois de fazer o jardim italiano por volta de 1910.",
+    "title": "Os terraços de água e o templo de Diana"
+   },
+   "4": {
+    "line": "A Grande Ponte de Vanbrugh foi construída de 1706 a 1712.",
+    "title": "A Grande Ponte e o lago"
+   },
+   "5": {
+    "line": "A coluna subiu entre 1727 e 1730, com projeto de lorde Herbert, que virou conde de Pembroke.",
+    "title": "A coluna da Vitória"
+   }
+  },
+  "tagline": "Presente do país, palácio de duquesa, berço de Churchill"
+ },
  "blue-mosque": {
   "stops": {
    "1": {
@@ -4256,6 +4345,31 @@
   "tagline": "A ponte de Kanchanaburi e o custo humano da ferrovia",
   "title": "A ponte sobre o rio Kwai e a Ferrovia da Morte"
  },
+ "brighton-royal-pavilion": {
+  "stops": {
+   "1": {
+    "line": "A partir da década de 1750, Brighton deixou de ser uma pequena vila pesqueira e virou balneário: os escritos de Richard Russell sobre os benefícios para a saúde popularizaram os banhos de mar, e o gosto do duque de Cumberland pela boa mesa e pelo lazer na costa atraiu a elite londrina.",
+    "paragraphs": [
+     "A partir da década de 1750, Brighton deixou de ser uma pequena vila pesqueira e virou balneário: os escritos de Richard Russell sobre os benefícios para a saúde popularizaram os banhos de mar, e o gosto do duque de Cumberland pela boa mesa e pelo lazer na costa atraiu a elite londrina. Em 1783, o sobrinho dele, o príncipe de Gales de vinte e um anos e futuro Jorge Quarto, veio na esperança de que o mar aliviasse sua gota. Longe da corte de Londres, ele podia se encontrar em particular com a companheira, Maria Fitzherbert. Alugou uma casa rural e, em 1787, contratou Henry Holland, arquiteto de Carlton House, para transformá-la numa vila clássica em torno de uma rotunda, o Pavilhão Marinho. Tombado com o terreno em grau um, o palácio cresceu em três etapas até 1822; a partir de 1815, John Nash o reconstruiu e ampliou, coroando-o com as cúpulas em cebola e os minaretes da Índia mogol que você vê hoje. Logo após o portão ornamental norte, uma estátua de Jorge Quarto olha para os gramados, restaurados com métodos orgânicos conforme o plantio original de Nash; é tido como o único jardim da Regência britânica restaurado por inteiro. Classificado como parque histórico de grau dois, recebe artistas de rua todo verão, embora a Historic England o tenha posto no registro de risco em outubro de 2017 por poluição visual e cercas."
+    ],
+    "title": "A fachada leste"
+   },
+   "2": {
+    "line": "Frederick Crace dirigiu uma decoração que juntava modas indiana e chinesa; até a Grande Cozinha tem palmeiras de ferro fundido.",
+    "title": "Dentro do palácio"
+   },
+   "3": {
+    "line": "Entre 1803 e 1808, o príncipe acrescentou esta escola de equitação e estábulos em estilo indiano, desenhados por William Porden para 44 cavalos em círculo, inspirados na Halle au Blé de Paris, com alojamento dos cavalariços na galeria.",
+    "title": "Os estábulos reais"
+   },
+   "4": {
+    "line": "Na Primeira Guerra Mundial o Pavilhão virou hospital militar.",
+    "title": "O hospital de guerra"
+   }
+  },
+  "tagline": "Um palácio à beira-mar no estilo da Índia mogol",
+  "title": "O Pavilhão Real de Brighton"
+ },
  "brijuni": {
   "stops": {
    "1": {
@@ -4326,6 +4440,74 @@
   },
   "tagline": "Uma prefeitura de arenito, sua praça e sua cúpula",
   "title": "Prefeitura de Brisbane"
+ },
+ "british-museum": {
+  "stops": {
+   "1": {
+    "line": "Bem-vindo ao Museu Britânico.",
+    "paragraphs": [
+     "Bem-vindo ao Museu Britânico. Ele nasceu em 1753, quando uma lei do Parlamento criou um museu para a nação. Abriu seis anos depois a «todas as pessoas estudiosas e curiosas», como diziam na época. Na prática, era preciso pedir autorização com antecedência. Por isso, a maioria dos primeiros visitantes tinha bons contatos.",
+     "Tudo começou com a coleção de um homem. Sir Hans Sloane, médico que também dirigia a Royal Society, reuniu mais de 80.000 objetos, 32.000 moedas e medalhas, e mais de 40.000 livros e manuscritos para sua biblioteca. Parte dos recursos para comprar boa parte do acervo veio do trabalho de pessoas escravizadas nas plantações de açúcar da Jamaica. O Parlamento comprou a coleção, uniu-a a três grandes bibliotecas, Cotton, Harley e Royal, e deu à nova instituição o nome de Museu Britânico.",
+     "No início, ele ocupou a Montagu House, uma mansão do século dezessete que ficava aqui. Logo não coube mais nela. A partir de 1823, a mansão foi demolida para dar lugar ao edifício em estilo neogrego à sua frente, projetado por Sir Robert Smirke. A primeira ala abrigou a biblioteca do rei Jorge Terceiro. O prédio foi concluído com estas colunas em 1852. No triângulo acima, as esculturas de Richard Westmacott mostram o progresso da civilização, como entendiam os vitorianos. Hoje o acervo tem cerca de oito milhões de objetos, que abrangem dois milhões de anos da história humana. Alguns foram levados ou comprados em terras então sob domínio colonial britânico."
+    ],
+    "title": "O pórtico e a fundação do museu"
+   },
+   "2": {
+    "line": "Smirke planejou este pátio como jardim, mas nunca chegou a ser um.",
+    "title": "O Grande Pátio e a Sala de Leitura"
+   },
+   "3": {
+    "line": "Esta placa escura é a Pedra de Roseta, fragmento de uma pedra maior chamada estela.",
+    "title": "A Pedra de Roseta"
+   },
+   "4": {
+    "line": "Estas esculturas em mármore decoravam o Partenon, templo de Atena na Acrópole de Atenas.",
+    "title": "As esculturas do Partenon"
+   },
+   "5": {
+    "line": "Estas obras de latão e bronze são do reino do Benin, na atual Nigéria.",
+    "title": "Os bronzes do Benin"
+   },
+   "6": {
+    "line": "Em 1939, Edith Pretty, proprietária de terras em Suffolk, pediu ao arqueólogo Basil Brown que escavasse o maior túmulo em sua propriedade em Sutton Hoo.",
+    "title": "O sepultamento em navio de Sutton Hoo"
+   },
+   "7": {
+    "line": "Dois touros gigantes, com asas e cabeças humanas, estão de guarda aqui.",
+    "title": "As galerias assírias"
+   }
+  },
+  "tagline": "Da fundação aos tesouros do museu",
+  "title": "Museu Britânico"
+ },
+ "buckingham-palace": {
+  "stops": {
+   "1": {
+    "line": "A larga avenida que leva ao palácio é The Mall, traçada como via cerimonial em homenagem à rainha Vitória.",
+    "paragraphs": [
+     "A larga avenida que leva ao palácio é The Mall, traçada como via cerimonial em homenagem à rainha Vitória. Por ela passaram cortejos de coroação, de abertura do Parlamento e de visitas de chefes de Estado. Hoje, ela é palco do desfile Trooping the Colour, da troca da guarda e de casamentos e funerais reais. Em 1660, o rei Carlos Segundo mandou redesenhar o vizinho St James’s Park, com um canal longo e reto entre fileiras de árvores. O canal tinha 780 metros de comprimento por 38 metros de largura. O nome vem de pelle melle, um jogo trazido pelo rei, que o praticava aqui. A circulação comum só foi permitida na The Mall em 1887."
+    ],
+    "title": "The Mall"
+   },
+   "2": {
+    "line": "A proposta do monumento veio só duas semanas após a morte da rainha Vitória em 1901.",
+    "title": "O Victoria Memorial"
+   },
+   "3": {
+    "line": "O terreno começou como um jardim de amoreiras plantado por ordem do rei Jaime Primeiro para criar bichos-da-seda.",
+    "title": "De casa a palácio"
+   },
+   "4": {
+    "line": "Edward Blore acrescentou a fachada para a família de Vitória, que crescia, fechando o antigo pátio aberto.",
+    "title": "A fachada e a sacada"
+   },
+   "5": {
+    "line": "A guarda pessoal real vem do rei Henrique Sétimo, que a tornou permanente.",
+    "title": "A troca da guarda"
+   }
+  },
+  "tagline": "Do jardim de amoreiras ao palácio londrino do monarca",
+  "title": "Buckingham Palace e The Mall"
  },
  "burgos-cathedral": {
   "stops": {
@@ -4530,6 +4712,40 @@
   "tagline": "Falésias de calcário branco e enseadas turquesa junto a Marselha",
   "title": "Calanques de Marselha"
  },
+ "cambridge-kings-college-walk": {
+  "stops": {
+   "1": {
+    "line": "O rei Henrique Sexto fundou o colégio em 1441 e lançou sua primeira pedra com apenas 19 anos.",
+    "paragraphs": [
+     "O rei Henrique Sexto fundou o colégio em 1441 e lançou sua primeira pedra com apenas 19 anos. Para liberar o terreno, ruas inteiras de casas, cais e até uma igreja paroquial foram demolidos. A estátua do rei está no pátio da frente, depois do portão. Seu grande plano previa 70 bolsistas, todos de sua outra fundação, em Eton. Por mais de 400 anos, o King’s recebeu só alunos de Eton, que chegaram a reivindicar o direito de se formar sem fazer prova. Em 25 de julho de 1446, o rei lançou a pedra fundamental da capela, tendo Reginald Ely como mestre de obras. Sonhava com um grande pátio, mas só a capela foi concluída conforme o plano dele. William Wilkins construiu a portaria e o fechamento góticos diante de você entre 1824 e 1828.",
+     "Em 12 de fevereiro de 1441, o rei expediu cartas patentes para um colégio modesto, com um reitor e 12 bolsistas pobres. Levava o nome de São Nicolau, cuja festa caía no aniversário do rei. Dois anos depois, em 1443, ele abandonou o plano menor. A cada ano, o diretor e dois membros do colégio iam a cavalo até Eton escolher os rapazes mais capazes para preencher as vagas."
+    ],
+    "title": "King’s Parade e a fundação"
+   },
+   "2": {
+    "line": "A obra continuou durante a Guerra das Rosas, iniciada em 1455.",
+    "title": "A capela do King’s College"
+   },
+   "3": {
+    "line": "Esta margem já foi um porto ativo.",
+    "title": "The Backs"
+   },
+   "4": {
+    "line": "William Etheridge desenhou esta ponte de madeira do Queens’ College em 1748.",
+    "title": "A ponte Matemática"
+   },
+   "5": {
+    "line": "Este estranho relógio, o Corpus Chronophage, foi inaugurado por Stephen Hawking em 19 de setembro de 2008.",
+    "title": "O relógio do Corpus"
+   },
+   "6": {
+    "line": "A pequena macieira é geneticamente idêntica à de Isaac Newton.",
+    "title": "A macieira de Newton"
+   }
+  },
+  "tagline": "A capela de um rei, The Backs e um relógio que devora o tempo",
+  "title": "Cambridge: King’s College e The Backs"
+ },
  "caminito-del-rey": {
   "stops": {
    "1": {
@@ -4623,6 +4839,44 @@
   },
   "tagline": "Salões de calcário e o boom das penas de avestruz",
   "title": "Oudtshoorn e as cavernas Cango"
+ },
+ "canterbury-cathedral": {
+  "stops": {
+   "1": {
+    "line": "Em 597, um monge chamado Augustine desembarcou em Kent, na ilha de Thanet.",
+    "paragraphs": [
+     "Em 597, um monge chamado Augustine desembarcou em Kent, na ilha de Thanet. O papa Gregório Magno o enviara de Roma para difundir a fé cristã. Os romanos haviam levado o cristianismo à Grã-Bretanha muito antes, mas àquela altura ele só sobrevivia no oeste. O rei Ethelbert de Kent o recebeu e lhe deu terras; sua esposa, a rainha Bertha, já era cristã. Augustine encontrou cristãos aqui e trabalhou com eles. Fundou neste local a primeira catedral. Mesmo antes de sua chegada, Bertha já rezava em sua capela particular, a de São Martinho. Hoje, a catedral, São Martinho e as ruínas da abadia de Santo Augustine formam um Patrimônio Mundial. Aqui fica a sede do arcebispo de Canterbury, e anglicanos do mundo todo a consideram sua igreja-mãe. Muita gente a chama de Inglaterra em pedra.",
+     "Escavações sob a nave em 1993 revelaram fundações anglo-saxãs construídas bem no meio de uma antiga estrada romana, atravessando-a. Um incêndio destruiu aquela igreja em 1067, apenas um ano após a conquista normanda, e o arcebispo Lanfranc reconstruiu a catedral entre 1070 e 1077."
+    ],
+    "title": "A missão de Augustine"
+   },
+   "2": {
+    "line": "A nave de Lanfranc foi demolida mais tarde, e a que você vê foi construída entre 1377 e 1405.",
+    "title": "A nave e Bell Harry"
+   },
+   "3": {
+    "line": "Aqui, em 29 de dezembro de 1170, o arcebispo Tomás Becket foi assassinado.",
+    "title": "O local do martírio"
+   },
+   "4": {
+    "line": "Esta cripta foi construída entre 1098 e 1130, sob um novo coro.",
+    "title": "A cripta"
+   },
+   "5": {
+    "line": "O coro foi reconstruído entre 1175 e 1184, e foram acrescentadas esta capela da Trindade, a Corona e a cripta leste.",
+    "title": "A capela da Trindade e os Vitrais dos Milagres"
+   },
+   "6": {
+    "line": "Este é o túmulo de Edward de Woodstock, filho mais velho do rei Eduardo Terceiro.",
+    "title": "O Príncipe Negro"
+   },
+   "7": {
+    "line": "Os monges viveram ao redor do claustro até o mosteiro ser fechado por ordem real em 1540.",
+    "title": "O grande claustro"
+   }
+  },
+  "tagline": "A catedral de Becket, igreja-mãe dos anglicanos",
+  "title": "Catedral de Cantuária"
  },
  "cape-point": {
   "stops": {
@@ -5618,6 +5872,34 @@
   "tagline": "A ilha-fortaleza-prisão do Conde de Monte Cristo",
   "title": "Castelo de If"
  },
+ "chatsworth-house": {
+  "stops": {
+   "1": {
+    "line": "Até o nome da propriedade remonta à Inglaterra nórdica e saxã.",
+    "paragraphs": [
+     "Até o nome da propriedade remonta à Inglaterra nórdica e saxã. Chatsworth é uma forma desgastada de Chetel’s-worth, o pátio ou recinto de um proprietário nórdico chamado Chetel, que dividia o senhorio com um saxão chamado Leotnoth. A família Cavendish possui Chatsworth desde 1549, quando Sir William Cavendish, marido de Bess de Hardwick, comprou a propriedade. Dezessete gerações da família viveram aqui em quase cinco séculos. Bess, que se casou quatro vezes, começou em 1553 um quadrilátero Tudor num terreno drenado à beira do rio, ladeado por tanques de peixes. Eram cerca de 50 metros de norte a sul. Ela o concluiu na década de 1560, mesmo após a morte de Sir William em 1557, e viveu aqui com o último marido, o conde de Shrewsbury. Desde 1568 ele vigiava Maria, rainha dos escoceses, e a partir de 1570 trouxe a prisioneira para cá várias vezes. Entre 1569 e 1571, Bess e Maria fizeram juntas os bordados hoje conhecidos como tapeçarias de Oxburgh. Esta torre baixa é chamada de refúgio da rainha Maria, pois diz a lenda que a prisioneira podia sair aqui para tomar ar."
+    ],
+    "title": "O refúgio da rainha Maria"
+   },
+   "2": {
+    "line": "O quarto conde, William Cavendish, começou esta casa em 1687.",
+    "title": "A casa"
+   },
+   "3": {
+    "line": "A água sai das fontes no alto e desce por uma longa escadaria de pedra.",
+    "title": "A Cascata"
+   },
+   "4": {
+    "line": "Paxton virou jardineiro-chefe em 1826.",
+    "title": "A fonte do Imperador"
+   },
+   "5": {
+    "line": "Muito antes de se tornar deputado liberal em Westminster, Paxton deslanchou na engenharia quando o sexto duque o viu cuidando do jardim em Chiswick House e o trouxe para o norte.",
+    "title": "A Grande Estufa"
+   }
+  },
+  "tagline": "Cinco séculos dos Devonshire nas montanhas de Derbyshire"
+ },
  "chauchilla-cemetery": {
   "stops": {
    "1": {
@@ -5798,6 +6080,47 @@
   },
   "tagline": "O Castelo das Damas, sobre o rio Cher",
   "title": "Castelo de Chenonceau"
+ },
+ "chester-walls-rows-walk": {
+  "stops": {
+   "1": {
+    "line": "O circuito de Chester começou por volta de 74 a 75 depois de Cristo, quando a Segunda Legião romana Adiutrix traçou a fortaleza de Deva Victrix atrás de um talude, uma paliçada de madeira e um fosso pontudo em V; seus portões norte e leste correspondiam aos atuais Northgate e Eastgate.",
+    "paragraphs": [
+     "O circuito de Chester começou por volta de 74 a 75 depois de Cristo, quando a Segunda Legião romana Adiutrix traçou a fortaleza de Deva Victrix atrás de um talude, uma paliçada de madeira e um fosso pontudo em V; seus portões norte e leste correspondiam aos atuais Northgate e Eastgate. Eastgate passou de torre de madeira do primeiro século a portão de pedra do segundo, portão medieval do século catorze e, enfim, estes três arcos de arenito vermelho de 1768, com pista central larga, dois arcos laterais para pedestres e o brasão do condado palatino com a espada da justiça na chave interna. Depois da visita do príncipe de Gales em 1869, Hugh Grosvenor, terceiro marquês de Westminster, encomendou em 1872 o projeto do remate ao arquiteto local John Douglas. Em 1899 foi erguido o pavilhão de ferro forjado do relógio de Douglas sobre quatro pilares com arcos redondos, em homenagem ao jubileu de diamante da rainha Vitória de dois anos antes: o advogado local e cidadão honorário Edward Evans-Lloyd pagou mostradores e mecanismo, contribuições públicas bancaram a serralheria e a prefeitura assumiu a manutenção. Tombado com o portão na categoria máxima desde 1955, o relógio ganhou vidro nos quatro mostradores em 1988 depois que caçadores de lembranças roubaram os ponteiros; o mecanismo de corda foi trocado por acionamento elétrico em 1992 e a pintura vitoriana foi restaurada em 1996."
+    ],
+    "title": "Eastgate e seu relógio"
+   },
+   "2": {
+    "line": "As Rows têm dois níveis, com galerias cobertas no primeiro andar logo acima de lojas levemente rebaixadas em relação à rua, nas quatro vias principais que saem do Cross: Eastgate, Watergate, Bridge e Northgate.",
+    "paragraphs": [
+     "As Rows têm dois níveis, com galerias cobertas no primeiro andar logo acima de lojas levemente rebaixadas em relação à rua, nas quatro vias principais que saem do Cross: Eastgate, Watergate, Bridge e Northgate. O traçado é romano: Eastgate e Watergate seguem a via principal leste-oeste, que recebia aqui a estrada do sul, enquanto Northgate foi acrescentada na época saxã. Sob as Rows havia depósitos revestidos de pedra, com abóbadas nervuradas, para guardar e negociar artigos de luxo; sobrevivem uns vinte porões do século treze e início do catorze, dos seis tramos da Cowper House no 12 da Bridge Street aos dois arcos de chanfro duplo em frente, no número 15. Alguns bancos vitorianos interromperam a fileira, mas outros arquitetos conservaram o passeio de dois níveis, sobretudo na hospedaria georgiana Boot Inn, na Eastgate Street."
+    ],
+    "title": "O Cross e as Rows"
+   },
+   "3": {
+    "line": "Os anéis da madeira datam as Rows do século treze, mas é improvável que sejam anteriores a 1200.",
+    "paragraphs": [
+     "Os anéis da madeira datam as Rows do século treze, mas é improvável que sejam anteriores a 1200. A origem ainda se discute: historiadores suspeitam que construtores medievais apoiaram as galerias de entramado de madeira em montes de escombros romanos. Atrás das galerias cobertas havia salas domésticas com moradias e depósitos em cima, e os guarda-corpos junto à rua sustentavam bancas de exposição, formando três níveis: abóbadas de pedra embaixo, galerias no meio e moradias acima. Ali perto, na Lower Bridge Street, o histórico Falcon ainda esconde um porão medieval de pedra que se estendia por três tramos abobadados abaixo da rua. A galeria segue por quase toda Watergate Street, mas em outros pontos partes foram fechadas ou se perderam com os séculos, da casa de sir Richard Grosvenor na Lower Bridge Street durante o cerco de 1643 na guerra civil à reforma do advogado John Mather em 1699, ao fechamento de Roger Ormes em 1728, ao Commercial Coffee Room de Thomas Harrison em 1808 e ao Chester Bank em 1859 e 1860."
+    ],
+    "title": "Dentro das Rows"
+   },
+   "4": {
+    "line": "Por volta do ano 100 da nossa era, os romanos começaram a reconstruir em arenito as muralhas da fortaleza de cantos arredondados.",
+    "paragraphs": [
+     "Por volta do ano 100 da nossa era, os romanos começaram a reconstruir em arenito as muralhas da fortaleza de cantos arredondados. Após sua retirada, os registros se calam até 907, quando a senhora da Mércia, Aethelflaed, refundou Chester como burh fortificado, mantendo o Eastgate romano como entrada principal. Os normandos ampliaram a muralha para oeste e sul, cercando toda a cidade medieval, provavelmente em meados do século doze; na Idade Média, reparos eram financiados por pedágios reais sobre mercadorias, os murages, cobrados por sargentos hereditários dos portões. Em 1645, o exército parlamentar cercou Chester, deixando duas grandes brechas na alvenaria. Depois da guerra civil perderam a função militar: a cidade as manteve como passeio, refez portões estreitos que travavam as carruagens e, em 1707, a assembleia municipal aprovou 1.000 libras para torná-las um passeio de lazer. Até as melhorias no transporte dos séculos dezenove e vinte trazerem novas pontes, só se cruzava o rio lá embaixo pela medieval Old Dee Bridge, ao sul de Bridgegate. Hoje as muralhas ainda formam um circuito quase completo, com cerca de 3 quilômetros."
+    ],
+    "title": "As muralhas através do tempo"
+   },
+   "5": {
+    "line": "Cuidado pela English Heritage como monumento arqueológico de proteção máxima, é o maior anfiteatro romano já descoberto na Grã-Bretanha, construído no primeiro século para a guarnição de Deva Victrix e usado até cerca de 350 depois de Cristo.",
+    "paragraphs": [
+     "Cuidado pela English Heritage como monumento arqueológico de proteção máxima, é o maior anfiteatro romano já descoberto na Grã-Bretanha, construído no primeiro século para a guarnição de Deva Victrix e usado até cerca de 350 depois de Cristo. O contorno de pedra reconstruído formava uma elipse de 12 metros de altura, 98 de comprimento e 87 de largura, com 8.000 lugares, entradas principais mais ou menos voltadas aos pontos cardeais e na entrada norte um santuário de Nêmesis, deusa da retribuição. A multidão vinha ver gladiadores, brigas de galos, cães contra touros, boxe e luta. Depois que as legiões saíram, retiraram as pedras, deixando apenas uma depressão para lutas de cães contra ursos e reuniões. Em 1929, serviços de jardinagem e construção na Dee House acharam por acaso uma parede curva da arena, levando a Sociedade Arqueológica de Chester a pedir o desvio de uma nova estrada; em 1957 as escavações recomeçaram na metade norte, aberta hoje, enquanto ao sul ainda há prédios, e escavações do século vinte e um acrescentaram detalhes."
+    ],
+    "title": "O anfiteatro romano"
+   }
+  },
+  "tagline": "Muralhas romanas, galerias medievais e um relógio de jubileu",
+  "title": "Muralhas e Rows de Chester"
  },
  "chiang-mai-old-city-walk": {
   "stops": {
@@ -6066,6 +6389,34 @@
   },
   "tagline": "Igreja bizantina de mosaicos e frescos luminosos",
   "title": "Mosaicos e afrescos de Chora"
+ },
+ "churchill-war-rooms": {
+  "stops": {
+   "1": {
+    "line": "Antes da Segunda Guerra Mundial, os estrategistas militares temiam que bombas causassem até 200.000 baixas em sete dias de uma nova guerra.",
+    "paragraphs": [
+     "Antes da Segunda Guerra Mundial, os estrategistas militares temiam que bombas causassem até 200.000 baixas em sete dias de uma nova guerra. Considerou-se transferir o governo para fora de Londres, mas seus habitantes poderiam se sentir abandonados, então buscaram abrigo bem no centro. Em junho de 1938 escolheram o subsolo com estrutura de aço dos Novos Escritórios Públicos, hoje o Tesouro, sob a Great George Street, perto do Parlamento. Sob Hastings Ismay e sir Leslie Hollis, engenheiros encheram os vãos de sacos de areia, trocaram portas de vidro por madeira maciça e instalaram linhas telefônicas, cabos de rádio, isolamento acústico, ventilação e reforços robustos. O pessoal descia pela escada 15, ao lado da cozinha dos Churchill. As salas entraram em operação em 27 de agosto de 1939; sete dias depois, a Grã-Bretanha estava em guerra com a Alemanha. Após 1945, primeiro o Ministério de Obras e depois o Departamento do Meio Ambiente conservaram as salas intactas. Perguntas no Parlamento, em março de 1948, garantiram a promessa de preservar os principais aposentos, mas o ministro Charles Key concluiu que ainda não dava para abrir ao público; por décadas só entraram grupos bem pequenos com hora marcada. Em 1974, o governo pediu ao Museu Imperial da Guerra que assumisse o local, e atrasos nas verbas adiaram a abertura até 4 de abril de 1984, quando a primeira-ministra Margaret Thatcher cortou a fita diante de familiares de Churchill e veteranos. Hoje o bunker é uma das cinco unidades do museu; em 2005, uma reforma de 6 milhões de libras acrescentou um museu biográfico de Churchill de 850 metros quadrados, inaugurado pela rainha Elizabeth Segunda, e em 2012 foi reformulada a entrada pela escadaria Clive, entre o Tesouro e o Ministério das Relações Exteriores."
+    ],
+    "title": "Descendo ao subsolo"
+   },
+   "2": {
+    "line": "Como os ministros civis detinham o comando supremo das forças armadas, desde maio de 1939 esta sala do Gabinete de Guerra ficava ao lado da central militar de operações.",
+    "title": "A sala do Gabinete"
+   },
+   "3": {
+    "line": "Entre 1939 e 1945, quando funcionavam, esta sala dos mapas e a sala do Gabinete, mais adiante no corredor, foram os dois centros de comando do bunker de Whitehall.",
+    "title": "A sala dos mapas"
+   },
+   "4": {
+    "line": "A partir de outubro de 1940, operários cobriram as salas com uma camada de concreto armado de até 1,5 metro de espessura, apelidada de Laje.",
+    "title": "A vida no subsolo"
+   },
+   "5": {
+    "line": "Uma linha telefônica segura ligava Churchill diretamente ao presidente Franklin Roosevelt, em Washington; a primeira ligação foi em 15 de julho de 1943.",
+    "title": "A linha transatlântica"
+   }
+  },
+  "tagline": "O bunker secreto de onde a Grã-Bretanha comandou sua guerra"
  },
  "cinque-terre": {
   "stops": {
@@ -8103,6 +8454,35 @@
   "tagline": "O vale de vinhedos onde nasce o vinho do Porto",
   "title": "Vale do Douro"
  },
+ "dover-castle-white-cliffs": {
+  "stops": {
+   "1": {
+    "line": "O castelo fica 114 metros acima do mar, de olho no trecho mais estreito do Canal da Mancha.",
+    "paragraphs": [
+     "O castelo fica 114 metros acima do mar, de olho no trecho mais estreito do Canal da Mancha. Talvez já houvesse defesas de terra neste promontório na Idade do Ferro, antes da invasão romana de 43 depois de Cristo. Para os romanos, aqui era Dubris, porto importante nas travessias rumo ao continente. Logo após conquistarem a Britânia, no primeiro século, ergueram este farol: um dos três únicos faróis romanos que restam no mundo e a construção romana de pé mais alta da Inglaterra. Do outro lado, em Boulogne-sur-Mer, ficava seu par, a Tour d’Ordre, erguida por ordem do imperador Calígula por volta de 39 depois de Cristo, cuja chama se via daqui. Muito mais tarde, a torre de Dover foi adaptada como campanário. Por volta do ano 1000, os saxões reaproveitaram tijolos romanos na igreja bem ao lado, Santa Maria in Castro, em grande parte reconstruída por restauradores vitorianos."
+    ],
+    "title": "O farol romano"
+   },
+   "2": {
+    "line": "Depois de vencer em Hastings, em 1066, Guilherme, o Conquistador, desviou por Romney para assegurar Dover antes de marchar rumo a Canterbury e Westminster; em 1088, oito cavaleiros receberam terras para guardar o castelo.",
+    "title": "A Grande Torre"
+   },
+   "3": {
+    "line": "Desde a fundação dos Cinco Portos em 1050, Dover foi um pilar da defesa costeira do sul da Inglaterra, embora cronistas tenham escrito que, em 1066, seus defensores perderam a coragem antes mesmo de as tropas de Guilherme chegarem a estas muralhas.",
+    "title": "O cerco de 1216"
+   },
+   "4": {
+    "line": "Nas guerras napoleônicas, William Twiss e o Corpo Real de Engenheiros reconstruíram as muralhas externas e escavaram túneis para alojar mais tropas, cerca de 15 metros abaixo do topo da falésia; os primeiros soldados chegaram em 1803.",
+    "title": "Os túneis de guerra"
+   },
+   "5": {
+    "line": "Onde a Grã-Bretanha mais se aproxima da Europa continental, as Falésias Brancas sobem até 110 metros: calcário branco riscado por faixas horizontais escuras de sílex quartzoso.",
+    "title": "As Falésias Brancas"
+   }
+  },
+  "tagline": "Dois mil anos de guarda na travessia mais estreita da Inglaterra",
+  "title": "O Castelo de Dover e as Falésias Brancas"
+ },
  "drakensberg": {
   "stops": {
    "1": {
@@ -8458,6 +8838,67 @@
   },
   "tagline": "A duna mais alta da Europa, entre pinhal e oceano",
   "title": "Duna do Pilat e baía de Arcachon"
+ },
+ "durham-cathedral-castle": {
+  "stops": {
+   "1": {
+    "line": "Catedral e castelo ficam frente a frente neste gramado.",
+    "paragraphs": [
+     "Catedral e castelo ficam frente a frente neste gramado. Desde 1986, são juntos Patrimônio Mundial. A maior parte da catedral foi erguida entre 1093 e 1133, sinal do poder normando numa rocha acima de uma curva arborizada do Wear. A curva do rio forma uma península para os dois prédios, e as margens íngremes eram uma defesa natural. Três santos estão enterrados aqui: Cuthbert, Beda e Osvaldo. Os dois prédios pertenciam aos príncipes-bispos de Durham. Tinham tribunais e exércitos próprios e até cunhavam moeda. Em troca de proteger a fronteira norte da Inglaterra, eram quase independentes.",
+     "A história monástica de Durham começou por volta de 635 no priorado de Lindisfarne. Santo Aidan o fundou para Osvaldo, rei da Nortúmbria. Incursões vikings forçaram os monges a deixar a ilha. A comunidade levou as relíquias de São Cuthbert para o interior e depois escolheu esta curva rochosa, onde construiu a Igreja Branca saxã. O bispo normando William of St Calais derrubou a igreja para dar lugar à catedral normanda.",
+     "Ao redor do claustro, atrás da igreja, antigos espaços monásticos, como a cozinha do prior e o dormitório dos monges, reabriram em 2016 com a exposição Open Treasure. No Palace Green, os príncipes-bispos faziam procissões e encontros à altura de seu posto. O lugar ainda recebe eventos públicos.",
+     "Ao inscrever o local, a UNESCO chamou a catedral de maior e mais completo monumento normando ainda de pé na Inglaterra."
+    ],
+    "title": "Palace Green"
+   },
+   "2": {
+    "line": "A primeira igreja era de madeira.",
+    "title": "A porta norte"
+   },
+   "3": {
+    "line": "Veja os pilares enormes.",
+    "title": "A nave"
+   },
+   "4": {
+    "line": "Aqui repousa Cuthbert, monge, bispo e eremita de Lindisfarne, nascido por volta de 633 a 635.",
+    "title": "O santuário de São Cuthbert"
+   },
+   "5": {
+    "line": "Os construtores começaram uma capela da Virgem no lado leste, mas as paredes racharam.",
+    "title": "A capela Galilee"
+   },
+   "6": {
+    "line": "Guilherme, o Conquistador, mandou construir o castelo em 1072 no estilo normando de mota e pátio, um monte fortificado acima de um recinto fechado.",
+    "title": "O castelo de Durham"
+   }
+  },
+  "tagline": "O santuário de São Cuthbert e a fortaleza dos príncipes-bispos",
+  "title": "A Catedral e o Castelo de Durham"
+ },
+ "eden-project": {
+  "stops": {
+   "1": {
+    "line": "Você está olhando para uma cava de caulim explorada por mais de 160 anos.",
+    "paragraphs": [
+     "Você está olhando para uma cava de caulim explorada por mais de 160 anos. Em 1981, uma equipe de televisão usou as crateras lunares para representar o planeta Magrathea em O Guia do Mochileiro das Galáxias. Em meados dos anos 1990 quase não sobrava argila. Tim Smit e Jonathan Ball imaginaram o Éden em 1996, e a Grimshaw Architects projetou duas cadeias de cúpulas interligadas com os engenheiros da Anthony Hunt Associates. As obras começaram em 1998, mas temporais inundavam o fundo, situado 15 metros abaixo do lençol freático natural. O centro de visitantes abriu em maio de 2000, as plantas começaram a chegar em setembro e, após dois anos e meio de obras, o complexo todo abriu em 17 de março de 2001. Em 2002, o Éden foi cenário da aventura de James Bond Um Novo Dia para Morrer e lançou os shows de verão ao ar livre Eden Sessions, interrompidos só quando a temporada de 2020 foi adiada para 2022. Em 2 de julho de 2005 a cratera recebeu o show Africa Calling do Live 8; em 2007, porém, a proposta de um bioma desértico em votação pública do Big Lottery Fund teve 12,07 por cento, último lugar entre quatro projetos."
+    ],
+    "title": "A cava de argila"
+   },
+   "2": {
+    "line": "Em vez de vidro pesado e quebradiço, os engenheiros projetaram uma estrutura tridimensional de tubos de aço revestida de centenas de almofadas hexagonais e pentagonais de plástico leve e transparente chamado ETFE, fornecidas e mantidas pela Vector Foiltec; a Davis Langdon geriu a obra e a Sir Robert McAlpine foi a empreiteira principal.",
+    "title": "O bioma da floresta tropical"
+   },
+   "3": {
+    "line": "O bioma menor tem 0,654 hectare, 35 metros de altura, 65 de largura e 135 de comprimento.",
+    "title": "O bioma mediterrâneo"
+   },
+   "4": {
+    "line": "O The Core abriu em setembro de 2005 como centro educativo do Éden, com salas de aula e exposições de arte rotativas o ano todo.",
+    "title": "The Core"
+   }
+  },
+  "tagline": "Estufas gigantes numa antiga cava de argila da Cornualha",
+  "title": "O Projeto Éden"
  },
  "edfu": {
   "stops": {
@@ -9753,6 +10194,32 @@
   },
   "tagline": "A fortaleza marítima de Dubrovnik e seu voto de liberdade",
   "title": "Forte Lovrijenac"
+ },
+ "fountains-abbey-studley-royal": {
+  "stops": {
+   "1": {
+    "line": "Em 1132, treze monges saíram da abadia de Santa Maria, em York, e o arcebispo de York lhes deu terras aqui, no vale arborizado do Skell.",
+    "paragraphs": [
+     "Em 1132, treze monges saíram da abadia de Santa Maria, em York, e o arcebispo de York lhes deu terras aqui, no vale arborizado do Skell. Três anos depois, entraram para a ordem cisterciense. Os irmãos leigos faziam o trabalho pesado enquanto os monges do coro rezavam, e a abadia enriqueceu com lã, chumbo, gado, cavalos e pedra. No século catorze, safras ruins, incursões escocesas e depois a peste negra de 1348 quase a arruinaram. O abade Marmaduke Huby, que governou de 1495 a 1526, mais que dobrou o número de monges, de 22 para 52, e ergueu a grande torre. Ela ainda traz seus emblemas e versículos das Escrituras. Junto ao claustro se estende o depósito comprido e abobadado, que abrigava o refeitório dos leigos e, acima, o dormitório deles. Em 1539, sob Henrique Oitavo, a abadia foi dissolvida e seus muros viraram uma pedreira. O sucessor de Huby, William Thirsk, acabou enforcado por aderir à Peregrinação da Graça.",
+     "Entre os treze monges estava o futuro são Roberto de Newminster. O arcebispo de York que lhes deu a terra era Thurstan. Primeiro construíram uma igreja de madeira de dois andares, logo refeita em pedra. Depois de um ataque e um incêndio em 1146, ergueram esta igreja maior num recinto de 28 hectares, cercado por muro de 3,4 metros de altura e atravessado pelo rio Skell. Até 1135, Eustace fitzJohn de Knaresborough doara 110 hectares em Cayton para a construção, e logo após o incêndio de 1146 a abadia administrava fazendas distantes em Sutton, Cayton e Cowton Moor. A venda antecipada da lã das próximas tosquias pressionou as finanças sob onze abades no fim do século treze, e durante o cisma papal de 1378 a 1409 os cistercienses ingleses tiveram de romper com a casa-mãe de Cîteaux. No século quinze, os abades John Greenwell, Thomas Swinton e John Darnton repararam os prédios. Após a morte de Huby, comissários reais afastaram seu sucessor, William Thirsk. Em 2016, o National Trust e a Universidade de Bradford mapearam o cemitério dos monges, a leste da igreja e ao norte da enfermaria."
+    ],
+    "title": "As ruínas da abadia"
+   },
+   "2": {
+    "line": "Em 1540, a Coroa vendeu a abadia e suas terras ao comerciante sir Richard Gresham, que começou a desmantelá-la.",
+    "title": "Fountains Hall"
+   },
+   "3": {
+    "line": "Em 1718, John Aislabie se tornou ministro das Finanças e começou a remodelar a propriedade de Studley Royal.",
+    "title": "O Lago da Lua"
+   },
+   "4": {
+    "line": "No início, o jardim de John Aislabie só aproveitava uma vista distante da abadia, até que seu filho William incorporou as ruínas à propriedade e ao projeto.",
+    "title": "A Vista Surpresa"
+   }
+  },
+  "tagline": "Uma grande ruína cisterciense num jardim de águas georgiano",
+  "title": "A Abadia de Fountains e Studley Royal"
  },
  "fremantle-prison": {
   "stops": {
@@ -11343,6 +11810,44 @@
   "tagline": "Os tesouros de um magnata do petróleo, do Egito a Lalique",
   "title": "Museu e Jardim Calouste Gulbenkian"
  },
+ "hadrians-wall-housesteads": {
+  "stops": {
+   "1": {
+    "line": "Por quase 300 anos, esta muralha marcou a fronteira noroeste do Império Romano.",
+    "paragraphs": [
+     "Por quase 300 anos, esta muralha marcou a fronteira noroeste do Império Romano. Foi construída por ordem do imperador Adriano após sua chegada à Bretanha em 122 depois de Cristo. Atravessava o país por 117 quilômetros, de Wallsend, no Tyne, a Bowness-on-Solway. A intervalos regulares havia pequenos portões vigiados, os fortes de milha, com duas torres de vigia entre cada par. A muralha de pedra começou com 3 metros de espessura e até 4,6 metros de altura. Para acabar mais depressa, reduziram a espessura a 2,4 metros ou menos. Antes do fim da obra, o plano mudou: foram acrescentados fortes e escavaram ao sul uma grande obra de terra, o Vallum. O exército da Bretanha a construiu. Cada uma de suas três legiões tinha cerca de 5000 soldados de infantaria com armamento pesado. Uma biografia de Adriano, escrita dois séculos depois, diz que a intenção era separar os bárbaros dos romanos. As tropas auxiliares, que compunham o resto do exército provincial, também ajudaram na construção, junto com a frota da Bretanha. Uma tigela de lembrança achada em 2003 indica que os romanos talvez a chamassem de vallum Aelii, pelo nome de família de Adriano.",
+     "No início da era moderna, muitas pedras que ainda estavam no lugar foram arrancadas para construir estradas e casas de fazenda da região."
+    ],
+    "title": "Uma muralha de ponta a ponta na Bretanha"
+   },
+   "2": {
+    "line": "Housesteads fica a meio caminho ao longo da muralha e foi erguido nos dez anos seguintes a 122 depois de Cristo.",
+    "title": "A construção do forte"
+   },
+   "3": {
+    "line": "Do fim do século dois ao século quatro, a guarnição era a Primeira Coorte dos Tungros, recrutada inicialmente perto de Tongres, na atual Bélgica.",
+    "title": "Soldados de todo o império"
+   },
+   "4": {
+    "line": "O forte seguia uma malha regular.",
+    "title": "Celeiros e hospital"
+   },
+   "5": {
+    "line": "As latrinas coletivas estão entre os vestígios mais notáveis da Bretanha romana.",
+    "title": "Latrinas e depósito"
+   },
+   "6": {
+    "line": "Havia pelo menos dez blocos de alojamentos.",
+    "title": "Os alojamentos e os últimos anos"
+   },
+   "7": {
+    "line": "Do lado de fora havia um povoado de civis e comerciantes, com casas dos dois lados da estrada.",
+    "title": "O portão sul e outras épocas"
+   }
+  },
+  "tagline": "Um forte romano no limite do império",
+  "title": "Muralha de Adriano em Housesteads"
+ },
  "hagia-sophia": {
   "stops": {
    "1": {
@@ -11408,6 +11913,43 @@
   },
   "tagline": "A grande igreja de cúpula de Justiniano, com mosaicos dourados",
   "title": "Santa Sofia"
+ },
+ "hampton-court-palace": {
+  "stops": {
+   "1": {
+    "line": "Em 1514, o cardeal Thomas Wolsey, principal ministro do rei Henrique Oitavo, começou a construir este palácio.",
+    "paragraphs": [
+     "Em 1514, o cardeal Thomas Wolsey, principal ministro do rei Henrique Oitavo, começou a construir este palácio. Filho de um açougueiro de Ipswich, queria um lugar suntuoso o bastante para receber o rei e governantes de toda a Europa. Este primeiro grande pátio, Base Court, foi obra dele e era cercado por quartos para os convidados mais importantes. Um relato conta 30 suítes, outro 44. Em 1529, ao cair em desgraça, Wolsey entregou o palácio ao rei. Morreu no ano seguinte. Em 1773 tiraram dois andares do corpo de guarda por onde você entrou.",
+     "Antes de Wolsey, a propriedade era dos Cavaleiros Hospitalários, arrendada a John Wode por volta de 1450 e a sir Giles Daubeney em 1494. Em sete anos, Wolsey colocou 200 000 coroas num palácio renascentista de cardeal, com aposentos suntuosos num andar superior. Um diplomata de Veneza escreveu que era preciso passar por oito salas até a câmara de audiências, todas forradas de tapeçarias finas trocadas a cada semana. Os aposentos de Wolsey ocupavam três andares. Seis salas sobrevivem, com tetos dourados e painéis de madeira em dobras de linho. Em janeiro de 1527, Henrique e seus cortesãos até chegaram vestidos de pastores para jogar dados e dançar na casa de Wolsey. Depois de receber o palácio, em seis meses Henrique já o ampliava para abrigar uma corte de mais de mil pessoas."
+    ],
+    "title": "Base Court e o cardeal Wolsey"
+   },
+   "2": {
+    "line": "Olhe para o arco do corpo de guarda interno: ainda se vê o selo de Wolsey.",
+    "title": "O portão de Anne Boleyn e o relógio"
+   },
+   "3": {
+    "line": "Henrique acrescentou o Grande Salão entre 1532 e 1535, com o telhado de vigas curtas salientes ricamente entalhadas.",
+    "title": "O Grande Salão e as cozinhas"
+   },
+   "4": {
+    "line": "As seis esposas de Henrique vieram a Hampton Court.",
+    "title": "As esposas de Henrique e a Capela Real"
+   },
+   "5": {
+    "line": "Em 1647, após perder a Guerra Civil, Carlos Primeiro ficou em prisão domiciliar aqui.",
+    "title": "Fountain Court e o palácio de Wren"
+   },
+   "6": {
+    "line": "Nesta estufa cresce a maior videira do mundo.",
+    "title": "A Grande Videira"
+   },
+   "7": {
+    "line": "George London e Henry Wise traçaram este labirinto.",
+    "title": "O labirinto"
+   }
+  },
+  "tagline": "O palácio de Wolsey, a corte de Henrique e o barroco de Guilherme"
  },
  "hanging-temple": {
   "stops": {
@@ -12227,6 +12769,40 @@
   "tagline": "Capela venerada como a última casa da Virgem Maria",
   "title": "Casa da Virgem Maria"
  },
+ "houses-of-parliament-big-ben": {
+  "stops": {
+   "1": {
+    "line": "O prédio à sua frente é o Palácio de Westminster, sede do Parlamento.",
+    "paragraphs": [
+     "O prédio à sua frente é o Palácio de Westminster, sede do Parlamento. O arquiteto Charles Barry ergueu a maior parte do que você vê entre 1835 e 1860. Seu parceiro Augustus Pugin desenhou os detalhes, os interiores e até os móveis. Barry deixou a fachada para o rio quase perfeitamente simétrica, mas quebrou a calma com torres altas deslocadas para as laterais. Pugin a cobriu de detalhes góticos: contrafortes, janelas salientes, painéis esculpidos e fileiras de pináculos. Por coincidência, os dois tinham visto o palácio antigo arder. A rainha Vitória abriu o novo em 1852, com a torre do relógio inacabada. Em 1987, o palácio, Westminster Abbey e a igreja de Santa Margarida se tornaram um único sítio de Patrimônio Mundial.",
+     "Salas provisórias para as câmaras e comissões estavam prontas em fevereiro de 1835. A obra do novo palácio começou em 1840 e se arrastou por 30 anos. Nenhum dos arquitetos viveu para ver o fim. Das três torres principais, a mais alta fica no canto sudoeste: a Victoria Tower, de 98,5 metros. Embaixo fica a entrada do soberano, arco de 15 metros usado por ele ao chegar para abrir o Parlamento."
+    ],
+    "title": "A fachada para o rio"
+   },
+   "2": {
+    "line": "Barry não era relojoeiro, e construir este relógio provocou anos de discussão.",
+    "title": "A Elizabeth Tower e o Grande Relógio"
+   },
+   "3": {
+    "line": "O primeiro sino grande foi fundido perto de Stockton-on-Tees, em agosto de 1856.",
+    "title": "A história do Big Ben"
+   },
+   "4": {
+    "line": "O velho palácio pegou fogo em dezesseis de outubro de 1834.",
+    "title": "A noite em que o Parlamento queimou"
+   },
+   "5": {
+    "line": "Nenhuma parte do Parlamento é mais antiga que este prédio comprido, Westminster Hall.",
+    "title": "Westminster Hall"
+   },
+   "6": {
+    "line": "A igrejinha junto à abadia é Santa Margarida.",
+    "title": "Santa Margarida e o plenário dos Comuns"
+   }
+  },
+  "tagline": "O Palácio de Westminster, o relógio e o grande salão",
+  "title": "Parlamento e Big Ben"
+ },
  "huaca-el-brujo": {
   "stops": {
    "1": {
@@ -12840,6 +13416,35 @@
    }
   },
   "tagline": "Casarões do ciclo da borracha, a Casa de Ferro e o rio"
+ },
+ "ironbridge-gorge": {
+  "stops": {
+   "1": {
+    "line": "No fim da última glaciação, o lago glacial Lapworth transbordou, abriu o vale e expôs camadas de minério de ferro, calcário, carvão e argila refratária junto ao rio Severn.",
+    "paragraphs": [
+     "No fim da última glaciação, o lago glacial Lapworth transbordou, abriu o vale e expôs camadas de minério de ferro, calcário, carvão e argila refratária junto ao rio Severn. Antes da travessia de ferro, viajantes aguardavam a balsa entre Madeley e Benthall, escolhida pelas margens altas e firmes; a ponte mais próxima ficava mais de 3 quilômetros rio acima, em Buildwas. Em 1755, construtores franceses tentaram erguer uma ponte de ferro em Lyon, mas desistiram pelo custo, fazendo desta a primeira grande ponte de ferro fundido concluída no mundo. Em 1773, o arquiteto de Shrewsbury Thomas Farnolls Pritchard escreveu ao mestre siderúrgico John Wilkinson propondo uma ponte de ferro fundido. Subscrições reuniram entre 3000 e 4000 libras em 1775; em março de 1776 o Parlamento aprovou a lei da ponte de Benthall. Abraham Darby Terceiro, neto do primeiro Abraham Darby, fundiu as peças e ergueu a ponte, com desenhos dos componentes pelo contramestre da fundição Thomas Gregory; Pritchard morreu em dezembro de 1777, um mês após o começo das obras, mas os anéis decorativos e as curvas ogivais que unem as nervuras em arco treliçado lembram um pavilhão que ele reconstruiu, confirmando sua participação. Os encontros de pedra subiram em 1777 e 1778, e em 2 de julho de 1779 se uniram no alto cinco nervuras de ferro fundido de 30,6 metros de vão, com 384,6 toneladas e quase 1700 peças ligadas por encaixes de carpintaria. O tráfego começou em 1º de janeiro de 1781. O sueco Elias Martin retratou o arco inacabado numa aquarela de 1779, encontrada em 1997 num museu de Estocolmo, única pintura contemporânea da obra. Ao lado do vão principal, dois arcos menores de ferro fundido para cheias sustentam o caminho de sirga ao sul, e na margem norte uma trilha passa sob um arco de pedra abobadado em tijolo. As encostas instáveis logo testaram a ponte: em julho de 1783 ergueram um muro de contenção de 32 metros na margem norte, e após dezembro de 1784 surgiram rachaduras no arco sul de pedra; a partir de 1800 os administradores trocaram os pesados arcos de acesso de pedra por madeira mais leve. Mas durante a cheia de fevereiro de 1795 só esta ponte ficou intacta em todo o Severn; a medieval de Buildwas, rio acima, foi arrastada, inspirando Thomas Telford a substituí-la por outra de ferro fundido."
+    ],
+    "title": "A Ponte de Ferro"
+   },
+   "2": {
+    "line": "O sucesso da ponte convenceu engenheiros britânicos e estrangeiros a usar ferro fundido como material estrutural, e ela virou símbolo da Revolução Industrial.",
+    "title": "A casa do pedágio"
+   },
+   "3": {
+    "line": "Estes dois altos-fornos foram construídos em 1757.",
+    "title": "Os altos-fornos de Bedlam"
+   },
+   "4": {
+    "line": "Fazia-se ferro aqui antes de Abraham Darby: Francis Wolfe arrendou o feudo e a ferraria em 1651, e o Forno Antigo conserva um lintel de ferro fundido com data do século dezessete.",
+    "title": "O Forno Antigo"
+   },
+   "5": {
+    "line": "A Fundação do Museu da Garganta de Ironbridge nasceu em 1967 para salvar os vestígios industriais do vale e, em 1973, abriu Blists Hill, ao sul de Madeley, como museu ao ar livre sobre altos-fornos reais da Madeley Wood Company, uma fábrica de tijolos e telhas, minas e um trecho do canal de Shropshire.",
+    "title": "Blists Hill"
+   }
+  },
+  "tagline": "A garganta onde o ferro fundido com coque mudou o mundo",
+  "title": "Garganta de Ironbridge"
  },
  "isimangaliso-st-lucia": {
   "stops": {
@@ -13471,6 +14076,31 @@
   "tagline": "A mesquita mais querida de Dubai e a vela à beira-mar",
   "title": "Mesquita de Jumeirah e a costa"
  },
+ "jurassic-coast-lulworth-durdle-door": {
+  "stops": {
+   "1": {
+    "line": "Estendida por 154 quilômetros de Orcombe Point, perto de Exmouth, no leste de Devon, até Old Harry Rocks, perto de Swanage, no leste de Dorset, a Costa Jurássica virou, em 2001, o primeiro sítio inglês do Patrimônio Mundial inteiramente natural.",
+    "paragraphs": [
+     "Estendida por 154 quilômetros de Orcombe Point, perto de Exmouth, no leste de Devon, até Old Harry Rocks, perto de Swanage, no leste de Dorset, a Costa Jurássica virou, em 2001, o primeiro sítio inglês do Patrimônio Mundial inteiramente natural. A candidatura à Unesco dividiu o litoral em oito trechos, do sopé das falésias entre Axmouth e Lyme Regis até a baía de Studland, a leste. Erosão pelas ondas e deslizamentos expõem uma sequência quase contínua de rochas triássicas, jurássicas e cretáceas, uns 185 milhões de anos em que o terreno passou de deserto a mar tropical quente e depois a pântano cretáceo. Você pode percorrer toda a costa pela South West Coast Path, mas do mar se vê melhor o corte das camadas mesozoicas inclinadas, das falésias triássicas vermelhas do leste de Devon e dos seixos de quartzito protegidos de Budleigh até Dorset, a leste. Cientistas estudam esses fósseis e formas de relevo há mais de 300 anos. Mais a oeste, em Lyme Regis, 71 camadas preservam seus próprios amonites, e foi nessas saliências do Blue Lias que Mary Anning, caçadora de fósseis nascida em 1799, descobriu o primeiro esqueleto completo de ictiossauro e transformou as ciências da Terra."
+    ],
+    "title": "A Costa Jurássica"
+   },
+   "2": {
+    "line": "Lulworth é exemplo clássico de baía concordante, formada onde faixas de rocha dura e macia correm lado a lado ao longo da costa.",
+    "title": "Como a enseada se formou"
+   },
+   "3": {
+    "line": "A menos de 800 metros a oeste de Lulworth, Stair Hole é uma enseada em formação e mostra como era a de Lulworth há algumas centenas de milhares de anos, quando o mar rompeu o calcário de Portland e Purbeck e começou a desgastar as argilas do Weald atrás deles.",
+    "title": "Stair Hole"
+   },
+   "4": {
+    "line": "Entre a enseada e Durdle Door se ergue a íngreme colina de giz de Hambury Tout, onde as camadas dobradas de rocha mais se comprimem neste litoral.",
+    "title": "Durdle Door"
+   }
+  },
+  "tagline": "185 milhões de anos nas falésias de uma enseada de Dorset",
+  "title": "Costa Jurássica: Lulworth e Durdle Door"
+ },
  "juyongguan-great-wall": {
   "stops": {
    "1": {
@@ -13852,6 +14482,31 @@
   "tagline": "Cidade subterrânea de vários níveis com igreja e adegas",
   "title": "Cidade subterrânea de Kaymaklı"
  },
+ "kensington-palace": {
+  "stops": {
+   "1": {
+    "line": "Esta residência surgiu em 1605 como casa jacobina de dois andares, construída por sir George Coppin quando Kensington era um povoado tranquilo, longe da fumaça de Londres.",
+    "paragraphs": [
+     "Esta residência surgiu em 1605 como casa jacobina de dois andares, construída por sir George Coppin quando Kensington era um povoado tranquilo, longe da fumaça de Londres. Conhecida como Nottingham House, foi escolhida em 1689 pelos novos monarcas conjuntos, Guilherme Terceiro e Maria Segunda, para afastar Guilherme, que tinha asma, da fumaça e da neblina úmida do Tâmisa em Whitehall. Chamaram sir Christopher Wren, que voltou a fachada principal para oeste, atrás das alas norte e sul, de um arco com torre do relógio e de gramados com bordas retas. Maria apressava os pedreiros; em novembro de 1689, uma parede nova cedeu minutos depois de sua passagem pelo canteiro e matou um homem. Mesmo assim, o casal se instalou na véspera do Natal daquele ano. Após um incêndio em 1691, Wren refez em mármore a Escadaria do Rei, junto à sala da guarda. Maria morreu de varíola em 1694, e Guilherme morreu em 1702 depois de pegar um resfriado em sua galeria, dias após cair do cavalo. Até Jorge Segundo morrer em 1760, foi a casa preferida dos sucessivos monarcas. Jorge Primeiro investiu muito na Câmara Privada, na Sala da Cúpula e no Salão de Retiro, contratando o recém-chegado William Kent em 1722; Kent dirigiu a decoração até 1727 e cobriu a Escadaria do Rei com 45 figuras da corte em tamanho natural, incluindo Peter, o Menino Selvagem. Hoje, as salas de Estado abertas ao público são cuidadas pela entidade independente Historic Royal Palaces, sem subsídios públicos, e os escritórios e aposentos reais privados ao fundo têm administração própria."
+    ],
+    "title": "Guilherme e Maria"
+   },
+   "2": {
+    "line": "Quando a rainha Ana sucedeu Guilherme, pediu a Wren que completasse seus aposentos e, em 1704, encomendou esta estufa ensolarada a Wren e Nicholas Hawksmoor, com acabamento de John Vanbrugh.",
+    "title": "A orangerie da rainha Ana"
+   },
+   "3": {
+    "line": "Após a subida de Jorge Terceiro ao trono, Kensington abrigou membros de ramos mais novos da família real, incluindo os duques de Sussex e Kent.",
+    "title": "A rainha Vitória"
+   },
+   "4": {
+    "line": "Depois de Vitória, tantos parentes idosos da realeza moraram aqui que o palácio ganhou o apelido de Amontoado de Tias; as alas vizinhas seguiram se adaptando como moradias de família, e a rainha Mary já tinha acrescentado a longa Galeria da Rainha.",
+    "title": "O Jardim Rebaixado"
+   }
+  },
+  "tagline": "O palácio onde Vitória nasceu e soube que era rainha",
+  "title": "Palácio de Kensington"
+ },
  "kerameikos": {
   "stops": {
    "1": {
@@ -13881,6 +14536,39 @@
   },
   "tagline": "O bairro dos oleiros, as portas e a necrópole de Atenas",
   "title": "Cerâmico"
+ },
+ "kew-gardens": {
+  "stops": {
+   "1": {
+    "line": "A princesa Augusta, viúva do príncipe de Gales, criou um jardim botânico aqui em 1759.",
+    "paragraphs": [
+     "A princesa Augusta, viúva do príncipe de Gales, criou um jardim botânico aqui em 1759. Desde então Kew contribui continuamente para o estudo das plantas e seus usos. Em 1840 se tornou o jardim botânico oficial da Inglaterra e, em 2003, Patrimônio Mundial. Hoje ocupa 132 hectares. Seu acervo de fungos guarda mais de 1,25 milhão de espécimes.",
+     "Antes, parte do terreno abrigava um jardim exótico feito em Kew Park por Henry, lorde Capell de Tewkesbury. Grande parte da iniciativa de tornar Kew um jardim nacional veio da Royal Horticultural Society, presidida por William Cavendish, sexto duque de Devonshire. Kew divide suas coleções vivas com o jardim irmão Wakehurst, em Sussex. Juntos têm mais de 27 000 táxons, isto é, espécies, subespécies e variedades. Restam cinco árvores do plantio de 1762, apelidadas de Cinco Leões pelos jardineiros: um ginkgo, uma sófora, um plátano oriental, uma robínia e um olmo do Cáucaso. Perto daqui, sir William Chambers terminou a Orangerie em 1761. São 28 metros de comprimento e 10 de largura. As árvores cítricas recebiam pouca luz e foram levadas para outro lugar em 1841.",
+     "Atrás dos gramados públicos, o herbário de Kew está entre os maiores do mundo. Preserva cerca de sete milhões de exemplares de plantas prensadas para estudos de classificação.",
+     "Os jardins também sofreram grandes impactos. A grande tempestade de 1987 derrubou centenas de árvores numa só noite.",
+     "A forma de hoje começou a aparecer em 1772, com a união das propriedades reais de Richmond e Kew. Jorge Terceiro enriqueceu os jardins com o jardineiro William Aiton e sir Joseph Banks. Em 1771, Kew nomeou seu primeiro coletor de plantas, Francis Masson. Capability Brown, que se tornaria o paisagista mais famoso da Inglaterra, tentou ser jardineiro-chefe de Kew, mas foi recusado. Kew tem polícia própria, a Kew Constabulary, ativa desde 1845. De 1959 a 2007 teve o mastro mais alto da Grã-Bretanha, um único tronco de abeto de Douglas vindo do Canadá. Tempo e pica-paus o danificaram tanto que ficou perigoso e foi retirado. Em fevereiro de 1913, as sufragistas Olive Wharry e Lilian Lenton incendiaram a casa de chá."
+    ],
+    "title": "Victoria Gate e a fundação"
+   },
+   "2": {
+    "line": "Decimus Burton desenhou esta estufa e o fabricante de peças de ferro Richard Turner a construiu entre 1844 e 1848.",
+    "title": "A estufa das palmeiras"
+   },
+   "3": {
+    "line": "Depois da estufa das palmeiras, William Hooker, diretor de Kew, defendeu um abrigo de inverno para plantas de climas mais frios.",
+    "title": "A estufa temperada"
+   },
+   "4": {
+    "line": "Sir William Chambers fez o pagode para a princesa Augusta, em 1761 segundo uma fonte, em 1762 segundo outra.",
+    "title": "O Grande Pagode"
+   },
+   "5": {
+    "line": "A casa de tijolo vermelho foi construída em 1631 para Samuel Fortrey, rico comerciante de seda de Londres.",
+    "title": "Kew Palace"
+   }
+  },
+  "tagline": "Estufas vitorianas, um pagode e um refúgio real",
+  "title": "Jardins Botânicos Reais de Kew"
  },
  "khafre-menkaure": {
   "stops": {
@@ -15120,6 +15808,41 @@
   "tagline": "Vilas, jardins e vilarejos às margens do lago mais célebre da Itália",
   "title": "O Lago de Como de barco"
  },
+ "lake-district-grasmere-windermere": {
+  "stops": {
+   "1": {
+    "line": "Esta cidade só nasceu quando chegou a ferrovia em 1847.",
+    "paragraphs": [
+     "Esta cidade só nasceu quando chegou a ferrovia em 1847. A estação pegou emprestado o nome de Birthwaite, a fazenda mais próxima. Os montes ao redor pertencem ao maior parque nacional da Inglaterra, com 2362 quilômetros quadrados. Em 2017, passou ao Patrimônio Mundial como paisagem cultural. Séculos de criação de ovelhas nas montanhas, inclusive da raça local Herdwick, moldaram a paisagem. O parque tem 16 lagos e mais de 350 montes, entre eles Scafell Pike, com 978 metros. O National Trust possui e cuida de mais de um quinto. O parque mede 58 quilômetros de oeste a leste e 64 de norte a sul. Inclui também 42 quilômetros de costa e estuários. O lago mais fundo da Inglaterra fica aqui, o Wastwater, com 74 metros. Bassenthwaite Lake é o único chamado oficialmente de «lake», lago. Os outros são «meres» ou «waters». As pequenas lagoas de montanha, chamadas «tarns», tomaram o nome de uma palavra do nórdico antigo para poça. As matas cobrem 13 por cento do parque.",
+     "O parque foi criado em 1951. Depois de Scafell Pike, os picos seguintes em altura na Inglaterra também ficam aqui: Scafell, com 964 metros, Helvellyn com 950 e Skiddaw com 931. Só em 2024 o parque registrou 17,73 milhões de visitas turísticas. A administração fica em Kendal e há um centro de visitantes às margens de Windermere, em Brockhole.",
+     "A maioria das rodovias principais contorna o parque. A panorâmica A591 passa a noroeste de Kendal por Windermere e Grasmere rumo a Keswick."
+    ],
+    "title": "A estação de Windermere e o parque nacional"
+   },
+   "2": {
+    "line": "À sua frente está Windermere, o maior e mais comprido lago natural da Inglaterra, com 14,8 quilômetros quadrados.",
+    "title": "Windermere visto de Bowness Bay"
+   },
+   "3": {
+    "line": "Bowness era o coração dos estaleiros que deram ao lago seus iates, barcos a remo e lanchas a vapor.",
+    "title": "Os barcos de Windermere"
+   },
+   "4": {
+    "line": "William Wordsworth nasceu em Cockermouth em 1770 e viveu nesta casa de 1813 até morrer em 1850.",
+    "title": "Rydal Mount"
+   },
+   "5": {
+    "line": "A casinha começou como a hospedaria Dove and Olive, registrada pela primeira vez em 1617.",
+    "title": "Dove Cottage"
+   },
+   "6": {
+    "line": "A igreja medieval fica num local usado desde o século sete e é dedicada a Osvaldo, rei da Nortúmbria.",
+    "title": "A igreja de São Osvaldo"
+   }
+  },
+  "tagline": "O lago mais comprido da Inglaterra e a Grasmere de Wordsworth",
+  "title": "Lake District: Windermere e Grasmere"
+ },
  "lama-temple": {
   "stops": {
    "1": {
@@ -15295,6 +16018,31 @@
    }
   },
   "tagline": "Palacetes aristocráticos, a Place des Vosges e a Paris judaica"
+ },
+ "leeds-castle": {
+  "stops": {
+   "1": {
+    "line": "A 11 quilômetros a sudeste de Maidstone, a leste da vila de Leeds, o castelo se ergue em ilhas naturais num lago amplo, alimentado pelo rio Len, fosso natural que afastou invasores por séculos.",
+    "paragraphs": [
+     "A 11 quilômetros a sudeste de Maidstone, a leste da vila de Leeds, o castelo se ergue em ilhas naturais num lago amplo, alimentado pelo rio Len, fosso natural que afastou invasores por séculos. Há uma fortaleza em duas das ilhas desde 857, quando um chefe saxão chamado Led, ou Leed, construiu em madeira. Em 1119, o barão normando Robert de Crevecoeur pôs no lugar uma fortaleza de pedra. O rei Eduardo Primeiro reforçou as defesas e provavelmente criou o lago, acrescentando uma barbacã sobre três ilhas e uma glorieta com aposentos para o rei e a rainha. Tombado no grau máximo em 1952, o castelo ainda tem alvenaria dos séculos doze a dezesseis escondida sob a reconstrução em estilo Tudor concluída em 1823."
+    ],
+    "title": "Um castelo sobre a água"
+   },
+   "2": {
+    "line": "Em 1278, a rainha Leonor de Castela, mulher de Eduardo Primeiro, comprou o castelo, que se tornou uma das residências favoritas do rei.",
+    "title": "Um castelo para rainhas"
+   },
+   "3": {
+    "line": "Os St Leger mantiveram o castelo até 1618, quando sir Richard Smythe o comprou de sir Warham St Leger; as filhas de Smythe o passaram a sir Thomas Colepeper de Hollingbourne.",
+    "title": "Guerra civil e Virgínia"
+   },
+   "4": {
+    "line": "Nascida Olive Cecilia Paget em Manhattan em 24 de setembro de 1899, filha do político britânico Almeric Paget, mais tarde primeiro barão Queenborough, e da herdeira americana Pauline Whitney, neta do secretário da Marinha dos Estados Unidos William Collins Whitney, ela herdou em 1916, com a irmã Dorothy, uma fortuna familiar, reforçada pela herança do tio-avô, o coronel Oliver Hazard Payne, um dos primeiros investidores da Standard Oil.",
+    "title": "O castelo de lady Baillie"
+   }
+  },
+  "tagline": "Um castelo no lago, de rainhas, reis e uma anfitriã",
+  "title": "Castelo de Leeds"
  },
  "leshan-giant-buddha": {
   "stops": {
@@ -15591,6 +16339,31 @@
   "tagline": "Convento barroco, claustros de azulejos e catacumbas",
   "title": "O convento de San Francisco, em Lima"
  },
+ "lindisfarne-holy-island": {
+  "stops": {
+   "1": {
+    "line": "Ao largo de Northumberland, perto da fronteira escocesa, Lindisfarne mede 4,8 quilômetros de leste a oeste e 2,4 de norte a sul, e só é ilha com a maré alta.",
+    "paragraphs": [
+     "Ao largo de Northumberland, perto da fronteira escocesa, Lindisfarne mede 4,8 quilômetros de leste a oeste e 2,4 de norte a sul, e só é ilha com a maré alta. Sua história escrita remonta ao século seis depois de Cristo: os manuscritos Parker e Peterborough da Crônica Anglo-Saxônica guardam o antigo nome inglês Lindisfarena, enquanto no século onze autores latinos já a chamavam Insula Sacra, ou Ilha Sagrada, por causa dos santos Aidano e Cutberto. Hoje os mapas do Ordnance Survey chamam a ilha e a vila de Ilha Sagrada, com Lindisfarne como alternativa antiga; o nome oficial da paróquia civil é Ilha Sagrada, e os moradores são conhecidos como Ilhéus. Na maré baixa, uma estrada asfaltada e um trajeto sinalizado na areia ligam a costa oeste ao continente; placas pedem a quem caminha que siga as marcas e confira marés e tempo. Apesar das tabelas bem visíveis nas pontas, cerca de um veículo por mês é alcançado pela água e resgatado pela guarda costeira ou pelo barco da RNLI de Seahouses. No censo de 2021, havia 151 pessoas em 77 domicílios, rodeados pelos 3540 hectares de dunas e planícies de maré da Reserva Natural Nacional de Lindisfarne, que atraem observadores de aves o ano inteiro. Fique uma noite quando o mar fecha a passagem e a ilha sossega, sob o olhar do farol metálico de Heugh Hill, na crista sul, onde havia um sinal marítimo de madeira."
+    ],
+    "title": "A ilha de maré"
+   },
+   "2": {
+    "line": "Antes do fim de 634, o monge irlandês Aidano veio da ilha escocesa de Iona a pedido do rei Osvaldo da Nortúmbria e fundou aqui um mosteiro.",
+    "title": "O mosteiro de Aidano"
+   },
+   "3": {
+    "line": "Santa Maria fica bem sobre a igreja de madeira fundada por santo Aidano em 635 depois de Cristo.",
+    "title": "A igreja de Santa Maria"
+   },
+   "4": {
+    "line": "A história militar do castelo começou em 1542, quando Henrique Oitavo mandou o conde de Rutland defender o porto de invasões escocesas.",
+    "title": "O castelo de Lindisfarne"
+   }
+  },
+  "tagline": "A ilha de maré de Aidano, Cutberto e dos Evangelhos",
+  "title": "Lindisfarne, Ilha Sagrada"
+ },
  "lindos": {
   "stops": {
    "1": {
@@ -15726,6 +16499,40 @@
   },
   "tagline": "Salões nabateus num cânion perto da antiga Beidha",
   "title": "Pequena Petra e Beidha"
+ },
+ "liverpool-royal-albert-dock": {
+  "stops": {
+   "1": {
+    "line": "O Mersey é um rio de marés que pode subir e baixar até 11 metros.",
+    "paragraphs": [
+     "O Mersey é um rio de marés que pode subir e baixar até 11 metros. À medida que os navios ficaram mais pesados, seus cascos rachavam ao encalhar na lama na maré baixa. Liverpool respondeu com Old Dock, logo terra adentro, que abriu em 1715 como a primeira doca comercial fechada do mundo. A bacia ao seu lado começou em 1737 como Dry Dock, a entrada da Old Dock. Em 1832 recebeu o nome do parlamentar local George Canning. Em 1826, Old Dock havia ficado pequena e rasa demais. Foi aterrada e uma alfândega foi erguida em cima. Nos dois séculos seguintes, a cidade escavou mais de 50 docas ao longo de 11 quilômetros de margem.",
+     "Old Dock foi escavada numa enseada de maré chamada Lyver Pool, cujos restos soterrados estão sob o centro. Antes das docas, navios esperavam ancorados no rio ou naquela enseada, e pequenas embarcações traziam as cargas à terra. Na era dos transatlânticos, Cunard Line e White Star Line tinham sede neste porto, que abrigava navios como Mauretania e Olympic.",
+     "A partir de 1885, o sistema mais amplo das docas de Liverpool foi até a base de uma rede de energia hidráulica sob pressão, que ia muito além dos cais."
+    ],
+    "title": "Canning Dock e as primeiras docas"
+   },
+   "2": {
+    "line": "No século dezoito, Liverpool era o principal porto britânico do tráfico de escravizados.",
+    "title": "Liverpool e a escravidão transatlântica"
+   },
+   "3": {
+    "line": "Em 1839, o engenheiro do porto Jesse Hartley propôs um novo tipo de doca: um sistema fechado de bacia e armazéns como a St Katharine’s Dock de Londres.",
+    "title": "A doca de Jesse Hartley"
+   },
+   "4": {
+    "line": "O fogo ameaçava constantemente os armazéns.",
+    "title": "Armazéns que não pegavam fogo"
+   },
+   "5": {
+    "line": "Em 30 de julho de 1846, o príncipe Alberto inaugurou oficialmente a doca que leva seu nome, embora os armazéns não estivessem prontos.",
+    "title": "A inauguração e o comércio"
+   },
+   "6": {
+    "line": "Na década de 1860, os negócios caíam.",
+    "title": "Declínio e renascimento"
+   }
+  },
+  "tagline": "Ferro, tijolo e granito à margem do Mersey"
  },
  "livraria-lello": {
   "stops": {
@@ -16982,6 +17789,40 @@
   },
   "tagline": "Milhares de tanques de sal numa encosta do Vale Sagrado",
   "title": "As salinas de Maras"
+ },
+ "maritime-greenwich": {
+  "stops": {
+   "1": {
+    "line": "Este clíper foi lançado em Dumbarton em 22 de novembro de 1869 para transportar chá da China.",
+    "paragraphs": [
+     "Este clíper foi lançado em Dumbarton em 22 de novembro de 1869 para transportar chá da China. O nome veio do poema Tam O’Shanter, de Robert Burns, em que a jovem bruxa Nannie usa uma camisola curta, uma «cutty sark». Na era vitoriana, pagava-se bem pelo primeiro chá da estação a chegar a Londres. Isso deu início às grandes corridas do chá. O canal de Suez abriu na mesma semana do lançamento, e os vapores que pegavam o atalho logo encerraram seu tempo no chá. Depois de sete anos levando chá, encontrou trabalho transportando lã australiana. Passou por tempestades que arrancaram seu leme duas vezes, pela perda dos mastros na Primeira Guerra Mundial e por um incêndio em 2007. A rainha Isabel Segunda o abriu ao público em 1957 e de novo em 2012.",
+     "O armador John Willis encomendou o Cutty Sark em primeiro de fevereiro de 1869 à Scott and Linton, em Dumbarton, no rio Leven. A Denny’s teve de terminar o trabalho quando o primeiro estaleiro ficou sem dinheiro. O casco composto é aparafusado a uma estrutura de ferro, revestido de teca das Índias Orientais acima da linha d’água e de olmo-das-rochas americano abaixo. O comprimento registrado é de quase 65 metros e o porão tem 6,4 metros de profundidade. Abaixo da linha d’água, uma liga de cobre e zinco impedia cracas e outros organismos de furar a madeira. É o último clíper extremo ainda existente. Depois de só oito viagens, teve de deixar o comércio de chá e em 1883 entrou no comércio de lã da Austrália. Em 1886, o capitão Richard Woodget voltou de Sydney a Londres em 73 dias, um recorde. Em 19 de outubro de 2014, o navio resistiu a outro incêndio menor."
+    ],
+    "title": "Cutty Sark"
+   },
+   "2": {
+    "line": "Estes prédios eram o Hospital Real dos Marinheiros.",
+    "title": "O Painted Hall"
+   },
+   "3": {
+    "line": "A casa branca foi feita para Ana da Dinamarca, esposa de Jaime Primeiro, que contratou Inigo Jones em 1616.",
+    "title": "Queen’s House"
+   },
+   "4": {
+    "line": "Daqui se vê como Queen’s House, o antigo hospital e o parque se alinham simetricamente junto ao Tamisa.",
+    "title": "A vista do parque"
+   },
+   "5": {
+    "line": "Carlos Segundo fundou o observatório em 1675 para solucionar a localização da longitude no mar.",
+    "title": "Flamsteed House"
+   },
+   "6": {
+    "line": "Na década de 1880, quase dois em cada três navios do mundo navegavam com cartas baseadas nesta linha.",
+    "title": "O meridiano zero"
+   }
+  },
+  "tagline": "Um veleiro do chá, um salão pintado e o meridiano zero",
+  "title": "Greenwich marítimo"
  },
  "marjan-hill": {
   "stops": {
@@ -19939,6 +20780,44 @@
   "tagline": "A parede d’água, o banquete de Cleópatra, Monet e Picasso",
   "title": "Galeria Nacional de Victoria, Melbourne"
  },
+ "national-gallery-trafalgar-square": {
+  "stops": {
+   "1": {
+    "line": "William Railton projetou a coluna no meio da praça em homenagem ao almirante Nelson e à sua vitória em Trafalgar em 1805.",
+    "paragraphs": [
+     "William Railton projetou a coluna no meio da praça em homenagem ao almirante Nelson e à sua vitória em Trafalgar em 1805. O registro patrimonial a data de 1839 a 1842, enquanto a cronologia da cidade diz que foi erguida em 1843. No alto, a estátua de Nelson, de E H Baily, mede cinco metros. Seu pedestal de bronze foi fundido com canhões desgastados do Woolwich Arsenal. Ao redor da base, quatro painéis de bronze mostram batalhas de Nelson, esculpidas por Carew, Ternouth, Watson e Woodington. A estátua é de arenito de Craigleith. A coluna tem o nível máximo de proteção patrimonial e é vistoriada a cada dois anos.",
+     "As distâncias a partir de Londres ainda são medidas desde Charing Cross, logo ao sul. Ali ficavam as cavalariças reais até Jorge Quarto transferi-las para Buckingham Palace. Em 1838, um comitê propôs uma arrecadação pública para a coluna, mas Charles Barry, arquiteto da praça, disse a uma comissão parlamentar que queria manter o espaço livre."
+    ],
+    "title": "A coluna de Nelson"
+   },
+   "2": {
+    "line": "Os quatro leões chegaram mais tarde, em 1867.",
+    "title": "A praça e seus leões"
+   },
+   "3": {
+    "line": "A National Gallery foi fundada em 1824, quando o Parlamento comprou 38 pinturas do banqueiro John Julius Angerstein.",
+    "title": "Uma galeria para o país"
+   },
+   "4": {
+    "line": "O pintor e colecionador sir George Beaumont prometeu seus quadros em 1823, desde que houvesse um local adequado para exibi-los e conservá-los.",
+    "title": "A formação da coleção"
+   },
+   "5": {
+    "line": "Jan van Eyck pintou este pequeno quadro em 1434, a óleo sobre um painel de carvalho com 82 centímetros de altura e 60 de largura.",
+    "title": "O Retrato dos Arnolfini"
+   },
+   "6": {
+    "line": "Van Gogh pintou estes Girassóis em 1888.",
+    "title": "Os Girassóis e o Temeraire"
+   },
+   "7": {
+    "line": "Esta ala fica em um terreno bombardeado.",
+    "title": "A ala Sainsbury"
+   }
+  },
+  "tagline": "A praça de Nelson e as grandes pinturas do país",
+  "title": "National Gallery e Trafalgar Square"
+ },
  "national-museum-bangkok": {
   "stops": {
    "1": {
@@ -20013,6 +20892,37 @@
   },
   "tagline": "A curva, um dinossauro, um jardim de sonhos e Phar Lap",
   "title": "Museu Nacional da Austrália, Canberra"
+ },
+ "natural-history-museum": {
+  "stops": {
+   "1": {
+    "line": "Em 1864 Francis Fowke venceu o concurso para projetar o museu.",
+    "paragraphs": [
+     "Em 1864 Francis Fowke venceu o concurso para projetar o museu. Morreu no ano seguinte, e Alfred Waterhouse, um arquiteto pouco conhecido, assumiu. Fowke era o arquiteto do Royal Albert Hall e de partes do Victoria and Albert Museum. Waterhouse era de Liverpool, estudou em Manchester e também projetou a prefeitura de lá. O prédio foi erguido entre 1873 e 1881 e abriu em 18 de abril de 1881. Waterhouse revestiu tudo de terracota, mais resistente à fuligem da Londres vitoriana. Ele tinha viajado muito à Alemanha e se inspirou no estilo românico alemão. A terracota veio da Gibbs and Canning, fabricante de tubulações sanitárias de Tamworth; os modelos foram feitos pela Farmer and Brindley. Waterhouse recorreu ao escultor francês Dujardin para transformar seus desenhos em modelos. Figuras complexas, como gárgulas, foram moldadas uma só vez; folhas simples foram moldadas muitas vezes. Repare: criaturas extintas decoram a ala leste, e criaturas vivas, a oeste. O prédio tem o nível máximo de proteção patrimonial. A fachada se estende por 207 metros na Cromwell Road, e duas torres de 58 metros ladeiam a entrada. No alto do frontão central, havia uma figura de Adão que não sobreviveu à Segunda Guerra Mundial.",
+     "A mudança das coleções de Bloomsbury para cá só terminou em 1883.",
+     "Por mais de um século, artigos científicos ainda citavam o museu por seu antigo título formal, como departamento do Museu Britânico."
+    ],
+    "title": "A fachada de terracota de Waterhouse"
+   },
+   "2": {
+    "line": "A coleção começou com o médico Hans Sloane.",
+    "title": "A catedral da natureza de Owen"
+   },
+   "3": {
+    "line": "A primeira grande estrela do salão foi um esqueleto de cachalote nas décadas de 1890 e 1900.",
+    "title": "Hope, a baleia-azul"
+   },
+   "4": {
+    "line": "Olhe para cima: no teto há 162 painéis de plantas pintadas à mão, da inauguração em 1881.",
+    "title": "O teto, a escadaria e Darwin"
+   },
+   "5": {
+    "line": "De 1979 a 2017, Dippy reinou no salão principal.",
+    "title": "Dippy e os dinossauros"
+   }
+  },
+  "tagline": "A catedral da natureza de Waterhouse, uma baleia e um dinossauro",
+  "title": "Museu de História Natural"
  },
  "nice": {
   "stops": {
@@ -20932,6 +21842,57 @@
   },
   "tagline": "O castelo de Hideyoshi, as muralhas dos Tokugawa e uma torre moderna",
   "title": "Castelo de Osaka"
+ },
+ "oxford-colleges-walk": {
+  "stops": {
+   "1": {
+    "line": "A Broad Street remonta ao fim do século dez.",
+    "paragraphs": [
+     "A Broad Street remonta ao fim do século dez. Ao longo das grades, treze cabeças esculpidas em pedra fazem guarda. Originalmente, quatorze bustos barbudos cercavam o Sheldonian Theatre. Ninguém sabe ao certo o que deveriam representar ou quem retratam. As pessoas os chamam de imperadores do Sheldonian. William Byrd esculpiu o conjunto original em calcário de Taynton, extraído aqui perto. Durou quase 200 anos, até ser substituído, em 1869, por bustos vitorianos de pedra de Milton, mais macia e sujeita a forte desgaste. A fumaça do carvão e a chuva ácida os escureceram, e o poeta John Betjeman os chamou de bustos em decomposição. Os rostos que você vê são da terceira geração. O escultor Michael Black levou dois anos para esculpi-los, e eles foram instalados em 1972."
+    ],
+    "title": "As cabeças dos imperadores"
+   },
+   "2": {
+    "line": "O Sheldonian Theatre foi construído entre 1664 e 1669.",
+    "paragraphs": [
+     "O Sheldonian Theatre foi construído entre 1664 e 1669. Gilbert Sheldon, futuro arcebispo de Canterbury, pagou toda a conta. Por isso o teatro leva seu nome. Na cerimônia de fundação, os convidados depositaram oferendas de ouro e prata sobre os novos alicerces. Foi o primeiro grande edifício de Christopher Wren, então professor de astronomia na universidade. Até ali, as grandes cerimônias aconteciam na igreja de Santa Maria. Eventos seculares animados num lugar sagrado eram considerados inadequados. Wren aproveitou a planta em forma de D dos teatros romanos e a cobriu com uma estrutura de 21 metros de vão, sem pilares. Por dentro, o teto de Robert Streater imita o céu aberto, com querubins puxando um dossel vermelho. Foi pintado em Londres e veio de barcaça. Streater era pintor da corte do rei Carlos Segundo. Hoje é o grande salão da universidade, onde a Congregation, seu órgão de governo, se reúne e acontece a cerimônia anual Encaenia. A editora universitária ficou aqui até 1713, quando passou para o Clarendon Building, vizinho. Em 1733, Handel regeu aqui a estreia de seu oratório Atália. O telhado foi trocado em 1801, e a cúpula octogonal atual foi projetada em 1838. O teto pintado tem 32 painéis, retirados em 2004 e enviados a Bristol para conservação. O primeiro voltou em julho de 2008. Sete casas de viúvas foram derrubadas para dar lugar à obra. Em troca, a universidade ainda paga uma pequena contribuição beneficente duas vezes por ano."
+    ],
+    "title": "O Sheldonian Theatre"
+   },
+   "3": {
+    "line": "Humfrey, duque de Gloucester e irmão mais novo do rei Henrique Quinto, doou mais de 281 manuscritos à universidade.",
+    "paragraphs": [
+     "Humfrey, duque de Gloucester e irmão mais novo do rei Henrique Quinto, doou mais de 281 manuscritos à universidade. Antes, por volta de 1320, a primeira biblioteca universitária construída para esse fim começou na igreja de Santa Maria, a igreja da universidade, numa sala que até hoje serve de sacristia. Depois foi construída, sobre a Divinity School, uma biblioteca para os manuscritos de Humfrey. Começou em 1478 e terminou em 1488. Em 1550 o deão de Christ Church retirou todos os livros, e alguns foram queimados. Em 1556 a Faculdade de Medicina ocupou a sala. O diplomata sir Thomas Bodley recuperou a biblioteca, que reabriu em 8 de novembro de 1602. Em 1610, Bodley acertou com a Stationers’ Company que chegaria aqui um exemplar de cada livro registrado na sede da entidade. De 1610 a 1612 ele projetou e pagou a primeira ampliação da biblioteca medieval, chamada Arts End. Morreu em 1613, logo após o início da construção deste pátio, destinado a salas de aula e de provas. A biblioteca nunca emprestava livros. Recusou até o rei Carlos Primeiro em 1645. Não teve aquecimento até 1845, nem luz elétrica até 1929. Selden End foi acrescentado entre 1634 e 1637 e recebeu o nome do jurista John Selden, que doou 8000 livros. Em 1831, a média era de só três ou quatro leitores por dia. Em 1849, o acervo estimado era de 220 000 livros e 21 000 manuscritos. Havia até um crocodilo empalhado da Jamaica. A Bodleian assumiu a Radcliffe Library em 1860 e passou a chamá-la de Radcliffe Camera. Camera é sala em latim. No começo do século vinte, havia cerca de cem usuários por dia e, em 1914, um milhão de livros. Para ganhar espaço, um depósito subterrâneo foi escavado sob Radcliffe Square entre 1909 e 1912. Toda reformada, a New Bodleian reabriu em 2015 como Weston Library.",
+     "Hoje a Bodleian guarda mais de 13 milhões de itens impressos em cinco prédios perto de Broad Street, da biblioteca do duque Humfrey, do século quinze, à Radcliffe Camera, do dezoito. A recuperação por Bodley começara em 1598, quando ele ofereceu mobiliar as salas vazias e doou seus livros. Thomas James, o bibliotecário que escolheu, assumiu em 1602. Bodley olhou além da Europa: em junho de 1603 já buscava manuscritos da Turquia e trazia livros chineses. Séculos depois, em 1909, o primeiro-ministro do Nepal doou um grande acervo de obras em sânscrito. A lei de direitos autorais de 1911 e a lei de bibliotecas de depósito legal de 2003 deram continuidade ao acordo antigo. A biblioteca ainda recebe livros por depósito legal. Do outro lado da Broad Street, sir Giles Gilbert Scott concluiu a New Bodleian em 1940, escondendo 60 por cento de seus depósitos de livros no subsolo."
+    ],
+    "title": "A Bodleian Library"
+   },
+   "4": {
+    "line": "O médico John Radcliffe morreu em 1714 e deixou dinheiro para uma nova biblioteca.",
+    "paragraphs": [
+     "O médico John Radcliffe morreu em 1714 e deixou dinheiro para uma nova biblioteca. Em 1734 pediram projetos a Hawksmoor e James Gibbs. Gibbs ganhou e a maquete de madeira de Hawksmoor continua na Bodleian. O prédio redondo foi erguido de 1737 a 1749. Os pavimentos inferiores são de pedra de Headington; William Townesend e William Smith foram os mestres pedreiros. O plano previa cúpula de pedra, mas, iniciada a obra, optou-se pela cúpula revestida de chumbo que você vê. Abriu em 13 de abril de 1749 como Physic Library, para medicina, botânica e ciências naturais. O térreo já foi uma arcada aberta, fechada com vidro em 1863. Não se conhece biblioteca circular anterior na Inglaterra. Por muitos anos foi totalmente independente da Bodleian e até 1860 era conhecida apenas como a Biblioteca. Tem o nível máximo de proteção patrimonial.",
+     "Radcliffe tinha sido médico do rei Guilherme Terceiro e da rainha Anne. Já em 1720, os administradores consideravam Christopher Wren, John Vanbrugh, Nicholas Hawksmoor e James Gibbs, antes de escolher o projeto barroco de Gibbs. Os pedreiros lançaram a pedra fundamental em 17 de maio de 1737. A estrutura externa ficou pronta em 1747. De início o acervo cobria diversas áreas, até que o bibliotecário George Williams o concentrou nas ciências depois de 1810.",
+     "As estantes demoraram a encher. Uma doação inicial trouxe cerca de 50 000 folhetos e, segundo um relato, o primeiro livro colocado ali foi a História Geral da Inglaterra, de Thomas Carte."
+    ],
+    "title": "A Radcliffe Camera"
+   },
+   "5": {
+    "line": "Esta ponte coberta pertence ao Hertford College.",
+    "paragraphs": [
+     "Esta ponte coberta pertence ao Hertford College. Thomas Graham Jackson a desenhou, e ela foi erguida em 1913. Liga os prédios antigos do colégio ao novo bloco de 1901, construído depois que o colégio derrubou as casas da esquina. Todo mundo a chama de Ponte dos Suspiros, em referência à famosa ponte de Veneza. O diretor do New College se opôs e a câmara municipal rejeitou o plano mais de uma vez. Em 1905 a votação foi de 36 contra 24 contrários à ponte; a câmara propôs um túnel sob a rua. O plano enfim foi aprovado em 19 de fevereiro de 1913, e hoje a ponte tem proteção patrimonial de segundo nível."
+    ],
+    "title": "A Ponte dos Suspiros"
+   },
+   "6": {
+    "line": "O colégio do cardeal Wolsey começou aqui.",
+    "paragraphs": [
+     "O colégio do cardeal Wolsey começou aqui. A pedra fundamental foi lançada em 15 de julho de 1525. Wolsey caiu do poder, e o colégio foi refundado em 18 de julho de 1532 como colégio do rei Henrique Oitavo. Em 1546 foi unido à catedral, que antes ficava em Oseney, formando Christ Church. O salão e as cozinhas ficaram prontos na década de 1520 e o salão está em uso quase sem interrupção desde o século dezesseis. Um professor de matemática daqui, Charles Dodgson, mais conhecido como Lewis Carroll, contou a história de Alice pela primeira vez em 4 de julho de 1862. Wren projetou a torre sobre o portão em 1681. Seu sino, Great Tom, tocou da torre pela primeira vez em 29 de maio de 1684. Ele esteve pendurado na abadia de Osney, ganhou o nome Mary no reinado da rainha Maria e foi refundido em 1612. Pesa mais de sete toneladas e bate 101 vezes toda noite, às nove e cinco. Uma batida para cada um dos 100 alunos da fundação de 1546, mais uma para um bolsista posterior."
+    ],
+    "title": "Christ Church e Tom Tower"
+   }
+  },
+  "tagline": "Um passeio por Oxford com Wren, Bodley e Gibbs",
+  "title": "Oxford: bibliotecas, teatro e Tom Tower"
  },
  "pa-alter-do-chao": {
   "stops": {
@@ -23346,6 +24307,36 @@
   "tagline": "O Porto antigo, da avenida de granito até ao rio",
   "title": "Centro Histórico do Porto e Ribeira"
  },
+ "portsmouth-hms-victory-dockyard": {
+  "stops": {
+   "1": {
+    "line": "Ricardo Primeiro mandou fazer uma doca aqui em 1194.",
+    "paragraphs": [
+     "Ricardo Primeiro mandou fazer uma doca aqui em 1194. O rei João cercou o local com um muro em 1212. Em 1495, Henrique Sétimo acrescentou um dique seco, para que os navios fossem reparados fora d’água.",
+     "O muro de tijolos em volta do estaleiro foi construído entre 1704 e 1711, no lugar de terraplenos e paliçadas de madeira, seguindo os planos iniciais de Sir Bernard de Gomme. É principalmente de tijolos vermelhos sobre uma base sólida de pedra. Tinha cerca de 4 metros de altura, mas depois algumas partes foram elevadas ou rebaixadas. Pilares de tijolo regularmente espaçados dão sustentação ao muro. O Victory Gate, entrada principal, é o acesso mais antigo ainda existente a um estaleiro naval. Uma placa próxima lembra a visita da rainha Ana em 1711. Outra no muro diz que a obra começou em 4 de junho de 1711 e terminou em 13 de dezembro de 1711. Em novembro de 1943, o portão passou de cerca de 3,7 metros a cerca de 6,7 para atender ao tráfego moderno."
+    ],
+    "title": "O portão do estaleiro"
+   },
+   "2": {
+    "line": "Sir Thomas Slade fez os planos e o estaleiro de Chatham construiu o navio.",
+    "title": "HMS Victory"
+   },
+   "3": {
+    "line": "Desde 1823 ficou ancorado no porto, salvo pelo afeto e pela ligação com Nelson.",
+    "title": "O dique seco"
+   },
+   "4": {
+    "line": "Construído aqui em Portsmouth para Henrique Oitavo, o Mary Rose foi lançado em 1511.",
+    "title": "O Mary Rose"
+   },
+   "5": {
+    "line": "O HMS Warrior era uma fragata blindada a vapor construída entre 1859 e 1861 em Blackwall, no Tâmisa.",
+    "title": "HMS Warrior"
+   }
+  },
+  "tagline": "O Victory de Nelson, o Mary Rose e o primeiro navio blindado",
+  "title": "Estaleiro Histórico de Portsmouth"
+ },
  "potala-palace": {
   "stops": {
    "1": {
@@ -25461,6 +26452,44 @@
   "tagline": "O mercado romano, a Torre dos Ventos e a Biblioteca de Adriano",
   "title": "Ágora romana e Biblioteca de Adriano"
  },
+ "roman-baths-bath": {
+  "stops": {
+   "1": {
+    "line": "Lá embaixo está a água verde e fumegante do Grande Banho.",
+    "paragraphs": [
+     "Lá embaixo está a água verde e fumegante do Grande Banho. As figuras de pedra no terraço representam imperadores romanos e governadores da Britânia, mas não são romanas. Foram esculpidas em 1894, a tempo de as termas abrirem ao público em 1897. As termas tinham ficado perdidas por séculos. Ninguém as escavou e estudou até o fim do século dezenove. Na década de 1880, o arquiteto municipal de Bath, Charles Davis, que gostava de ser chamado de major Davis, escavou e expôs o grande complexo de banhos romanos.",
+     "Daqui de cima, você vê menos de um quarto do sítio. O resto se estende sob o nível do solo atual, sob ruas e praças ao redor. Os romanos fundaram Bath no primeiro século depois de Cristo e transformaram as fontes quentes num balneário. A cidade de Aquae Sulis cresceu em torno das fontes, numa curva do rio."
+    ],
+    "title": "O terraço sobre o Grande Banho"
+   },
+   "2": {
+    "line": "O templo daqui era dedicado a Sulis Minerva, uma deusa à qual se atribuíam poderes de cura.",
+    "title": "O templo e a Górgona"
+   },
+   "3": {
+    "line": "Esta cabeça dourada de Sulis Minerva foi encontrada em 1727, bem antes de escavarem as termas.",
+    "title": "A cabeça da deusa"
+   },
+   "4": {
+    "line": "Estas pequenas folhas amassadas estão entre os objetos mais pessoais deixados pelos romanos na Britânia.",
+    "title": "Maldições para a deusa"
+   },
+   "5": {
+    "line": "Este é o coração do sítio.",
+    "title": "A Fonte Sagrada"
+   },
+   "6": {
+    "line": "Agora você está no nível romano.",
+    "title": "O Grande Banho"
+   },
+   "7": {
+    "line": "Aqui os romanos fizeram salas de temperaturas diferentes.",
+    "title": "Salas quentes, banho frio e Pump Room"
+   }
+  },
+  "tagline": "A fonte quente, o templo e os hábitos de banho dos romanos",
+  "title": "Termas Romanas de Bath"
+ },
  "roman-forum-palatine": {
   "stops": {
    "1": {
@@ -26427,6 +27456,37 @@
   "tagline": "A velha Hobart, da colina dos sinais até o porto",
   "title": "Salamanca Place e Battery Point, Hobart"
  },
+ "salisbury-cathedral": {
+  "stops": {
+   "1": {
+    "line": "A primeira catedral não ficava aqui, mas a uns 3 quilômetros, em Old Sarum, dentro de um forte da Idade do Ferro.",
+    "paragraphs": [
+     "A primeira catedral não ficava aqui, mas a uns 3 quilômetros, em Old Sarum, dentro de um forte da Idade do Ferro. Em 1217, o clero já estava farto: discutia com a guarda do castelo, sofria com a falta de água e passava maus bocados com o clima. O papa Honório Terceiro autorizou a mudança. Conta a lenda que o bispo Poore disparou uma flecha. Onde ela atingiu e matou um cervo, ergueu-se a nova catedral. Em 28 de abril de 1220, foram postas as pedras fundamentais. Entre quem as colocou estavam o conde de Salisbury, William Longespée, e sua mulher, Ela. Segundo o relato, a multidão gritou e chorou de alegria. Ergueram-se casas para os padres no recinto ao redor, chamado Close, enquanto a cidade nova era traçada em grade sob o bispo Poore. Este é o maior recinto de catedral da Grã-Bretanha. Salisbury nunca teve monges. Os padres viviam aqui, em casas próprias.",
+     "Em 1075 Salisbury se tornou sede episcopal pela primeira vez. O bispo Osmund concluiu a primeira catedral, consagrada em 1092. Em 1197 o bispo Herbert Poore pediu licença para transferi-la. A licença saiu, mas a mudança foi sendo adiada até o tempo de seu irmão e sucessor Richard Poore. Os padres da primeira catedral desenvolveram uma liturgia própria, o rito de Sarum. Há até quem ache que padres de Old Sarum escreveram partes do Domesday Book, o grande levantamento de quem possuía terras na Inglaterra, encomendado pelo rei em 1086.",
+     "A construção foi paga com doações, sobretudo de cônegos e vigários do sudeste da Inglaterra. Pediram a eles que dessem uma quantia fixa por ano até a obra acabar. Muita pedra de cantaria veio da pedreira de Teffont Evias. Para Nikolaus Pevsner, não havia recinto de catedral mais bonito na Inglaterra.",
+     "A fachada oeste parece uma tela e segue claramente o exemplo de Wells. Mede cerca de 33 metros tanto de altura quanto de largura. Tem uma torre de escada em cada extremidade. Mais perto do centro, dois contrafortes com nichos sustentam a grande janela central tripla. A fachada tem mais de 130 nichos rasos de tamanhos variados. Em 73 há uma estátua. A maioria das estátuas foi posta em meados do século dezenove, mas sete são do século catorze. Como as janelas coincidem com os espaços internos, a fachada quase certamente foi construída ao mesmo tempo que o resto da catedral.",
+     "Em 2021, na pandemia de COVID-19, a catedral serviu de centro de vacinação.",
+     "Ela aderiu à campanha nacional só vinte e quatro horas depois de a catedral de Lichfield abrir a primeira clínica de vacinação em uma catedral britânica.",
+     "Entre a West Walk e a Broad Walk, o recinto reúne seis prédios tombados de grau um, entre eles Myles Place e a King’s House, hoje sede do Museu de Salisbury."
+    ],
+    "title": "O recinto da catedral"
+   },
+   "2": {
+    "line": "Quase tudo que você vê foi erguido em cerca de 38 anos, de 1220 a 1258.",
+    "title": "A nave e a agulha"
+   },
+   "3": {
+    "line": "O claustro foi acrescentado em 1240, com a igreja principal já bem adiantada.",
+    "title": "O claustro"
+   },
+   "4": {
+    "line": "Esta sala de oito lados é de 1263.",
+    "title": "A sala capitular e a Magna Carta"
+   }
+  },
+  "tagline": "A agulha mais alta da Inglaterra e uma Magna Carta de 1215",
+  "title": "Catedral de Salisbury"
+ },
  "salkantay-trek": {
   "stops": {
    "1": {
@@ -27085,6 +28145,31 @@
   },
   "tagline": "Ouro Tang, murais de túmulos e bronzes Zhou em Xi’an",
   "title": "Museu de História de Shaanxi"
+ },
+ "shakespeares-globe": {
+  "stops": {
+   "1": {
+    "line": "Em 1576, James Burbage arrendou um terreno em Shoreditch por 21 anos e construiu um teatro chamado The Theatre.",
+    "paragraphs": [
+     "Em 1576, James Burbage arrendou um terreno em Shoreditch por 21 anos e construiu um teatro chamado The Theatre. Quando o contrato acabou, seus filhos, o carpinteiro Peter Street e os atores desmontaram o edifício viga por viga em 28 de dezembro de 1598, trouxeram a madeira para Bankside e a reaproveitaram num teatro maior. Ele abriu em 1599 como Globe, casa dos Homens do Lorde Camareiro, a companhia de Shakespeare. Seis atores eram sócios: os irmãos Richard e Cuthbert Burbage tinham 25 por cento cada um; outros quatro atores, incluindo Shakespeare, dividiram o restante, cabendo-lhe um oitavo tanto da companhia como do prédio. Um visitante suíço viu Júlio César aqui em setembro de 1599, e Hamlet e Macbeth também foram encenados. Em 29 de junho de 1613, um canhão de cena falhou durante Henrique Oitavo, incendiando a palha e as vigas, e o Globe ardeu por completo. Refeito em 1614, o segundo Globe aparece por fora na Vista de Londres de Wenceslaus Hollar, de 1647; o Parlamento o fechou e ele foi demolido em 1644 para dar lugar a moradias. Hoje sobrados georgianos tombados ocupam parte do terreno. A planta exata ficou perdida até 1989, quando arqueólogos acharam parte dos alicerces, a base de um pilar e um piso descoberto pavimentado com cascas de nozes trituradas, a cerca de 230 metros desta reconstrução."
+    ],
+    "title": "O primeiro Globe"
+   },
+   "2": {
+    "line": "O ator e diretor americano Sam Wanamaker, que morava em Londres desde a década de 1950, criou o Shakespeare Globe Trust em 1970 para trazer o teatro de volta.",
+    "title": "A céu aberto"
+   },
+   "3": {
+    "line": "Aberto em janeiro de 2014, este teatro coberto à luz de velas segue desenhos jacobinos históricos possivelmente ligados ao teatro de Blackfriars; suas produções intimistas complementam o espaço ao ar livre.",
+    "title": "O teatro à luz de velas"
+   },
+   "4": {
+    "line": "Na época de Shakespeare, só duas companhias tinham licença para atuar dentro de Londres: a dele e a que se apresentava aqui no Rose.",
+    "title": "O Rose"
+   }
+  },
+  "tagline": "O teatro ao ar livre de Shakespeare, reconstruído em Bankside",
+  "title": "Shakespeare’s Globe"
  },
  "shanghai-bund": {
   "stops": {
@@ -28628,6 +29713,31 @@
   "tagline": "A cidade medieval e moderna fora das muralhas de Diocleciano",
   "title": "Split além do Palácio"
  },
+ "ss-great-britain": {
+  "stops": {
+   "1": {
+    "line": "Após o sucesso do SS Great Western em 1838, Isambard Kingdom Brunel projetou este transatlântico para a Great Western Steamship Company, para ligar Bristol a Nova York; a empresa chegou a pensar em chamá-lo de City of New York.",
+    "paragraphs": [
+     "Após o sucesso do SS Great Western em 1838, Isambard Kingdom Brunel projetou este transatlântico para a Great Western Steamship Company, para ligar Bristol a Nova York; a empresa chegou a pensar em chamá-lo de City of New York. Brunel começou com um vapor de madeira com rodas de pás, até duas visitas a Bristol mudarem seus planos: no fim de 1838, o Rainbow, navio de ferro de 65 metros de John Laird, conquistou a equipe para o ferro, e no início de 1840 o SS Archimedes, movido a hélice, convenceu Brunel a abandonar os motores de rodas ainda pela metade. Movido por dois motores inclinados com enormes cilindros de 220 centímetros, foi batizado por Clarissa, mãe do deputado de Bristol, e foi o primeiro transatlântico com casco de ferro e propulsão a hélice. Com 98 metros de comprimento e 3.400 toneladas, mais de 30 metros mais longo e 1.000 toneladas mais pesado que qualquer rival a flutuar, foi o maior navio de passageiros do mundo de 1845 a 1853. Junto ao dique seco fica o Being Brunel, museu portuário inaugurado em 2018 com milhares de objetos pessoais do engenheiro, de boletins escolares e diários a instrumentos de desenho de precisão."
+    ],
+    "title": "O gigante de ferro de Brunel"
+   },
+   "2": {
+    "line": "Foi construído aqui mesmo entre 1839 e 1845, em um dique seco adaptado para a obra.",
+    "title": "O dique seco"
+   },
+   "3": {
+    "line": "Em 26 de julho de 1845, o capitão James Hosken saiu de Liverpool para a travessia inaugural do Atlântico até Nova York: levou 14 dias com 45 passageiros, e a hélice pouco familiar gerou comentários céticos nos Estados Unidos.",
+    "title": "Ida e volta à Austrália"
+   },
+   "4": {
+    "line": "Em 1882, os construtores navais de Liverpool C. e E. Grayson o converteram num veleiro puro para transportar carvão a granel.",
+    "title": "Resgate nas Malvinas"
+   }
+  },
+  "tagline": "O gigante de ferro de Brunel volta ao dique onde nasceu",
+  "title": "O SS Great Britain de Brunel"
+ },
  "st-marks-square-basilica": {
   "stops": {
    "1": {
@@ -28703,6 +29813,31 @@
   "tagline": "Torres de arenito, vitrais e uma cripta escondida",
   "title": "Catedral de Santa Maria, College Street, Sydney"
  },
+ "st-michaels-mount": {
+  "stops": {
+   "1": {
+    "line": "St Michael’s Mount é uma ilha granítica da baía de Mount, a cerca de 365 metros de Marazion, uma das 43 ilhas britânicas de maré sem ponte; este caminho de pedras só aparece perto da maré baixa.",
+    "paragraphs": [
+     "St Michael’s Mount é uma ilha granítica da baía de Mount, a cerca de 365 metros de Marazion, uma das 43 ilhas britânicas de maré sem ponte; este caminho de pedras só aparece perto da maré baixa. Tem o mesmo perfil cônico que sua vizinha do outro lado do Canal da Mancha, mas o Mont-Saint-Michel, na Normandia, é bem mais alto. Em córnico, a rocha se chama Karrek Loos yn Koos, «rocha cinzenta num bosque», talvez lembrança de uma floresta que existia antes que a subida do mar inundasse a baía. Tempestades invernais ainda revelam tocos antigos na areia, e a datação por radiocarbono indica que um bosque de aveleiras ficou submerso por volta de 1700 antes de Cristo. Há vestígios humanos mais antigos, do Neolítico, entre 4000 e 2500 antes de Cristo: arqueólogos acharam numa cova da encosta leste inferior uma ponta de flecha de sílex em forma de folha e outros sílex trabalhados, embora eventuais montes de pedras da Idade do Bronze no topo provavelmente tenham sumido na construção medieval do castelo. Alguns pensam que a ilha era Ictis, entreposto de estanho descrito por um autor do primeiro século antes de Cristo, mas há outras candidatas. Diz a lenda local que o gigante Cormoran vivia no monte até Jack, garoto de Marazion, atraí-lo para fora com um toque de chifre."
+    ],
+    "title": "O caminho de pedra"
+   },
+   "2": {
+    "line": "Histórias que remontam a 495 dizem que o arcanjo Miguel apareceu a pescadores no lado oeste da ilha, e peregrinos vêm desde então.",
+    "title": "O porto"
+   },
+   "3": {
+    "line": "As obras da igreja e do priorado começaram aqui em 1135; do mosteiro, refeito pelo abade Bernardo do Mont-Saint-Michel, restou principalmente o refeitório dos monges.",
+    "title": "O castelo"
+   },
+   "4": {
+    "line": "Cartas antigas registram que o rei Edgar concedeu terras próximas a Wulfnoth em 967 depois de Cristo, e quatro milagres que teriam ocorrido aqui em 1262 e 1263 trouxeram ainda mais peregrinos.",
+    "title": "A igreja"
+   }
+  },
+  "tagline": "Uma ilha de maré da Cornualha: monges, cercos e os St Aubyn",
+  "title": "St Michael’s Mount"
+ },
  "st-nicholas-fortress-sibenik": {
   "stops": {
    "1": {
@@ -28733,6 +29868,44 @@
   },
   "tagline": "A fortaleza marítima de Veneza na boca do canal",
   "title": "Fortaleza de São Nicolau, Šibenik"
+ },
+ "st-pauls-cathedral": {
+  "stops": {
+   "1": {
+    "line": "Uma igreja dedicada a São Paulo está nesta colina desde 604.",
+    "paragraphs": [
+     "Uma igreja dedicada a São Paulo está nesta colina desde 604. A que veio antes da atual, hoje conhecida como a antiga Catedral de São Paulo, foi a quarta catedral londrina dedicada ao santo. A construção começou em 1087 após um incêndio e só terminou em 1314. Na década de 1630, precisava de reparos, mas as guerras civis interromperam as obras. A agulha já tinha sido a mais alta da Europa, mais alta até que a cúpula de hoje, antes de queimar em 1561.",
+     "Em 1666, o Grande Incêndio de Londres a alcançou. Um pedaço de madeira em chamas caiu no telhado, remendado com tábuas. O prédio inteiro estava envolto em andaimes de madeira para reparos. Quem os chefiava já era Christopher Wren. Sua nova fachada combina torres barrocas esbeltas com um pórtico de colunas inspirado nos templos da Grécia antiga, tudo em pedra branca de Portland."
+    ],
+    "title": "Ludgate Hill e a antiga Catedral de São Paulo"
+   },
+   "2": {
+    "line": "Wren chegou tarde à arquitetura, no início dos trinta anos.",
+    "title": "O longo trabalho de Wren"
+   },
+   "3": {
+    "line": "Olhe bem para cima.",
+    "title": "Embaixo da cúpula"
+   },
+   "4": {
+    "line": "Os tetos brilhantes sobre o coro são obra de William Blake Richmond, que os fez entre 1891 e 1904.",
+    "title": "Mosaicos e a capela americana"
+   },
+   "5": {
+    "line": "Em junho de 1915, voluntários formaram a St Paul’s Watch para proteger a catedral de incêndios nos ataques aéreos.",
+    "title": "Como São Paulo sobreviveu ao Blitz"
+   },
+   "6": {
+    "line": "Christopher Wren morreu em vinte e cinco de fevereiro de 1723, aos 91 anos.",
+    "title": "A cripta"
+   },
+   "7": {
+    "line": "No alto da torre sudoeste está o sino Great Paul, fundido em 1881 por John Taylor and Company.",
+    "title": "Os sinos e as grandes ocasiões"
+   }
+  },
+  "tagline": "A catedral de Wren, sua cúpula e a história de Londres",
+  "title": "Catedral de São Paulo"
  },
  "st-peters-basilica": {
   "stops": {
@@ -28902,6 +30075,43 @@
   "tagline": "Sal, pedra e muralhas atravessando um istmo inteiro",
   "title": "As muralhas de Ston"
  },
+ "stonehenge": {
+  "stops": {
+   "1": {
+    "line": "Bem-vindo a Stonehenge.",
+    "paragraphs": [
+     "Bem-vindo a Stonehenge. Você não vê um só monumento, mas vários, construídos, alterados e reverenciados ao longo de mais de 1.500 anos. O primeiro era um recinto de terra, levantado há uns 5.000 anos. O círculo de pedras chegou depois, no fim do Neolítico, por volta de 2500 antes de Cristo, mais ou menos quando a Grande Pirâmide era erguida no Egito. Antes disso, este já era um lugar especial. Não muito longe, ergueram enormes postes de pinho entre 8500 e 7000 antes de Cristo, bem antes dos primeiros agricultores. Ali perto, em Larkhill, um recinto já se alinhava aos solstícios entre 3750 e 3650 antes de Cristo.",
+     "Curiosamente, para os arqueólogos, Stonehenge nem é um henge de verdade. Nesse tipo de recinto, o aterro deveria ficar fora da vala; aqui, está dentro. Por séculos, ninguém sabia quem o construiu. Em 1136, o escritor Geoffrey of Monmouth afirmou que o mago Merlin tinha erguido as pedras. Muitos acreditaram nele até o século dezesseis. As primeiras menções escritas vêm da Idade Média, e a partir do século catorze começaram a desenhar e pintar o monumento. Hoje Stonehenge e Avebury ficam no centro de um sítio do Patrimônio Mundial inscrito pela UNESCO em 1986."
+    ],
+    "title": "A primeira vista das pedras"
+   },
+   "2": {
+    "line": "A pedra bruta que fica sozinha é a Heel Stone.",
+    "title": "A Heel Stone e a Avenue"
+   },
+   "3": {
+    "line": "Stonehenge é feito de dois tipos de pedra.",
+    "title": "As grandes pedras de sarsen"
+   },
+   "4": {
+    "line": "Dentro dos sarsens gigantes estão pedras menores, as pedras azuis.",
+    "title": "As pedras azuis"
+   },
+   "5": {
+    "line": "Daqui você olha pelo grande eixo de Stonehenge.",
+    "title": "O sol e os solstícios"
+   },
+   "6": {
+    "line": "Olhe as colinas abertas.",
+    "title": "Uma paisagem de antepassados"
+   },
+   "7": {
+    "line": "O aterro baixo e a vala em volta das pedras são a parte mais antiga conhecida de Stonehenge.",
+    "title": "O aterro, a vala e o primeiro cemitério"
+   }
+  },
+  "tagline": "O círculo de pedras e a paisagem dos antepassados"
+ },
  "strasbourg": {
   "stops": {
    "1": {
@@ -28939,6 +30149,41 @@
   },
   "tagline": "Uma catedral de arenito rosa, o relógio astronómico e a Petite France",
   "title": "Estrasburgo"
+ },
+ "stratford-shakespeares-birthplace": {
+  "stops": {
+   "1": {
+    "line": "Em abril de 1552, John, pai de Shakespeare, foi multado por deixar um monte de esterco se acumular nesta rua.",
+    "paragraphs": [
+     "Em abril de 1552, John, pai de Shakespeare, foi multado por deixar um monte de esterco se acumular nesta rua. Quatro anos depois, em 1556, há registro de que comprou uma casa aqui, mais tarde incorporada a este prédio. Seu filho William foi batizado na igreja da Santíssima Trindade em 26 de abril de 1564. Seu dia de nascimento nunca foi anotado. Na época, as paróquias registravam batismos e enterros. Na Inglaterra, o registro oficial de nascimentos só começou em 1837. Os pais já tinham perdido duas filhas, Joan e Margaret. Em julho daquele ano, a peste chegou a Stratford e o escrivão da paróquia escreveu em latim «hic incepit pestis», «aqui começou a peste». A casa tem estrutura de madeira com reboco entre as vigas e data do fim do século quinze e do fim do dezesseis. É protegida no grau máximo de patrimônio.",
+     "Para o fim do século dezesseis, era uma casa considerável, com lareira na sala, um salão ao lado com fogo aberto e uma passagem transversal no térreo. William herdou a casa ao morrer o pai, mas já possuía New Place e não precisava morar aqui.",
+     "Por dentro, os cômodos de enxaimel restaurados estão mobiliados para mostrar a vida doméstica da família de um fabricante de luvas e comerciante de lã do século dezesseis."
+    ],
+    "title": "A casa da Henley Street"
+   },
+   "2": {
+    "line": "Nos anos 1840, o imóvel estava dividido em três: o pub Swan and Maidenhead, um açougue e uma pequena moradia.",
+    "title": "O resgate da casa natal"
+   },
+   "3": {
+    "line": "Em 1269, a irmandade religiosa da Santa Cruz teve autorização para construir um hospital e uma capela aqui.",
+    "title": "A escola e a capela da guilda"
+   },
+   "4": {
+    "line": "Do outro lado da rua, Shakespeare comprou uma casa chamada New Place em 4 de maio de 1597.",
+    "title": "New Place"
+   },
+   "5": {
+    "line": "Susanna Shakespeare se casou com o médico John Hall em 1607.",
+    "title": "Hall’s Croft"
+   },
+   "6": {
+    "line": "Shakespeare foi enterrado nesta igreja.",
+    "title": "A igreja da Santíssima Trindade"
+   }
+  },
+  "tagline": "Da casa da Henley Street à igreja da Santíssima Trindade",
+  "title": "A Stratford-upon-Avon de Shakespeare"
  },
  "sukhothai-historical-park": {
   "stops": {
@@ -29450,6 +30695,30 @@
   },
   "tagline": "Ilha de tecelões no lago Titicaca",
   "title": "Ilha de Taquile"
+ },
+ "tate-modern": {
+  "stops": {
+   "1": {
+    "line": "A eletricidade correu aqui pela primeira vez em 1891, quando uma das primeiras empresas londrinas de iluminação elétrica abriu a usina pioneira Bankside A no cais Meredith.",
+    "paragraphs": [
+     "A eletricidade correu aqui pela primeira vez em 1891, quando uma das primeiras empresas londrinas de iluminação elétrica abriu a usina pioneira Bankside A no cais Meredith. Fileiras de caldeiras Babcock e turbinas Oerlikon e British Thomson-Houston iluminaram a City e o norte de Southwark. Moradores reclamaram da fumaça por décadas; em outubro de 1901 os operadores pagaram 250 libras a Southwark para encerrar um processo por incômodo. De 1921 a 1928, Bankside A ganhou uma casa com dezoito caldeiras, seis adaptadas para óleo após a greve do carvão de 1921. A guerra suspendeu a reconstrução até 1944, quando engenheiros projetaram uma substituta de 300 megawatts. Projetada por sir Giles Gilbert Scott, que também fez a usina de Battersea, a catedral anglicana de Liverpool e as cabines telefônicas vermelhas da série K, Bankside B foi pensada para carvão, mas mudou para óleo após a crise de 1947 e virou a primeira usina britânica a óleo. Construído em duas fases de 1947 a 1963, para que Bankside A continuasse fornecendo energia enquanto se erguiam primeiro a metade oeste e a chaminé, o gigante de aço revestido de tijolo tem 200 metros de comprimento e chaminé central de 99 metros. Fechado em 1981, escapou por pouco da demolição mesmo sem receber proteção patrimonial. A Carillion fez a reforma conforme o projeto de Herzog e de Meuron; a Luz Suíça no topo da chaminé, de Michael Craig-Martin e dos arquitetos, foi paga pelo governo suíço. A rainha Isabel Segunda inaugurou a Tate Modern em 11 de maio de 2000. Uma das quatro galerias Tate britânicas, recebeu de Millbank, na outra margem, a coleção nacional de arte moderna e contemporânea internacional a partir de 1900, mantendo grátis as exposições permanentes. No primeiro ano recebeu 5,25 milhões de visitantes, mais do dobro dos 2,5 milhões de visitas somadas pelas três sedes antigas no ano anterior."
+    ],
+    "title": "A usina de Bankside"
+   },
+   "2": {
+    "line": "Este salão abrigava os geradores, alimentados por óleo combustível trazido rio acima em barcaças da refinaria de Shell Haven, depois que a antiga Bankside A atingira 89 megawatts na década de 1930.",
+    "title": "O Salão das Turbinas"
+   },
+   "3": {
+    "line": "A ideia de uma galeria londrina de arte moderna e contemporânea internacional data de dezembro de 1992, quando o conselho da Tate anunciou o plano.",
+    "title": "As galerias"
+   },
+   "4": {
+    "line": "Mesmo com a ampliação, as três faixas da antiga usina, de leste a oeste, ainda organizam o edifício: casa das caldeiras, salão das turbinas e casa de comutação.",
+    "title": "O edifício Blavatnik"
+   }
+  },
+  "tagline": "Uma usina no Tamisa transformada em museu de arte moderna"
  },
  "teide": {
   "stops": {
@@ -30082,6 +31351,31 @@
   "tagline": "A Garganta Superior no Jinsha: escadas, pedra e corredeiras",
   "title": "Garganta do Salto do Tigre"
  },
+ "tintagel-castle": {
+  "stops": {
+   "1": {
+    "line": "Chamado Kastel Dintagel em córnico, Tintagel Head é uma península rochosa e acidentada, ligada ao litoral norte da Cornualha só por uma estreita faixa de terra.",
+    "paragraphs": [
+     "Chamado Kastel Dintagel em córnico, Tintagel Head é uma península rochosa e acidentada, ligada ao litoral norte da Cornualha só por uma estreita faixa de terra. Pertence ao príncipe de Gales por meio do ducado da Cornualha e é cuidado pela English Heritage; está entre suas cinco principais atrações, com cerca de 200.000 visitantes por ano e até 3.000 por dia no auge do verão. O turismo arturiano na era vitoriana era tão forte que, na década de 1850, os correios incentivaram trocar o nome do vilarejo continental de Trevena para Tintagel, por conveniência dos visitantes. Ao longo dos séculos, a erosão desgastou o istmo e separou o castelo do continente. No início da década de 1540, o viajante John Leland cruzou uma ponte improvisada de troncos. Mais tarde, o guardião honorário, reverendo R. B. Kinsman, morto em 1894, elevou o muro do pátio e contratou um guia para conduzir os visitantes pelos degraus perigosos do estreito istmo. Em 1975 veio uma ponte de madeira, e esta passarela de aço abriu em 11 de agosto de 2019 e foi finalista do prêmio Stirling de 2021."
+    ],
+    "title": "A ponte para a ilha"
+   },
+   "2": {
+    "line": "Em 1225, Ricardo, primeiro conde da Cornualha, trocou com Gervase de Tintagel terras em Merthen, antes parte do senhorio medieval de Winnianton, por este promontório, e começou a erguer seu castelo na falésia em 1233.",
+    "title": "O castelo do conde Ricardo"
+   },
+   "3": {
+    "line": "Séculos antes do castelo, o promontório era sede costeira sazonal dos reis da Dumnônia.",
+    "title": "Uma sede real mais antiga"
+   },
+   "4": {
+    "line": "No século doze, Geoffrey de Monmouth, em sua história mitológica da Grã-Bretanha, fez de Tintagel o lugar onde o rei Artur foi concebido: no relato, a magia de Merlin disfarçou o rei Uther Pendragon de Gorlois, duque da Cornualha, cuja esposa Igraine se tornou mãe de Artur.",
+    "title": "A lenda"
+   }
+  },
+  "tagline": "Ruínas na falésia onde história e lenda arturiana se encontram",
+  "title": "Castelo de Tintagel"
+ },
  "tivoli-villas": {
   "stops": {
    "1": {
@@ -30280,6 +31574,75 @@
   },
   "tagline": "O palácio dos sultões otomanos, com pátios e tesouro",
   "title": "Palácio de Topkapı"
+ },
+ "tower-bridge": {
+  "stops": {
+   "1": {
+    "line": "Na época vitoriana, o East End crescia depressa.",
+    "paragraphs": [
+     "Na época vitoriana, o East End crescia depressa. Estima-se que um milhão de pessoas viviam rio abaixo da London Bridge. A travessia podia exigir até duas horas de caminhada ou uma balsa. Em 1876, foi criado um comitê especial para a ponte. Chegaram mais de 50 projetos, mas o concurso foi abandonado. Em novembro de 1884 o arquiteto da cidade, sir Horace Jones, e o engenheiro John Wolfe Barry propuseram uma ponte basculante com vão central que se abria. O Parlamento aprovou em 1885 a lei da Tower Bridge, que ainda regula seu uso. A Bridge House Estates aceitou o desenho e concordou em financiar e operar a ponte. Hoje mais de 40 000 motoristas, pedestres e ciclistas passam por ela diariamente. As torres ganharam estilo neogótico para combinar com a Torre de Londres. Uma vez, Thomas Hans Orde-Lees saltou da ponte de paraquedas para demonstrar a utilidade dele para pilotos da força aérea britânica.",
+     "Quase quatro em cada dez londrinos viviam a leste de London Bridge. A travessia foi planejada para conectá-los sem impedir navios altos de entrar no Pool of London. Jones fizera parte do júri do concurso anterior. Com os apoios das extremidades, a ponte se estende por 290 metros sobre o rio. Suas duas torres se elevam 65 metros acima da água.",
+     "A estrutura combina ponte basculante e ponte suspensa, e até 1960 também funcionava como ponte em balanço. Hoje tem o mais alto nível de proteção patrimonial."
+    ],
+    "title": "Por que uma ponte aqui"
+   },
+   "2": {
+    "line": "As obras começaram em 1886 e duraram até 1894.",
+    "title": "A construção da ponte"
+   },
+   "3": {
+    "line": "Aqui a pista se divide em duas folhas, as básculas, que se levantam para os navios entrarem no Pool of London.",
+    "title": "As básculas e o ônibus voador"
+   },
+   "4": {
+    "line": "Os vãos altos de Barry seguravam os tirantes e também serviam para pedestres atravessarem com as básculas abertas.",
+    "title": "As passarelas altas"
+   },
+   "5": {
+    "line": "Até 1976, a ponte era levantada com vapor e água.",
+    "title": "As salas de máquinas"
+   }
+  },
+  "tagline": "A ponte levadiça da Londres vitoriana, suas máquinas e passarelas"
+ },
+ "tower-of-london": {
+  "stops": {
+   "1": {
+    "line": "Bem-vindo à Torre de Londres.",
+    "paragraphs": [
+     "Bem-vindo à Torre de Londres. Você está no cais entre o rio Tamisa e o fosso, olhando para quase mil anos de história real. Tudo começa na década de 1070, poucos anos depois que Guilherme, o Conquistador, ganhou a coroa da Inglaterra. Era um rei novo entre um povo conquistado e temia uma revolta. Por isso ergueu uma fortaleza junto ao rio, para proteger Londres e mostrar a todos quem agora governava. No centro ficava a grande torre de pedra que você vê acima das muralhas, construída entre 1078 e 1100. Pedreiros habilidosos vieram da Normandia trazendo pedra clara de Caen, mas a maior parte do trabalho pesado coube aos ingleses.",
+     "Dois reis posteriores, Henrique Terceiro e seu filho Eduardo Primeiro, ampliaram muito a torre. Cercaram-na de muralhas altas com torres menores e alargaram o fosso. Assim surgiu um castelo com círculos dentro de círculos. Mesmo assim, na Revolta dos Camponeses de 1381, os rebeldes simplesmente entraram correndo, pois os portões tinham ficado abertos.",
+     "Por 500 anos, reis e rainhas também moraram aqui com conforto. A fortaleza serviu ainda de oficina e cofre forte. Dentro das muralhas, armas e armaduras eram fabricadas, testadas e guardadas até o século dezenove. Do reinado de Eduardo Primeiro até 1810, todas as moedas do reino eram cunhadas na casa da moeda da Torre. Houve até uma coleção real de animais exóticos, que durou até o século dezenove. Hoje, a Torre é Patrimônio Mundial da UNESCO, e a Torre Branca é considerada um exemplo típico de arquitetura militar normanda."
+    ],
+    "title": "Tower Wharf e a primeira fortaleza"
+   },
+   "2": {
+    "line": "Esta torre do portão já se chamou Garden Tower.",
+    "title": "A Bloody Tower e os príncipes desaparecidos"
+   },
+   "3": {
+    "line": "Atrás dessas muralhas junto ao rio havia um palácio real.",
+    "title": "O palácio medieval"
+   },
+   "4": {
+    "line": "Procure aves grandes e pretas.",
+    "title": "Os corvos e os Yeoman Warders"
+   },
+   "5": {
+    "line": "Agora você está diante da torre que deu nome à fortaleza.",
+    "title": "A Torre Branca"
+   },
+   "6": {
+    "line": "Este gramado tranquilo é Tower Green.",
+    "title": "Tower Green e o local do cadafalso"
+   },
+   "7": {
+    "line": "Dentro deste longo prédio estão as joias da Coroa, guardadas aqui desde a década de 1660.",
+    "title": "As joias da Coroa"
+   }
+  },
+  "tagline": "Uma fortaleza real, prisão e tesouro às margens do Tamisa",
+  "title": "Torre de Londres"
  },
  "trevi-spanish-steps-navona-walk": {
   "stops": {
@@ -31466,6 +32829,33 @@
   "tagline": "Uma basílica românica numa colina, famosa pelo seu tímpano",
   "title": "Abadia de Vézelay"
  },
+ "victoria-and-albert-museum": {
+  "stops": {
+   "1": {
+    "line": "Em 1891, o jovem arquiteto Aston Webb venceu o concurso para criar uma fachada adequada ao museu.",
+    "paragraphs": [
+     "Em 1891, o jovem arquiteto Aston Webb venceu o concurso para criar uma fachada adequada ao museu. Em 17 de maio de 1899, a rainha Vitória lançou a pedra fundamental na sua última cerimônia pública. Naquele dia, o museu recebeu o nome de Vitória e Alberto. A rainha queria apenas Museu Alberto, mas cedeu ao duque de Devonshire. A fachada de tijolo vermelho e pedra de Portland percorre 220 metros da rua. As palavras no arco da entrada principal foram adaptadas do pintor sir Joshua Reynolds. O rei Eduardo Sétimo e a rainha Alexandra inauguraram o prédio em 26 de junho de 1909, mais de meio século depois dos primeiros edifícios. Dentro há mais de 2,8 milhões de objetos de mais de 5000 anos de criação.",
+     "Atrás destas paredes está a maior coleção mundial de artes decorativas, artes aplicadas e design, em mais de 145 galerias num terreno de 5,1 hectares em South Kensington. A ala de Webb também formou o saguão e a rotunda, as galerias asiáticas, a galeria octogonal de moda com cúpula e os salões leste e oeste. Ele acabara de ser escolhido para redesenhar os tribunais de Birmingham. Mais tarde desenhou a fachada de Buckingham Palace. O pedido era unificar um terreno cheio de lacunas e casas degradadas da antiga propriedade de Brompton Park.",
+     "Desde o começo o museu destacou o artesanato prático e o design industrial, ao contrário da pintura na National Gallery e da pesquisa pura no Museu Britânico. A Grande Exposição de 1851 foi a primeira internacional do gênero. Ao fechar, tinha recebido cerca de seis milhões de pessoas, um terço da população britânica, entre elas Charles Darwin e Charles Dickens.",
+     "Ali na frente, Webb emoldurou a entrada principal com arcos rasos sobre colunas esguias e nichos esculpidos. Em 1974 o museu cresceu com a compra da ala vizinha Henry Cole, antes usada pelo Royal College of Science, e seu interior virou galerias de gravuras, pinturas e fotografias."
+    ],
+    "title": "A fachada de Aston Webb"
+   },
+   "2": {
+    "line": "O museu nasceu da Grande Exposição de 1851.",
+    "title": "Exhibition Road e a fundação"
+   },
+   "3": {
+    "line": "A primeira construção aqui, de 1856 e 1857, foi um galpão provisório de ferro, de 81 metros de comprimento e nove de altura.",
+    "title": "O jardim e o primeiro museu"
+   },
+   "4": {
+    "line": "Henry Scott desenhou estas duas salas altas entre 1870 e 1873 para cópias de grandes obras arquitetônicas.",
+    "title": "Os pátios de moldes"
+   }
+  },
+  "tagline": "Da Grande Exposição ao palácio de design de Aston Webb"
+ },
  "victoria-peak-hk": {
   "stops": {
    "1": {
@@ -31739,6 +33129,34 @@
    }
   },
   "tagline": "Montanhas do deserto e antigas inscrições na rocha"
+ },
+ "warwick-castle": {
+  "stops": {
+   "1": {
+    "line": "Em 914, Æthelflæd, filha de Alfredo, o Grande, fortificou Warwick.",
+    "paragraphs": [
+     "Em 914, Æthelflæd, filha de Alfredo, o Grande, fortificou Warwick. Em 1068, Guilherme, o Conquistador, começou um castelo aqui para controlar as Midlands e derrubou quatro casas do abade de Coventry. A fortificação inicial era de madeira, com um monte e uma cerca, e foi reconstruída em pedra no século doze. Thomas de Beauchamp acrescentou este portão e sua barbacã entre 1330 e 1360. Cinco grandes famílias tiveram o castelo como condes de Warwick: Beaumont, Beauchamp, Neville, Dudley e Greville. A cidade cresceu ao redor das muralhas.",
+     "Guilherme pôs o castelo sob a guarda de Henry de Beaumont, de uma das famílias mais poderosas da Normandia. Em 1088, Guilherme Segundo, filho do rei, recompensou a lealdade de Henry tornando-o conde de Warwick. Antes de 1119, Henry de Beaumont fundou também uma igreja de Todos os Santos no pátio interno. Em 1127 ou 1128, Simon, bispo de Worcester, mandou transferi-la. Para ele, igreja não devia ficar dentro de castelo.",
+     "O castelo fica sobre uma escarpa de arenito. Lá embaixo o Avon faz uma curva e desgastou a rocha até abrir um paredão. Nos outros lados um fosso seco protege as muralhas. Thomas Baskerville, viajante do século dezessete, anotou que a pedra do castelo saiu desse fosso, provavelmente aprofundado várias vezes pela extração.",
+     "Antes disso, em 1547, ao pleitear as terras, John Dudley escreveu que um lado inteiro do castelo, com a torre da masmorra, estava claramente em ruínas, no chão. Nem um barão e sua casa poderiam se alojar ali como deviam. Em 1601, o castelo vinha servindo de cadeia comum havia dez ou doze anos. Uma carta daquele ano reclamava que o jardim fora arrendado por quarenta e quatro anos e o pátio virara passagem pública."
+    ],
+    "title": "O portão fortificado"
+   },
+   "2": {
+    "line": "As duas torres subiram entre 1330 e 1360.",
+    "title": "As torres de César e de Guy"
+   },
+   "3": {
+    "line": "Com o fim da linhagem Beauchamp em 1449, Richard Neville virou conde de Warwick por meio da esposa, Anne Beauchamp.",
+    "title": "O Fazedor de Reis e as torres de artilharia"
+   },
+   "4": {
+    "line": "A fachada imponente acima do Avon exibia o poder e a riqueza dos Beauchamp.",
+    "title": "A fachada do rio"
+   }
+  },
+  "tagline": "Mil anos de condes acima do rio Avon",
+  "title": "Castelo de Warwick"
  },
  "wat-arun": {
   "stops": {
@@ -32323,6 +33741,73 @@
   "tagline": "Sete paradas nas calçadas, ilhas e margens do Lago do Oeste",
   "title": "Lago do Oeste, Hangzhou"
  },
+ "westminster-abbey": {
+  "stops": {
+   "1": {
+    "line": "Bem-vindo a Westminster Abbey.",
+    "paragraphs": [
+     "Bem-vindo a Westminster Abbey. Seu nome oficial é Colegiada de São Pedro, e ela não é catedral nem igreja paroquial. É uma igreja de jurisdição real especial, administrada por um deão e um capítulo. Responde ao soberano, não a um bispo. Com o Palácio de Westminster e a igreja de Santa Margarida, integra um sítio do Patrimônio Mundial da UNESCO.",
+     "A história começa com um rei que virou santo. Na década de 1040, o rei Eduardo, depois chamado de Confessor, construiu seu palácio junto ao Tamisa num terreno chamado Thorney Island. Perto havia uma pequena comunidade de monges beneditinos, fundada sob o rei Edgar e São Dunstan. Eduardo doou novos bens, ampliou a comunidade e ergueu uma grande igreja de pedra dedicada a São Pedro. Era conhecida como a igreja maior do oeste, em contraste com a de São Paulo, a do leste na City. A igreja foi consagrada em vinte e oito de dezembro de 1065. Eduardo estava doente demais para ir e morreu poucos dias depois.",
+     "As torres acima de você vieram bem mais tarde. Ficaram inacabadas desde a Idade Média até 1745, quando foram terminadas segundo o projeto de Nicholas Hawksmoor. Os monges também se foram. Seu mosteiro foi dissolvido em dezesseis de janeiro de 1540, mas a igreja continuou. Desde então viu dezesseis casamentos reais e quase todas as coroações."
+    ],
+    "title": "A fachada oeste e a primeira abadia"
+   },
+   "2": {
+    "line": "Perto do portal oeste há uma sepultura em que ninguém pisa, por respeito.",
+    "title": "O Soldado Desconhecido e a nave"
+   },
+   "3": {
+    "line": "Você está no coração da igreja das coroações.",
+    "title": "A igreja das coroações"
+   },
+   "4": {
+    "line": "Atrás do altar-mor fica o relicário de Eduardo, o Confessor.",
+    "title": "O relicário de Santo Eduardo, o Confessor"
+   },
+   "5": {
+    "line": "Olhe para cima.",
+    "title": "A capela de Nossa Senhora de Henrique Sétimo"
+   },
+   "6": {
+    "line": "Este canto do transepto sul pertence aos escritores.",
+    "title": "O Recanto dos Poetas"
+   },
+   "7": {
+    "line": "Esta sala de oito lados é a sala capitular, onde os monges se reuniam diariamente com o abade.",
+    "title": "A sala capitular"
+   }
+  },
+  "tagline": "Coroações, túmulos reais e uma abadia medieval"
+ },
+ "whitby-abbey": {
+  "stops": {
+   "1": {
+    "line": "Drácula, de Bram Stoker, publicado em 1897, ligou Whitby ao conde para sempre.",
+    "paragraphs": [
+     "Drácula, de Bram Stoker, publicado em 1897, ligou Whitby ao conde para sempre. No romance, Drácula desembarca no promontório como uma criatura parecida com um cão enorme e sobe correndo estes 199 degraus até o cemitério de Santa Maria, abaixo da abadia. Em seu diário, Mina Harker chama a abadia de uma ruína nobre de tamanho imenso.",
+     "No alto da escadaria fica a igreja paroquial de Santa Maria, fundada por volta de 1110, com uma torre quadrada com ameias e transeptos dos séculos doze e treze. Lá dentro estão os bancos fechados do século dezoito, alguns marcados «Somente para visitantes», e as galerias do século dezenove, acessíveis por escadas internas e externas. O púlpito de três níveis foi instalado em 1778 e modificado em 1847. A torre tem oito sinos; seis foram fundidos em 1762 por Lester e Pack, de Londres, e dois acrescentados em 1897. A igreja foi tombada na categoria mais alta em 23 de fevereiro de 1954.",
+     "No lado oeste do cemitério fica a cruz de Caedmon. Dentro da igreja, um memorial homenageia o tenente-general Peregrine Lascelles, que viveu de 1685 a 1772 e serviu em várias guerras do século dezoito, entre elas o combate de Prestonpans, na Escócia, em 1745. Outro monumento lembra sir Richard Cholmley, morto em 1631.",
+     "Deslizamentos provocados por problemas de drenagem e chuvas fortes, o primeiro em novembro de 2012, puseram em risco o cemitério e as casas abaixo da falésia. Ossos das sepulturas caíram na rua lá embaixo, e as trilhas à beira da falésia junto à igreja estão fechadas.",
+     "A igreja de Santa Maria pertencia à abadia. As ruínas lá em cima têm o grau mais alto de proteção e são cuidadas pela English Heritage."
+    ],
+    "title": "Os 199 degraus"
+   },
+   "2": {
+    "line": "Por volta de 657, Hild fundou aqui o primeiro mosteiro, com apoio do rei Oswiu da Nortúmbria.",
+    "title": "O mosteiro de Hild"
+   },
+   "3": {
+    "line": "Em 664, aconteceu aqui o sínodo de Whitby.",
+    "title": "O sínodo de Whitby"
+   },
+   "4": {
+    "line": "Os invasores dinamarqueses que devastaram Streoneshalh eram liderados por Ingwar e Ubba, e suas incursões ocorreram entre 867 e 870.",
+    "title": "Abadia, casarão e guerra"
+   }
+  },
+  "tagline": "A abadia de Hild no promontório: sínodo, poeta e Drácula",
+  "title": "Abadia de Whitby"
+ },
  "white-desert-farafra": {
   "stops": {
    "1": {
@@ -32366,6 +33851,44 @@
   },
   "tagline": "Gigantes de giz esculpidos de um mar desaparecido",
   "title": "Parque Nacional do Deserto Branco, Farafra"
+ },
+ "windsor-castle": {
+  "stops": {
+   "1": {
+    "line": "Bem-vindo ao Castelo de Windsor.",
+    "paragraphs": [
+     "Bem-vindo ao Castelo de Windsor. Há quase mil anos, reis e rainhas moram aqui sem interrupção. Cada um fez mudanças. Alguns construíram para conter rebeldes. Outros, em tempos mais tranquilos, fizeram do castelo um palácio.",
+     "Começou com Guilherme, o Conquistador. Ele escolheu esta crista elevada sobre o Tamisa, na beira de uma antiga floresta de caça saxônica. Ficava a um dia de marcha da sua Torre de Londres, e devia proteger o caminho oeste até a capital. As muralhas diante de você seguem a linha das que ele ergueu na década de 1070. Atrás delas, Windsor ainda funciona como palácio, onde chefes de Estado estrangeiros são recebidos e honrarias são concedidas."
+    ],
+    "title": "Castle Hill e a escolha do Conquistador"
+   },
+   "2": {
+    "line": "O alto montículo à sua frente vem do primeiro castelo do Conquistador.",
+    "title": "A Round Tower"
+   },
+   "3": {
+    "line": "Esta é a capela de São Jorge.",
+    "title": "A capela de São Jorge"
+   },
+   "4": {
+    "line": "Este grande pátio é o Quadrangle, coração do recinto superior.",
+    "title": "O recinto superior e o Long Walk"
+   },
+   "5": {
+    "line": "Nesta ala ficam os aposentos de Estado.",
+    "title": "O salão de São Jorge e os aposentos de Estado"
+   },
+   "6": {
+    "line": "Lá dentro há uma casa inteira em miniatura.",
+    "title": "A casa de bonecas da rainha Mary"
+   },
+   "7": {
+    "line": "Em vinte de novembro de 1992, um refletor pôs fogo numa cortina da capela privada da rainha Vitória, nesta parte do castelo.",
+    "title": "O incêndio de 1992"
+   }
+  },
+  "tagline": "Quase mil anos de vida real",
+  "title": "Castelo de Windsor"
  },
  "wineglass-bay-lookout": {
   "stops": {
@@ -32760,6 +34283,90 @@
    }
   },
   "tagline": "Capital Shang tardia, ossos oraculares e o túmulo de Fu Hao"
+ },
+ "york-minster": {
+  "stops": {
+   "1": {
+    "line": "Esta coluna isolada de pedra é romana.",
+    "paragraphs": [
+     "Esta coluna isolada de pedra é romana. Ficava no quartel-general de uma fortaleza legionária. Foi desenterrada sob a catedral e remontada aqui, fora do transepto sul. A fortaleza, chamada Eboracum, foi fundada no ano 71 depois de Cristo, sob o imperador Vespasiano. Cerca de 5.000 soldados viviam nela. Duas legiões, a Nona e a Sexta, ficaram aqui em épocas diferentes. Duas ruas atuais, Stonegate e Petergate, ainda seguem de perto suas duas vias principais. As primeiras defesas eram um fosso, uma muralha de terra e estruturas de madeira. No reinado de Trajano, de 98 a 117, muros de pedra substituíram a madeira.",
+     "A figura de bronze próxima é Constantino. Em 306, o pai dele morreu enquanto os dois visitavam York. Constantino foi proclamado imperador aqui mesmo. Em 312, com o Édito de Milão, concedeu tolerância à Igreja cristã em todo o Império Romano.",
+     "Em janeiro de 1069, as tropas de Guilherme, o Conquistador, devastaram York durante uma rebelião, e mais tarde naquele mesmo ano invasores dinamarqueses também saquearam a cidade."
+    ],
+    "title": "Constantino e a fortaleza romana"
+   },
+   "2": {
+    "line": "Os transeptos norte e sul foram reconstruídos entre cerca de 1225 e 1255, sob o arcebispo Walter de Grey.",
+    "title": "O raio e a rosácea"
+   },
+   "3": {
+    "line": "A nave começou a ser construída em 1291 e levou mais de 60 anos.",
+    "title": "A nave e o Coração de Yorkshire"
+   },
+   "4": {
+    "line": "Estas cinco altas janelas pontiagudas formam o vitral das Cinco Irmãs, concluído por volta de 1250.",
+    "title": "As Cinco Irmãs e a sala capitular"
+   },
+   "5": {
+    "line": "Em 1361, o arcebispo John de Thoresby lançou a pedra fundamental deste extremo leste.",
+    "title": "O grande vitral leste"
+   },
+   "6": {
+    "line": "Um estudo de 1967 constatou que a torre central afundava sob o próprio peso, em parte por causa de fundações fracas.",
+    "title": "Sob York Minster"
+   }
+  },
+  "tagline": "Da fortaleza romana aos vitrais medievais"
+ },
+ "york-walls-shambles-walk": {
+  "stops": {
+   "1": {
+    "line": "Os romanos chegaram a York no ano 71 depois de Cristo e construíram uma fortaleza cercada por muralhas.",
+    "paragraphs": [
+     "Os romanos chegaram a York no ano 71 depois de Cristo e construíram uma fortaleza cercada por muralhas. Chamaram-na de Eboracum. Foi seu quartel-general no norte até irem embora, por volta do ano 400. Esta torre poligonal é o trecho mais bem preservado da muralha. Provavelmente foi acrescentada por Constantino, o Grande, entre 310 e 320. Quando os dinamarqueses tomaram a cidade em 867, derrubaram todas as torres romanas menos esta.",
+     "A torre marcava o canto oeste da fortaleza da legião. Era uma das duas torres de esquina da grande muralha de pedra voltada para o rio. As pedras pequenas da metade de baixo são romanas. A metade de cima foi refeita na Idade Média. As torres anteriores ficavam atrás da muralha; esta avança para fora. Assim, os defensores podiam disparar contra os atacantes que passassem junto à base da muralha. Mesmo assim, é provável que os romanos não esperassem um ataque à própria Eboracum. A fortaleza servia principalmente de base para controlar a região.",
+     "Pouco se sabe sobre o que aconteceu com a muralha após a partida dos romanos ou como a cidade se defendia antes da conquista normanda. Talvez, na época da construção dos castelos normandos, em 1068 e 1069, tenham erguido um aterro ao redor da cidade que cobriu os trechos restantes das muralhas romanas."
+    ],
+    "title": "A torre poligonal"
+   },
+   "2": {
+    "line": "Bootham Bar foi construído no local do portão romano da fortaleza ou bem perto dele.",
+    "paragraphs": [
+     "Bootham Bar foi construído no local do portão romano da fortaleza ou bem perto dele. Pode até conter algumas pedras romanas. Parte da alvenaria é do século onze. No século doze era chamado barram de Bootham, o portão junto às barracas, por causa da feira próxima. No cerco de 1644, durante a Guerra Civil, as muralhas ficaram muito danificadas. Os reparos começaram logo após a rendição da cidade. Foi o último portão a perder sua barbacã, derrubada em 1835, três anos depois de tirarem um trecho próximo de muralha para abrir uma rua.",
+     "Desde o século doze os portões das muralhas são chamados bars. Havia quatro principais, um de cada lado da cidade. O quinto, Fishergate Bar, provavelmente veio depois. A face interna de Bootham Bar foi reconstruída em 1719. Em 1738, colocaram num nicho uma estátua de Ebrauk, o fundador mítico de York. Ela não existe mais. Uma vez quiseram demolir o portão; só um forte protesto popular o salvou. Ele foi restaurado com doações públicas e reparado de novo em 1889, quando salvaram a grade levadiça, e em 1951 e 1952. As três figuras no alto foram postas em 1894 no lugar de estátuas antigas, gastas até ficarem irreconhecíveis. Mostram Nicholas Langton, prefeito de York no século catorze, junto a um cavaleiro e a um pedreiro da época."
+    ],
+    "title": "Bootham Bar"
+   },
+   "3": {
+    "line": "De Bootham Bar até aqui a muralha segue o traçado das defesas romanas.",
+    "paragraphs": [
+     "De Bootham Bar até aqui a muralha segue o traçado das defesas romanas. Na época vitoriana alargaram a passagem. Antes, em alguns pontos ela talvez não passasse de uma saliência estreita. Mesmo assim, entre 1808 e 1831, a própria administração municipal derrubou três barbacãs e três pequenas torres de portão. Monk Bar foi construído no início do século catorze e é o portão mais alto de York. Substituiu Munecagate, um portão antigo que ocupava o lugar de um portão romano. Sua grade levadiça ainda funciona. As muralhas medievais são do século catorze e contornam a cidade por cerca de 4 quilômetros.",
+     "Nos cantos externos, duas torretas redondas têm no alto a figura de meio corpo de um homem jogando pedras. Em cima do arco há dois cômodos, alugados como moradia no século quinze e transformados em prisão no dezesseis. Mais acima há o guincho da grade, o único mecanismo do tipo que sobrou em York. Os reparos vieram em 1825, quando retiraram a barbacã e abriram um arco para uma nova via de carruagens.",
+     "Do outro lado do rio Foss, a sudeste, a muralha medieval recomeça na Torre Vermelha, de tijolos. Faz uma curva por Walmgate e segue até a poterna de Fishergate, perto do castelo de York. A Torre Vermelha tem esse nome desde 1511. No século dezenove fabricavam enxofre lá e por um tempo a chamaram de Casa do Enxofre. Walmgate Bar é o único portão que ainda tem barbacã. Fishergate Bar foi incendiado em 1489, numa revolta popular no norte, e fecharam seu arco com tijolos."
+    ],
+    "title": "Monk Bar"
+   },
+   "4": {
+    "line": "Algumas casas daqui são do século catorze, com os andares superiores avançando sobre a rua.",
+    "paragraphs": [
+     "Algumas casas daqui são do século catorze, com os andares superiores avançando sobre a rua. Era a Great Flesh Shambles, a rua dos açougueiros. Shambles vem de uma palavra do inglês antigo para banco ou banca. Em 1240, era conhecida como Haymongergate e em 1394 como Nedlergate. Em 1885 havia trinta e um açougueiros aqui; hoje não há nenhum. A rua estreita protegia a carne do sol, e sangue e vísceras desciam pelas sarjetas da ladeira. Olhe para cima e talvez veja ganchos de carne em alguns prédios antigos, com prateleiras de exposição embaixo.",
+     "A rua estreita parece ter nascido com construções num espaço antes mais aberto, talvez depois de 1086, ano da primeira menção ao bairro no Domesday Book. Ainda havia barracas em 1100. Em 1426, usavam os dois nomes mais antigos além do mais comum, Great Flesh Shambles, depois encurtado para Shambles. Os açougueiros trabalharam aqui por séculos. Em 1798, dezenove dos oitenta e oito registrados em York tinham loja aqui. Em 1830, eram vinte e cinco. Em cada ponta havia uma igreja, Holy Trinity e St Crux, demolidas em 1936 e 1887, respectivamente. Desde 1950, a cidade tem restaurado os prédios de ambos os lados.",
+     "Santa Margaret Clitherow, esposa de um açougueiro, morava na Shambles."
+    ],
+    "title": "A rua Shambles"
+   },
+   "5": {
+    "line": "Micklegate vem do nórdico antigo e quer dizer grande estrada.",
+    "paragraphs": [
+     "Micklegate vem do nórdico antigo e quer dizer grande estrada. O portão aparece em registros do século doze. Sua alvenaria maciça e a barbacã provavelmente são dos séculos treze e catorze. Os monarcas entravam em York por aqui e, desde Ricardo Segundo em 1389, tocam a espada de Estado ao passar. Por causa da importância do portão, expunham nele cabeças de traidores, incluindo Henry Hotspur Percy, em 1403, e Ricardo, duque de York, em 1461. Mais tarde o município retirou parte da barbacã, alegando perigo para o público.",
+     "O portão não segue o traçado da estrada romana que saía de York para o sul. Fica um pouco a sudoeste, numa via provavelmente posterior, mas ainda antiga, rumo à travessia do rio. Na segunda metade do século catorze já havia, com certeza, um cômodo sobre o arco. O arco central tinha uma grade levadiça, destruída por volta de 1820. O portão foi reformado em 1737. Conta-se que Sir Walter Scott se ofereceu para ir a pé de Edimburgo a York se isso convencesse o município a manter a barbacã. Os três arcos laterais são modernos: o do leste é do restauro de 1826; os dois do oeste, de 1754 e 1863.",
+     "No século dezoito, as muralhas deixaram de ser usadas para defesa, embora no fim de 1745 tenham tentado por dois meses preparar a cidade para se defender. Ao longo do século, a cidade ofereceu recompensas por informações que levassem à condenação de quem roubava pedras das muralhas. Em 1800, já pedia ao Parlamento uma lei que permitisse derrubar muralhas, portões e poternas. Não recebeu permissão, mas em 1807 a administração anunciou que retiraria a poterna de Skeldergate. Ela foi derrubada em 1808."
+    ],
+    "title": "Micklegate Bar"
+   }
+  },
+  "tagline": "Torres romanas, portões medievais e uma rua de açougueiros",
+  "title": "As muralhas de York e a rua Shambles"
  },
  "yu-garden": {
   "stops": {

@@ -5452,5 +5452,355 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Australien",
   "href": "/de/alice-springs-telegraph-station/",
   "q": "alice springs telegraph station alice springs australia alice springs telegraph station telegrafenstation alice springs australien"
+ },
+ {
+  "title": "Tower of London",
+  "place": "London",
+  "country": "England",
+  "href": "/de/tower-of-london/",
+  "q": "tower of london london england tower of london tower of london england"
+ },
+ {
+  "title": "Westminster Abbey",
+  "place": "London",
+  "country": "England",
+  "href": "/de/westminster-abbey/",
+  "q": "westminster abbey london england westminster abbey westminster abbey england"
+ },
+ {
+  "title": "British Museum",
+  "place": "London",
+  "country": "England",
+  "href": "/de/british-museum/",
+  "q": "the british museum london england the british museum british museum england"
+ },
+ {
+  "title": "St Paul's Cathedral",
+  "place": "London",
+  "country": "England",
+  "href": "/de/st-pauls-cathedral/",
+  "q": "st paul's cathedral london england st paul's cathedral st paul's cathedral england"
+ },
+ {
+  "title": "Parlament und Big Ben",
+  "place": "London",
+  "country": "England",
+  "href": "/de/houses-of-parliament-big-ben/",
+  "q": "the palace of westminster and big ben london england the palace of westminster and big ben parlament und big ben england"
+ },
+ {
+  "title": "National Gallery und Trafalgar Square",
+  "place": "London",
+  "country": "England",
+  "href": "/de/national-gallery-trafalgar-square/",
+  "q": "the national gallery and trafalgar square london england the national gallery and trafalgar square national gallery und trafalgar square england"
+ },
+ {
+  "title": "Natural History Museum",
+  "place": "London",
+  "country": "England",
+  "href": "/de/natural-history-museum/",
+  "q": "the natural history museum london england the natural history museum natural history museum england"
+ },
+ {
+  "title": "Tower Bridge",
+  "place": "London",
+  "country": "England",
+  "href": "/de/tower-bridge/",
+  "q": "tower bridge london england tower bridge tower bridge england"
+ },
+ {
+  "title": "Buckingham Palace und The Mall",
+  "place": "London",
+  "country": "England",
+  "href": "/de/buckingham-palace/",
+  "q": "buckingham palace and the mall london england buckingham palace and the mall buckingham palace und the mall england"
+ },
+ {
+  "title": "Hampton Court Palace",
+  "place": "Hampton Court",
+  "country": "England",
+  "href": "/de/hampton-court-palace/",
+  "q": "hampton court palace hampton court england hampton court palace hampton court palace england"
+ },
+ {
+  "title": "Das maritime Greenwich",
+  "place": "Greenwich",
+  "country": "England",
+  "href": "/de/maritime-greenwich/",
+  "q": "maritime greenwich greenwich england maritime greenwich das maritime greenwich england"
+ },
+ {
+  "title": "Royal Botanic Gardens, Kew",
+  "place": "Kew",
+  "country": "England",
+  "href": "/de/kew-gardens/",
+  "q": "royal botanic gardens, kew kew england royal botanic gardens, kew royal botanic gardens, kew england"
+ },
+ {
+  "title": "Victoria and Albert Museum",
+  "place": "London",
+  "country": "England",
+  "href": "/de/victoria-and-albert-museum/",
+  "q": "victoria and albert museum london england victoria and albert museum victoria and albert museum england"
+ },
+ {
+  "title": "Churchill War Rooms",
+  "place": "London",
+  "country": "England",
+  "href": "/de/churchill-war-rooms/",
+  "q": "churchill war rooms london england churchill war rooms churchill war rooms england"
+ },
+ {
+  "title": "Kensington Palace",
+  "place": "London",
+  "country": "England",
+  "href": "/de/kensington-palace/",
+  "q": "kensington palace london england kensington palace kensington palace england"
+ },
+ {
+  "title": "Shakespeare’s Globe",
+  "place": "London",
+  "country": "England",
+  "href": "/de/shakespeares-globe/",
+  "q": "shakespeare's globe london england shakespeare's globe shakespeare’s globe england"
+ },
+ {
+  "title": "Tate Modern",
+  "place": "London",
+  "country": "England",
+  "href": "/de/tate-modern/",
+  "q": "tate modern london england tate modern tate modern england"
+ },
+ {
+  "title": "Canterbury Cathedral",
+  "place": "Canterbury",
+  "country": "England",
+  "href": "/de/canterbury-cathedral/",
+  "q": "canterbury cathedral canterbury england canterbury cathedral canterbury cathedral england"
+ },
+ {
+  "title": "Dover Castle und die weißen Klippen",
+  "place": "Dover",
+  "country": "England",
+  "href": "/de/dover-castle-white-cliffs/",
+  "q": "dover castle and the white cliffs dover england dover castle and the white cliffs dover castle und die weißen klippen england"
+ },
+ {
+  "title": "Leeds Castle",
+  "place": "Leeds Castle",
+  "country": "England",
+  "href": "/de/leeds-castle/",
+  "q": "leeds castle leeds castle england leeds castle leeds castle england"
+ },
+ {
+  "title": "Der Royal Pavilion in Brighton",
+  "place": "Brighton",
+  "country": "England",
+  "href": "/de/brighton-royal-pavilion/",
+  "q": "the royal pavilion, brighton brighton england the royal pavilion, brighton der royal pavilion in brighton england"
+ },
+ {
+  "title": "Historische Marinewerft Portsmouth",
+  "place": "Portsmouth",
+  "country": "England",
+  "href": "/de/portsmouth-hms-victory-dockyard/",
+  "q": "portsmouth historic dockyard portsmouth england portsmouth historic dockyard historische marinewerft portsmouth england"
+ },
+ {
+  "title": "Windsor Castle",
+  "place": "Windsor",
+  "country": "England",
+  "href": "/de/windsor-castle/",
+  "q": "windsor castle windsor england windsor castle windsor castle england"
+ },
+ {
+  "title": "Stonehenge",
+  "place": "Stonehenge",
+  "country": "England",
+  "href": "/de/stonehenge/",
+  "q": "stonehenge stonehenge england stonehenge stonehenge england"
+ },
+ {
+  "title": "Römische Bäder in Bath",
+  "place": "Bath",
+  "country": "England",
+  "href": "/de/roman-baths-bath/",
+  "q": "roman baths, bath bath england roman baths, bath römische bäder in bath england"
+ },
+ {
+  "title": "Salisbury Cathedral",
+  "place": "Salisbury",
+  "country": "England",
+  "href": "/de/salisbury-cathedral/",
+  "q": "salisbury cathedral salisbury england salisbury cathedral salisbury cathedral england"
+ },
+ {
+  "title": "Avebury",
+  "place": "Avebury",
+  "country": "England",
+  "href": "/de/avebury/",
+  "q": "avebury avebury england avebury avebury england"
+ },
+ {
+  "title": "Jurassic Coast: Lulworth und Durdle Door",
+  "place": "Lulworth",
+  "country": "England",
+  "href": "/de/jurassic-coast-lulworth-durdle-door/",
+  "q": "jurassic coast: lulworth and durdle door lulworth england jurassic coast: lulworth and durdle door jurassic coast: lulworth und durdle door england"
+ },
+ {
+  "title": "St Michael’s Mount",
+  "place": "St Michael's Mount",
+  "country": "England",
+  "href": "/de/st-michaels-mount/",
+  "q": "st michael's mount st michael's mount england st michael's mount st michael’s mount england"
+ },
+ {
+  "title": "Das Eden Project",
+  "place": "The Eden Project",
+  "country": "England",
+  "href": "/de/eden-project/",
+  "q": "the eden project the eden project england the eden project das eden project england"
+ },
+ {
+  "title": "Burg Tintagel",
+  "place": "Tintagel",
+  "country": "England",
+  "href": "/de/tintagel-castle/",
+  "q": "tintagel castle tintagel england tintagel castle burg tintagel england"
+ },
+ {
+  "title": "Brunels SS Great Britain",
+  "place": "Bristol",
+  "country": "England",
+  "href": "/de/ss-great-britain/",
+  "q": "brunel's ss great britain bristol england brunel's ss great britain brunels ss great britain england"
+ },
+ {
+  "title": "Oxford: Bibliotheken, Theater und Tom Tower",
+  "place": "Oxford",
+  "country": "England",
+  "href": "/de/oxford-colleges-walk/",
+  "q": "oxford: libraries, theatre and tom tower oxford england oxford: libraries, theatre and tom tower oxford: bibliotheken, theater und tom tower england"
+ },
+ {
+  "title": "Cambridge: King’s College und The Backs",
+  "place": "Cambridge",
+  "country": "England",
+  "href": "/de/cambridge-kings-college-walk/",
+  "q": "cambridge: king's college and the backs cambridge england cambridge: king's college and the backs cambridge: king’s college und the backs england"
+ },
+ {
+  "title": "Blenheim Palace",
+  "place": "Blenheim Palace",
+  "country": "England",
+  "href": "/de/blenheim-palace/",
+  "q": "blenheim palace blenheim palace england blenheim palace blenheim palace england"
+ },
+ {
+  "title": "Shakespeares Stratford-upon-Avon",
+  "place": "Stratford-upon-Avon",
+  "country": "England",
+  "href": "/de/stratford-shakespeares-birthplace/",
+  "q": "shakespeare's stratford-upon-avon stratford-upon-avon england shakespeare's stratford-upon-avon shakespeares stratford-upon-avon england"
+ },
+ {
+  "title": "Warwick Castle",
+  "place": "Warwick",
+  "country": "England",
+  "href": "/de/warwick-castle/",
+  "q": "warwick castle warwick england warwick castle warwick castle england"
+ },
+ {
+  "title": "Chatsworth House",
+  "place": "Chatsworth House",
+  "country": "England",
+  "href": "/de/chatsworth-house/",
+  "q": "chatsworth house chatsworth house england chatsworth house chatsworth house england"
+ },
+ {
+  "title": "Ironbridge Gorge",
+  "place": "Ironbridge",
+  "country": "England",
+  "href": "/de/ironbridge-gorge/",
+  "q": "ironbridge gorge ironbridge england ironbridge gorge ironbridge gorge england"
+ },
+ {
+  "title": "York Minster",
+  "place": "York",
+  "country": "England",
+  "href": "/de/york-minster/",
+  "q": "york minster york england york minster york minster england"
+ },
+ {
+  "title": "Yorks Stadtmauer und die Shambles",
+  "place": "York",
+  "country": "England",
+  "href": "/de/york-walls-shambles-walk/",
+  "q": "york walls and the shambles york england york walls and the shambles yorks stadtmauer und die shambles england"
+ },
+ {
+  "title": "Fountains Abbey und Studley Royal",
+  "place": "Studley Royal",
+  "country": "England",
+  "href": "/de/fountains-abbey-studley-royal/",
+  "q": "fountains abbey and studley royal studley royal england fountains abbey and studley royal fountains abbey und studley royal england"
+ },
+ {
+  "title": "Whitby Abbey",
+  "place": "Whitby",
+  "country": "England",
+  "href": "/de/whitby-abbey/",
+  "q": "whitby abbey whitby england whitby abbey whitby abbey england"
+ },
+ {
+  "title": "Durham Cathedral und Durham Castle",
+  "place": "Durham",
+  "country": "England",
+  "href": "/de/durham-cathedral-castle/",
+  "q": "durham cathedral and castle durham england durham cathedral and castle durham cathedral und durham castle england"
+ },
+ {
+  "title": "Hadrianswall bei Housesteads",
+  "place": "Housesteads",
+  "country": "England",
+  "href": "/de/hadrians-wall-housesteads/",
+  "q": "hadrian's wall at housesteads housesteads england hadrian's wall at housesteads hadrianswall bei housesteads england"
+ },
+ {
+  "title": "Lindisfarne, Heilige Insel",
+  "place": "Lindisfarne",
+  "country": "England",
+  "href": "/de/lindisfarne-holy-island/",
+  "q": "lindisfarne, holy island lindisfarne england lindisfarne, holy island lindisfarne, heilige insel england"
+ },
+ {
+  "title": "Alnwick Castle",
+  "place": "Alnwick",
+  "country": "England",
+  "href": "/de/alnwick-castle/",
+  "q": "alnwick castle alnwick england alnwick castle alnwick castle england"
+ },
+ {
+  "title": "Lake District: Windermere und Grasmere",
+  "place": "Lake District",
+  "country": "England",
+  "href": "/de/lake-district-grasmere-windermere/",
+  "q": "lake district: windermere and grasmere lake district england lake district: windermere and grasmere lake district: windermere und grasmere england"
+ },
+ {
+  "title": "Liverpool: Royal Albert Dock",
+  "place": "Liverpool",
+  "country": "England",
+  "href": "/de/liverpool-royal-albert-dock/",
+  "q": "liverpool: royal albert dock liverpool england liverpool: royal albert dock liverpool: royal albert dock england"
+ },
+ {
+  "title": "Chesters Stadtmauern und Rows",
+  "place": "Chester",
+  "country": "England",
+  "href": "/de/chester-walls-rows-walk/",
+  "q": "chester walls and rows chester england chester walls and rows chesters stadtmauern und rows england"
  }
 ];
