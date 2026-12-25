@@ -969,6 +969,50 @@
         "sovereign-hill",
         "twelve-apostles-loch-ard-gorge"
       ]
+    },
+    {
+      "id": "lima",
+      "href": "/tips/lima/",
+      "title": "Lima’s historic centre, Miraflores and Barranco",
+      "teaser": "The Plaza Mayor and San Francisco, a walk through the historic centre, Miraflores and Huaca Pucllana, Barranco, the Larco and national museums, MALI, and day trips to Pachacamac and Caral.",
+      "country": "Peru",
+      "image": "/img/guides/lima-historic-centre.jpg",
+      "imageAlt": "The Cathedral of Lima above a square in the historic centre",
+      "guides": [
+        "lima-plaza-mayor",
+        "lima-san-francisco",
+        "lima-historic-centre",
+        "larco",
+        "huaca-pucllana",
+        "pachacamac",
+        "barranco",
+        "miraflores",
+        "museo-nacional-arqueologia-lima",
+        "mali",
+        "caral"
+      ]
+    },
+    {
+      "id": "sacred-valley",
+      "href": "/tips/sacred-valley/",
+      "title": "The Sacred Valley: Pisac, Maras and Ollantaytambo",
+      "teaser": "Pisac on its ridge, the Maras salt pans and the circular terraces of Moray, Ollantaytambo, Chinchero, Andahuaylillas and Raqchi, and high walks to Rainbow Mountain, Humantay Lake, Salkantay and Choquequirao.",
+      "country": "Peru",
+      "image": "/img/guides/pisac.jpg",
+      "imageAlt": "Inca ruins and terraces on the ridge at Pisac in the Sacred Valley",
+      "guides": [
+        "ollantaytambo",
+        "pisac",
+        "moray",
+        "maras-salt-pans",
+        "chinchero",
+        "andahuaylillas",
+        "raqchi",
+        "rainbow-mountain-vinicunca",
+        "salkantay-trek",
+        "humantay-lake",
+        "choquequirao"
+      ]
     }
   ]
 }
