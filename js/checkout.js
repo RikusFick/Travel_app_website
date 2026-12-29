@@ -22,7 +22,7 @@
 
   function parseEuroPrice() {
     const el = document.querySelector(".hero-copy .price, p.price, .price");
-    const text = el ? el.textContent : "";
+    const text = el ? (el.getAttribute("data-original-price") || el.textContent) : "";
     const m = text.replace(",", ".").match(/([0-9]+(?:\.[0-9]+)?)/);
     return m ? Number(m[1]) : 0;
   }

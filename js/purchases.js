@@ -242,4 +242,34 @@
     loadCatalog: loadCatalog,
     isFresh: function () { return !!(cache.loaded && !cache.fromCache); }
   };
+  // Notify the guide displays immediately after a purchase, refund refresh or sign-out.
+  function changed() {
+    window.dispatchEvent(new Event("earwise-purchases-changed"));
+  }
+  ["clear", "remember", "rememberPass", "hydrate"].forEach(function (name) {
+    const original = window.earwisePurchases[name];
+    window.earwisePurchases[name] = function () {
+      const result = original.apply(this, arguments);
+      changed();
+      return result;
+    };
+  });
+  const originalLoad = window.earwisePurchases.load;
+  window.earwisePurchases.load = function () {
+    return originalLoad.apply(this, arguments).then(function (result) {
+      changed();
+      return result;
+    }, function (error) {
+      changed();
+      throw error;
+    });
+  };
+  if (!document.querySelector("script[data-earwise-owned]")) {
+    const ownedScript = document.createElement("script");
+    ownedScript.src = "/js/owned-guides.js?v=20261229";
+    ownedScript.async = false;
+    ownedScript.setAttribute("data-earwise-owned", "1");
+    document.head.appendChild(ownedScript);
+  }
+
 })();
