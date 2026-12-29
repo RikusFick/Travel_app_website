@@ -5802,5 +5802,698 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Англия",
   "href": "/ru/chester-walls-rows-walk/",
   "q": "chester walls and rows chester england chester walls and rows стены и галереи честера англия"
+ },
+ {
+  "title": "Национальный парк Акадия, Мэн",
+  "place": "Maine",
+  "country": "США",
+  "href": "/ru/acadia-national-park/",
+  "q": "acadia national park, maine maine united states acadia national park, maine национальный парк акадия, мэн сша"
+ },
+ {
+  "title": "Бостонская публичная библиотека, здание Маккима, площадь Копли, Бостон",
+  "place": "Boston",
+  "country": "США",
+  "href": "/ru/boston-public-library-copley-square/",
+  "q": "boston public library, mckim building, copley square, boston boston united states boston public library, mckim building, copley square, boston бостонская публичная библиотека, здание маккима, площадь копли, бостон сша"
+ },
+ {
+  "title": "Тропа свободы, Бостон, Массачусетс",
+  "place": "Boston",
+  "country": "США",
+  "href": "/ru/freedom-trail-boston/",
+  "q": "the freedom trail, boston, massachusetts boston united states the freedom trail, boston, massachusetts тропа свободы, бостон, массачусетс сша"
+ },
+ {
+  "title": "Гарвард-Ярд, Кембридж, Массачусетс",
+  "place": "Cambridge",
+  "country": "США",
+  "href": "/ru/harvard-yard-cambridge/",
+  "q": "harvard yard, cambridge, massachusetts cambridge united states harvard yard, cambridge, massachusetts гарвард-ярд, кембридж, массачусетс сша"
+ },
+ {
+  "title": "Брейкерс, Ньюпорт, Род-Айленд",
+  "place": "Newport",
+  "country": "США",
+  "href": "/ru/the-breakers-newport/",
+  "q": "the breakers, newport, rhode island newport united states the breakers, newport, rhode island брейкерс, ньюпорт, род-айленд сша"
+ },
+ {
+  "title": "Фрегат Конститьюшн, Чарлстаунская военно-морская верфь, Бостон",
+  "place": "Boston",
+  "country": "США",
+  "href": "/ru/uss-constitution-boston/",
+  "q": "uss constitution, charlestown navy yard, boston boston united states uss constitution, charlestown navy yard, boston фрегат конститьюшн, чарлстаунская военно-морская верфь, бостон сша"
+ },
+ {
+  "title": "Американский музей естественной истории, Нью-Йорк",
+  "place": "New York",
+  "country": "США",
+  "href": "/ru/american-museum-of-natural-history/",
+  "q": "american museum of natural history, new york new york united states american museum of natural history, new york американский музей естественной истории, нью-йорк сша"
+ },
+ {
+  "title": "Бруклинский мост, Нью-Йорк",
+  "place": "New York",
+  "country": "США",
+  "href": "/ru/brooklyn-bridge/",
+  "q": "brooklyn bridge, new york new york united states brooklyn bridge, new york бруклинский мост, нью-йорк сша"
+ },
+ {
+  "title": "Центральный парк, Манхэттен, Нью-Йорк",
+  "place": "New York",
+  "country": "США",
+  "href": "/ru/central-park/",
+  "q": "central park, manhattan, new york new york united states central park, manhattan, new york центральный парк, манхэттен, нью-йорк сша"
+ },
+ {
+  "title": "Крайслер-билдинг, Нью-Йорк",
+  "place": "New York",
+  "country": "США",
+  "href": "/ru/chrysler-building/",
+  "q": "chrysler building, new york new york united states chrysler building, new york крайслер-билдинг, нью-йорк сша"
+ },
+ {
+  "title": "Эмпайр-стейт-билдинг, Нью-Йорк",
+  "place": "New York",
+  "country": "США",
+  "href": "/ru/empire-state-building/",
+  "q": "empire state building, new york new york united states empire state building, new york эмпайр-стейт-билдинг, нью-йорк сша"
+ },
+ {
+  "title": "Гранд-Сентрал-Терминал, Нью-Йорк",
+  "place": "New York",
+  "country": "США",
+  "href": "/ru/grand-central-terminal/",
+  "q": "grand central terminal, new york new york united states grand central terminal, new york гранд-сентрал-терминал, нью-йорк сша"
+ },
+ {
+  "title": "Музей Соломона Гуггенхайма, Нью-Йорк",
+  "place": "New York",
+  "country": "США",
+  "href": "/ru/guggenheim-museum-new-york/",
+  "q": "solomon r. guggenheim museum, new york new york united states solomon r. guggenheim museum, new york музей соломона гуггенхайма, нью-йорк сша"
+ },
+ {
+  "title": "Метрополитен-музей, Пятая авеню, Нью-Йорк",
+  "place": "New York",
+  "country": "США",
+  "href": "/ru/metropolitan-museum-of-art/",
+  "q": "the metropolitan museum of art, fifth avenue, new york new york united states the metropolitan museum of art, fifth avenue, new york метрополитен-музей, пятая авеню, нью-йорк сша"
+ },
+ {
+  "title": "Нью-Йоркская публичная библиотека, здание Стивена Шварцмана, Нью-Йорк",
+  "place": "New York",
+  "country": "США",
+  "href": "/ru/new-york-public-library-main-branch/",
+  "q": "new york public library, stephen a. schwarzman building, new york new york united states new york public library, stephen a. schwarzman building, new york нью-йоркская публичная библиотека, здание стивена шварцмана, нью-йорк сша"
+ },
+ {
+  "title": "Парк штата «Ниагарский водопад»",
+  "place": "Niagara Falls",
+  "country": "США",
+  "href": "/ru/niagara-falls-state-park/",
+  "q": "niagara falls state park, niagara falls, new york niagara falls united states niagara falls state park, niagara falls, new york парк штата «ниагарский водопад» сша"
+ },
+ {
+  "title": "Рокфеллер-центр, Нью-Йорк",
+  "place": "New York",
+  "country": "США",
+  "href": "/ru/rockefeller-center/",
+  "q": "rockefeller center, new york new york united states rockefeller center, new york рокфеллер-центр, нью-йорк сша"
+ },
+ {
+  "title": "Статуя Свободы и Эллис-Айленд, гавань Нью-Йорка",
+  "place": "New York Harbor",
+  "country": "США",
+  "href": "/ru/statue-of-liberty-ellis-island/",
+  "q": "statue of liberty and ellis island, new york harbor new york harbor united states statue of liberty and ellis island, new york harbor статуя свободы и эллис-айленд, гавань нью-йорка сша"
+ },
+ {
+  "title": "Военная академия США, Вест-Пойнт, Нью-Йорк",
+  "place": "West Point",
+  "country": "США",
+  "href": "/ru/west-point-military-academy/",
+  "q": "united states military academy, west point, new york west point united states united states military academy, west point, new york военная академия сша, вест-пойнт, нью-йорк сша"
+ },
+ {
+  "title": "Национальный исторический памятник — дом Франклина Рузвельта, Гайд-Парк, Нью-Йорк",
+  "place": "Hyde Park",
+  "country": "США",
+  "href": "/ru/fdr-home-hyde-park/",
+  "q": "home of franklin d. roosevelt national historic site, hyde park, new york hyde park united states home of franklin d. roosevelt national historic site, hyde park, new york национальный исторический памятник — дом франклина рузвельта, гайд-парк, нью-йорк сша"
+ },
+ {
+  "title": "Фоллингвотер, Милл-Ран, Пенсильвания",
+  "place": "Mill Run",
+  "country": "США",
+  "href": "/ru/fallingwater/",
+  "q": "fallingwater, mill run, pennsylvania mill run united states fallingwater, mill run, pennsylvania фоллингвотер, милл-ран, пенсильвания сша"
+ },
+ {
+  "title": "Национальный военный парк Геттисберга, Геттисберг, Пенсильвания",
+  "place": "Gettysburg",
+  "country": "США",
+  "href": "/ru/gettysburg-national-military-park/",
+  "q": "gettysburg national military park, gettysburg, pennsylvania gettysburg united states gettysburg national military park, gettysburg, pennsylvania национальный военный парк геттисберга, геттисберг, пенсильвания сша"
+ },
+ {
+  "title": "Индепенденс-холл и Колокол Свободы, Филадельфия",
+  "place": "Philadelphia",
+  "country": "США",
+  "href": "/ru/independence-hall-liberty-bell/",
+  "q": "independence hall and the liberty bell, philadelphia philadelphia united states independence hall and the liberty bell, philadelphia индепенденс-холл и колокол свободы, филадельфия сша"
+ },
+ {
+  "title": "Филадельфийский художественный музей, Филадельфия",
+  "place": "Philadelphia",
+  "country": "США",
+  "href": "/ru/philadelphia-museum-of-art/",
+  "q": "philadelphia museum of art, philadelphia philadelphia united states philadelphia museum of art, philadelphia филадельфийский художественный музей, филадельфия сша"
+ },
+ {
+  "title": "Национальный исторический парк Вэлли-Фордж, Пенсильвания",
+  "place": "Valley Forge",
+  "country": "США",
+  "href": "/ru/valley-forge/",
+  "q": "valley forge national historical park, pennsylvania valley forge united states valley forge national historical park, pennsylvania национальный исторический парк вэлли-фордж, пенсильвания сша"
+ },
+ {
+  "title": "Арлингтонское национальное кладбище",
+  "place": "Arlington",
+  "country": "США",
+  "href": "/ru/arlington-national-cemetery/",
+  "q": "arlington national cemetery, arlington, virginia arlington united states arlington national cemetery, arlington, virginia арлингтонское национальное кладбище сша"
+ },
+ {
+  "title": "Колониальный Уильямсберг, Уильямсберг, Виргиния",
+  "place": "Williamsburg",
+  "country": "США",
+  "href": "/ru/colonial-williamsburg/",
+  "q": "colonial williamsburg, williamsburg, virginia williamsburg united states colonial williamsburg, williamsburg, virginia колониальный уильямсберг, уильямсберг, виргиния сша"
+ },
+ {
+  "title": "Национальный памятник и историческая святыня Форт-Макгенри, Балтимор",
+  "place": "Baltimore",
+  "country": "США",
+  "href": "/ru/fort-mchenry-baltimore/",
+  "q": "fort mchenry national monument and historic shrine, baltimore baltimore united states fort mchenry national monument and historic shrine, baltimore национальный памятник и историческая святыня форт-макгенри, балтимор сша"
+ },
+ {
+  "title": "Библиотека Конгресса, здание Томаса Джефферсона, Вашингтон",
+  "place": "Washington, DC",
+  "country": "США",
+  "href": "/ru/library-of-congress-jefferson-building/",
+  "q": "library of congress, thomas jefferson building, washington, dc washington, dc united states library of congress, thomas jefferson building, washington, dc библиотека конгресса, здание томаса джефферсона, вашингтон сша"
+ },
+ {
+  "title": "Мемориал Линкольна и Отражающий бассейн, Вашингтон",
+  "place": "Washington, DC",
+  "country": "США",
+  "href": "/ru/lincoln-memorial-reflecting-pool/",
+  "q": "lincoln memorial and the reflecting pool, washington, dc washington, dc united states lincoln memorial and the reflecting pool, washington, dc мемориал линкольна и отражающий бассейн, вашингтон сша"
+ },
+ {
+  "title": "Монтичелло, Шарлотсвилл, Виргиния",
+  "place": "Charlottesville",
+  "country": "США",
+  "href": "/ru/monticello/",
+  "q": "monticello, charlottesville, virginia charlottesville united states monticello, charlottesville, virginia монтичелло, шарлотсвилл, виргиния сша"
+ },
+ {
+  "title": "Маунт-Вернон Джорджа Вашингтона, округ Фэрфакс, Виргиния",
+  "place": "Mount Vernon",
+  "country": "США",
+  "href": "/ru/mount-vernon/",
+  "q": "george washington's mount vernon, fairfax county, virginia mount vernon united states george washington's mount vernon, fairfax county, virginia маунт-вернон джорджа вашингтона, округ фэрфакс, виргиния сша"
+ },
+ {
+  "title": "Национальный музей авиации и космонавтики",
+  "place": "Washington, DC",
+  "country": "США",
+  "href": "/ru/national-air-and-space-museum/",
+  "q": "national air and space museum, national mall, washington, dc washington, dc united states national air and space museum, national mall, washington, dc национальный музей авиации и космонавтики сша"
+ },
+ {
+  "title": "Здание Национального архива, Пенсильвания-авеню, Вашингтон",
+  "place": "Washington, DC",
+  "country": "США",
+  "href": "/ru/national-archives/",
+  "q": "national archives building, pennsylvania avenue, washington, dc washington, dc united states national archives building, pennsylvania avenue, washington, dc здание национального архива, пенсильвания-авеню, вашингтон сша"
+ },
+ {
+  "title": "Национальная галерея искусства, западное здание, Национальная аллея, Вашингтон",
+  "place": "Washington, DC",
+  "country": "США",
+  "href": "/ru/national-gallery-of-art/",
+  "q": "national gallery of art, west building, national mall, washington, dc washington, dc united states national gallery of art, west building, national mall, washington, dc национальная галерея искусства, западное здание, национальная аллея, вашингтон сша"
+ },
+ {
+  "title": "Национальный музей естественной истории, Вашингтон",
+  "place": "Washington, DC",
+  "country": "США",
+  "href": "/ru/smithsonian-national-museum-of-natural-history/",
+  "q": "national museum of natural history, washington, dc washington, dc united states national museum of natural history, washington, dc национальный музей естественной истории, вашингтон сша"
+ },
+ {
+  "title": "Капитолий Соединённых Штатов, Вашингтон",
+  "place": "Washington, DC",
+  "country": "США",
+  "href": "/ru/us-capitol/",
+  "q": "united states capitol, washington, dc washington, dc united states united states capitol, washington, dc капитолий соединённых штатов, вашингтон сша"
+ },
+ {
+  "title": "Монумент Вашингтона, Вашингтон",
+  "place": "Washington, DC",
+  "country": "США",
+  "href": "/ru/washington-monument/",
+  "q": "washington monument, washington, dc washington, dc united states washington monument, washington, dc монумент вашингтона, вашингтон сша"
+ },
+ {
+  "title": "Белый дом, Вашингтон",
+  "place": "Washington, DC",
+  "country": "США",
+  "href": "/ru/white-house/",
+  "q": "the white house, washington, dc washington, dc united states the white house, washington, dc белый дом, вашингтон сша"
+ },
+ {
+  "title": "Поместье Билтмор, Ашвилл, Северная Каролина",
+  "place": "Asheville",
+  "country": "США",
+  "href": "/ru/biltmore-estate/",
+  "q": "biltmore estate, asheville, north carolina asheville united states biltmore estate, asheville, north carolina поместье билтмор, ашвилл, северная каролина сша"
+ },
+ {
+  "title": "Кастильо-де-Сан-Маркос и старый город, Сент-Огастин, Флорида",
+  "place": "Saint Augustine",
+  "country": "США",
+  "href": "/ru/castillo-de-san-marcos-st-augustine/",
+  "q": "castillo de san marcos and the old town, saint augustine, florida saint augustine united states castillo de san marcos and the old town, saint augustine, florida кастильо-де-сан-маркос и старый город, сент-огастин, флорида сша"
+ },
+ {
+  "title": "Чарлстон и форт Самтер",
+  "place": "Charleston",
+  "country": "США",
+  "href": "/ru/charleston-fort-sumter/",
+  "q": "charleston and fort sumter, charleston, south carolina charleston united states charleston and fort sumter, charleston, south carolina чарлстон и форт самтер сша"
+ },
+ {
+  "title": "Национальный парк Эверглейдс, Флорида",
+  "place": "Florida",
+  "country": "США",
+  "href": "/ru/everglades-national-park/",
+  "q": "everglades national park, florida florida united states everglades national park, florida национальный парк эверглейдс, флорида сша"
+ },
+ {
+  "title": "Национальный парк Грейт-Смоки-Маунтинс, Теннесси и Северная Каролина",
+  "place": "Tennessee and North Carolina",
+  "country": "США",
+  "href": "/ru/great-smoky-mountains-national-park/",
+  "q": "great smoky mountains national park, tennessee and north carolina tennessee and north carolina united states great smoky mountains national park, tennessee and north carolina национальный парк грейт-смоки-маунтинс, теннесси и северная каролина сша"
+ },
+ {
+  "title": "Космический центр Джона Кеннеди, остров Мерритт, Флорида",
+  "place": "Merritt Island",
+  "country": "США",
+  "href": "/ru/kennedy-space-center/",
+  "q": "john f. kennedy space center, merritt island, florida merritt island united states john f. kennedy space center, merritt island, florida космический центр джона кеннеди, остров мерритт, флорида сша"
+ },
+ {
+  "title": "Старый город Ки-Уэста и дом Хемингуэя, Ки-Уэст, Флорида",
+  "place": "Key West",
+  "country": "США",
+  "href": "/ru/key-west-hemingway-home-old-town/",
+  "q": "old town key west and the hemingway home, key west, florida key west united states old town key west and the hemingway home, key west, florida старый город ки-уэста и дом хемингуэя, ки-уэст, флорида сша"
+ },
+ {
+  "title": "Национальный парк Мамонтова пещера, Кентукки",
+  "place": "Kentucky",
+  "country": "США",
+  "href": "/ru/mammoth-cave/",
+  "q": "mammoth cave national park, kentucky kentucky united states mammoth cave national park, kentucky национальный парк мамонтова пещера, кентукки сша"
+ },
+ {
+  "title": "Национальный исторический парк Мартина Лютера Кинга-младшего, Атланта",
+  "place": "Atlanta",
+  "country": "США",
+  "href": "/ru/martin-luther-king-jr-national-historical-park/",
+  "q": "martin luther king, jr. national historical park, atlanta, georgia atlanta united states martin luther king, jr. national historical park, atlanta, georgia национальный исторический парк мартина лютера кинга-младшего, атланта сша"
+ },
+ {
+  "title": "Национальный музей Второй мировой войны, Новый Орлеан, Луизиана",
+  "place": "New Orleans",
+  "country": "США",
+  "href": "/ru/national-wwii-museum-new-orleans/",
+  "q": "the national world war two museum, new orleans, louisiana new orleans united states the national world war two museum, new orleans, louisiana национальный музей второй мировой войны, новый орлеан, луизиана сша"
+ },
+ {
+  "title": "Французский квартал Нового Орлеана",
+  "place": "New Orleans",
+  "country": "США",
+  "href": "/ru/new-orleans-french-quarter/",
+  "q": "the french quarter, new orleans new orleans united states the french quarter, new orleans французский квартал нового орлеана сша"
+ },
+ {
+  "title": "Ка-д’Зан и Ринглинг, Сарасота, Флорида",
+  "place": "Sarasota",
+  "country": "США",
+  "href": "/ru/ringling-ca-dzan-sarasota/",
+  "q": "ca' d'zan and the ringling, sarasota, florida sarasota united states ca' d'zan and the ringling, sarasota, florida ка-д’зан и ринглинг, сарасота, флорида сша"
+ },
+ {
+  "title": "Райман-одиториум, Нэшвилл, Теннесси",
+  "place": "Nashville",
+  "country": "США",
+  "href": "/ru/ryman-auditorium-nashville/",
+  "q": "ryman auditorium, nashville, tennessee nashville united states ryman auditorium, nashville, tennessee райман-одиториум, нэшвилл, теннесси сша"
+ },
+ {
+  "title": "Исторический район Саванны, Джорджия",
+  "place": "Savannah",
+  "country": "США",
+  "href": "/ru/savannah-historic-district/",
+  "q": "savannah historic district, savannah, georgia savannah united states savannah historic district, savannah, georgia исторический район саванны, джорджия сша"
+ },
+ {
+  "title": "Музей и сады Вискайя, Майами",
+  "place": "Miami",
+  "country": "США",
+  "href": "/ru/vizcaya-miami/",
+  "q": "vizcaya museum and gardens, miami miami united states vizcaya museum and gardens, miami музей и сады вискайя, майами сша"
+ },
+ {
+  "title": "Национальный мемориал братьев Райт, Килл-Девил-Хиллс",
+  "place": "Kill Devil Hills",
+  "country": "США",
+  "href": "/ru/wright-brothers-national-memorial/",
+  "q": "wright brothers national memorial, kill devil hills kill devil hills united states wright brothers national memorial, kill devil hills национальный мемориал братьев райт, килл-девил-хиллс сша"
+ },
+ {
+  "title": "Аламо, Сан-Антонио, Техас",
+  "place": "San Antonio",
+  "country": "США",
+  "href": "/ru/the-alamo/",
+  "q": "the alamo, san antonio, texas san antonio united states the alamo, san antonio, texas аламо, сан-антонио, техас сша"
+ },
+ {
+  "title": "Космический центр имени Линдона Джонсона, Хьюстон, Техас",
+  "place": "Houston",
+  "country": "США",
+  "href": "/ru/johnson-space-center-houston/",
+  "q": "lyndon b. johnson space center, houston, texas houston united states lyndon b. johnson space center, houston, texas космический центр имени линдона джонсона, хьюстон, техас сша"
+ },
+ {
+  "title": "Чикагский институт искусств, Чикаго, Иллинойс",
+  "place": "Chicago",
+  "country": "США",
+  "href": "/ru/art-institute-of-chicago/",
+  "q": "the art institute of chicago, chicago, illinois chicago united states the art institute of chicago, chicago, illinois чикагский институт искусств, чикаго, иллинойс сша"
+ },
+ {
+  "title": "Курганы Кахокии: исторический памятник штата, Коллинсвилл, Иллинойс",
+  "place": "Collinsville",
+  "country": "США",
+  "href": "/ru/cahokia-mounds/",
+  "q": "cahokia mounds state historic site, collinsville, illinois collinsville united states cahokia mounds state historic site, collinsville, illinois курганы кахокии: исторический памятник штата, коллинсвилл, иллинойс сша"
+ },
+ {
+  "title": "Архитектурная прогулка по чикагскому Лупу, Чикаго, Иллинойс",
+  "place": "Chicago",
+  "country": "США",
+  "href": "/ru/chicago-loop-architecture-walk/",
+  "q": "the chicago loop architecture walk, chicago, illinois chicago united states the chicago loop architecture walk, chicago, illinois архитектурная прогулка по чикагскому лупу, чикаго, иллинойс сша"
+ },
+ {
+  "title": "Филдовский музей, Чикаго",
+  "place": "Chicago",
+  "country": "США",
+  "href": "/ru/field-museum/",
+  "q": "the field museum, chicago chicago united states the field museum, chicago филдовский музей, чикаго сша"
+ },
+ {
+  "title": "Дом и студия Фрэнка Ллойда Райта, Ок-Парк, Иллинойс",
+  "place": "Oak Park",
+  "country": "США",
+  "href": "/ru/frank-lloyd-wright-home-studio-oak-park/",
+  "q": "frank lloyd wright home and studio, oak park, illinois oak park united states frank lloyd wright home and studio, oak park, illinois дом и студия фрэнка ллойда райта, ок-парк, иллинойс сша"
+ },
+ {
+  "title": "Национальный парк «Арка Ворота на Запад»",
+  "place": "Saint Louis",
+  "country": "США",
+  "href": "/ru/gateway-arch/",
+  "q": "gateway arch national park, saint louis, missouri saint louis united states gateway arch national park, saint louis, missouri национальный парк «арка ворота на запад» сша"
+ },
+ {
+  "title": "Генри Форд: музей Генри Форда и Гринфилд-Виллидж, Дирборн",
+  "place": "Dearborn",
+  "country": "США",
+  "href": "/ru/henry-ford-museum-greenfield-village/",
+  "q": "the henry ford: henry ford museum and greenfield village, dearborn dearborn united states the henry ford: henry ford museum and greenfield village, dearborn генри форд: музей генри форда и гринфилд-виллидж, дирборн сша"
+ },
+ {
+  "title": "Национальная историческая достопримечательность Дом Линкольна, Спрингфилд",
+  "place": "Springfield",
+  "country": "США",
+  "href": "/ru/lincoln-home-springfield/",
+  "q": "lincoln home national historic site, springfield springfield united states lincoln home national historic site, springfield национальная историческая достопримечательность дом линкольна, спрингфилд сша"
+ },
+ {
+  "title": "Остров Макино, Мичиган",
+  "place": "Mackinac Island",
+  "country": "США",
+  "href": "/ru/mackinac-island/",
+  "q": "mackinac island, michigan mackinac island united states mackinac island, michigan остров макино, мичиган сша"
+ },
+ {
+  "title": "Миллениум-парк и Клауд-гейт, Чикаго, Иллинойс",
+  "place": "Chicago",
+  "country": "США",
+  "href": "/ru/millennium-park-cloud-gate/",
+  "q": "millennium park and cloud gate, chicago, illinois chicago united states millennium park and cloud gate, chicago, illinois миллениум-парк и клауд-гейт, чикаго, иллинойс сша"
+ },
+ {
+  "title": "Мост Стоун-Арч и Милл-Сити, Миннеаполис, Миннесота",
+  "place": "Minneapolis",
+  "country": "США",
+  "href": "/ru/stone-arch-bridge-mill-city-minneapolis/",
+  "q": "stone arch bridge and mill city, minneapolis, minnesota minneapolis united states stone arch bridge and mill city, minneapolis, minnesota мост стоун-арч и милл-сити, миннеаполис, миннесота сша"
+ },
+ {
+  "title": "Национальный мемориал на горе Рашмор, Южная Дакота",
+  "place": "South Dakota",
+  "country": "США",
+  "href": "/ru/mount-rushmore/",
+  "q": "mount rushmore national memorial, south dakota south dakota united states mount rushmore national memorial, south dakota национальный мемориал на горе рашмор, южная дакота сша"
+ },
+ {
+  "title": "Национальный парк Арчес, Моаб, Юта",
+  "place": "Moab",
+  "country": "США",
+  "href": "/ru/arches-national-park/",
+  "q": "arches national park, moab, utah moab united states arches national park, moab, utah национальный парк арчес, моаб, юта сша"
+ },
+ {
+  "title": "Национальный парк Карлсбадские пещеры, Нью-Мексико",
+  "place": "New Mexico",
+  "country": "США",
+  "href": "/ru/carlsbad-caverns/",
+  "q": "carlsbad caverns national park, new mexico new mexico united states carlsbad caverns national park, new mexico национальный парк карлсбадские пещеры, нью-мексико сша"
+ },
+ {
+  "title": "Национальный исторический парк Золотой костыль, Промонтори-Саммит",
+  "place": "Promontory Summit",
+  "country": "США",
+  "href": "/ru/golden-spike-national-historical-park/",
+  "q": "golden spike national historical park, promontory summit promontory summit united states golden spike national historical park, promontory summit национальный исторический парк золотой костыль, промонтори-саммит сша"
+ },
+ {
+  "title": "Гранд-Каньон, южный край (национальный парк Гранд-Каньон, Аризона)",
+  "place": "Grand Canyon",
+  "country": "США",
+  "href": "/ru/grand-canyon-south-rim/",
+  "q": "grand canyon, south rim (grand canyon national park, arizona) grand canyon united states grand canyon, south rim (grand canyon national park, arizona) гранд-каньон, южный край (национальный парк гранд-каньон, аризона) сша"
+ },
+ {
+  "title": "Плотина Гувера",
+  "place": "Nevada and Arizona",
+  "country": "США",
+  "href": "/ru/hoover-dam/",
+  "q": "hoover dam, black canyon, nevada and arizona nevada and arizona united states hoover dam, black canyon, nevada and arizona плотина гувера сша"
+ },
+ {
+  "title": "Лас-Вегас-Стрип и его история, Лас-Вегас, Невада",
+  "place": "Las Vegas",
+  "country": "США",
+  "href": "/ru/las-vegas-strip-history-walk/",
+  "q": "the las vegas strip and its history, las vegas, nevada las vegas united states the las vegas strip and its history, las vegas, nevada лас-вегас-стрип и его история, лас-вегас, невада сша"
+ },
+ {
+  "title": "Меса-Верде и Клифф-Пэлас, национальный парк Меса-Верде, Колорадо",
+  "place": "Mesa Verde",
+  "country": "США",
+  "href": "/ru/mesa-verde-cliff-palace/",
+  "q": "mesa verde and cliff palace, mesa verde national park, colorado mesa verde united states mesa verde and cliff palace, mesa verde national park, colorado меса-верде и клифф-пэлас, национальный парк меса-верде, колорадо сша"
+ },
+ {
+  "title": "Метеоритный кратер, близ Уинслоу, Аризона",
+  "place": "Winslow",
+  "country": "США",
+  "href": "/ru/meteor-crater-arizona/",
+  "q": "meteor crater, near winslow, arizona winslow united states meteor crater, near winslow, arizona метеоритный кратер, близ уинслоу, аризона сша"
+ },
+ {
+  "title": "Национальный парк Роки-Маунтин, Эстес-Парк, Колорадо",
+  "place": "Estes Park",
+  "country": "США",
+  "href": "/ru/rocky-mountain-national-park/",
+  "q": "rocky mountain national park, estes park, colorado estes park united states rocky mountain national park, estes park, colorado национальный парк роки-маунтин, эстес-парк, колорадо сша"
+ },
+ {
+  "title": "Олд-Фейтфул и Верхний бассейн гейзеров",
+  "place": "Yellowstone",
+  "country": "США",
+  "href": "/ru/yellowstone-old-faithful-grand-prismatic/",
+  "q": "old faithful and the upper geyser basin, yellowstone national park yellowstone united states old faithful and the upper geyser basin, yellowstone national park олд-фейтфул и верхний бассейн гейзеров сша"
+ },
+ {
+  "title": "Каньон Зайон, национальный парк Зайон, Юта",
+  "place": "Zion National Park",
+  "country": "США",
+  "href": "/ru/zion-canyon/",
+  "q": "zion canyon, zion national park, utah zion national park united states zion canyon, zion national park, utah каньон зайон, национальный парк зайон, юта сша"
+ },
+ {
+  "title": "Остров Алькатрас в заливе Сан-Франциско",
+  "place": "San Francisco",
+  "country": "США",
+  "href": "/ru/alcatraz-island/",
+  "q": "alcatraz island, san francisco bay san francisco united states alcatraz island, san francisco bay остров алькатрас в заливе сан-франциско сша"
+ },
+ {
+  "title": "Парк Бальбоа, Сан-Диего, Калифорния",
+  "place": "San Diego",
+  "country": "США",
+  "href": "/ru/balboa-park-san-diego/",
+  "q": "balboa park, san diego, california san diego united states balboa park, san diego, california парк бальбоа, сан-диего, калифорния сша"
+ },
+ {
+  "title": "Башня Койт и Телеграф-Хилл, Сан-Франциско",
+  "place": "San Francisco",
+  "country": "США",
+  "href": "/ru/coit-tower-telegraph-hill/",
+  "q": "coit tower and telegraph hill, san francisco san francisco united states coit tower and telegraph hill, san francisco башня койт и телеграф-хилл, сан-франциско сша"
+ },
+ {
+  "title": "Гетти-центр, Лос-Анджелес, Калифорния",
+  "place": "Los Angeles",
+  "country": "США",
+  "href": "/ru/getty-center/",
+  "q": "the getty center, los angeles, california los angeles united states the getty center, los angeles, california гетти-центр, лос-анджелес, калифорния сша"
+ },
+ {
+  "title": "Мост Золотые Ворота, Сан-Франциско",
+  "place": "San Francisco",
+  "country": "США",
+  "href": "/ru/golden-gate-bridge/",
+  "q": "golden gate bridge, san francisco san francisco united states golden gate bridge, san francisco мост золотые ворота, сан-франциско сша"
+ },
+ {
+  "title": "Обсерватория Гриффита, Лос-Анджелес",
+  "place": "Los Angeles",
+  "country": "США",
+  "href": "/ru/griffith-observatory/",
+  "q": "griffith observatory, los angeles los angeles united states griffith observatory, los angeles обсерватория гриффита, лос-анджелес сша"
+ },
+ {
+  "title": "Замок Херста, Сан-Симеон",
+  "place": "San Simeon",
+  "country": "США",
+  "href": "/ru/hearst-castle/",
+  "q": "hearst castle, san simeon san simeon united states hearst castle, san simeon замок херста, сан-симеон сша"
+ },
+ {
+  "title": "Дворец изящных искусств, Сан-Франциско",
+  "place": "San Francisco",
+  "country": "США",
+  "href": "/ru/palace-of-fine-arts-san-francisco/",
+  "q": "palace of fine arts, san francisco san francisco united states palace of fine arts, san francisco дворец изящных искусств, сан-франциско сша"
+ },
+ {
+  "title": "Гигантский лес, национальный парк Секвойя, Калифорния",
+  "place": "Sequoia National Park",
+  "country": "США",
+  "href": "/ru/sequoia-giant-forest/",
+  "q": "giant forest, sequoia national park, california sequoia national park united states giant forest, sequoia national park, california гигантский лес, национальный парк секвойя, калифорния сша"
+ },
+ {
+  "title": "Долина Йосемити, национальный парк Йосемити, Калифорния",
+  "place": "Yosemite National Park",
+  "country": "США",
+  "href": "/ru/yosemite-valley/",
+  "q": "yosemite valley, yosemite national park, california yosemite national park united states yosemite valley, yosemite national park, california долина йосемити, национальный парк йосемити, калифорния сша"
+ },
+ {
+  "title": "Национальный парк горы Рейнир, Вашингтон",
+  "place": "Washington",
+  "country": "США",
+  "href": "/ru/mount-rainier-national-park/",
+  "q": "mount rainier national park, washington washington united states mount rainier national park, washington национальный парк горы рейнир, вашингтон сша"
+ },
+ {
+  "title": "Национальный вулканический памятник Сент-Хеленс, штат Вашингтон",
+  "place": "Washington",
+  "country": "США",
+  "href": "/ru/mount-st-helens/",
+  "q": "mount saint helens national volcanic monument, washington washington united states mount saint helens national volcanic monument, washington национальный вулканический памятник сент-хеленс, штат вашингтон сша"
+ },
+ {
+  "title": "Спейс-Нидл и рынок Пайк-Плейс, Сиэтл",
+  "place": "Seattle",
+  "country": "США",
+  "href": "/ru/seattle-space-needle-pike-place/",
+  "q": "space needle and pike place market, seattle seattle united states space needle and pike place market, seattle спейс-нидл и рынок пайк-плейс, сиэтл сша"
+ },
+ {
+  "title": "Национальный парк и заповедник Денали, внутренняя Аляска",
+  "place": "Alaska",
+  "country": "США",
+  "href": "/ru/denali-national-park/",
+  "q": "denali national park and preserve, interior alaska alaska united states denali national park and preserve, interior alaska национальный парк и заповедник денали, внутренняя аляска сша"
+ },
+ {
+  "title": "Национальный исторический парк Клондайкской золотой лихорадки, Скагуэй, Аляска",
+  "place": "Skagway",
+  "country": "США",
+  "href": "/ru/klondike-gold-rush-skagway/",
+  "q": "klondike gold rush national historical park, skagway, alaska skagway united states klondike gold rush national historical park, skagway, alaska национальный исторический парк клондайкской золотой лихорадки, скагуэй, аляска сша"
+ },
+ {
+  "title": "Памятник штата Даймонд-Хед, Гонолулу",
+  "place": "Honolulu",
+  "country": "США",
+  "href": "/ru/diamond-head-state-monument/",
+  "q": "diamond head state monument, honolulu honolulu united states diamond head state monument, honolulu памятник штата даймонд-хед, гонолулу сша"
+ },
+ {
+  "title": "Национальный парк «Гавайские вулканы», остров Гавайи",
+  "place": "Island of Hawaiʻi",
+  "country": "США",
+  "href": "/ru/hawaii-volcanoes-national-park/",
+  "q": "hawaiʻi volcanoes national park, island of hawaiʻi island of hawaiʻi united states hawaiʻi volcanoes national park, island of hawaiʻi национальный парк «гавайские вулканы», остров гавайи сша"
+ },
+ {
+  "title": "Дворец Иолани, Гонолулу",
+  "place": "Honolulu",
+  "country": "США",
+  "href": "/ru/iolani-palace/",
+  "q": "ʻiolani palace, honolulu honolulu united states ʻiolani palace, honolulu дворец иолани, гонолулу сша"
+ },
+ {
+  "title": "Пёрл-Харбор и мемориал линкора «Аризона», Гонолулу, Гавайи",
+  "place": "Honolulu",
+  "country": "США",
+  "href": "/ru/pearl-harbor-uss-arizona-memorial/",
+  "q": "pearl harbor and the uss arizona memorial, honolulu, hawaiʻi honolulu united states pearl harbor and the uss arizona memorial, honolulu, hawaiʻi пёрл-харбор и мемориал линкора «аризона», гонолулу, гавайи сша"
  }
 ];
