@@ -103,7 +103,8 @@
     });
   }
 
-  async function load() {
+  async function load(options) {
+    const force = !!(options && options.force);
     hydrate();
     const catalogTask = Promise.all([loadCatalog(), loadCoverageScript()]);
     const auth = window.earwiseAuth;
@@ -120,11 +121,11 @@
       await catalogTask;
       return cache;
     }
-    if (cache.uid === user.uid && cache.loaded && !cache.fromCache) {
+    if (!force && cache.uid === user.uid && cache.loaded && !cache.fromCache) {
       await catalogTask;
       return cache;
     }
-    if (inflight && inflight.uid === user.uid) {
+    if (!force && inflight && inflight.uid === user.uid) {
       await catalogTask;
       return inflight.promise;
     }
@@ -240,6 +241,8 @@
     entitlements: snapshot,
     catalog: function () { return catalog; },
     loadCatalog: loadCatalog,
+    // Always ask the purchase Worker (/me) again, e.g. after a payment.
+    refresh: function () { return window.earwisePurchases.load({ force: true }); },
     isFresh: function () { return !!(cache.loaded && !cache.fromCache); }
   };
   // Notify the guide displays immediately after a purchase, refund refresh or sign-out.

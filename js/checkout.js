@@ -196,6 +196,252 @@
     });
   }
 
+
+  /* ---- Purchase unlock checks (CHI-209) ----
+     Paystack's popup callback can be lost (for example after a bank 3-D Secure
+     check on a phone). The webhook still saves the purchase, so whenever a
+     checkout was opened we ask the purchase Worker (/me) whether the guide or
+     pass is now on the account, and unlock it on the page if it is. */
+  var PENDING_KEY = "earwise-pending-purchase";
+  var PENDING_MAX_AGE = 2 * 60 * 60 * 1000;
+  var pendingPurchase = null;
+  var pollTimer = null;
+  var pollUntil = 0;
+  var checkingPending = false;
+  var watchersAttached = false;
+
+  function pageLangCode() {
+    return (document.documentElement.getAttribute("data-lang") || "en").toLowerCase();
+  }
+
+  function readPending() {
+    try {
+      const raw = sessionStorage.getItem(PENDING_KEY);
+      if (!raw) return null;
+      const data = JSON.parse(raw);
+      if (!data || !data.startedAt || Date.now() - data.startedAt > PENDING_MAX_AGE) return null;
+      return data;
+    } catch (err) { return null; }
+  }
+
+  function writePending(data) {
+    try {
+      if (data) sessionStorage.setItem(PENDING_KEY, JSON.stringify(data));
+      else sessionStorage.removeItem(PENDING_KEY);
+    } catch (err) { /* private mode */ }
+  }
+
+  function samePath(a, b) {
+    return String(a || "").replace(/index\.html$/, "") === String(b || "").replace(/index\.html$/, "");
+  }
+
+  function pendingIsForThisPage(p) {
+    if (!p) return false;
+    if (p.type === "guide") return !!document.querySelector(".buy-block") && p.id === pageGuideId();
+    return samePath(p.path, location.pathname);
+  }
+
+  function markPending(data) {
+    pendingPurchase = Object.assign({ startedAt: Date.now(), path: location.pathname, lang: pageLangCode(), done: false }, data);
+    writePending(pendingPurchase);
+    attachWatchers();
+  }
+
+  function clearPending() {
+    pendingPurchase = null;
+    writePending(null);
+    stopPolling();
+  }
+
+  async function refreshEntitlements() {
+    const p = window.earwisePurchases;
+    if (!p) return null;
+    try {
+      if (p.refresh) return await p.refresh();
+      return await p.load();
+    } catch (err) { return null; }
+  }
+
+  function pendingOwned(p) {
+    const purchases = window.earwisePurchases;
+    if (!p || !purchases) return false;
+    if (p.type === "guide") return !!(purchases.owns && purchases.owns(p.id));
+    return !!(purchases.ownsPass && purchases.ownsPass(p.kind, p.id));
+  }
+
+  function guideListenLink(guideId) {
+    return window.earwisePath ? window.earwisePath("/" + encodeURIComponent(guideId) + "/") : "/" + encodeURIComponent(guideId) + "/";
+  }
+
+  function receivedHtml(p) {
+    const mine = siteHref("my-guides.html");
+    let html = T("Payment received.") + " ";
+    if (p.type === "guide") {
+      html += T("{title} is unlocked.", { title: escText(p.title || p.id) }) + ' <a href="#" data-start-listening>' + T("Start listening") + "</a>";
+    } else {
+      html += T("{title} is unlocked.", { title: escText(p.title || p.id) }) + ' <a href="' + mine + '">' + T("My guides") + "</a>";
+    }
+    html += ' · <a href="' + mine + '">' + T("My guides") + "</a>";
+    return html;
+  }
+
+  function showPendingStatus(p, html, isError) {
+    if (p.type === "guide") setStatus(html, isError);
+    else {
+      const box = p.box || document.querySelector(".pass-box");
+      setPassNote(box, html, isError);
+    }
+  }
+
+  async function finishPendingOwned(p) {
+    p.done = true;
+    if (p.type === "guide") {
+      await unlockGuide(p.id);
+      setStatus(receivedHtml(p));
+      const note = document.getElementById("buy-note");
+      if (note) note.textContent = T("Play every stop here.");
+    } else {
+      if (window.earwisePasses && window.earwisePasses.refresh) window.earwisePasses.refresh();
+      showPendingStatus(p, receivedHtml(p));
+    }
+    const btn = p.type === "guide" ? document.getElementById("buy-btn") : (p.box && p.box.querySelector(".pass-buy-btn"));
+    if (btn && p.type !== "guide") btn.disabled = true;
+    buying = false;
+    clearPending();
+    hideAlreadyBought();
+  }
+
+  /* Ask /me whether the pending purchase is now on the account. */
+  async function checkPendingOwned() {
+    const p = pendingPurchase;
+    if (!p || p.done || checkingPending) return false;
+    checkingPending = true;
+    try {
+      await refreshEntitlements();
+      if (pendingPurchase === p && pendingOwned(p)) {
+        await finishPendingOwned(p);
+        return true;
+      }
+      return false;
+    } finally {
+      checkingPending = false;
+    }
+  }
+
+  function stopPolling() {
+    if (pollTimer) { clearTimeout(pollTimer); pollTimer = null; }
+  }
+
+  function startPolling(ms) {
+    stopPolling();
+    pollUntil = Date.now() + (ms || 90000);
+    const delays = [1500, 2500, 4000, 6000, 8000, 10000];
+    let i = 0;
+    const tick = async function () {
+      pollTimer = null;
+      if (!pendingPurchase || pendingPurchase.done) return;
+      const owned = await checkPendingOwned();
+      if (owned || Date.now() > pollUntil) return;
+      const d = delays[Math.min(i++, delays.length - 1)];
+      pollTimer = setTimeout(tick, d);
+    };
+    pollTimer = setTimeout(tick, delays[0]);
+  }
+
+  function notConfirmedHtml(p) {
+    const mine = siteHref("my-guides.html");
+    const fail = siteHref("purchase-failed.html") + "?" + (p.type === "guide" ? "guide=" + encodeURIComponent(p.id) : passQuery(p.kind, p.id));
+    return T("We couldn't confirm a payment yet. If you paid, it can take a minute: <a href=\"{mine}\">check My guides</a>, or <a href=\"{url}\">see what to do</a>. Please don't pay again until you've checked.", { mine: mine, url: fail });
+  }
+
+  /* Checkout closed or a confirmation failed: never say the payment failed
+     or that nothing was charged before /me has been checked. */
+  async function settlePending(p, opts) {
+    opts = opts || {};
+    if (!p || p.done) return;
+    showPendingStatus(p, T("Checking your payment…"));
+    if (await checkPendingOwned()) return;
+    const tries = opts.tries == null ? 3 : opts.tries;
+    for (let i = 0; i < tries; i++) {
+      await new Promise(function (r) { setTimeout(r, 2500); });
+      if (!pendingPurchase || pendingPurchase.done) return;
+      if (await checkPendingOwned()) return;
+    }
+    if (!pendingPurchase || pendingPurchase.done) return;
+    if (p.type === "guide") setNote(T("Unlocks in this browser after payment."));
+    else setPassNote(p.box || document.querySelector(".pass-box"), "");
+    showPendingStatus(p, notConfirmedHtml(p), false);
+    startPolling(60000);
+  }
+
+  function attachWatchers() {
+    if (watchersAttached) return;
+    watchersAttached = true;
+    const wake = function () {
+      if (!pendingPurchase || pendingPurchase.done) return;
+      checkPendingOwned().then(function (owned) {
+        if (!owned && pendingPurchase && !pendingPurchase.done) startPolling(60000);
+      });
+    };
+    document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState === "visible") wake();
+    });
+    window.addEventListener("focus", wake);
+    window.addEventListener("pageshow", wake);
+  }
+
+  var resumedOnce = false;
+  function resumePending() {
+    if (resumedOnce || pendingPurchase || buying) return;
+    resumedOnce = true;
+    const stored = readPending();
+    if (!stored || !pendingIsForThisPage(stored)) return;
+    const auth = window.earwiseAuth;
+    const user = auth && auth.currentUser && auth.currentUser();
+    if (!user) return;
+    pendingPurchase = stored;
+    attachWatchers();
+    checkPendingOwned().then(function (owned) {
+      if (!owned && pendingPurchase) startPolling(30000);
+    });
+  }
+
+  /* Signed-out visitors on a paid guide: "Already bought it? Sign in". */
+  function hideAlreadyBought() {
+    const el = document.getElementById("already-bought");
+    if (el) el.hidden = true;
+  }
+
+  function updateAlreadyBought() {
+    const block = document.querySelector(".buy-block");
+    if (!block || isFreeGuide()) { hideAlreadyBought(); return; }
+    let el = document.getElementById("already-bought");
+    if (!el) {
+      el = document.createElement("p");
+      el.className = "fine already-bought";
+      el.id = "already-bought";
+      el.hidden = true;
+      const a = document.createElement("a");
+      a.className = "already-bought-link";
+      el.appendChild(document.createTextNode(T("Already bought it?") + " "));
+      el.appendChild(a);
+      const note = document.getElementById("buy-note");
+      if (note) note.insertAdjacentElement("afterend", el);
+      else block.appendChild(el);
+    }
+    const link = el.querySelector("a");
+    if (link) {
+      link.textContent = T("Sign in");
+      link.setAttribute("href", accountUrl());
+    }
+    const auth = window.earwiseAuth;
+    const ready = auth && auth.isReady ? auth.isReady() : !!auth;
+    const user = auth && auth.currentUser && auth.currentUser();
+    const owned = window.earwisePurchases && window.earwisePurchases.owns && window.earwisePurchases.owns(pageGuideId());
+    const paidBtn = document.getElementById("buy-btn");
+    el.hidden = !(ready && !user) || !!owned || !paidBtn || block.classList.contains("buy-free");
+  }
+
   let buying = false;
 
   async function startBuy(guideId, price, title) {
@@ -229,6 +475,13 @@
       return;
     }
     setNote(T("Preparing checkout…"));
+    await refreshEntitlements();
+    if (window.earwisePurchases && window.earwisePurchases.owns && window.earwisePurchases.owns(guideId)) {
+      await unlockGuide(guideId);
+      setStatus(T("You already have this guide, so there's nothing to pay.") + ' <a href="' + siteHref("my-guides.html") + '">' + T("My guides") + "</a>");
+      buying = false;
+      return;
+    }
     var quote;
     try {
       const res = await fetch(workerUrl("/quote"), {
@@ -268,7 +521,8 @@
         custom_fields: [],
         guideId: guideId,
         uid: user.uid,
-        title: title || guideId
+        title: title || guideId,
+        lang: pageLangCode()
       },
       callback: function (response) {
         paid = true;
@@ -276,13 +530,14 @@
       },
       onClose: function () {
         if (!paid) {
-          const fail = siteHref("purchase-failed.html") + "?guide=" + encodeURIComponent(guideId);
-          setStatus(T("Payment was not completed. Try again, or <a href=\"{url}\">see what to do</a>.", { url: fail }), true);
           release();
+          settlePending(pendingPurchase);
         }
       }
     });
+    markPending({ type: "guide", id: guideId, title: title || titleFromPage(), reference: quote.reference });
     handler.openIframe();
+    startPolling(10 * 60 * 1000);
   }
 
   async function verifyAndUnlock(guideId, reference) {
@@ -290,11 +545,11 @@
     const auth = window.earwiseAuth;
     const token = auth && auth.idToken ? await auth.idToken() : null;
     if (!token || !reference) {
-      const fail = siteHref("purchase-failed.html") + "?guide=" + encodeURIComponent(guideId);
-      setStatus(T("Payment could not be confirmed.") + ' <a href="' + fail + '">' + T("Try again") + "</a>.", true);
       buying = false;
       const btn = document.getElementById("buy-btn");
       if (btn) btn.disabled = false;
+      if (!pendingPurchase) markPending({ type: "guide", id: guideId, title: titleFromPage() });
+      await settlePending(pendingPurchase);
       return;
     }
     try {
@@ -309,21 +564,23 @@
       });
       const json = await res.json().catch(function () { return {}; });
       if (!res.ok || !json.ok) {
-        const fail = siteHref("purchase-failed.html") + "?guide=" + encodeURIComponent(guideId);
-        setStatus(((json && json.message) || T("Payment could not be confirmed.")) + ' <a href="' + fail + '">' + T("Try again") + "</a>.", true);
         buying = false;
-        const btn = document.getElementById("buy-btn");
-        if (btn) btn.disabled = false;
+        if (!pendingPurchase) markPending({ type: "guide", id: guideId, title: titleFromPage() });
+        await settlePending(pendingPurchase);
+        const b2 = document.getElementById("buy-btn");
+        if (b2 && pendingPurchase) b2.disabled = false;
         return;
       }
       if (window.earwisePurchases) window.earwisePurchases.remember(guideId, json.purchase || { guideId: guideId, title: titleFromPage(), reference: reference });
       await unlockGuide(guideId);
+      clearPending();
+      hideAlreadyBought();
       const done = siteHref("purchase-success.html") + "?guide=" + encodeURIComponent(guideId) + "&reference=" + encodeURIComponent(reference);
       setStatus(T("Payment received.") + ' <a href="' + done + '">' + T("View receipt") + "</a>");
     } catch (err) {
-      const fail = siteHref("purchase-failed.html") + "?guide=" + encodeURIComponent(guideId);
-      setStatus(T("Payment could not be confirmed.") + ' <a href="' + fail + '">' + T("Try again") + "</a>.", true);
       buying = false;
+      if (!pendingPurchase) markPending({ type: "guide", id: guideId, title: titleFromPage() });
+      await settlePending(pendingPurchase);
       const btn = document.getElementById("buy-btn");
       if (btn) btn.disabled = false;
     }
@@ -380,6 +637,13 @@
       return;
     }
     setPassNote(box, T("Preparing checkout…"));
+    await refreshEntitlements();
+    if (window.earwisePurchases && window.earwisePurchases.ownsPass && window.earwisePurchases.ownsPass(kind, id)) {
+      if (window.earwisePasses && window.earwisePasses.refresh) window.earwisePasses.refresh();
+      setPassNote(box, T("You already have this pass, so there's nothing to pay.") + ' <a href="' + siteHref("my-guides.html") + '">' + T("My guides") + "</a>");
+      buying = false;
+      return;
+    }
     var quote;
     try {
       const res = await fetch(workerUrl("/quote"), {
@@ -420,7 +684,8 @@
         kind: kind,
         id: id,
         uid: user.uid,
-        title: title || id
+        title: title || id,
+        lang: pageLangCode()
       },
       callback: function (response) {
         paid = true;
@@ -428,14 +693,15 @@
       },
       onClose: function () {
         if (!paid) {
-          const fail = siteHref("purchase-failed.html") + "?" + passQuery(kind, id);
-          setPassNote(box, T("Payment was not completed. Try again, or <a href=\"{url}\">see what to do</a>.", { url: fail }), true);
           release();
+          settlePending(pendingPurchase);
         }
       }
     });
+    markPending({ type: "pass", kind: kind, id: id, title: title || passTitle(kind, id), box: box, reference: quote.reference });
     setPassNote(box, "");
     handler.openIframe();
+    startPolling(10 * 60 * 1000);
   }
 
   async function verifyPassAndUnlock(kind, id, title, reference, box) {
@@ -444,8 +710,9 @@
     const token = auth && auth.idToken ? await auth.idToken() : null;
     const fail = siteHref("purchase-failed.html") + "?" + passQuery(kind, id);
     if (!token || !reference) {
-      setPassNote(box, T("Payment could not be confirmed.") + ' <a href="' + fail + '">' + T("Try again") + "</a>.", true);
       buying = false;
+      if (!pendingPurchase) markPending({ type: "pass", kind: kind, id: id, title: title, box: box });
+      await settlePending(pendingPurchase);
       const btn = box && box.querySelector(".pass-buy-btn");
       if (btn) btn.disabled = false;
       return;
@@ -462,8 +729,9 @@
       });
       const json = await res.json().catch(function () { return {}; });
       if (!res.ok || !json.ok) {
-        setPassNote(box, ((json && json.message) || T("Payment could not be confirmed.")) + ' <a href="' + fail + '">' + T("Try again") + "</a>.", true);
         buying = false;
+        if (!pendingPurchase) markPending({ type: "pass", kind: kind, id: id, title: title, box: box });
+        await settlePending(pendingPurchase);
         const btn = box && box.querySelector(".pass-buy-btn");
         if (btn) btn.disabled = false;
         return;
@@ -472,12 +740,14 @@
         window.earwisePurchases.rememberPass(kind, id, json.purchase || { id: id, kind: kind, title: title, reference: reference });
       }
       if (window.earwisePasses && window.earwisePasses.refresh) window.earwisePasses.refresh();
+      clearPending();
       const done = siteHref("purchase-success.html") + "?" + passQuery(kind, id) + "&reference=" + encodeURIComponent(reference);
       setPassNote(box, T("Payment received.") + ' <a href="' + done + '">' + T("View receipt") + "</a>");
       buying = false;
     } catch (err) {
-      setPassNote(box, T("Payment could not be confirmed.") + ' <a href="' + fail + '">' + T("Try again") + "</a>.", true);
       buying = false;
+      if (!pendingPurchase) markPending({ type: "pass", kind: kind, id: id, title: title, box: box });
+      await settlePending(pendingPurchase);
       const btn = box && box.querySelector(".pass-buy-btn");
       if (btn) btn.disabled = false;
     }
@@ -621,9 +891,12 @@
     task.then(function () {
       enhanceBuyBlock(user);
       fillMyGuides();
+      updateAlreadyBought();
+      resumePending();
     }).catch(function () {
       enhanceBuyBlock(user);
       fillMyGuides();
+      updateAlreadyBought();
     });
   }
 
@@ -702,8 +975,8 @@
       return receiptCard({
         guideId: guideId,
         title: title,
-        heading: T("No worries, nothing was charged"),
-        body: T("You weren't charged. You can try again whenever you're ready."),
+        heading: T("We couldn't confirm this payment"),
+        body: T("If you paid, your guide or pass is saved to your account. Sign in with the same account and open My guides, on the website or in the app. Please don't pay again until you've checked. If you didn't pay, you can try again."),
         actions:
           '<a class="btn" href="' + buy + '">' + T("Try again") + '</a>' +
           '<a class="btn btn-ghost" href="' + play + '">' + (passKind ? T("Back to the guides") : T("Back to the guide")) + '</a>',
@@ -722,6 +995,18 @@
       });
     }
     if (failed) {
+      const auth0 = window.earwiseAuth;
+      if (auth0 && auth0.ready) await auth0.ready();
+      const user0 = auth0 && auth0.currentUser && auth0.currentUser();
+      if (user0 && itemId) {
+        await refreshEntitlements();
+        const p0 = window.earwisePurchases;
+        const owned0 = p0 && (passKind ? (p0.ownsPass && p0.ownsPass(passKind, itemId)) : (p0.owns && p0.owns(guideId)));
+        if (owned0) {
+          show(successCard(passKind ? T("{title} is ready.", { title: escText(title) }) : T("{title} is ready to play.", { title: escText(title) })));
+          return;
+        }
+      }
       show(failedCard());
       return;
     }
@@ -752,7 +1037,11 @@
       });
       const json = await res.json().catch(function () { return {}; });
       if (!res.ok || !json.ok) {
-        show(failedCard());
+        await refreshEntitlements();
+        const p1 = window.earwisePurchases;
+        const owned1 = p1 && itemId && (passKind ? (p1.ownsPass && p1.ownsPass(passKind, itemId)) : (p1.owns && p1.owns(guideId)));
+        if (owned1) show(successCard(passKind ? T("{title} is ready.", { title: escText(title) }) : T("{title} is ready to play.", { title: escText(title) })));
+        else show(failedCard());
         return;
       }
       if (passKind) {
@@ -764,14 +1053,27 @@
       }
       show(successCard(passKind ? T("{title} is ready.", { title: escText(title) }) : T("{title} is ready to play.", { title: escText(title) })));
     } catch (err) {
-      show(failedCard());
+      await refreshEntitlements();
+      const p2 = window.earwisePurchases;
+      const owned2 = p2 && itemId && (passKind ? (p2.ownsPass && p2.ownsPass(passKind, itemId)) : (p2.owns && p2.owns(guideId)));
+      if (owned2) show(successCard(passKind ? T("{title} is ready.", { title: escText(title) }) : T("{title} is ready to play.", { title: escText(title) })));
+      else show(failedCard());
     }
   }
+
+  document.addEventListener("click", function (event) {
+    const link = event.target && event.target.closest && event.target.closest("a[data-start-listening]");
+    if (!link) return;
+    event.preventDefault();
+    const target = document.querySelector("ol.stops, .audio-toolbar");
+    if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
 
   function start() {
     if (window.earwisePurchases && window.earwisePurchases.hydrate) {
       window.earwisePurchases.hydrate();
     }
+    updateAlreadyBought();
     handleReceiptPage();
     enhanceBuyBlock();
     fillMyGuides();

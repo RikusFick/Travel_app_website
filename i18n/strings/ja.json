@@ -425,5 +425,15 @@
  "Log in so we can unlock this pass on this device.": "この端末でパスを解除できるよう、ログインしてください。",
  "{title} is ready.": "{title}の準備ができました。",
  "Open a guide from this pass to start listening.": "このパスのガイドを開いて再生を始めてください。",
- "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "チェックアウトはまだ接続されていません。Paystackの公開キーと購入WorkerのURLを設定する必要があります。"
+ "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "チェックアウトはまだ接続されていません。Paystackの公開キーと購入WorkerのURLを設定する必要があります。",
+ "Already bought it?": "すでに購入済みですか？",
+ "Sign in": "ログイン",
+ "Checking your payment…": "お支払いを確認しています…",
+ "We couldn't confirm a payment yet. If you paid, it can take a minute: <a href=\"{mine}\">check My guides</a>, or <a href=\"{url}\">see what to do</a>. Please don't pay again until you've checked.": "まだお支払いを確認できていません。お支払い済みの場合、反映まで1分ほどかかることがあります。<a href=\"{mine}\">マイガイドを確認</a>するか、<a href=\"{url}\">対処方法をご覧ください</a>。確認するまで、もう一度お支払いしないでください。",
+ "We couldn't confirm this payment": "このお支払いを確認できませんでした",
+ "If you paid, your guide or pass is saved to your account. Sign in with the same account and open My guides, on the website or in the app. Please don't pay again until you've checked. If you didn't pay, you can try again.": "お支払い済みの場合、ガイドまたはパスはアカウントに保存されています。同じアカウントでログインし、ウェブサイトまたはアプリでマイガイドを開いてください。確認するまで、もう一度お支払いしないでください。お支払いでない場合は、もう一度お試しいただけます。",
+ "{title} is unlocked.": "{title}のロックが解除されました。",
+ "Start listening": "再生を始める",
+ "You already have this guide, so there's nothing to pay.": "このガイドはすでにご購入済みのため、お支払いは不要です。",
+ "You already have this pass, so there's nothing to pay.": "このパスはすでにご購入済みのため、お支払いは不要です。"
 }

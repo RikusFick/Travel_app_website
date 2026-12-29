@@ -425,5 +425,15 @@
  "Log in so we can unlock this pass on this device.": "Melden Sie sich an, damit wir diesen Pass auf diesem Gerät freischalten können.",
  "{title} is ready.": "{title} ist bereit.",
  "Open a guide from this pass to start listening.": "Öffnen Sie einen Guide aus diesem Pass, um mit dem Hören zu beginnen.",
- "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "Der Bezahlvorgang ist noch nicht verbunden. Der öffentliche Paystack-Schlüssel und die Kauf-Worker-URL müssen noch gesetzt werden."
+ "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "Der Bezahlvorgang ist noch nicht verbunden. Der öffentliche Paystack-Schlüssel und die Kauf-Worker-URL müssen noch gesetzt werden.",
+ "Already bought it?": "Schon gekauft?",
+ "Sign in": "Anmelden",
+ "Checking your payment…": "Deine Zahlung wird geprüft …",
+ "We couldn't confirm a payment yet. If you paid, it can take a minute: <a href=\"{mine}\">check My guides</a>, or <a href=\"{url}\">see what to do</a>. Please don't pay again until you've checked.": "Wir konnten noch keine Zahlung bestätigen. Falls du bezahlt hast, kann es eine Minute dauern: <a href=\"{mine}\">sieh unter Meine Guides nach</a> oder <a href=\"{url}\">lies, was zu tun ist</a>. Bitte zahle nicht erneut, bevor du nachgesehen hast.",
+ "We couldn't confirm this payment": "Wir konnten diese Zahlung nicht bestätigen",
+ "If you paid, your guide or pass is saved to your account. Sign in with the same account and open My guides, on the website or in the app. Please don't pay again until you've checked. If you didn't pay, you can try again.": "Falls du bezahlt hast, ist dein Guide oder Pass in deinem Konto gespeichert. Melde dich mit demselben Konto an und öffne Meine Guides, auf der Website oder in der App. Bitte zahle nicht erneut, bevor du nachgesehen hast. Falls du nicht bezahlt hast, kannst du es erneut versuchen.",
+ "{title} is unlocked.": "{title} ist freigeschaltet.",
+ "Start listening": "Jetzt anhören",
+ "You already have this guide, so there's nothing to pay.": "Du hast diesen Guide schon, du musst also nichts bezahlen.",
+ "You already have this pass, so there's nothing to pay.": "Du hast diesen Pass schon, du musst also nichts bezahlen."
 }

@@ -425,5 +425,15 @@
  "Log in so we can unlock this pass on this device.": "请登录，以便我们在此设备上解锁此通行证。",
  "{title} is ready.": "{title} 已就绪。",
  "Open a guide from this pass to start listening.": "打开此通行证中的导览即可开始收听。",
- "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "结账尚未接通。仍需设置 Paystack 公钥和购买 Worker 网址。"
+ "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "结账尚未接通。仍需设置 Paystack 公钥和购买 Worker 网址。",
+ "Already bought it?": "已经购买了？",
+ "Sign in": "登录",
+ "Checking your payment…": "正在确认您的付款…",
+ "We couldn't confirm a payment yet. If you paid, it can take a minute: <a href=\"{mine}\">check My guides</a>, or <a href=\"{url}\">see what to do</a>. Please don't pay again until you've checked.": "我们暂时无法确认付款。如果您已付款，可能需要一分钟：请<a href=\"{mine}\">查看我的导览</a>，或<a href=\"{url}\">了解该怎么做</a>。确认之前请不要再次付款。",
+ "We couldn't confirm this payment": "我们无法确认这笔付款",
+ "If you paid, your guide or pass is saved to your account. Sign in with the same account and open My guides, on the website or in the app. Please don't pay again until you've checked. If you didn't pay, you can try again.": "如果您已付款，您的导览或通票已保存到您的账户。请用同一账户登录，在网站或应用中打开“我的导览”。确认之前请不要再次付款。如果您没有付款，可以再试一次。",
+ "{title} is unlocked.": "{title}已解锁。",
+ "Start listening": "开始收听",
+ "You already have this guide, so there's nothing to pay.": "您已经拥有此导览，无需付款。",
+ "You already have this pass, so there's nothing to pay.": "您已经拥有此通票，无需付款。"
 }

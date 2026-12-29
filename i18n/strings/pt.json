@@ -425,5 +425,15 @@
  "Log in so we can unlock this pass on this device.": "Inicie sessão para podermos desbloquear este passe neste dispositivo.",
  "{title} is ready.": "{title} está pronto.",
  "Open a guide from this pass to start listening.": "Abra um guia deste passe para começar a ouvir.",
- "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "O pagamento ainda não está ligado. A chave pública Paystack e o URL do Worker de compras ainda precisam de ser definidos."
+ "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "O pagamento ainda não está ligado. A chave pública Paystack e o URL do Worker de compras ainda precisam de ser definidos.",
+ "Already bought it?": "Já comprou?",
+ "Sign in": "Iniciar sessão",
+ "Checking your payment…": "A verificar o seu pagamento…",
+ "We couldn't confirm a payment yet. If you paid, it can take a minute: <a href=\"{mine}\">check My guides</a>, or <a href=\"{url}\">see what to do</a>. Please don't pay again until you've checked.": "Ainda não conseguimos confirmar um pagamento. Se pagou, pode demorar um minuto: <a href=\"{mine}\">veja em Os meus guias</a> ou <a href=\"{url}\">saiba o que fazer</a>. Não pague novamente antes de verificar.",
+ "We couldn't confirm this payment": "Não conseguimos confirmar este pagamento",
+ "If you paid, your guide or pass is saved to your account. Sign in with the same account and open My guides, on the website or in the app. Please don't pay again until you've checked. If you didn't pay, you can try again.": "Se pagou, o seu guia ou passe está guardado na sua conta. Inicie sessão com a mesma conta e abra Os meus guias, no site ou na app. Não pague novamente antes de verificar. Se não pagou, pode tentar de novo.",
+ "{title} is unlocked.": "{title} está desbloqueado.",
+ "Start listening": "Começar a ouvir",
+ "You already have this guide, so there's nothing to pay.": "Já tem este guia, por isso não há nada a pagar.",
+ "You already have this pass, so there's nothing to pay.": "Já tem este passe, por isso não há nada a pagar."
 }

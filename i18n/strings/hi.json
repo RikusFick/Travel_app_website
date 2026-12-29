@@ -425,5 +425,15 @@
  "Log in so we can unlock this pass on this device.": "लॉग इन करें ताकि हम इस डिवाइस पर यह पास खोल सकें।",
  "{title} is ready.": "{title} तैयार है।",
  "Open a guide from this pass to start listening.": "सुनना शुरू करने के लिए इस पास का कोई गाइड खोलें।",
- "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "चेकआउट अभी जुड़ा नहीं है। Paystack सार्वजनिक कुंजी और ख़रीद Worker URL अभी सेट करने हैं।"
+ "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "चेकआउट अभी जुड़ा नहीं है। Paystack सार्वजनिक कुंजी और ख़रीद Worker URL अभी सेट करने हैं।",
+ "Already bought it?": "पहले ही खरीद लिया है?",
+ "Sign in": "साइन इन करें",
+ "Checking your payment…": "आपके भुगतान की जाँच हो रही है…",
+ "We couldn't confirm a payment yet. If you paid, it can take a minute: <a href=\"{mine}\">check My guides</a>, or <a href=\"{url}\">see what to do</a>. Please don't pay again until you've checked.": "हम अभी तक किसी भुगतान की पुष्टि नहीं कर सके। अगर आपने भुगतान किया है, तो इसमें एक मिनट लग सकता है: <a href=\"{mine}\">मेरे गाइड में देखें</a> या <a href=\"{url}\">जानें कि क्या करना है</a>। जाँचने से पहले दोबारा भुगतान न करें।",
+ "We couldn't confirm this payment": "हम इस भुगतान की पुष्टि नहीं कर सके",
+ "If you paid, your guide or pass is saved to your account. Sign in with the same account and open My guides, on the website or in the app. Please don't pay again until you've checked. If you didn't pay, you can try again.": "अगर आपने भुगतान किया है, तो आपका गाइड या पास आपके खाते में सहेजा गया है। उसी खाते से साइन इन करें और वेबसाइट या ऐप में मेरे गाइड खोलें। जाँचने से पहले दोबारा भुगतान न करें। अगर आपने भुगतान नहीं किया है, तो फिर से कोशिश कर सकते हैं।",
+ "{title} is unlocked.": "{title} अनलॉक हो गया है।",
+ "Start listening": "सुनना शुरू करें",
+ "You already have this guide, so there's nothing to pay.": "यह गाइड आपके पास पहले से है, इसलिए कुछ भी भुगतान नहीं करना है।",
+ "You already have this pass, so there's nothing to pay.": "यह पास आपके पास पहले से है, इसलिए कुछ भी भुगतान नहीं करना है।"
 }

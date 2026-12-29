@@ -2078,3 +2078,8 @@ body.is-filtering .pass-box { display: none; }
   .visitor-info { padding: 18px; }
   .visitor-info dl > div { grid-template-columns: 1fr; }
 }
+
+/* "Already bought it? Sign in" on paid guides, shown to signed-out visitors only. */
+.buy-block .already-bought { margin: 10px 0 0; color: var(--secondary); }
+.buy-block .already-bought a { font-weight: 700; }
+.buy-status a[data-start-listening] { font-weight: 700; }

@@ -431,5 +431,15 @@
  "Log in so we can unlock this pass on this device.": "Войдите, чтобы мы могли открыть этот пасс на этом устройстве.",
  "{title} is ready.": "{title} готов.",
  "Open a guide from this pass to start listening.": "Откройте гид из этого пасса, чтобы начать слушать.",
- "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "Оплата ещё не подключена. Нужно указать открытый ключ Paystack и URL Worker для покупок."
+ "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "Оплата ещё не подключена. Нужно указать открытый ключ Paystack и URL Worker для покупок.",
+ "Already bought it?": "Уже купили?",
+ "Sign in": "Войти",
+ "Checking your payment…": "Проверяем ваш платёж…",
+ "We couldn't confirm a payment yet. If you paid, it can take a minute: <a href=\"{mine}\">check My guides</a>, or <a href=\"{url}\">see what to do</a>. Please don't pay again until you've checked.": "Мы пока не смогли подтвердить платёж. Если вы заплатили, это может занять минуту: <a href=\"{mine}\">проверьте в разделе «Мои гиды»</a> или <a href=\"{url}\">посмотрите, что делать</a>. Пожалуйста, не платите повторно, пока не проверите.",
+ "We couldn't confirm this payment": "Мы не смогли подтвердить этот платёж",
+ "If you paid, your guide or pass is saved to your account. Sign in with the same account and open My guides, on the website or in the app. Please don't pay again until you've checked. If you didn't pay, you can try again.": "Если вы заплатили, ваш гид или пропуск сохранён в вашем аккаунте. Войдите с тем же аккаунтом и откройте «Мои гиды» на сайте или в приложении. Пожалуйста, не платите повторно, пока не проверите. Если вы не платили, можно попробовать снова.",
+ "{title} is unlocked.": "{title} открыт.",
+ "Start listening": "Начать слушать",
+ "You already have this guide, so there's nothing to pay.": "Этот гид у вас уже есть, платить ничего не нужно.",
+ "You already have this pass, so there's nothing to pay.": "Этот пропуск у вас уже есть, платить ничего не нужно."
 }

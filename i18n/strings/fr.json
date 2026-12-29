@@ -425,5 +425,15 @@
  "Log in so we can unlock this pass on this device.": "Connectez-vous pour que nous puissions débloquer ce pass sur cet appareil.",
  "{title} is ready.": "{title} est prêt.",
  "Open a guide from this pass to start listening.": "Ouvrez un guide de ce pass pour commencer à écouter.",
- "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "Le paiement n’est pas encore connecté. La clé publique Paystack et l’URL du Worker d’achat doivent encore être définies."
+ "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "Le paiement n’est pas encore connecté. La clé publique Paystack et l’URL du Worker d’achat doivent encore être définies.",
+ "Already bought it?": "Déjà acheté ?",
+ "Sign in": "Se connecter",
+ "Checking your payment…": "Vérification de votre paiement…",
+ "We couldn't confirm a payment yet. If you paid, it can take a minute: <a href=\"{mine}\">check My guides</a>, or <a href=\"{url}\">see what to do</a>. Please don't pay again until you've checked.": "Nous n’avons pas encore pu confirmer de paiement. Si vous avez payé, cela peut prendre une minute : <a href=\"{mine}\">vérifiez dans Mes guides</a> ou <a href=\"{url}\">voyez quoi faire</a>. Merci de ne pas payer à nouveau avant d’avoir vérifié.",
+ "We couldn't confirm this payment": "Nous n’avons pas pu confirmer ce paiement",
+ "If you paid, your guide or pass is saved to your account. Sign in with the same account and open My guides, on the website or in the app. Please don't pay again until you've checked. If you didn't pay, you can try again.": "Si vous avez payé, votre guide ou pass est enregistré dans votre compte. Connectez-vous avec le même compte et ouvrez Mes guides, sur le site ou dans l’appli. Merci de ne pas payer à nouveau avant d’avoir vérifié. Si vous n’avez pas payé, vous pouvez réessayer.",
+ "{title} is unlocked.": "{title} est débloqué.",
+ "Start listening": "Commencer l’écoute",
+ "You already have this guide, so there's nothing to pay.": "Vous avez déjà ce guide, il n’y a donc rien à payer.",
+ "You already have this pass, so there's nothing to pay.": "Vous avez déjà ce pass, il n’y a donc rien à payer."
 }

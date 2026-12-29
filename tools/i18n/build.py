@@ -786,6 +786,10 @@ def main():
     _ra = importlib.util.module_from_spec(_ra_spec)
     _ra_spec.loader.exec_module(_ra)
     READ_ALONG = _ra.Reader(ROOT)
+    global ALREADY_BOUGHT
+    _ab_spec = importlib.util.spec_from_file_location("earwise_already_bought", Path(__file__).with_name("already_bought.py"))
+    ALREADY_BOUGHT = importlib.util.module_from_spec(_ab_spec)
+    _ab_spec.loader.exec_module(ALREADY_BOUGHT)
     global VISITOR
     _vi_spec = importlib.util.spec_from_file_location("earwise_visitor_info", Path(__file__).with_name("visitor_info.py"))
     _vi = importlib.util.module_from_spec(_vi_spec)
@@ -817,6 +821,9 @@ def main():
         gid = rel.split("/")[0] if rel.endswith("/index.html") and rel.count("/") == 1 else ""
         if gid in READ_ALONG.audio:
             new = READ_ALONG.apply_text(new, gid, "en")
+        if gid:
+            # "Already bought it? Sign in" on every paid guide, current and future.
+            new = ALREADY_BOUGHT.apply_text(new)
         if gid and (gid in VISITOR[1]["pages"] or "<!--visitor-info-->" in new):
             new = VISITOR[0].apply_text(new, gid, "en", VISITOR[1])
         if new != text:
@@ -854,6 +861,7 @@ def main():
 
 
 READ_ALONG = None
+ALREADY_BOUGHT = None
 VISITOR = None
 LANGS = {}
 ORDER = []

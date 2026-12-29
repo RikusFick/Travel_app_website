@@ -425,5 +425,15 @@
  "Log in so we can unlock this pass on this device.": "Inicia sesión para que podamos desbloquear este pase en este dispositivo.",
  "{title} is ready.": "{title} está listo.",
  "Open a guide from this pass to start listening.": "Abre una guía de este pase para empezar a escuchar.",
- "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "El pago aún no está conectado. Todavía hay que configurar la clave pública de Paystack y la URL del Worker de compras."
+ "Checkout is not connected yet. The Paystack public key and the purchase Worker URL still need to be set.": "El pago aún no está conectado. Todavía hay que configurar la clave pública de Paystack y la URL del Worker de compras.",
+ "Already bought it?": "¿Ya la has comprado?",
+ "Sign in": "Iniciar sesión",
+ "Checking your payment…": "Comprobando tu pago…",
+ "We couldn't confirm a payment yet. If you paid, it can take a minute: <a href=\"{mine}\">check My guides</a>, or <a href=\"{url}\">see what to do</a>. Please don't pay again until you've checked.": "Todavía no hemos podido confirmar un pago. Si has pagado, puede tardar un minuto: <a href=\"{mine}\">mira en Mis guías</a> o <a href=\"{url}\">consulta qué hacer</a>. No vuelvas a pagar hasta haberlo comprobado.",
+ "We couldn't confirm this payment": "No hemos podido confirmar este pago",
+ "If you paid, your guide or pass is saved to your account. Sign in with the same account and open My guides, on the website or in the app. Please don't pay again until you've checked. If you didn't pay, you can try again.": "Si has pagado, tu guía o pase está guardado en tu cuenta. Inicia sesión con la misma cuenta y abre Mis guías, en la web o en la app. No vuelvas a pagar hasta haberlo comprobado. Si no has pagado, puedes intentarlo de nuevo.",
+ "{title} is unlocked.": "{title} ya está desbloqueada.",
+ "Start listening": "Empezar a escuchar",
+ "You already have this guide, so there's nothing to pay.": "Ya tienes esta guía, así que no hay nada que pagar.",
+ "You already have this pass, so there's nothing to pay.": "Ya tienes este pase, así que no hay nada que pagar."
 }
