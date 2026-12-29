@@ -72,6 +72,7 @@ def rel_of(path: str) -> str:
     return p + "index.html" if (p == "" or p.endswith("/")) else p
 
 
+DECLUTTER = None
 COUNTRY_RE = re.compile(r"^guides/[a-z0-9-]+/index\.html$")
 
 
@@ -867,7 +868,6 @@ def main():
 
 
 READ_ALONG = None
-DECLUTTER = None
 VISITOR = None
 LANGS = {}
 ORDER = []
