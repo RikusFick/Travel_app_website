@@ -307,7 +307,8 @@
       user = !!(hint && hint.uid);
     }
     var entitled = !!(user && id && p && p.owns(id) && !block.classList.contains("buy-free"));
-    var owned = !!btn || entitled;
+    var owned = !!(btn && btn.textContent.trim() === T("You own this guide")) || entitled;
+    if (auth && auth.isReady && auth.isReady() && !(auth.currentUser && auth.currentUser())) owned = false;
 
     hide(hero, owned);
     Array.prototype.forEach.call(block.querySelectorAll(".btn"), function (b) { hide(b, owned); });
@@ -316,14 +317,15 @@
     var charge = block.querySelector("#charge-note");
     hide(charge, owned);
     // Preserve payment progress and errors; remove only the redundant owned note.
-    hide(note, owned && !!note && (note.textContent === T("Play every stop here.") ||
-      note.textContent === T("Unlocks in this browser after payment.")));
+    hide(note, (owned || (btn && auth && auth.isReady && auth.isReady() && !(auth.currentUser && auth.currentUser()))) && !!note && (note.textContent === T("Play every stop here.") ||
+      (owned && note.textContent === T("Unlocks in this browser after payment."))));
     var already = block.querySelector("#already-bought");
     hide(already, owned);
 
     var status = block.querySelector("#buy-status");
     var duplicate = status && status.textContent.trim().indexOf(T("You own this guide.")) === 0;
-    hide(status, !!owned && !!duplicate);
+    var signedOut = auth && auth.isReady && auth.isReady() && !(auth.currentUser && auth.currentUser());
+    hide(status, !!(owned || signedOut) && !!duplicate);
 
     var line = block.querySelector(".guide-owned-line");
     if (owned) {
@@ -358,7 +360,6 @@
     style.id = "guide-declutter-style";
     style.textContent =
       ".guide-declutter-hidden{display:none!important}" +
-      ".buy-block:has(> .btn.is-owned) > .btn.is-owned{display:none!important}" +
       ".guide-owned-line{margin:0;font-weight:700;line-height:1.5;color:var(--text)}" +
       ".guide-owned-line a{white-space:nowrap}";
     document.head.appendChild(style);
