@@ -2047,3 +2047,34 @@ body.is-filtering .pass-box { display: none; }
   .pass-box-deal { font-size: 14px; }
   .pass-box-buy { width: 100%; align-items: stretch; }
 }
+
+/* Practical visitor information on guide pages */
+.visitor-info {
+  margin: 40px 0;
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  background: var(--bg);
+}
+.visitor-info > h2 { margin-top: 0; }
+.visitor-info dl { margin: 20px 0; }
+.visitor-info dl > div {
+  display: grid;
+  grid-template-columns: minmax(150px, 220px) minmax(0, 1fr);
+  gap: 8px 20px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+.visitor-info dt { font-weight: 700; color: var(--teal); }
+.visitor-info dd { margin: 0; color: var(--text); line-height: 1.65; }
+.visitor-info .visitor-faq { margin-top: 28px; max-width: 48rem; }
+.visitor-info h3 { font-size: 21px; margin: 0 0 16px; }
+.visitor-info h4 { font-size: 17px; line-height: 1.45; margin: 20px 0 8px; }
+.visitor-info dd, .visitor-info p, .visitor-info li { overflow-wrap: anywhere; }
+.visitor-info .visitor-sources { margin-top: 24px; }
+.visitor-info .visitor-sources p { margin-bottom: 6px; font-weight: 700; }
+.visitor-info .visitor-sources ul { margin: 0; padding-left: 20px; }
+@media (max-width: 640px) {
+  .visitor-info { padding: 18px; }
+  .visitor-info dl > div { grid-template-columns: 1fr; }
+}

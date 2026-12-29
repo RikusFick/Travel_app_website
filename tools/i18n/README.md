@@ -41,6 +41,21 @@ Each `sitemap.xml` entry has a `<lastmod>`: the date of the last commit that cha
 
 Short guide pages carry a free `section.about-place` paragraph. Its text lives in `data/about-place.json` and is copied word for word from the owner-approved script (checked against the approved hash) by `tools/i18n/about_place.py`. A language without an approved translation gets no paragraph; the build removes the section on that page.
 
+## Free stop 1 read-along on paid guides
+
+Every paid guide page shows the free stop 1 read-along as real HTML text, in every language that has audio for that stop (standing rule, 25 Dec 2026). It uses the same collapsible markup as free guides. Later paid stops remain locked.
+
+When adding a country, add its guides to data/audio.json and create its English pages, then import only stop 1:
+
+    python3 tools/i18n/read_along.py --scripts /path/to/country/scripts --only guide1,guide2
+    python3 tools/i18n/build.py
+
+The importer also accepts --catalog (the app catalog, plus its textPacks.json) or --sources. The data is stored in data/first-stop-read-along.json. The build adds the text automatically to English and translated pages and stops if a recorded paid guide is missing stop 1 in any language. Run python3 tools/i18n/read_along.py --check to verify all pages.
+
+## Practical visitor information
+
+data/visitor-info.json holds sourced visitor information and traveller questions for selected guide pages and languages. The site build adds these sections automatically. To update only those pages, run python3 tools/i18n/visitor_info.py. Recheck the official sources and update lastChecked and the displayed dates when refreshing the information.
+
 ## Adding a travel-tips article
 
 1. Write the English article at `tips/<id>/index.html`, using the same header, footer and layout as the existing tips pages.

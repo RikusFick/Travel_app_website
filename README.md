@@ -49,7 +49,7 @@ Guide pages that have recordings on R2 include an on-page player. Free guides pl
 
 ## Read along
 
-Each stop with a public English script has a collapsible **Read along** transcript (`details`/`summary`, works without JavaScript). Free guides include every stop. Paid guides include only stop 1 in the HTML; later stops say “Script and audio included when you buy”. After a verified purchase, `earwiseLoadPurchasedScript` fills those stops from `/data/scripts/<guideId>.json` if that file has been published (generate with `tools/build-guide-scripts.py`). Audio unlock does not depend on those files.
+Each stop with a public script has a collapsible **Read along** transcript (details/summary, works without JavaScript). Free guides include every stop. Every paid guide includes stop 1 in the HTML, in every language with audio; later stops say “Script and audio included when you buy”. tools/i18n/build.py and tools/i18n/read_along.py maintain the free stop 1 text for current and future countries. After a verified purchase, earwiseLoadPurchasedScript fills the remaining stops from the purchase Worker’s /script endpoint.
 
 ## Map pins
 

@@ -1,6 +1,6 @@
-/* Load read-along text: free guides for everyone; paid guides only after purchase.
-   Paid scripts come from the purchase Worker (GET /script) so they are not public static files.
-   The free sample stop's baked-in read-along is removed from paid pages; audio still plays. */
+/* Load read-along text: free guides for everyone.
+   Paid guides show only the free stop 1 to everyone; later stops appear after purchase.
+   Purchased scripts come from the purchase Worker (GET /script) so they are not public static files. */
 (function () {
   var T = function (s, v) { return window.earwiseT ? window.earwiseT(s, v) : s; };
   var loadedFor = "";
@@ -41,8 +41,28 @@
     }).join("");
   }
 
+  // Remember the public stop 1 transcript written into paid pages by the site builder.
+  var publicSample = null;
+  (function () {
+    var first = null;
+    document.querySelectorAll(".stops > li").forEach(function (item) {
+      var num = item.querySelector(".num");
+      if (num && Number(num.textContent) === 1) first = item;
+    });
+    var detail = first && first.querySelector(".read-along");
+    if (detail && first.querySelector(".stop-audio")) {
+      publicSample = { stop: first, node: detail.cloneNode(true) };
+    }
+  })();
+
   function clearReadAlong() {
     document.querySelectorAll(".read-along").forEach(function (el) { el.remove(); });
+    if (publicSample) {
+      var audio = publicSample.stop.querySelector(".stop-audio");
+      var restored = publicSample.node.cloneNode(true);
+      if (audio) audio.insertAdjacentElement("afterend", restored);
+      else publicSample.stop.appendChild(restored);
+    }
   }
 
   function attachReadAlong(stopNode, paragraphs, replace) {

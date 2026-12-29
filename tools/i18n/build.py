@@ -583,6 +583,10 @@ def build_page(rel: str, code: str, en_text: str, strings: Strings, gdata: dict,
     for old in soup.select("details.lang-pick"):
         old.decompose()
     about_section(soup, gid, code)
+    if VISITOR is not None and (gid in VISITOR[1]["pages"] or soup.select_one("section.visitor-info")):
+        VISITOR[0].apply_soup(soup, gid, code, VISITOR[1])
+    if READ_ALONG is not None and gid in READ_ALONG.audio:
+        READ_ALONG.apply_soup(soup, gid, code, en_text)
 
     def skip_done(el):
         return el.get("data-i18n-done") == "1" or any(x.get("data-i18n-done") == "1" for x in el.parents if hasattr(x, "get"))
@@ -776,6 +780,18 @@ def main():
     _tips_spec.loader.exec_module(_tips)
     _tips.sync(ROOT, languages=False)
 
+    # Free stop 1 read-along on every paid guide, current and future countries.
+    global READ_ALONG
+    _ra_spec = importlib.util.spec_from_file_location("earwise_read_along", Path(__file__).with_name("read_along.py"))
+    _ra = importlib.util.module_from_spec(_ra_spec)
+    _ra_spec.loader.exec_module(_ra)
+    READ_ALONG = _ra.Reader(ROOT)
+    global VISITOR
+    _vi_spec = importlib.util.spec_from_file_location("earwise_visitor_info", Path(__file__).with_name("visitor_info.py"))
+    _vi = importlib.util.module_from_spec(_vi_spec)
+    _vi_spec.loader.exec_module(_vi)
+    VISITOR = (_vi, _vi.load(ROOT))
+
     pages = page_files()
     PAGE_SET = set(pages)
     home = (ROOT / "index.html").read_text(encoding="utf-8")
@@ -798,8 +814,14 @@ def main():
         p = ROOT / rel
         text = p.read_text(encoding="utf-8")
         new = inject_english(rel, text, t_en)
+        gid = rel.split("/")[0] if rel.endswith("/index.html") and rel.count("/") == 1 else ""
+        if gid in READ_ALONG.audio:
+            new = READ_ALONG.apply_text(new, gid, "en")
+        if gid and (gid in VISITOR[1]["pages"] or "<!--visitor-info-->" in new):
+            new = VISITOR[0].apply_text(new, gid, "en", VISITOR[1])
         if new != text:
             p.write_text(new, encoding="utf-8")
+    READ_ALONG.finish()
     codes = [c for c in ORDER if c != "en" and (not args.only or c in args.only.split(","))]
     totals = {}
     for code in codes:
@@ -817,6 +839,7 @@ def main():
         write_js_dict(code, table, keys)
         totals[code] = report
         print(f"{code}: {len(pages)} pages, {len(report)} texts kept in English")
+    READ_ALONG.finish()
     write_sitemap(pages)
     if args.missing:
         miss = {}
@@ -830,6 +853,8 @@ def main():
             print("JS\t" + k)
 
 
+READ_ALONG = None
+VISITOR = None
 LANGS = {}
 ORDER = []
 LANG_PATHS = set()
