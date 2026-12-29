@@ -22,7 +22,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="../favicon.svg?v=20261125b" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=20261125b">
-<link rel="stylesheet" href="../css/style.css?v=20261224s">
+<link rel="stylesheet" href="../css/style.css?v=20261229u">
 <link rel="preload" as="image" href="../img/guides/empire-state-building.jpg">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101218" media="(prefers-color-scheme: dark)">
@@ -180,30 +180,22 @@
       <div class="hero-copy">
         <p class="kicker">United States · New York</p>
         <h1>Empire State Building, New York audio guide</h1>
-        <p class="info">5 stops · 8 min</p>
-        <div class="meta"><p class="price">€1.99</p><p class="langs" aria-label="Audio in English, Spanish, French, German, Italian, Portuguese, Russian, Japanese, Hindi and Chinese"><span>EN</span><span>ES</span><span>FR</span><span>DE</span><span>IT</span><span>PT</span><span>RU</span><span>JA</span><span>HI</span><span>ZH</span></p></div>
+        <p class="info">5 stops</p>
+        <div class="meta"><p class="price">€1.99</p></div>
       </div>
     </div>
     <div class="buy-block">
       <button type="button" class="btn btn-block" id="buy-btn" aria-describedby="charge-note buy-note">Buy — €1.99</button>
             <p class="fine charge-note" id="charge-note">Billed in ZAR</p>
       <p class="fine" id="buy-note">Unlocks in this browser after payment.</p>
+      <p class="fine already-bought" id="already-bought" hidden>Already bought it? <a class="already-bought-link" href="../account.html">Sign in</a></p>
       <p class="buy-status" id="buy-status" role="status" hidden></p>
       <noscript><p class="fine"><a href="mailto:hello@getearwise.com">Email hello@getearwise.com</a> if the button does not appear.</p></noscript>
     </div>
     <p class="intro">How a 102-storey tower rose on Fifth Avenue in a year. Listen here, or get the Earwise app to play as you walk.</p>
 
     <h2 class="block-title">Stops</h2>
-    <div class="audio-toolbar"><p class="audio-toolbar-note">Free sample: stop 1. Later stops are locked until you buy.</p><div class="audio-lang"><label for="audio-lang-select">Language</label><select id="audio-lang-select" autocomplete="off"><option value="en" selected>English</option>
-<option value="es">Spanish</option>
-<option value="fr">French</option>
-<option value="de">German</option>
-<option value="it">Italian</option>
-<option value="pt">Portuguese</option>
-<option value="ru">Russian</option>
-<option value="ja">Japanese</option>
-<option value="hi">Hindi</option>
-<option value="zh">Chinese</option></select></div></div>
+    <div class="audio-toolbar"><p class="audio-toolbar-note">Free sample: stop 1. Later stops are locked until you buy.</p></div>
     <ol class="stops">
       <li><span class="num">1</span><div><h3>From farm land to a famous hotel</h3><p>On the corner of Fifth Avenue and West Thirty-third Street, at the south-east corner of the building This is stop 1 on the route.</p><div class="stop-audio" data-stop="1" data-title="stop 1: From farm land to a famous hotel"><div class="player"><button type="button" class="player-toggle" aria-label="Play stop 1: From farm land to a famous hotel"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13L19 12 8 5.5z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7V5zm6 0h4v14h-4V5z"/></svg></button><div class="player-ui"><span class="player-label">Play</span><span class="player-time"><span class="t-elapsed">0:00</span> / <span class="t-duration">–:––</span></span></div><audio preload="none" controls src="https://pub-462529bd23f5417884a111776a18ebeb.r2.dev/audio/en/empire-state-building-1.mp3"></audio></div></div><details class="read-along"><summary>Read along</summary><div class="transcript"><p>You are on the corner of Fifth Avenue and West Thirty-third Street, at the foot of the Empire State Building. In 1827 this ground was open farm land, bought by William B. Astor. His family held it for more than a hundred years.</p><p>Two Astor family houses later stood here on Fifth Avenue. They became the meeting place of New York&#x27;s high society, known as the four hundred.</p><p>In 1890 one house came down for the Waldorf Hotel. In 1897 the Astoria Hotel rose on the site of the other.</p><p>The famous Waldorf-Astoria was sold in 1928 to make way for a skyscraper. Demolition began on 1 October 1929.</p><p>Behind the plan was John Jakob Raskob, a former General Motors executive. He had grown rich on the company&#x27;s shares, and he invented the instalment plan for buying cars.</p><p>In 1929 he and his partners formed a company, Empire State, Inc. They put a former governor, Alfred E. Smith, at its head.</p><p>The tower took its name from New York State, where Smith had been governor four times.</p><p>The stock market crashed only two weeks after the plan was made public. In the lean years that followed, visitors paying one dollar each to ride to the top probably saved the building from bankruptcy.</p><p>The building covers about two acres, a little under a hectare. It runs about 60 metres along Fifth Avenue and about 152 metres along this street.</p></div></details></div></li>
       <li><span class="num">2</span><div><h3>The Fifth Avenue entrance</h3><p>On Fifth Avenue, in front of the main entrance, halfway between West Thirty-third and West Thirty-fourth Streets This is stop 2 on the route.</p><div class="stop-locked" data-script-source="purchase"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Script and audio included when you buy</span></div></div></li>
@@ -246,15 +238,15 @@
   </div>
 </footer>
 <script type="application/json" id="earwise-audio">{"id":"empire-state-building","mode":"full","base":"https://pub-462529bd23f5417884a111776a18ebeb.r2.dev/audio","languages":{"en":[1,2,3,4,5],"es":[1,2,3,4,5],"fr":[1,2,3,4,5],"de":[1,2,3,4,5],"it":[1,2,3,4,5],"pt":[1,2,3,4,5],"ru":[1,2,3,4,5],"ja":[1,2,3,4,5],"hi":[1,2,3,4,5],"zh":[1,2,3,4,5]}}</script>
-<script src="../js/guide-audio.js?v=20261126d" defer></script>
-<script src="../js/guide-script.js?v=20261229a" defer></script>
+<script src="../js/guide-audio.js?v=20261229declutter" defer></script>
+<script src="../js/guide-script.js?v=20261229declutter" defer></script>
 <script src="../js/firebase-config.js?v=20261126d"></script>
 <script src="../js/paystack-config.js?v=20261126d"></script>
 <script src="../js/currency.js?v=20261126d"></script>
 <script src="../js/session.js?v=20261126d"></script>
-<script src="../js/purchases.js?v=20261126d"></script>
+<script src="../js/purchases.js?v=20261229u"></script>
 <script type="module" src="../js/auth.js?v=20261126d"></script>
-<script src="../js/checkout.js?v=20261126d" defer></script>
+<script src="../js/checkout.js?v=20261229u" defer></script>
 <script src="../js/nav.js?v=20261126f" defer></script>
 </body>
 </html>

@@ -22,7 +22,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="../favicon.svg?v=20261125b" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=20261125b">
-<link rel="stylesheet" href="../css/style.css?v=20261224s">
+<link rel="stylesheet" href="../css/style.css?v=20261229u">
 <link rel="preload" as="image" href="../img/guides/acadia-national-park.jpg">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101218" media="(prefers-color-scheme: dark)">
@@ -185,30 +185,22 @@
       <div class="hero-copy">
         <p class="kicker">United States · Maine</p>
         <h1>Acadia National Park, Maine audio guide</h1>
-        <p class="info">6 stops · 9 min</p>
-        <div class="meta"><p class="price">€1.99</p><p class="langs" aria-label="Audio in English, Spanish, French, German, Italian, Portuguese, Russian, Japanese, Hindi and Chinese"><span>EN</span><span>ES</span><span>FR</span><span>DE</span><span>IT</span><span>PT</span><span>RU</span><span>JA</span><span>HI</span><span>ZH</span></p></div>
+        <p class="info">6 stops</p>
+        <div class="meta"><p class="price">€1.99</p></div>
       </div>
     </div>
     <div class="buy-block">
       <button type="button" class="btn btn-block" id="buy-btn" aria-describedby="charge-note buy-note">Buy — €1.99</button>
             <p class="fine charge-note" id="charge-note">Billed in ZAR</p>
       <p class="fine" id="buy-note">Unlocks in this browser after payment.</p>
+      <p class="fine already-bought" id="already-bought" hidden>Already bought it? <a class="already-bought-link" href="../account.html">Sign in</a></p>
       <p class="buy-status" id="buy-status" role="status" hidden></p>
       <noscript><p class="fine"><a href="mailto:hello@getearwise.com">Email hello@getearwise.com</a> if the button does not appear.</p></noscript>
     </div>
     <p class="intro">A park given by its neighbours, from summit to shore. Listen here, or get the Earwise app to play as you walk.</p>
 
     <h2 class="block-title">Stops</h2>
-    <div class="audio-toolbar"><p class="audio-toolbar-note">Free sample: stop 1. Later stops are locked until you buy.</p><div class="audio-lang"><label for="audio-lang-select">Language</label><select id="audio-lang-select" autocomplete="off"><option value="en" selected>English</option>
-<option value="es">Spanish</option>
-<option value="fr">French</option>
-<option value="de">German</option>
-<option value="it">Italian</option>
-<option value="pt">Portuguese</option>
-<option value="ru">Russian</option>
-<option value="ja">Japanese</option>
-<option value="hi">Hindi</option>
-<option value="zh">Chinese</option></select></div></div>
+    <div class="audio-toolbar"><p class="audio-toolbar-note">Free sample: stop 1. Later stops are locked until you buy.</p></div>
     <ol class="stops">
       <li><span class="num">1</span><div><h3>Sieur de Monts Spring</h3><p>At Sieur de Monts Spring, beside the domed canopy over the spring This is stop 1 on the route.</p><div class="stop-audio" data-stop="1" data-title="stop 1: Sieur de Monts Spring"><div class="player"><button type="button" class="player-toggle" aria-label="Play stop 1: Sieur de Monts Spring"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13L19 12 8 5.5z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7V5zm6 0h4v14h-4V5z"/></svg></button><div class="player-ui"><span class="player-label">Play</span><span class="player-time"><span class="t-elapsed">0:00</span> / <span class="t-duration">–:––</span></span></div><audio preload="none" controls src="https://pub-462529bd23f5417884a111776a18ebeb.r2.dev/audio/en/acadia-national-park-1.mp3"></audio></div></div><details class="read-along"><summary>Read along</summary><div class="transcript"><p>You are at Sieur de Monts Spring, beside the little domed canopy. The spring flows beneath this Florentine-style canopy. George Dorr piped its water into a pool, so that people could reach it.</p><p>The name is a French title.</p><p>It belonged to Pierre Dugua, an explorer and nobleman from France who came to this island in 1604. Dorr named the spring after him.</p><p>George Bucknam Dorr, who lived from 1853 to 1944, is called the father of Acadia National Park. He first came to the island in 1868, on holiday with his parents, and decided to make it his home.</p><p>In early 1913, some Maine lawmakers tried to strip the nonprofit status of the Hancock County Trustees of Public Reservations. Dorr rushed to the state capital, Augusta, and defeated the measure.</p><p>By then more than 5,000 acres, about 2,000 hectares, had been gathered on the island, largely through Dorr and the trustees.</p><p>On 8 July 1916, President Woodrow Wilson used the Antiquities Act to create Sieur de Monts National Monument.</p><p>That came just seven weeks before the National Park Service itself was created.</p><p>In 1919, Wilson signed the act that made it Lafayette National Park, with Dorr as its first superintendent.</p><p>In 1929 Congress let the park service accept land on the Schoodic Peninsula, and the name became Acadia National Park.</p><p>Dorr ran the park from 1916 until 1944, and this whole area is his memorial.</p></div></details></div></li>
       <li><span class="num">2</span><div><h3>The summit of Cadillac Mountain</h3><p>Near the summit of Cadillac Mountain, on the bare granite looking out to sea This is stop 2 on the route.</p><div class="stop-locked" data-script-source="purchase"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Script and audio included when you buy</span></div></div></li>
@@ -252,15 +244,15 @@
   </div>
 </footer>
 <script type="application/json" id="earwise-audio">{"id":"acadia-national-park","mode":"full","base":"https://pub-462529bd23f5417884a111776a18ebeb.r2.dev/audio","languages":{"en":[1,2,3,4,5,6],"es":[1,2,3,4,5,6],"fr":[1,2,3,4,5,6],"de":[1,2,3,4,5,6],"it":[1,2,3,4,5,6],"pt":[1,2,3,4,5,6],"ru":[1,2,3,4,5,6],"ja":[1,2,3,4,5,6],"hi":[1,2,3,4,5,6],"zh":[1,2,3,4,5,6]}}</script>
-<script src="../js/guide-audio.js?v=20261126d" defer></script>
-<script src="../js/guide-script.js?v=20261229a" defer></script>
+<script src="../js/guide-audio.js?v=20261229declutter" defer></script>
+<script src="../js/guide-script.js?v=20261229declutter" defer></script>
 <script src="../js/firebase-config.js?v=20261126d"></script>
 <script src="../js/paystack-config.js?v=20261126d"></script>
 <script src="../js/currency.js?v=20261126d"></script>
 <script src="../js/session.js?v=20261126d"></script>
-<script src="../js/purchases.js?v=20261126d"></script>
+<script src="../js/purchases.js?v=20261229u"></script>
 <script type="module" src="../js/auth.js?v=20261126d"></script>
-<script src="../js/checkout.js?v=20261126d" defer></script>
+<script src="../js/checkout.js?v=20261229u" defer></script>
 <script src="../js/nav.js?v=20261126f" defer></script>
 </body>
 </html>

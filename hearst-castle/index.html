@@ -22,7 +22,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="../favicon.svg?v=20261125b" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=20261125b">
-<link rel="stylesheet" href="../css/style.css?v=20261224s">
+<link rel="stylesheet" href="../css/style.css?v=20261229u">
 <link rel="preload" as="image" href="../img/guides/hearst-castle.jpg">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101218" media="(prefers-color-scheme: dark)">
@@ -190,30 +190,22 @@
       <div class="hero-copy">
         <p class="kicker">United States · San Simeon</p>
         <h1>Hearst Castle, San Simeon audio guide</h1>
-        <p class="info">7 stops · 9 min</p>
-        <div class="meta"><p class="price">€1.99</p><p class="langs" aria-label="Audio in English, Spanish, French, German, Italian, Portuguese, Russian, Japanese, Hindi and Chinese"><span>EN</span><span>ES</span><span>FR</span><span>DE</span><span>IT</span><span>PT</span><span>RU</span><span>JA</span><span>HI</span><span>ZH</span></p></div>
+        <p class="info">7 stops</p>
+        <div class="meta"><p class="price">€1.99</p></div>
       </div>
     </div>
     <div class="buy-block">
       <button type="button" class="btn btn-block" id="buy-btn" aria-describedby="charge-note buy-note">Buy — €1.99</button>
             <p class="fine charge-note" id="charge-note">Billed in ZAR</p>
       <p class="fine" id="buy-note">Unlocks in this browser after payment.</p>
+      <p class="fine already-bought" id="already-bought" hidden>Already bought it? <a class="already-bought-link" href="../account.html">Sign in</a></p>
       <p class="buy-status" id="buy-status" role="status" hidden></p>
       <noscript><p class="fine"><a href="mailto:hello@getearwise.com">Email hello@getearwise.com</a> if the button does not appear.</p></noscript>
     </div>
     <p class="intro">Hearst and Julia Morgan&#x27;s hilltop estate above the sea. Listen here, or get the Earwise app to play as you walk.</p>
 
     <h2 class="block-title">Stops</h2>
-    <div class="audio-toolbar"><p class="audio-toolbar-note">Free sample: stop 1. Later stops are locked until you buy.</p><div class="audio-lang"><label for="audio-lang-select">Language</label><select id="audio-lang-select" autocomplete="off"><option value="en" selected>English</option>
-<option value="es">Spanish</option>
-<option value="fr">French</option>
-<option value="de">German</option>
-<option value="it">Italian</option>
-<option value="pt">Portuguese</option>
-<option value="ru">Russian</option>
-<option value="ja">Japanese</option>
-<option value="hi">Hindi</option>
-<option value="zh">Chinese</option></select></div></div>
+    <div class="audio-toolbar"><p class="audio-toolbar-note">Free sample: stop 1. Later stops are locked until you buy.</p></div>
     <ol class="stops">
       <li><span class="num">1</span><div><h3>The ranch by the sea</h3><p>At the Hearst Castle Visitor Center at the foot of the Enchanted Hill This is stop 1 on the route.</p><div class="stop-audio" data-stop="1" data-title="stop 1: The ranch by the sea"><div class="player"><button type="button" class="player-toggle" aria-label="Play stop 1: The ranch by the sea"><svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13L19 12 8 5.5z"/></svg><svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7V5zm6 0h4v14h-4V5z"/></svg></button><div class="player-ui"><span class="player-label">Play</span><span class="player-time"><span class="t-elapsed">0:00</span> / <span class="t-duration">–:––</span></span></div><audio preload="none" controls src="https://pub-462529bd23f5417884a111776a18ebeb.r2.dev/audio/en/hearst-castle-1.mp3"></audio></div></div><details class="read-along"><summary>Read along</summary><div class="transcript"><p>You are at the Visitor Center down at the base of the slope William Randolph Hearst called the Enchanted Hill. California State Parks notes that ancestors of the Salinan and Chumash peoples lived along this stretch of coastline for millennia.</p><p>Down on San Simeon Bay, Portuguese whaler Joseph Clark established a shore whaling station back in 1852.</p><p>In 1850 George Hearst came west from Missouri, drawn by the gold rush. He made his fortune from mines such as the Comstock and the Homestake. In 1865 he began buying ranchland here, about 16,000 hectares at first, and raised cattle and racehorses.</p><p>His only child, William Randolph Hearst, was born in San Francisco on 29 April 1863.</p><p>At ten he toured Europe with his mother, Phoebe, and came home full of ideas from its castles, art and history. As a boy he spent most of his summers on this ranch.</p><p>He grew up to be a newspaper publisher, film producer and art collector. In 1887 his father handed him a San Francisco newspaper. At his peak he owned dozens of newspapers.</p><p>He loved this place. In a letter to his mother he wrote of loving the ranch, the sea, the mountains, the shady creeks and the fine old oaks.</p><p>When Phoebe died in 1919, the land around San Simeon passed to him. On the hilltop, about eight kilometres from the ocean, he would build his estate. He even added a private zoo, built by his architect, Julia Morgan.</p></div></details></div></li>
       <li><span class="num">2</span><div><h3>Julia Morgan&#x27;s hill town</h3><p>On the terrace beside Casa del Sol, the guest cottage below Casa Grande This is stop 2 on the route.</p><div class="stop-locked" data-script-source="purchase"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Script and audio included when you buy</span></div></div></li>
@@ -258,15 +250,15 @@
   </div>
 </footer>
 <script type="application/json" id="earwise-audio">{"id":"hearst-castle","mode":"full","base":"https://pub-462529bd23f5417884a111776a18ebeb.r2.dev/audio","languages":{"en":[1,2,3,4,5,6,7],"es":[1,2,3,4,5,6,7],"fr":[1,2,3,4,5,6,7],"de":[1,2,3,4,5,6,7],"it":[1,2,3,4,5,6,7],"pt":[1,2,3,4,5,6,7],"ru":[1,2,3,4,5,6,7],"ja":[1,2,3,4,5,6,7],"hi":[1,2,3,4,5,6,7],"zh":[1,2,3,4,5,6,7]}}</script>
-<script src="../js/guide-audio.js?v=20261126d" defer></script>
-<script src="../js/guide-script.js?v=20261229a" defer></script>
+<script src="../js/guide-audio.js?v=20261229declutter" defer></script>
+<script src="../js/guide-script.js?v=20261229declutter" defer></script>
 <script src="../js/firebase-config.js?v=20261126d"></script>
 <script src="../js/paystack-config.js?v=20261126d"></script>
 <script src="../js/currency.js?v=20261126d"></script>
 <script src="../js/session.js?v=20261126d"></script>
-<script src="../js/purchases.js?v=20261126d"></script>
+<script src="../js/purchases.js?v=20261229u"></script>
 <script type="module" src="../js/auth.js?v=20261126d"></script>
-<script src="../js/checkout.js?v=20261126d" defer></script>
+<script src="../js/checkout.js?v=20261229u" defer></script>
 <script src="../js/nav.js?v=20261126f" defer></script>
 </body>
 </html>
