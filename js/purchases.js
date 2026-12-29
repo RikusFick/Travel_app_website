@@ -266,7 +266,7 @@
   };
   if (!document.querySelector("script[data-earwise-owned]")) {
     const ownedScript = document.createElement("script");
-    ownedScript.src = "/js/owned-guides.js?v=20261229declutter";
+    ownedScript.src = "/js/owned-guides.js?v=20261229";
     ownedScript.async = false;
     ownedScript.setAttribute("data-earwise-owned", "1");
     document.head.appendChild(ownedScript);

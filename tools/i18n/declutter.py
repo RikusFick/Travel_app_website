@@ -60,5 +60,5 @@ def apply_text(text):
         return m.group(1) + '<div class="audio-toolbar"><p class="audio-toolbar-note">' + m.group(2) + "</p></div>" + m.group(3)
 
     text = TOOLBAR.sub(toolbar, text)
-    text = re.sub(r'(js/(?:guide-audio|guide-script|purchases|checkout)\.js\?v=)[\w.-]+', lambda m: m.group(1) + VERSION, text)
+    text = re.sub(r'(js/(?:guide-audio|guide-script)\.js\?v=)[\w.-]+', lambda m: m.group(1) + VERSION, text)
     return text
