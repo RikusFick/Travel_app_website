@@ -71,3 +71,7 @@ Guide pages show only the number of stops, and listing cards do the same. Do not
 ## Picker
 
 The flag in the header opens a short list of languages. The choice is saved in `localStorage` (`earwise_lang`) and as the guide player's preferred audio language. On a later visit, English pages send a visitor to their saved language. Add `?lang=en` to a URL to skip that redirect. On a translated guide page, the audio starts in that language when it has audio.
+
+## Footer app links
+
+Every site footer has App Store and Google Play buttons, added by tools/i18n/footer_apps.py during the build. This includes new countries and the 404 page. The translations for these buttons are in that file.
