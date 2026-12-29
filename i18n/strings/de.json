@@ -1,4 +1,6 @@
 {
+  "{n} stops": "{n} Stationen",
+  "1 stop": "1 Station",
  "_note": "Interface text for this language, keyed by the exact English text. {name} parts are filled in. Missing keys fall back to English. Built from the English template by tools/i18n/build.py.",
  "Skip to content": "Zum Inhalt springen",
  "Audio guides": "Audioguides",

@@ -1,4 +1,6 @@
 {
+  "{n} stops": "{n} पड़ाव",
+  "1 stop": "1 पड़ाव",
  "_note": "Interface text for this language, keyed by the exact English text. {name} parts are filled in. Missing keys fall back to English. Built from the English template by tools/i18n/build.py.",
  "Skip to content": "सामग्री पर जाएँ",
  "Audio guides": "ऑडियो गाइड",

@@ -43,6 +43,16 @@
     // Free guides remain free, as in the app.
     if (!/\d/.test(original)) return;
     var isOwned = signedIn() && purchases && purchases.owns(id);
+    if (price.closest && price.closest(".hero-copy")) {
+      if (originals.has(price)) {
+        price.textContent = originals.get(price);
+        originals.delete(price);
+        price.removeAttribute("data-original-price");
+      }
+      price.classList.remove("is-owned-price");
+      price.hidden = !!isOwned;
+      return;
+    }
     if (isOwned) {
       if (!originals.has(price)) {
         originals.set(price, price.textContent);
@@ -135,3 +145,4 @@
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
 })();
+

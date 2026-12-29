@@ -7,7 +7,7 @@
         "en": {
           "hours": "Daily, 07:00–17:00.",
           "tickets": "Giza Plateau entry for foreign visitors: EGP 700 for adults, EGP 350 for students. This ticket does not include entry inside the Great Pyramid of Khufu.",
-          "duration": "The Earwise audio guide is about 16 minutes long across 10 stops. Allow extra time to walk between the stops and to see the site.",
+          "duration": "The Earwise audio guide has 10 stops. Allow extra time to walk between the stops and to see the site.",
           "best": "Start at opening time, 07:00, if you want the most time on the plateau before it closes at 17:00.",
           "getting": "The Great Pyramid stands on the Giza Plateau. Vehicle entry fees listed by the Ministry are EGP 25 for a car or taxi, EGP 50 for a microbus, EGP 75 for a Coaster and EGP 100 for a bus.",
           "faq": [
@@ -25,7 +25,7 @@
       "english": {
         "hours": "Daily, 07:00–17:00.",
         "tickets": "Giza Plateau entry for foreign visitors: EGP 700 for adults, EGP 350 for students. This ticket does not include entry inside the Great Pyramid of Khufu.",
-        "duration": "The Earwise audio guide is about 16 minutes long across 10 stops. Allow extra time to walk between the stops and to see the site.",
+        "duration": "The Earwise audio guide has 10 stops. Allow extra time to walk between the stops and to see the site.",
         "best": "Start at opening time, 07:00, if you want the most time on the plateau before it closes at 17:00.",
         "getting": "The Great Pyramid stands on the Giza Plateau. Vehicle entry fees listed by the Ministry are EGP 25 for a car or taxi, EGP 50 for a microbus, EGP 75 for a Coaster and EGP 100 for a bus.",
         "faq": [
@@ -109,7 +109,7 @@
         "it": {
           "hours": "Dal martedì alla domenica, 08:15–18:30. Chiuso il lunedì, il 1° gennaio e il 25 dicembre. La biglietteria chiude alle 17:30.",
           "tickets": "Per le visite dal 1° gennaio 2027: 26 € se acquistato il giorno stesso, 30 € se acquistato in anticipo. Biglietto pomeridiano (ingresso dopo le 16:00): 20 € il giorno stesso, 24 € in anticipo. Dal 29 al 31 dicembre 2026 il biglietto intero costa 25 € il giorno stesso e 29 € in anticipo.",
-          "duration": "La galleria occupa il primo e il secondo piano del palazzo. L'audioguida Earwise comprende 15 tappe e circa 19 minuti di ascolto; preveda altro tempo per osservare le opere.",
+          "duration": "La galleria occupa il primo e il secondo piano del palazzo. L'audioguida Earwise comprende 15 tappe; preveda altro tempo per osservare le opere.",
           "best": "Per spendere meno con un biglietto intero, può entrare dopo le 16:00. L'ingresso è gratuito la prima domenica di ogni mese, ma non sono previste prenotazioni, salvo per alcune categorie di visitatori.",
           "getting": "Gli Uffizi si trovano in Piazzale degli Uffizi 6, a Firenze, vicino a Piazza della Signoria. Il punto informazioni è sul lato sinistro del piazzale.",
           "faq": [
@@ -170,7 +170,7 @@
         "fr": {
           "hours": "Du 2 mai au 4 septembre : 10 h 00–18 h 30. Du 5 septembre au 30 avril : 10 h 00–17 h 30. Fermeture à 16 h 30 les 24 et 31 décembre. Fermé les 1er janvier, 1er mai et 25 décembre. Dernière entrée 45 minutes avant la fermeture.",
           "tickets": "Tarifs 2026, susceptibles de changer en 2027 : 14 € du 2 mai au 4 septembre ; 11 € du 5 septembre au 30 avril. Gratuit pour les moins de 18 ans et les résidents de l'UE et de l'EEE âgés de 18 à 25 ans.",
-          "duration": "Le billet donne accès à l'ensemble du parcours : remparts, cours, tour du moulin, jardins, logis royal, chapelle et galerie de l'Apocalypse. L'audioguide Earwise dure environ 7 minutes ; prévoyez davantage de temps pour découvrir ces espaces.",
+          "duration": "Le billet donne accès à l'ensemble du parcours : remparts, cours, tour du moulin, jardins, logis royal, chapelle et galerie de l'Apocalypse. Prévoyez suffisamment de temps pour découvrir ces espaces.",
           "best": "L'entrée est gratuite pour tous le premier dimanche de novembre, décembre, janvier, février et mars, ainsi que pendant les Journées du patrimoine. Arrivez bien avant la dernière entrée pour avoir le temps de visiter la galerie de l'Apocalypse et le logis royal.",
           "getting": "Comptez environ 15 minutes à pied depuis la gare d'Angers-Saint-Laud. Les arrêts de bus les plus proches sont « Château » et « Office du tourisme » ; l'arrêt de tramway le plus proche est « Ralliement ».",
           "faq": [
@@ -215,7 +215,7 @@
         "de": {
           "hours": "1. November bis 31. März: täglich 08:00–17:00 Uhr. 1. April bis 31. August: täglich 08:00–20:00 Uhr. Im September und Oktober schließt die Anlage schrittweise früher. Letzter Einlass 20 Minuten vor Schließung. Geschlossen am 1. Januar, 25. März, 1. Mai, Ostersonntag sowie am 25. und 26. Dezember.",
           "tickets": "Normalpreis 30 €; ermäßigt 15 €.",
-          "duration": "Der Earwise-Audioguide umfasst 18 Stationen und etwa 23 Minuten Hörzeit. Planen Sie zusätzliche Zeit für den Aufstieg und zum Betrachten der Denkmäler ein.",
+          "duration": "Der Earwise-Audioguide umfasst 18 Stationen. Planen Sie zusätzliche Zeit für den Aufstieg und zum Betrachten der Denkmäler ein.",
           "best": "Von April bis August ist die Anlage am längsten geöffnet, bis 20:00 Uhr. An bestimmten Tagen ist der Eintritt frei, unter anderem am ersten und dritten Sonntag jedes Monats von November bis März.",
           "getting": "Fahren Sie mit der Metro-Linie 2 bis zur Station Akropolis; von dort sind es etwa 12 Minuten zu Fuß. Alternativ fahren die Linien 1 und 3 nach Monastiraki oder der Bus 230 zur Haltestelle Akropolis.",
           "faq": [
@@ -260,7 +260,7 @@
         "pt": {
           "hours": "Segunda-feira: encerrado. Terça-feira: 10:00–20:00. Sexta-feira: 10:00–21:00. Quarta-feira, quinta-feira, sábado e domingo: 10:00–18:00. Última entrada uma hora antes do encerramento. Encerrado a 24, 25 e 31 de dezembro e a 1 de janeiro.",
           "tickets": "Adultos: R$ 85; estudantes, professores e pessoas com 60 anos ou mais: R$ 42, mediante apresentação de identificação. Entrada gratuita às terças-feiras e às sextas-feiras, das 18:00 às 21:00.",
-          "duration": "O audioguia Earwise tem 6 paragens e cerca de 13 minutos de áudio. Preveja mais tempo para observar as exposições.",
+          "duration": "O audioguia Earwise tem 6 paragens. Preveja mais tempo para observar as exposições.",
           "best": "Ao fim da tarde de sexta-feira, o museu combina o horário mais alargado com entrada gratuita a partir das 18:00. À terça-feira, a entrada é gratuita durante todo o dia e o museu permanece aberto até às 20:00.",
           "getting": "Avenida Paulista 1578, São Paulo. Apanhe a Linha Verde do metro até à estação Trianon-MASP. O estacionamento para visitantes fica na Alameda Casa Branca 41.",
           "faq": [
@@ -358,7 +358,7 @@
         "hi": {
           "hours": "09:00–17:30। मंगलवार और रमज़ान ईद के पहले दिन बंद रहता है। टिकट कार्यालय: 09:00–17:00।",
           "tickets": "टोपकापी पैलेस, हागिया आइरीन और हरम का संयुक्त टिकट: विदेशी आगंतुकों के लिए 2,750 TL, घरेलू आगंतुकों के लिए 500 TL। विदेशी आगंतुक 1,050 TL में केवल हरम का अलग टिकट खरीद सकते हैं। 0–6 वर्ष की आयु के बच्चों का प्रवेश निःशुल्क है।",
-          "duration": "महल लगातार चार आँगनों के आसपास बना है। Earwise ऑडियो गाइड में 20 पड़ाव और लगभग 28 मिनट का ऑडियो है। आँगनों में घूमने के लिए अतिरिक्त समय रखें।",
+          "duration": "महल लगातार चार आँगनों के आसपास बना है। Earwise ऑडियो गाइड में 20 पड़ाव हैं। आँगनों में घूमने के लिए अतिरिक्त समय रखें।",
           "best": "मंगलवार से बचें, क्योंकि उस दिन महल बंद रहता है। टिकट कार्यालय के 17:00 बजे बंद होने से काफी पहले पहुँचें।",
           "getting": "महल इस्तांबुल के सुल्तानअहमेट क्षेत्र में है। आधिकारिक पता: Cankurtaran Mahallesi, Babı Hümayun Caddesi No. 1।",
           "faq": [
@@ -403,7 +403,7 @@
         "ja": {
           "hours": "天守閣：9:00～18:00（最終入館17:30）。12月28日～1月1日は休館です。",
           "tickets": "大人1,200円、大学生・高校生600円、中学生以下は無料です。学生および中学生以下の方は、証明できるものが必要です。",
-          "duration": "Earwiseの音声ガイドは全7か所、音声の長さは約9分です。城内を歩いたり天守閣を見学したりする時間は、別に見込んでください。",
+          "duration": "Earwiseの音声ガイドは全7か所です。城内を歩いたり天守閣を見学したりする時間は、別に見込んでください。",
           "best": "天守閣をゆっくり見学するには、最終入館の17:30より十分早く到着しましょう。混雑状況によっては、それより前にチケット購入の列が制限されることがあります。12月28日から1月1日までは休館です。",
           "getting": "最寄り駅は、Osaka Metroの谷町4丁目駅・天満橋駅・森ノ宮駅、JRの大阪城公園駅・森ノ宮駅などです。大阪シティバス62系統は大阪城大手前に停車します。",
           "faq": [

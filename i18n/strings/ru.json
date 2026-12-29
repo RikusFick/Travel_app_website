@@ -1,4 +1,6 @@
 {
+  "{n} stops": "Остановок: {n}",
+  "1 stop": "Остановок: 1",
  "_note": "Interface text for this language, keyed by the exact English text. {name} parts are filled in. Missing keys fall back to English. Built from the English template by tools/i18n/build.py.",
  "Skip to content": "Перейти к содержимому",
  "Audio guides": "Аудиогиды",

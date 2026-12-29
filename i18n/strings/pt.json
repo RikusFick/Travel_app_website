@@ -1,4 +1,6 @@
 {
+  "{n} stops": "{n} paragens",
+  "1 stop": "1 paragem",
  "_note": "Interface text for this language, keyed by the exact English text. {name} parts are filled in. Missing keys fall back to English. Built from the English template by tools/i18n/build.py.",
  "Skip to content": "Saltar para o conteúdo",
  "Audio guides": "Audioguias",
