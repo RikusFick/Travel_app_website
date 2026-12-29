@@ -64,6 +64,10 @@ data/visitor-info.json holds sourced visitor information and traveller questions
 
 Country names on the hub should already have a translation in `i18n/strings/<lang>.json`. Interface phrases such as “Travel tips” and “Read before you go” are already in those files.
 
+## Guide page layout
+
+Guide pages show only the number of stops, and listing cards do the same. Do not show guide durations in minutes. Keep the hero picture free of language chips; the header language switch controls the page, audio and read-along. Owners see one line, "You own this guide. My guides". tools/i18n/declutter.py applies this layout during every build, including to new countries. Keep tools/i18n/read_along.py SCRIPT_VERSION aligned with the version in tools/i18n/declutter.py when updating that script.
+
 ## Picker
 
 The flag in the header opens a short list of languages. The choice is saved in `localStorage` (`earwise_lang`) and as the guide player's preferred audio language. On a later visit, English pages send a visitor to their saved language. Add `?lang=en` to a URL to skip that redirect. On a translated guide page, the audio starts in that language when it has audio.

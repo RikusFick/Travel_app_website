@@ -5,6 +5,18 @@
   var T = function (s, v) { return window.earwiseT ? window.earwiseT(s, v) : s; };
   var loadedFor = "";
 
+  function pageLanguage() {
+    var page = (document.documentElement.getAttribute("lang") || "en").split("-")[0].toLowerCase();
+    var info = pageGuide();
+    var langs = info && info.languages;
+    if (!langs) return page || "en";
+    if (Array.isArray(langs[page]) && langs[page].length) return page;
+    if (Array.isArray(langs.en) && langs.en.length) return "en";
+    var available = Object.keys(langs).filter(function (code) { return Array.isArray(langs[code]) && langs[code].length; });
+    return available[0] || "en";
+  }
+  window.earwiseGuideLanguage = pageLanguage;
+
   function esc(text) {
     return String(text || "").replace(/[&<>"']/g, function (ch) {
       return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[ch];
@@ -116,7 +128,7 @@
     var info = pageGuide();
     var id = guideId || (info && info.id);
     if (!id) return null;
-    var code = lang || (document.getElementById("audio-lang-select") || {}).value || "en";
+    var code = pageLanguage();
     var key = id + ":" + code;
     if (!force && loadedFor === key) return null;
     var free = isFreeGuide();
@@ -149,18 +161,7 @@
   function start() {
     var info = pageGuide();
     if (!info) return;
-    var select = document.getElementById("audio-lang-select");
-    if (select && !select.dataset.scriptWired) {
-      select.dataset.scriptWired = "1";
-      select.addEventListener("change", function () {
-        loadScript(info.id, select.value, true);
-      });
-    }
-    window.addEventListener("earwise-audio-lang", function (event) {
-      var lang = event && event.detail && event.detail.lang;
-      loadScript(info.id, lang || (select && select.value) || "en", true);
-    });
-    var run = function () { loadScript(info.id, (select && select.value) || "en", false); };
+    var run = function () { loadScript(info.id, pageLanguage(), false); };
     if (window.earwiseAuth && window.earwiseAuth.ready) {
       window.earwiseAuth.ready().then(run);
     } else if (window.earwiseAuth) {

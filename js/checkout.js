@@ -179,7 +179,7 @@
     if (info && typeof window.earwiseUnlockGuideAudio === "function") {
       window.earwiseUnlockGuideAudio(info);
     }
-    const lang = (document.getElementById("audio-lang-select") || {}).value || "en";
+    const lang = typeof window.earwiseGuideLanguage === "function" ? window.earwiseGuideLanguage() : ((document.documentElement.getAttribute("lang") || "en").split("-")[0].toLowerCase());
     if (typeof window.earwiseLoadPurchasedScript === "function") {
       window.earwiseLoadPurchasedScript(guideId, lang);
     }

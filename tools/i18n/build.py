@@ -529,6 +529,8 @@ def build_page(rel: str, code: str, en_text: str, strings: Strings, gdata: dict,
     global CURRENT_GID
     if rel in ENGLISH_ONLY:
         return  # English only, no translated copy
+    if DECLUTTER is not None:
+        en_text = DECLUTTER.apply_text(en_text)
     if is_tips_article(rel):
         dest = ROOT / LANGS[code]["path"] / rel
         dest.parent.mkdir(parents=True, exist_ok=True)
@@ -781,6 +783,11 @@ def main():
     _tips.sync(ROOT, languages=False)
 
     # Free stop 1 read-along on every paid guide, current and future countries.
+    global DECLUTTER
+    _dc_spec = importlib.util.spec_from_file_location("earwise_declutter", Path(__file__).with_name("declutter.py"))
+    DECLUTTER = importlib.util.module_from_spec(_dc_spec)
+    _dc_spec.loader.exec_module(DECLUTTER)
+
     global READ_ALONG
     _ra_spec = importlib.util.spec_from_file_location("earwise_read_along", Path(__file__).with_name("read_along.py"))
     _ra = importlib.util.module_from_spec(_ra_spec)
@@ -813,7 +820,7 @@ def main():
     for rel in pages:
         p = ROOT / rel
         text = p.read_text(encoding="utf-8")
-        new = inject_english(rel, text, t_en)
+        new = inject_english(rel, DECLUTTER.apply_text(text), t_en)
         gid = rel.split("/")[0] if rel.endswith("/index.html") and rel.count("/") == 1 else ""
         if gid in READ_ALONG.audio:
             new = READ_ALONG.apply_text(new, gid, "en")
@@ -822,6 +829,12 @@ def main():
         if new != text:
             p.write_text(new, encoding="utf-8")
     READ_ALONG.finish()
+    for rel in pages:
+        p = ROOT / rel
+        text = p.read_text(encoding="utf-8")
+        new = DECLUTTER.apply_text(text)
+        if new != text:
+            p.write_text(new, encoding="utf-8")
     codes = [c for c in ORDER if c != "en" and (not args.only or c in args.only.split(","))]
     totals = {}
     for code in codes:
@@ -854,6 +867,7 @@ def main():
 
 
 READ_ALONG = None
+DECLUTTER = None
 VISITOR = None
 LANGS = {}
 ORDER = []

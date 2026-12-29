@@ -34,7 +34,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 DATA = "data/first-stop-read-along.json"
-SCRIPT_VERSION = "20261229a"
+SCRIPT_VERSION = "20261229declutter"
 
 _spec = importlib.util.spec_from_file_location("earwise_read_along_import", HERE / "import_scripts.py")
 IMP = importlib.util.module_from_spec(_spec)

@@ -43,6 +43,16 @@
     // Free guides remain free, as in the app.
     if (!/\d/.test(original)) return;
     var isOwned = signedIn() && purchases && purchases.owns(id);
+    if (price.closest && price.closest(".hero-copy")) {
+      if (originals.has(price)) {
+        price.textContent = originals.get(price);
+        originals.delete(price);
+        price.removeAttribute("data-original-price");
+      }
+      price.classList.remove("is-owned-price");
+      price.hidden = !!isOwned;
+      return;
+    }
     if (isOwned) {
       if (!originals.has(price)) {
         originals.set(price, price.textContent);
@@ -132,6 +142,108 @@
     refresh();
   }
 
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else start();
+})();
+
+/* One ownership message on each guide page. Kept separate from checkout so
+   payment handling and its confirmation messages remain unchanged. */
+(function () {
+  var block = null;
+  var T = function (s) { return window.earwiseT ? window.earwiseT(s) : s; };
+
+  function hide(el, yes) {
+    if (!el) return;
+    if (el.classList.contains("guide-declutter-hidden") !== yes) {
+      el.classList.toggle("guide-declutter-hidden", yes);
+    }
+  }
+
+  function render() {
+    if (!block) return;
+    var hero = document.querySelector(".hero-copy .price");
+    var btn = block.querySelector(".btn.is-owned");
+    var p = window.earwisePurchases;
+    var id = "";
+    var data = document.getElementById("earwise-audio");
+    try { id = data ? JSON.parse(data.textContent).id || "" : ""; } catch (e) {}
+    var auth = window.earwiseAuth;
+    var user = !!(auth && auth.currentUser && auth.currentUser());
+    if (!user && !(auth && auth.isReady && auth.isReady())) {
+      var hint = window.earwiseSession && window.earwiseSession.readHint && window.earwiseSession.readHint();
+      user = !!(hint && hint.uid);
+    }
+    var entitled = !!(user && id && p && p.owns(id) && !block.classList.contains("buy-free"));
+    var owned = !!btn || entitled;
+
+    hide(hero, owned);
+    Array.prototype.forEach.call(block.querySelectorAll(".btn"), function (b) { hide(b, owned); });
+
+    var note = block.querySelector("#buy-note");
+    var charge = block.querySelector("#charge-note");
+    hide(charge, owned);
+    // Preserve payment progress and errors; remove only the redundant owned note.
+    hide(note, owned && !!note && (note.textContent === T("Play every stop here.") ||
+      note.textContent === T("Unlocks in this browser after payment.")));
+    var already = block.querySelector("#already-bought");
+    hide(already, owned);
+
+    var status = block.querySelector("#buy-status");
+    var duplicate = status && status.textContent.trim().indexOf(T("You own this guide.")) === 0;
+    hide(status, !!owned && !!duplicate);
+
+    var line = block.querySelector(".guide-owned-line");
+    if (owned) {
+      if (!line) {
+        line = document.createElement("p");
+        line.className = "guide-owned-line";
+        line.setAttribute("role", "status");
+        line.appendChild(document.createTextNode(T("You own this guide.") + " "));
+        var a = document.createElement("a");
+        var account = (window.earwiseSession && window.earwiseSession.accountHref && window.earwiseSession.accountHref()) || "../account.html";
+        a.href = String(account).replace(/account\.html(?:[?#].*)?$/, "my-guides.html");
+        a.textContent = T("My guides");
+        line.appendChild(a);
+        block.insertBefore(line, block.firstChild);
+      }
+      var toolbar = document.querySelector(".audio-toolbar");
+      if (toolbar) toolbar.hidden = true;
+    } else {
+      if (line) line.remove();
+      var sample = document.querySelector(".audio-toolbar");
+      if (sample && sample.hidden) sample.hidden = false;
+    }
+    var meta = hero && hero.closest(".meta");
+    hide(meta, owned);
+  }
+
+  function start() {
+    if (!document.querySelector(".hero-copy")) return;
+    block = document.querySelector(".buy-block:not(.buy-free)");
+    if (!block) return;
+    var style = document.createElement("style");
+    style.id = "guide-declutter-style";
+    style.textContent =
+      ".guide-declutter-hidden{display:none!important}" +
+      ".buy-block:has(> .btn.is-owned) > .btn.is-owned{display:none!important}" +
+      ".guide-owned-line{margin:0;font-weight:700;line-height:1.5;color:var(--text)}" +
+      ".guide-owned-line a{white-space:nowrap}";
+    document.head.appendChild(style);
+    render();
+    if (window.MutationObserver) {
+      var observer = new MutationObserver(render);
+      observer.observe(block, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ["class", "hidden", "aria-disabled"] });
+    }
+    window.addEventListener("earwise-purchases-changed", render);
+    var attached = false;
+    function attach() {
+      if (attached || !window.earwiseAuth || !window.earwiseAuth.onUser) return;
+      attached = true;
+      window.earwiseAuth.onUser(function () { Promise.resolve().then(render); });
+    }
+    attach();
+    if (!attached) window.addEventListener("earwise-auth-ready", attach, { once: true });
+  }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
 })();

@@ -11,17 +11,13 @@
 
   document.documentElement.classList.add('has-audio-js');
 
-  var select = document.getElementById('audio-lang-select');
+  /* Audio and read-along follow the page language chosen in the top bar. */
+  var pageLang = (document.documentElement.getAttribute('lang') || 'en').split('-')[0].toLowerCase();
   var wraps = Array.prototype.slice.call(document.querySelectorAll('.stop-audio'));
-  if (!select || !wraps.length) return;
 
-  var LANG_NAMES = {en:T("English"),es:T("Spanish"),fr:T("French"),de:T("German"),it:T("Italian"),pt:T("Portuguese"),ru:T("Russian"),ja:T("Japanese"),hi:T("Hindi"),zh:T("Chinese")};
+  document.querySelectorAll('.hero-copy .langs, .audio-lang').forEach(function (el) { el.remove(); });
+
   var LANG_ORDER = ['en','es','fr','de','it','pt','ru','ja','hi','zh'];
-
-  function preferredLang() {
-    var prefs = window.earwisePrefs && window.earwisePrefs.read && window.earwisePrefs.read();
-    return (prefs && prefs.language) || '';
-  }
 
   function preferredRate() {
     var prefs = window.earwisePrefs && window.earwisePrefs.read && window.earwisePrefs.read();
@@ -45,21 +41,10 @@
     return codes;
   }
 
-  function syncSelect(current) {
+  function pageAudioLang() {
     var codes = langsWithAudio();
-    var keep = codes.indexOf(current) !== -1 ? current : (codes.indexOf('en') !== -1 ? 'en' : codes[0]);
-    select.innerHTML = '';
-    codes.forEach(function (code) {
-      var opt = document.createElement('option');
-      opt.value = code;
-      opt.textContent = LANG_NAMES[code] || code;
-      if (code === keep) opt.selected = true;
-      select.appendChild(opt);
-    });
-    var wrap = select.closest('.audio-lang');
-    if (wrap) wrap.hidden = codes.length === 0;
-    select.disabled = codes.length === 0;
-    return keep || 'en';
+    if (codes.indexOf(pageLang) !== -1) return pageLang;
+    return codes.indexOf('en') !== -1 ? 'en' : (codes[0] || 'en');
   }
 
   // A re-recorded stop keeps its old file and plays a new key, e.g. "-v2": data.suffix = {"3": "-v2"}.
@@ -172,15 +157,7 @@
     });
   });
 
-  /* A translated page starts in its own language when that audio exists. */
-  var pageLang = (document.documentElement.getAttribute('lang') || 'en').split('-')[0];
-  var pageHasAudio = pageLang !== 'en' && Array.isArray(data.languages[pageLang]) && data.languages[pageLang].length > 0;
-  var initial = syncSelect(pageHasAudio ? pageLang : (preferredLang() || select.value));
-  select.addEventListener('change', function () {
-    applyLang(select.value);
-    window.dispatchEvent(new CustomEvent('earwise-audio-lang', { detail: { lang: select.value } }));
-  });
-
+  var initial = pageAudioLang();
   applyLang(initial);
 
   function allStopNumbers(count) {
@@ -264,18 +241,17 @@
         if (elapsed) elapsed.textContent = fmt(audio.currentTime);
       });
     });
-    if (select) applyLang(select.value || initial);
+    applyLang(pageAudioLang());
   };
 
   window.earwiseUnlockGuideAudio = function (info) {
     if (!info || !info.id || !info.base) return;
-    var toolbar = document.querySelector(".audio-toolbar-note");
-    if (toolbar) toolbar.textContent = T("Full guide: every stop is unlocked in this browser. You can also play it in the Earwise app.");
+    var toolbar = document.querySelector(".audio-toolbar");
+    if (toolbar) toolbar.remove();
     document.querySelectorAll(".audio-sample-label").forEach(function (el) { el.remove(); });
     var langs = expandLanguages(info.languages || data.languages, info.stops);
     adoptCatalog({ id: info.id, base: info.base, mode: "full", languages: langs, suffix: info.suffix || data.suffix });
-    var langSelect = document.getElementById("audio-lang-select");
-    var lang = (langSelect && langSelect.value) || "en";
+    var lang = pageAudioLang();
     document.querySelectorAll(".stop-locked").forEach(function (lock) {
       var item = lock.closest("li");
       if (!item) return;

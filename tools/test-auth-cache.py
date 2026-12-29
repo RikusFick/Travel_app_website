@@ -262,11 +262,11 @@ def test_guide_page_cached_ownership(page):
     page.wait_for_selector("#site-nav .acct-btn, .buy-block .is-owned, .buy-block .btn", timeout=2000)
     # Wait briefly for checkout.js (defer) to apply cache, but not for auth delay
     page.wait_for_function(
-        "() => document.querySelector('.buy-block .is-owned, .buy-block .btn') && document.querySelector('.buy-block .btn') && document.querySelector('.buy-block .btn').textContent.indexOf('You own this guide') >= 0",
+        "() => document.querySelector('.buy-block .guide-owned-line') && document.querySelector('.buy-block .guide-owned-line').textContent.indexOf('You own this guide') >= 0",
         timeout=1500,
     )
     ready = auth_ready(page)
-    btn = visible_text(page, ".buy-block .btn")
+    btn = visible_text(page, ".buy-block .guide-owned-line")
     ok = header_is_account(page) and not header_is_login(page) and not ready and "You own this guide" in btn
     record(
         "guide page uses cached ownership for header + Buy state before auth ready",

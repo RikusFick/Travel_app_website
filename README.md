@@ -45,7 +45,7 @@ The Paystack **live** public key and the purchase Worker URL are in `js/paystack
 
 ## On-page audio
 
-Guide pages that have recordings on R2 include an on-page player. Free guides play every available stop in full. Paid guides play only stop 1 as a free sample (`Free sample: stop 1`) until the signed-in account owns the guide; then `js/checkout.js` unlocks every recorded stop. Clips are streamed from `https://pub-462529bd23f5417884a111776a18ebeb.r2.dev/audio/<lang>/<guide>-<stop>.mp3` (no leading zero on the stop; `zh-Hans` is stored as `zh`). A language picker defaults to English, then lists whatever languages exist for that guide. Players use `preload="none"` and do not autoplay. Availability is baked into each page and into `data/audio.json`. Published UAE, Jordan and South Africa guides have all ten languages (no Korean).
+Guide pages that have recordings on R2 include an on-page player. Free guides play every available stop in full. Paid guides play only stop 1 as a free sample (`Free sample: stop 1`) until the signed-in account owns the guide; then `js/checkout.js` unlocks every recorded stop. Clips are streamed from `https://pub-462529bd23f5417884a111776a18ebeb.r2.dev/audio/<lang>/<guide>-<stop>.mp3` (no leading zero on the stop; `zh-Hans` is stored as `zh`). Audio and read-along follow the page language selected in the header. Players use `preload="none"` and do not autoplay. Availability is baked into each page and into `data/audio.json`. Published UAE, Jordan and South Africa guides have all ten languages (no Korean).
 
 ## Read along
 
