@@ -443,5 +443,9 @@
  "{title} is unlocked.": "{title} открыт.",
  "Start listening": "Начать слушать",
  "You already have this guide, so there's nothing to pay.": "Этот гид у вас уже есть, платить ничего не нужно.",
- "You already have this pass, so there's nothing to pay.": "Этот пропуск у вас уже есть, платить ничего не нужно."
+ "You already have this pass, so there's nothing to pay.": "Этот пропуск у вас уже есть, платить ничего не нужно.",
+  "{n} destination": "{n} направление",
+  "{n} destinations": "{n} направления",
+  "{n} destinations (few)": "{n} направления",
+  "{n} destinations (many)": "{n} направлений"
 }

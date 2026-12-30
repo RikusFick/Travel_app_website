@@ -437,5 +437,7 @@
  "{title} is unlocked.": "{title} अनलॉक हो गया है।",
  "Start listening": "सुनना शुरू करें",
  "You already have this guide, so there's nothing to pay.": "यह गाइड आपके पास पहले से है, इसलिए कुछ भी भुगतान नहीं करना है।",
- "You already have this pass, so there's nothing to pay.": "यह पास आपके पास पहले से है, इसलिए कुछ भी भुगतान नहीं करना है।"
+ "You already have this pass, so there's nothing to pay.": "यह पास आपके पास पहले से है, इसलिए कुछ भी भुगतान नहीं करना है।",
+  "{n} destination": "{n} गंतव्य",
+  "{n} destinations": "{n} गंतव्य"
 }

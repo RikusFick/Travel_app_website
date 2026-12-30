@@ -437,5 +437,7 @@
  "{title} is unlocked.": "{title} está desbloqueado.",
  "Start listening": "Começar a ouvir",
  "You already have this guide, so there's nothing to pay.": "Já tem este guia, por isso não há nada a pagar.",
- "You already have this pass, so there's nothing to pay.": "Já tem este passe, por isso não há nada a pagar."
+ "You already have this pass, so there's nothing to pay.": "Já tem este passe, por isso não há nada a pagar.",
+  "{n} destination": "{n} destino",
+  "{n} destinations": "{n} destinos"
 }
