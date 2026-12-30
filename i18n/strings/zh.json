@@ -437,5 +437,7 @@
  "{title} is unlocked.": "{title}已解锁。",
  "Start listening": "开始收听",
  "You already have this guide, so there's nothing to pay.": "您已经拥有此导览，无需付款。",
- "You already have this pass, so there's nothing to pay.": "您已经拥有此通票，无需付款。"
+ "You already have this pass, so there's nothing to pay.": "您已经拥有此通票，无需付款。",
+  "{n} destination": "{n} 个目的地",
+  "{n} destinations": "{n} 个目的地"
 }

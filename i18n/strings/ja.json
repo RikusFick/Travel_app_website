@@ -437,5 +437,7 @@
  "{title} is unlocked.": "{title}のロックが解除されました。",
  "Start listening": "再生を始める",
  "You already have this guide, so there's nothing to pay.": "このガイドはすでにご購入済みのため、お支払いは不要です。",
- "You already have this pass, so there's nothing to pay.": "このパスはすでにご購入済みのため、お支払いは不要です。"
+ "You already have this pass, so there's nothing to pay.": "このパスはすでにご購入済みのため、お支払いは不要です。",
+  "{n} destination": "{n}か国",
+  "{n} destinations": "{n}か国"
 }
