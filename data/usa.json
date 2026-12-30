@@ -1,0 +1,1586 @@
+[
+  {
+    "id": "acadia-national-park",
+    "title": "Acadia National Park, Maine",
+    "place": "Maine",
+    "region": "usa-new-england",
+    "stops": 6,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "boston-public-library-copley-square",
+    "title": "Boston Public Library, McKim Building, Copley Square, Boston",
+    "place": "Boston",
+    "region": "usa-new-england",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "freedom-trail-boston",
+    "title": "The Freedom Trail, Boston, Massachusetts",
+    "place": "Boston",
+    "region": "usa-new-england",
+    "stops": 8,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "harvard-yard-cambridge",
+    "title": "Harvard Yard, Cambridge, Massachusetts",
+    "place": "Cambridge",
+    "region": "usa-new-england",
+    "stops": 6,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "the-breakers-newport",
+    "title": "The Breakers, Newport, Rhode Island",
+    "place": "Newport",
+    "region": "usa-new-england",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "uss-constitution-boston",
+    "title": "USS Constitution, Charlestown Navy Yard, Boston",
+    "place": "Boston",
+    "region": "usa-new-england",
+    "stops": 4,
+    "minutes": 6,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "american-museum-of-natural-history",
+    "title": "American Museum of Natural History, New York",
+    "place": "New York",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "brooklyn-bridge",
+    "title": "Brooklyn Bridge, New York",
+    "place": "New York",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "central-park",
+    "title": "Central Park, Manhattan, New York",
+    "place": "New York",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "chrysler-building",
+    "title": "Chrysler Building, New York",
+    "place": "New York",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 5,
+    "minutes": 6,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "empire-state-building",
+    "title": "Empire State Building, New York",
+    "place": "New York",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 5,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "grand-central-terminal",
+    "title": "Grand Central Terminal, New York",
+    "place": "New York",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 5,
+    "minutes": 6,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "guggenheim-museum-new-york",
+    "title": "Solomon R. Guggenheim Museum, New York",
+    "place": "New York",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "metropolitan-museum-of-art",
+    "title": "The Metropolitan Museum of Art, Fifth Avenue, New York",
+    "place": "New York",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "new-york-public-library-main-branch",
+    "title": "New York Public Library, Stephen A. Schwarzman Building, New York",
+    "place": "New York",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "niagara-falls-state-park",
+    "title": "Niagara Falls State Park, Niagara Falls, New York",
+    "place": "Niagara Falls",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 5,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "rockefeller-center",
+    "title": "Rockefeller Center, New York",
+    "place": "New York",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "statue-of-liberty-ellis-island",
+    "title": "Statue of Liberty and Ellis Island, New York Harbor",
+    "place": "New York Harbor",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "west-point-military-academy",
+    "title": "United States Military Academy, West Point, New York",
+    "place": "West Point",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 7,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "fdr-home-hyde-park",
+    "title": "Home of Franklin D. Roosevelt National Historic Site, Hyde Park, New York",
+    "place": "Hyde Park",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 5,
+    "minutes": 6,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "fallingwater",
+    "title": "Fallingwater, Mill Run, Pennsylvania",
+    "place": "Mill Run",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 5,
+    "minutes": 6,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "gettysburg-national-military-park",
+    "title": "Gettysburg National Military Park, Gettysburg, Pennsylvania",
+    "place": "Gettysburg",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "independence-hall-liberty-bell",
+    "title": "Independence Hall and the Liberty Bell, Philadelphia",
+    "place": "Philadelphia",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "philadelphia-museum-of-art",
+    "title": "Philadelphia Museum of Art, Philadelphia",
+    "place": "Philadelphia",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 5,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "valley-forge",
+    "title": "Valley Forge National Historical Park, Pennsylvania",
+    "place": "Valley Forge",
+    "region": "usa-new-york-mid-atlantic",
+    "stops": 7,
+    "minutes": 9,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  },
+  {
+    "id": "arlington-national-cemetery",
+    "title": "Arlington National Cemetery, Arlington, Virginia",
+    "place": "Arlington",
+    "region": "usa-washington-dc",
+    "stops": 6,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "colonial-williamsburg",
+    "title": "Colonial Williamsburg, Williamsburg, Virginia",
+    "place": "Williamsburg",
+    "region": "usa-washington-dc",
+    "stops": 6,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "fort-mchenry-baltimore",
+    "title": "Fort McHenry National Monument and Historic Shrine, Baltimore",
+    "place": "Baltimore",
+    "region": "usa-washington-dc",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "library-of-congress-jefferson-building",
+    "title": "Library of Congress, Thomas Jefferson Building, Washington, DC",
+    "place": "Washington, DC",
+    "region": "usa-washington-dc",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "lincoln-memorial-reflecting-pool",
+    "title": "Lincoln Memorial and the Reflecting Pool, Washington, DC",
+    "place": "Washington, DC",
+    "region": "usa-washington-dc",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "monticello",
+    "title": "Monticello, Charlottesville, Virginia",
+    "place": "Charlottesville",
+    "region": "usa-washington-dc",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "mount-vernon",
+    "title": "George Washington's Mount Vernon, Fairfax County, Virginia",
+    "place": "Mount Vernon",
+    "region": "usa-washington-dc",
+    "stops": 8,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "national-air-and-space-museum",
+    "title": "National Air and Space Museum, National Mall, Washington, DC",
+    "place": "Washington, DC",
+    "region": "usa-washington-dc",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "national-archives",
+    "title": "National Archives Building, Pennsylvania Avenue, Washington, DC",
+    "place": "Washington, DC",
+    "region": "usa-washington-dc",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "national-gallery-of-art",
+    "title": "National Gallery of Art, West Building, National Mall, Washington, DC",
+    "place": "Washington, DC",
+    "region": "usa-washington-dc",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "smithsonian-national-museum-of-natural-history",
+    "title": "National Museum of Natural History, Washington, DC",
+    "place": "Washington, DC",
+    "region": "usa-washington-dc",
+    "stops": 6,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "us-capitol",
+    "title": "United States Capitol, Washington, DC",
+    "place": "Washington, DC",
+    "region": "usa-washington-dc",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "washington-monument",
+    "title": "Washington Monument, Washington, DC",
+    "place": "Washington, DC",
+    "region": "usa-washington-dc",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "white-house",
+    "title": "The White House, Washington, DC",
+    "place": "Washington, DC",
+    "region": "usa-washington-dc",
+    "stops": 5,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "biltmore-estate",
+    "title": "Biltmore Estate, Asheville, North Carolina",
+    "place": "Asheville",
+    "region": "usa-south",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "castillo-de-san-marcos-st-augustine",
+    "title": "Castillo de San Marcos and the Old Town, Saint Augustine, Florida",
+    "place": "Saint Augustine",
+    "region": "usa-south",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "charleston-fort-sumter",
+    "title": "Charleston and Fort Sumter, Charleston, South Carolina",
+    "place": "Charleston",
+    "region": "usa-south",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "everglades-national-park",
+    "title": "Everglades National Park, Florida",
+    "place": "Florida",
+    "region": "usa-south",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "great-smoky-mountains-national-park",
+    "title": "Great Smoky Mountains National Park, Tennessee and North Carolina",
+    "place": "Tennessee and North Carolina",
+    "region": "usa-south",
+    "stops": 5,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "kennedy-space-center",
+    "title": "John F. Kennedy Space Center, Merritt Island, Florida",
+    "place": "Merritt Island",
+    "region": "usa-south",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "key-west-hemingway-home-old-town",
+    "title": "Old Town Key West and the Hemingway Home, Key West, Florida",
+    "place": "Key West",
+    "region": "usa-south",
+    "stops": 5,
+    "minutes": 6,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "mammoth-cave",
+    "title": "Mammoth Cave National Park, Kentucky",
+    "place": "Kentucky",
+    "region": "usa-south",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "martin-luther-king-jr-national-historical-park",
+    "title": "Martin Luther King, Jr. National Historical Park, Atlanta, Georgia",
+    "place": "Atlanta",
+    "region": "usa-south",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "national-wwii-museum-new-orleans",
+    "title": "The National World War Two Museum, New Orleans, Louisiana",
+    "place": "New Orleans",
+    "region": "usa-south",
+    "stops": 4,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "new-orleans-french-quarter",
+    "title": "The French Quarter, New Orleans",
+    "place": "New Orleans",
+    "region": "usa-south",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "ringling-ca-dzan-sarasota",
+    "title": "Ca' d'Zan and The Ringling, Sarasota, Florida",
+    "place": "Sarasota",
+    "region": "usa-south",
+    "stops": 5,
+    "minutes": 6,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "ryman-auditorium-nashville",
+    "title": "Ryman Auditorium, Nashville, Tennessee",
+    "place": "Nashville",
+    "region": "usa-south",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "savannah-historic-district",
+    "title": "Savannah Historic District, Savannah, Georgia",
+    "place": "Savannah",
+    "region": "usa-south",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "vizcaya-miami",
+    "title": "Vizcaya Museum and Gardens, Miami",
+    "place": "Miami",
+    "region": "usa-south",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "wright-brothers-national-memorial",
+    "title": "Wright Brothers National Memorial, Kill Devil Hills",
+    "place": "Kill Devil Hills",
+    "region": "usa-south",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "the-alamo",
+    "title": "The Alamo, San Antonio, Texas",
+    "place": "San Antonio",
+    "region": "usa-south",
+    "stops": 6,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "johnson-space-center-houston",
+    "title": "Lyndon B. Johnson Space Center, Houston, Texas",
+    "place": "Houston",
+    "region": "usa-south",
+    "stops": 6,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "art-institute-of-chicago",
+    "title": "The Art Institute of Chicago, Chicago, Illinois",
+    "place": "Chicago",
+    "region": "usa-midwest-great-lakes",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "cahokia-mounds",
+    "title": "Cahokia Mounds State Historic Site, Collinsville, Illinois",
+    "place": "Collinsville",
+    "region": "usa-midwest-great-lakes",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "chicago-loop-architecture-walk",
+    "title": "The Chicago Loop Architecture Walk, Chicago, Illinois",
+    "place": "Chicago",
+    "region": "usa-midwest-great-lakes",
+    "stops": 8,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "field-museum",
+    "title": "The Field Museum, Chicago",
+    "place": "Chicago",
+    "region": "usa-midwest-great-lakes",
+    "stops": 6,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "frank-lloyd-wright-home-studio-oak-park",
+    "title": "Frank Lloyd Wright Home and Studio, Oak Park, Illinois",
+    "place": "Oak Park",
+    "region": "usa-midwest-great-lakes",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "gateway-arch",
+    "title": "Gateway Arch National Park, Saint Louis, Missouri",
+    "place": "Saint Louis",
+    "region": "usa-midwest-great-lakes",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "henry-ford-museum-greenfield-village",
+    "title": "The Henry Ford: Henry Ford Museum and Greenfield Village, Dearborn",
+    "place": "Dearborn",
+    "region": "usa-midwest-great-lakes",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "lincoln-home-springfield",
+    "title": "Lincoln Home National Historic Site, Springfield",
+    "place": "Springfield",
+    "region": "usa-midwest-great-lakes",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "mackinac-island",
+    "title": "Mackinac Island, Michigan",
+    "place": "Mackinac Island",
+    "region": "usa-midwest-great-lakes",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "millennium-park-cloud-gate",
+    "title": "Millennium Park and Cloud Gate, Chicago, Illinois",
+    "place": "Chicago",
+    "region": "usa-midwest-great-lakes",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "stone-arch-bridge-mill-city-minneapolis",
+    "title": "Stone Arch Bridge and Mill City, Minneapolis, Minnesota",
+    "place": "Minneapolis",
+    "region": "usa-midwest-great-lakes",
+    "stops": 5,
+    "minutes": 5,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "mount-rushmore",
+    "title": "Mount Rushmore National Memorial, South Dakota",
+    "place": "South Dakota",
+    "region": "usa-midwest-great-lakes",
+    "stops": 6,
+    "minutes": 11,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "arches-national-park",
+    "title": "Arches National Park, Moab, Utah",
+    "place": "Moab",
+    "region": "usa-southwest-rockies",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "carlsbad-caverns",
+    "title": "Carlsbad Caverns National Park, New Mexico",
+    "place": "New Mexico",
+    "region": "usa-southwest-rockies",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "golden-spike-national-historical-park",
+    "title": "Golden Spike National Historical Park, Promontory Summit",
+    "place": "Promontory Summit",
+    "region": "usa-southwest-rockies",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "grand-canyon-south-rim",
+    "title": "Grand Canyon, South Rim (Grand Canyon National Park, Arizona)",
+    "place": "Grand Canyon",
+    "region": "usa-southwest-rockies",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "hoover-dam",
+    "title": "Hoover Dam, Black Canyon, Nevada and Arizona",
+    "place": "Nevada and Arizona",
+    "region": "usa-southwest-rockies",
+    "stops": 7,
+    "minutes": 10,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "las-vegas-strip-history-walk",
+    "title": "The Las Vegas Strip and its history, Las Vegas, Nevada",
+    "place": "Las Vegas",
+    "region": "usa-southwest-rockies",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "mesa-verde-cliff-palace",
+    "title": "Mesa Verde and Cliff Palace, Mesa Verde National Park, Colorado",
+    "place": "Mesa Verde",
+    "region": "usa-southwest-rockies",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "meteor-crater-arizona",
+    "title": "Meteor Crater, near Winslow, Arizona",
+    "place": "Winslow",
+    "region": "usa-southwest-rockies",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "rocky-mountain-national-park",
+    "title": "Rocky Mountain National Park, Estes Park, Colorado",
+    "place": "Estes Park",
+    "region": "usa-southwest-rockies",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "yellowstone-old-faithful-grand-prismatic",
+    "title": "Old Faithful and the Upper Geyser Basin, Yellowstone National Park",
+    "place": "Yellowstone",
+    "region": "usa-southwest-rockies",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "zion-canyon",
+    "title": "Zion Canyon, Zion National Park, Utah",
+    "place": "Zion National Park",
+    "region": "usa-southwest-rockies",
+    "stops": 5,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "alcatraz-island",
+    "title": "Alcatraz Island, San Francisco Bay",
+    "place": "San Francisco",
+    "region": "usa-california",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "balboa-park-san-diego",
+    "title": "Balboa Park, San Diego, California",
+    "place": "San Diego",
+    "region": "usa-california",
+    "stops": 7,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "coit-tower-telegraph-hill",
+    "title": "Coit Tower and Telegraph Hill, San Francisco",
+    "place": "San Francisco",
+    "region": "usa-california",
+    "stops": 5,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "getty-center",
+    "title": "The Getty Center, Los Angeles, California",
+    "place": "Los Angeles",
+    "region": "usa-california",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "golden-gate-bridge",
+    "title": "Golden Gate Bridge, San Francisco",
+    "place": "San Francisco",
+    "region": "usa-california",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "griffith-observatory",
+    "title": "Griffith Observatory, Los Angeles",
+    "place": "Los Angeles",
+    "region": "usa-california",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "hearst-castle",
+    "title": "Hearst Castle, San Simeon",
+    "place": "San Simeon",
+    "region": "usa-california",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "palace-of-fine-arts-san-francisco",
+    "title": "Palace of Fine Arts, San Francisco",
+    "place": "San Francisco",
+    "region": "usa-california",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "sequoia-giant-forest",
+    "title": "Giant Forest, Sequoia National Park, California",
+    "place": "Sequoia National Park",
+    "region": "usa-california",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "yosemite-valley",
+    "title": "Yosemite Valley, Yosemite National Park, California",
+    "place": "Yosemite National Park",
+    "region": "usa-california",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "mount-rainier-national-park",
+    "title": "Mount Rainier National Park, Washington",
+    "place": "Washington",
+    "region": "usa-pacific-northwest-alaska-hawaii",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "mount-st-helens",
+    "title": "Mount Saint Helens National Volcanic Monument, Washington",
+    "place": "Washington",
+    "region": "usa-pacific-northwest-alaska-hawaii",
+    "stops": 5,
+    "minutes": 6,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "seattle-space-needle-pike-place",
+    "title": "Space Needle and Pike Place Market, Seattle",
+    "place": "Seattle",
+    "region": "usa-pacific-northwest-alaska-hawaii",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "denali-national-park",
+    "title": "Denali National Park and Preserve, Interior Alaska",
+    "place": "Alaska",
+    "region": "usa-pacific-northwest-alaska-hawaii",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "klondike-gold-rush-skagway",
+    "title": "Klondike Gold Rush National Historical Park, Skagway, Alaska",
+    "place": "Skagway",
+    "region": "usa-pacific-northwest-alaska-hawaii",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "diamond-head-state-monument",
+    "title": "Diamond Head State Monument, Honolulu",
+    "place": "Honolulu",
+    "region": "usa-pacific-northwest-alaska-hawaii",
+    "stops": 5,
+    "minutes": 7,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "hawaii-volcanoes-national-park",
+    "title": "Hawaiʻi Volcanoes National Park, Island of Hawaiʻi",
+    "place": "Island of Hawaiʻi",
+    "region": "usa-pacific-northwest-alaska-hawaii",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "iolani-palace",
+    "title": "ʻIolani Palace, Honolulu",
+    "place": "Honolulu",
+    "region": "usa-pacific-northwest-alaska-hawaii",
+    "stops": 7,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "pearl-harbor-uss-arizona-memorial",
+    "title": "Pearl Harbor and the USS Arizona Memorial, Honolulu, Hawaiʻi",
+    "place": "Honolulu",
+    "region": "usa-pacific-northwest-alaska-hawaii",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  }
+]

@@ -5802,5 +5802,698 @@ window.EARWISE_ATTRACTIONS = [
   "country": "इंग्लैंड",
   "href": "/hi/chester-walls-rows-walk/",
   "q": "chester walls and rows chester england chester walls and rows चेस्टर की दीवारें और रोज़ इंग्लैंड"
+ },
+ {
+  "title": "अकेडिया राष्ट्रीय उद्यान, मेन",
+  "place": "Maine",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/acadia-national-park/",
+  "q": "acadia national park, maine maine united states acadia national park, maine अकेडिया राष्ट्रीय उद्यान, मेन संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "बोस्टन सार्वजनिक पुस्तकालय, मैककिम भवन, कॉप्ली स्क्वायर, बोस्टन",
+  "place": "Boston",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/boston-public-library-copley-square/",
+  "q": "boston public library, mckim building, copley square, boston boston united states boston public library, mckim building, copley square, boston बोस्टन सार्वजनिक पुस्तकालय, मैककिम भवन, कॉप्ली स्क्वायर, बोस्टन संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "बोस्टन, मैसाचुसेट्स का फ़्रीडम ट्रेल",
+  "place": "Boston",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/freedom-trail-boston/",
+  "q": "the freedom trail, boston, massachusetts boston united states the freedom trail, boston, massachusetts बोस्टन, मैसाचुसेट्स का फ़्रीडम ट्रेल संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "हार्वर्ड यार्ड, कैम्ब्रिज, मैसाचुसेट्स",
+  "place": "Cambridge",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/harvard-yard-cambridge/",
+  "q": "harvard yard, cambridge, massachusetts cambridge united states harvard yard, cambridge, massachusetts हार्वर्ड यार्ड, कैम्ब्रिज, मैसाचुसेट्स संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "द ब्रेकर्स, न्यूपोर्ट, रोड आइलैंड",
+  "place": "Newport",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/the-breakers-newport/",
+  "q": "the breakers, newport, rhode island newport united states the breakers, newport, rhode island द ब्रेकर्स, न्यूपोर्ट, रोड आइलैंड संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "यूएसएस कॉन्स्टिट्यूशन, चार्ल्सटाउन नौसेना यार्ड, बोस्टन",
+  "place": "Boston",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/uss-constitution-boston/",
+  "q": "uss constitution, charlestown navy yard, boston boston united states uss constitution, charlestown navy yard, boston यूएसएस कॉन्स्टिट्यूशन, चार्ल्सटाउन नौसेना यार्ड, बोस्टन संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "अमेरिकी प्राकृतिक इतिहास संग्रहालय, न्यूयॉर्क",
+  "place": "New York",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/american-museum-of-natural-history/",
+  "q": "american museum of natural history, new york new york united states american museum of natural history, new york अमेरिकी प्राकृतिक इतिहास संग्रहालय, न्यूयॉर्क संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "ब्रुकलिन ब्रिज, न्यूयॉर्क",
+  "place": "New York",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/brooklyn-bridge/",
+  "q": "brooklyn bridge, new york new york united states brooklyn bridge, new york ब्रुकलिन ब्रिज, न्यूयॉर्क संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "सेंट्रल पार्क, मैनहैटन, न्यूयॉर्क",
+  "place": "New York",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/central-park/",
+  "q": "central park, manhattan, new york new york united states central park, manhattan, new york सेंट्रल पार्क, मैनहैटन, न्यूयॉर्क संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "क्राइस्लर बिल्डिंग, न्यूयॉर्क",
+  "place": "New York",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/chrysler-building/",
+  "q": "chrysler building, new york new york united states chrysler building, new york क्राइस्लर बिल्डिंग, न्यूयॉर्क संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "न्यूयॉर्क की एम्पायर स्टेट बिल्डिंग",
+  "place": "New York",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/empire-state-building/",
+  "q": "empire state building, new york new york united states empire state building, new york न्यूयॉर्क की एम्पायर स्टेट बिल्डिंग संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "ग्रैंड सेंट्रल टर्मिनल, न्यूयॉर्क",
+  "place": "New York",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/grand-central-terminal/",
+  "q": "grand central terminal, new york new york united states grand central terminal, new york ग्रैंड सेंट्रल टर्मिनल, न्यूयॉर्क संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "सोलोमन गुगेनहाइम संग्रहालय, न्यूयॉर्क",
+  "place": "New York",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/guggenheim-museum-new-york/",
+  "q": "solomon r. guggenheim museum, new york new york united states solomon r. guggenheim museum, new york सोलोमन गुगेनहाइम संग्रहालय, न्यूयॉर्क संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "मेट्रोपॉलिटन म्यूज़ियम ऑफ़ आर्ट, फ़िफ़्थ एवेन्यू, न्यूयॉर्क",
+  "place": "New York",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/metropolitan-museum-of-art/",
+  "q": "the metropolitan museum of art, fifth avenue, new york new york united states the metropolitan museum of art, fifth avenue, new york मेट्रोपॉलिटन म्यूज़ियम ऑफ़ आर्ट, फ़िफ़्थ एवेन्यू, न्यूयॉर्क संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "न्यूयॉर्क सार्वजनिक पुस्तकालय, स्टीफ़न श्वार्ज़मैन बिल्डिंग, न्यूयॉर्क",
+  "place": "New York",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/new-york-public-library-main-branch/",
+  "q": "new york public library, stephen a. schwarzman building, new york new york united states new york public library, stephen a. schwarzman building, new york न्यूयॉर्क सार्वजनिक पुस्तकालय, स्टीफ़न श्वार्ज़मैन बिल्डिंग, न्यूयॉर्क संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "नायग्रा जलप्रपात राज्य उद्यान",
+  "place": "Niagara Falls",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/niagara-falls-state-park/",
+  "q": "niagara falls state park, niagara falls, new york niagara falls united states niagara falls state park, niagara falls, new york नायग्रा जलप्रपात राज्य उद्यान संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "रॉकफ़ेलर सेंटर, न्यूयॉर्क",
+  "place": "New York",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/rockefeller-center/",
+  "q": "rockefeller center, new york new york united states rockefeller center, new york रॉकफ़ेलर सेंटर, न्यूयॉर्क संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "न्यूयॉर्क बंदरगाह: स्टैच्यू ऑफ़ लिबर्टी और एलिस आइलैंड",
+  "place": "New York Harbor",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/statue-of-liberty-ellis-island/",
+  "q": "statue of liberty and ellis island, new york harbor new york harbor united states statue of liberty and ellis island, new york harbor न्यूयॉर्क बंदरगाह: स्टैच्यू ऑफ़ लिबर्टी और एलिस आइलैंड संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "संयुक्त राज्य सैन्य अकादमी, वेस्ट पॉइंट, न्यूयॉर्क",
+  "place": "West Point",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/west-point-military-academy/",
+  "q": "united states military academy, west point, new york west point united states united states military academy, west point, new york संयुक्त राज्य सैन्य अकादमी, वेस्ट पॉइंट, न्यूयॉर्क संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "फ़्रैंकलिन रूज़वेल्ट के घर का राष्ट्रीय ऐतिहासिक स्थल, हाइड पार्क, न्यूयॉर्क राज्य",
+  "place": "Hyde Park",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/fdr-home-hyde-park/",
+  "q": "home of franklin d. roosevelt national historic site, hyde park, new york hyde park united states home of franklin d. roosevelt national historic site, hyde park, new york फ़्रैंकलिन रूज़वेल्ट के घर का राष्ट्रीय ऐतिहासिक स्थल, हाइड पार्क, न्यूयॉर्क राज्य संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "फ़ॉलिंगवॉटर, मिल रन, पेंसिल्वेनिया",
+  "place": "Mill Run",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/fallingwater/",
+  "q": "fallingwater, mill run, pennsylvania mill run united states fallingwater, mill run, pennsylvania फ़ॉलिंगवॉटर, मिल रन, पेंसिल्वेनिया संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "गेटिसबर्ग राष्ट्रीय सैन्य उद्यान, गेटिसबर्ग, पेंसिल्वेनिया",
+  "place": "Gettysburg",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/gettysburg-national-military-park/",
+  "q": "gettysburg national military park, gettysburg, pennsylvania gettysburg united states gettysburg national military park, gettysburg, pennsylvania गेटिसबर्ग राष्ट्रीय सैन्य उद्यान, गेटिसबर्ग, पेंसिल्वेनिया संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "इंडिपेंडेंस हॉल और लिबर्टी बेल, फ़िलाडेल्फ़िया",
+  "place": "Philadelphia",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/independence-hall-liberty-bell/",
+  "q": "independence hall and the liberty bell, philadelphia philadelphia united states independence hall and the liberty bell, philadelphia इंडिपेंडेंस हॉल और लिबर्टी बेल, फ़िलाडेल्फ़िया संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "फ़िलाडेल्फ़िया कला संग्रहालय, फ़िलाडेल्फ़िया",
+  "place": "Philadelphia",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/philadelphia-museum-of-art/",
+  "q": "philadelphia museum of art, philadelphia philadelphia united states philadelphia museum of art, philadelphia फ़िलाडेल्फ़िया कला संग्रहालय, फ़िलाडेल्फ़िया संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "वैली फ़ोर्ज राष्ट्रीय ऐतिहासिक उद्यान, पेंसिल्वेनिया",
+  "place": "Valley Forge",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/valley-forge/",
+  "q": "valley forge national historical park, pennsylvania valley forge united states valley forge national historical park, pennsylvania वैली फ़ोर्ज राष्ट्रीय ऐतिहासिक उद्यान, पेंसिल्वेनिया संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "आर्लिंगटन राष्ट्रीय कब्रिस्तान, आर्लिंगटन, वर्जीनिया",
+  "place": "Arlington",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/arlington-national-cemetery/",
+  "q": "arlington national cemetery, arlington, virginia arlington united states arlington national cemetery, arlington, virginia आर्लिंगटन राष्ट्रीय कब्रिस्तान, आर्लिंगटन, वर्जीनिया संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "औपनिवेशिक विलियम्सबर्ग, विलियम्सबर्ग, वर्जीनिया",
+  "place": "Williamsburg",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/colonial-williamsburg/",
+  "q": "colonial williamsburg, williamsburg, virginia williamsburg united states colonial williamsburg, williamsburg, virginia औपनिवेशिक विलियम्सबर्ग, विलियम्सबर्ग, वर्जीनिया संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "फ़ोर्ट मैकहेनरी राष्ट्रीय स्मारक और ऐतिहासिक तीर्थ, बाल्टिमोर",
+  "place": "Baltimore",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/fort-mchenry-baltimore/",
+  "q": "fort mchenry national monument and historic shrine, baltimore baltimore united states fort mchenry national monument and historic shrine, baltimore फ़ोर्ट मैकहेनरी राष्ट्रीय स्मारक और ऐतिहासिक तीर्थ, बाल्टिमोर संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "लाइब्रेरी ऑफ़ कांग्रेस, थॉमस जेफ़रसन भवन, वॉशिंगटन डीसी",
+  "place": "Washington, DC",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/library-of-congress-jefferson-building/",
+  "q": "library of congress, thomas jefferson building, washington, dc washington, dc united states library of congress, thomas jefferson building, washington, dc लाइब्रेरी ऑफ़ कांग्रेस, थॉमस जेफ़रसन भवन, वॉशिंगटन डीसी संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "लिंकन मेमोरियल और रिफ़्लेक्टिंग पूल, वॉशिंगटन डीसी",
+  "place": "Washington, DC",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/lincoln-memorial-reflecting-pool/",
+  "q": "lincoln memorial and the reflecting pool, washington, dc washington, dc united states lincoln memorial and the reflecting pool, washington, dc लिंकन मेमोरियल और रिफ़्लेक्टिंग पूल, वॉशिंगटन डीसी संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "मॉन्टिचेलो, शार्लट्सविल, वर्जीनिया",
+  "place": "Charlottesville",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/monticello/",
+  "q": "monticello, charlottesville, virginia charlottesville united states monticello, charlottesville, virginia मॉन्टिचेलो, शार्लट्सविल, वर्जीनिया संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "जॉर्ज वॉशिंगटन का माउंट वर्नन, फ़ेयरफ़ैक्स काउंटी, वर्जीनिया",
+  "place": "Mount Vernon",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/mount-vernon/",
+  "q": "george washington's mount vernon, fairfax county, virginia mount vernon united states george washington's mount vernon, fairfax county, virginia जॉर्ज वॉशिंगटन का माउंट वर्नन, फ़ेयरफ़ैक्स काउंटी, वर्जीनिया संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "राष्ट्रीय वायु और अंतरिक्ष संग्रहालय",
+  "place": "Washington, DC",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/national-air-and-space-museum/",
+  "q": "national air and space museum, national mall, washington, dc washington, dc united states national air and space museum, national mall, washington, dc राष्ट्रीय वायु और अंतरिक्ष संग्रहालय संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "राष्ट्रीय अभिलेखागार भवन, पेंसिल्वेनिया एवेन्यू, वॉशिंगटन डीसी",
+  "place": "Washington, DC",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/national-archives/",
+  "q": "national archives building, pennsylvania avenue, washington, dc washington, dc united states national archives building, pennsylvania avenue, washington, dc राष्ट्रीय अभिलेखागार भवन, पेंसिल्वेनिया एवेन्यू, वॉशिंगटन डीसी संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "राष्ट्रीय कला दीर्घा, पश्चिमी भवन, नेशनल मॉल, वॉशिंगटन डीसी",
+  "place": "Washington, DC",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/national-gallery-of-art/",
+  "q": "national gallery of art, west building, national mall, washington, dc washington, dc united states national gallery of art, west building, national mall, washington, dc राष्ट्रीय कला दीर्घा, पश्चिमी भवन, नेशनल मॉल, वॉशिंगटन डीसी संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "राष्ट्रीय प्राकृतिक इतिहास संग्रहालय, वॉशिंगटन डीसी",
+  "place": "Washington, DC",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/smithsonian-national-museum-of-natural-history/",
+  "q": "national museum of natural history, washington, dc washington, dc united states national museum of natural history, washington, dc राष्ट्रीय प्राकृतिक इतिहास संग्रहालय, वॉशिंगटन डीसी संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "संयुक्त राज्य अमेरिका का कैपिटल, वॉशिंगटन डीसी",
+  "place": "Washington, DC",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/us-capitol/",
+  "q": "united states capitol, washington, dc washington, dc united states united states capitol, washington, dc संयुक्त राज्य अमेरिका का कैपिटल, वॉशिंगटन डीसी संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "वॉशिंगटन स्मारक, वॉशिंगटन डीसी",
+  "place": "Washington, DC",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/washington-monument/",
+  "q": "washington monument, washington, dc washington, dc united states washington monument, washington, dc वॉशिंगटन स्मारक, वॉशिंगटन डीसी संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "व्हाइट हाउस, वॉशिंगटन डीसी",
+  "place": "Washington, DC",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/white-house/",
+  "q": "the white house, washington, dc washington, dc united states the white house, washington, dc व्हाइट हाउस, वॉशिंगटन डीसी संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "बिल्टमोर एस्टेट, ऐशविल, नॉर्थ कैरोलाइना",
+  "place": "Asheville",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/biltmore-estate/",
+  "q": "biltmore estate, asheville, north carolina asheville united states biltmore estate, asheville, north carolina बिल्टमोर एस्टेट, ऐशविल, नॉर्थ कैरोलाइना संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "कास्तीयो दे सान मार्कोस और पुराना शहर, सेंट ऑगस्टीन, फ़्लोरिडा",
+  "place": "Saint Augustine",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/castillo-de-san-marcos-st-augustine/",
+  "q": "castillo de san marcos and the old town, saint augustine, florida saint augustine united states castillo de san marcos and the old town, saint augustine, florida कास्तीयो दे सान मार्कोस और पुराना शहर, सेंट ऑगस्टीन, फ़्लोरिडा संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "चार्ल्सटन और फ़ोर्ट सम्टर, दक्षिण कैरोलिना",
+  "place": "Charleston",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/charleston-fort-sumter/",
+  "q": "charleston and fort sumter, charleston, south carolina charleston united states charleston and fort sumter, charleston, south carolina चार्ल्सटन और फ़ोर्ट सम्टर, दक्षिण कैरोलिना संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "एवरग्लेड्स राष्ट्रीय उद्यान, फ़्लोरिडा",
+  "place": "Florida",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/everglades-national-park/",
+  "q": "everglades national park, florida florida united states everglades national park, florida एवरग्लेड्स राष्ट्रीय उद्यान, फ़्लोरिडा संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "ग्रेट स्मोकी माउंटेन्स राष्ट्रीय उद्यान, टेनेसी और उत्तरी कैरोलिना",
+  "place": "Tennessee and North Carolina",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/great-smoky-mountains-national-park/",
+  "q": "great smoky mountains national park, tennessee and north carolina tennessee and north carolina united states great smoky mountains national park, tennessee and north carolina ग्रेट स्मोकी माउंटेन्स राष्ट्रीय उद्यान, टेनेसी और उत्तरी कैरोलिना संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "जॉन केनेडी अंतरिक्ष केंद्र, मेरिट द्वीप, फ़्लोरिडा",
+  "place": "Merritt Island",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/kennedy-space-center/",
+  "q": "john f. kennedy space center, merritt island, florida merritt island united states john f. kennedy space center, merritt island, florida जॉन केनेडी अंतरिक्ष केंद्र, मेरिट द्वीप, फ़्लोरिडा संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "की वेस्ट का पुराना शहर और हेमिंग्वे का घर, की वेस्ट, फ़्लोरिडा",
+  "place": "Key West",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/key-west-hemingway-home-old-town/",
+  "q": "old town key west and the hemingway home, key west, florida key west united states old town key west and the hemingway home, key west, florida की वेस्ट का पुराना शहर और हेमिंग्वे का घर, की वेस्ट, फ़्लोरिडा संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "मैमथ केव राष्ट्रीय उद्यान, केंटकी",
+  "place": "Kentucky",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/mammoth-cave/",
+  "q": "mammoth cave national park, kentucky kentucky united states mammoth cave national park, kentucky मैमथ केव राष्ट्रीय उद्यान, केंटकी संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "मार्टिन लूथर किंग जूनियर राष्ट्रीय ऐतिहासिक उद्यान, अटलांटा",
+  "place": "Atlanta",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/martin-luther-king-jr-national-historical-park/",
+  "q": "martin luther king, jr. national historical park, atlanta, georgia atlanta united states martin luther king, jr. national historical park, atlanta, georgia मार्टिन लूथर किंग जूनियर राष्ट्रीय ऐतिहासिक उद्यान, अटलांटा संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "राष्ट्रीय द्वितीय विश्व युद्ध संग्रहालय, न्यू ऑरलियन्स, लुइज़ियाना",
+  "place": "New Orleans",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/national-wwii-museum-new-orleans/",
+  "q": "the national world war two museum, new orleans, louisiana new orleans united states the national world war two museum, new orleans, louisiana राष्ट्रीय द्वितीय विश्व युद्ध संग्रहालय, न्यू ऑरलियन्स, लुइज़ियाना संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "न्यू ऑरलियन्स का फ़्रेंच क्वार्टर",
+  "place": "New Orleans",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/new-orleans-french-quarter/",
+  "q": "the french quarter, new orleans new orleans united states the french quarter, new orleans न्यू ऑरलियन्स का फ़्रेंच क्वार्टर संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "का द ज़ान और द रिंगलिंग, सारासोटा, फ़्लोरिडा",
+  "place": "Sarasota",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/ringling-ca-dzan-sarasota/",
+  "q": "ca' d'zan and the ringling, sarasota, florida sarasota united states ca' d'zan and the ringling, sarasota, florida का द ज़ान और द रिंगलिंग, सारासोटा, फ़्लोरिडा संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "राइमन ऑडिटोरियम, नैशविल, टेनेसी",
+  "place": "Nashville",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/ryman-auditorium-nashville/",
+  "q": "ryman auditorium, nashville, tennessee nashville united states ryman auditorium, nashville, tennessee राइमन ऑडिटोरियम, नैशविल, टेनेसी संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "सवाना का ऐतिहासिक इलाक़ा, जॉर्जिया",
+  "place": "Savannah",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/savannah-historic-district/",
+  "q": "savannah historic district, savannah, georgia savannah united states savannah historic district, savannah, georgia सवाना का ऐतिहासिक इलाक़ा, जॉर्जिया संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "विस्काया संग्रहालय और उद्यान, मियामी",
+  "place": "Miami",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/vizcaya-miami/",
+  "q": "vizcaya museum and gardens, miami miami united states vizcaya museum and gardens, miami विस्काया संग्रहालय और उद्यान, मियामी संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "राइट भाइयों का राष्ट्रीय स्मारक, किल डेविल हिल्स",
+  "place": "Kill Devil Hills",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/wright-brothers-national-memorial/",
+  "q": "wright brothers national memorial, kill devil hills kill devil hills united states wright brothers national memorial, kill devil hills राइट भाइयों का राष्ट्रीय स्मारक, किल डेविल हिल्स संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "द आलामो, सैन एंटोनियो, टेक्सस",
+  "place": "San Antonio",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/the-alamo/",
+  "q": "the alamo, san antonio, texas san antonio united states the alamo, san antonio, texas द आलामो, सैन एंटोनियो, टेक्सस संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "लिंडन जॉनसन अंतरिक्ष केंद्र, ह्यूस्टन, टेक्सास",
+  "place": "Houston",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/johnson-space-center-houston/",
+  "q": "lyndon b. johnson space center, houston, texas houston united states lyndon b. johnson space center, houston, texas लिंडन जॉनसन अंतरिक्ष केंद्र, ह्यूस्टन, टेक्सास संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "शिकागो कला संस्थान, शिकागो, इलिनॉय",
+  "place": "Chicago",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/art-institute-of-chicago/",
+  "q": "the art institute of chicago, chicago, illinois chicago united states the art institute of chicago, chicago, illinois शिकागो कला संस्थान, शिकागो, इलिनॉय संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "कहोकीया के टीले: राज्य ऐतिहासिक स्थल, कॉलिन्सविल, इलिनॉय",
+  "place": "Collinsville",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/cahokia-mounds/",
+  "q": "cahokia mounds state historic site, collinsville, illinois collinsville united states cahokia mounds state historic site, collinsville, illinois कहोकीया के टीले: राज्य ऐतिहासिक स्थल, कॉलिन्सविल, इलिनॉय संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "शिकागो लूप की वास्तुकला की सैर, शिकागो, इलिनॉय",
+  "place": "Chicago",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/chicago-loop-architecture-walk/",
+  "q": "the chicago loop architecture walk, chicago, illinois chicago united states the chicago loop architecture walk, chicago, illinois शिकागो लूप की वास्तुकला की सैर, शिकागो, इलिनॉय संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "फ़ील्ड संग्रहालय, शिकागो",
+  "place": "Chicago",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/field-museum/",
+  "q": "the field museum, chicago chicago united states the field museum, chicago फ़ील्ड संग्रहालय, शिकागो संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "फ़्रैंक लॉयड राइट का घर और स्टूडियो, ओक पार्क, इलिनॉय",
+  "place": "Oak Park",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/frank-lloyd-wright-home-studio-oak-park/",
+  "q": "frank lloyd wright home and studio, oak park, illinois oak park united states frank lloyd wright home and studio, oak park, illinois फ़्रैंक लॉयड राइट का घर और स्टूडियो, ओक पार्क, इलिनॉय संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "गेटवे आर्च राष्ट्रीय उद्यान",
+  "place": "Saint Louis",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/gateway-arch/",
+  "q": "gateway arch national park, saint louis, missouri saint louis united states gateway arch national park, saint louis, missouri गेटवे आर्च राष्ट्रीय उद्यान संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "द हेनरी फ़ोर्ड: हेनरी फ़ोर्ड संग्रहालय और ग्रीनफ़ील्ड विलेज, डियरबॉर्न",
+  "place": "Dearborn",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/henry-ford-museum-greenfield-village/",
+  "q": "the henry ford: henry ford museum and greenfield village, dearborn dearborn united states the henry ford: henry ford museum and greenfield village, dearborn द हेनरी फ़ोर्ड: हेनरी फ़ोर्ड संग्रहालय और ग्रीनफ़ील्ड विलेज, डियरबॉर्न संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "लिंकन होम राष्ट्रीय ऐतिहासिक स्थल, स्प्रिंगफ़ील्ड",
+  "place": "Springfield",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/lincoln-home-springfield/",
+  "q": "lincoln home national historic site, springfield springfield united states lincoln home national historic site, springfield लिंकन होम राष्ट्रीय ऐतिहासिक स्थल, स्प्रिंगफ़ील्ड संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "मैकिनॉ द्वीप, मिशिगन",
+  "place": "Mackinac Island",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/mackinac-island/",
+  "q": "mackinac island, michigan mackinac island united states mackinac island, michigan मैकिनॉ द्वीप, मिशिगन संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "मिलेनियम पार्क और क्लाउड गेट, शिकागो, इलिनॉय",
+  "place": "Chicago",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/millennium-park-cloud-gate/",
+  "q": "millennium park and cloud gate, chicago, illinois chicago united states millennium park and cloud gate, chicago, illinois मिलेनियम पार्क और क्लाउड गेट, शिकागो, इलिनॉय संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "स्टोन आर्च ब्रिज और मिल सिटी, मिनियापोलिस, मिनेसोटा",
+  "place": "Minneapolis",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/stone-arch-bridge-mill-city-minneapolis/",
+  "q": "stone arch bridge and mill city, minneapolis, minnesota minneapolis united states stone arch bridge and mill city, minneapolis, minnesota स्टोन आर्च ब्रिज और मिल सिटी, मिनियापोलिस, मिनेसोटा संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "माउंट रशमोर राष्ट्रीय स्मारक, दक्षिणी डकोटा",
+  "place": "South Dakota",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/mount-rushmore/",
+  "q": "mount rushmore national memorial, south dakota south dakota united states mount rushmore national memorial, south dakota माउंट रशमोर राष्ट्रीय स्मारक, दक्षिणी डकोटा संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "आर्चेज़ राष्ट्रीय उद्यान, मोआब, यूटा",
+  "place": "Moab",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/arches-national-park/",
+  "q": "arches national park, moab, utah moab united states arches national park, moab, utah आर्चेज़ राष्ट्रीय उद्यान, मोआब, यूटा संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "कार्ल्सबैड कैवर्न्स राष्ट्रीय उद्यान, न्यू मेक्सिको",
+  "place": "New Mexico",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/carlsbad-caverns/",
+  "q": "carlsbad caverns national park, new mexico new mexico united states carlsbad caverns national park, new mexico कार्ल्सबैड कैवर्न्स राष्ट्रीय उद्यान, न्यू मेक्सिको संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "गोल्डन स्पाइक राष्ट्रीय ऐतिहासिक उद्यान, प्रॉमॉन्टरी समिट",
+  "place": "Promontory Summit",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/golden-spike-national-historical-park/",
+  "q": "golden spike national historical park, promontory summit promontory summit united states golden spike national historical park, promontory summit गोल्डन स्पाइक राष्ट्रीय ऐतिहासिक उद्यान, प्रॉमॉन्टरी समिट संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "ग्रैंड कैन्यन, दक्षिणी किनारा (ग्रैंड कैन्यन राष्ट्रीय उद्यान, एरिज़ोना)",
+  "place": "Grand Canyon",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/grand-canyon-south-rim/",
+  "q": "grand canyon, south rim (grand canyon national park, arizona) grand canyon united states grand canyon, south rim (grand canyon national park, arizona) ग्रैंड कैन्यन, दक्षिणी किनारा (ग्रैंड कैन्यन राष्ट्रीय उद्यान, एरिज़ोना) संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "हूवर बाँध",
+  "place": "Nevada and Arizona",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/hoover-dam/",
+  "q": "hoover dam, black canyon, nevada and arizona nevada and arizona united states hoover dam, black canyon, nevada and arizona हूवर बाँध संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "लास वेगास स्ट्रिप और उसका इतिहास, लास वेगास, नेवादा",
+  "place": "Las Vegas",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/las-vegas-strip-history-walk/",
+  "q": "the las vegas strip and its history, las vegas, nevada las vegas united states the las vegas strip and its history, las vegas, nevada लास वेगास स्ट्रिप और उसका इतिहास, लास वेगास, नेवादा संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "मेसा वर्दे और क्लिफ़ पैलेस, मेसा वर्दे राष्ट्रीय उद्यान, कोलोराडो",
+  "place": "Mesa Verde",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/mesa-verde-cliff-palace/",
+  "q": "mesa verde and cliff palace, mesa verde national park, colorado mesa verde united states mesa verde and cliff palace, mesa verde national park, colorado मेसा वर्दे और क्लिफ़ पैलेस, मेसा वर्दे राष्ट्रीय उद्यान, कोलोराडो संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "मीटिअर क्रेटर, विंसलो के पास, एरिज़ोना",
+  "place": "Winslow",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/meteor-crater-arizona/",
+  "q": "meteor crater, near winslow, arizona winslow united states meteor crater, near winslow, arizona मीटिअर क्रेटर, विंसलो के पास, एरिज़ोना संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "रॉकी माउंटेन राष्ट्रीय उद्यान, एस्टिस पार्क, कोलोराडो",
+  "place": "Estes Park",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/rocky-mountain-national-park/",
+  "q": "rocky mountain national park, estes park, colorado estes park united states rocky mountain national park, estes park, colorado रॉकी माउंटेन राष्ट्रीय उद्यान, एस्टिस पार्क, कोलोराडो संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "ओल्ड फ़ेथफ़ुल और ऊपरी गीज़र बेसिन, येलोस्टोन नेशनल पार्क",
+  "place": "Yellowstone",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/yellowstone-old-faithful-grand-prismatic/",
+  "q": "old faithful and the upper geyser basin, yellowstone national park yellowstone united states old faithful and the upper geyser basin, yellowstone national park ओल्ड फ़ेथफ़ुल और ऊपरी गीज़र बेसिन, येलोस्टोन नेशनल पार्क संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "ज़ायन कैन्यन, ज़ायन राष्ट्रीय उद्यान, यूटा",
+  "place": "Zion National Park",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/zion-canyon/",
+  "q": "zion canyon, zion national park, utah zion national park united states zion canyon, zion national park, utah ज़ायन कैन्यन, ज़ायन राष्ट्रीय उद्यान, यूटा संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "सैन फ्रांसिस्को की खाड़ी में अलकाट्राज़ द्वीप",
+  "place": "San Francisco",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/alcatraz-island/",
+  "q": "alcatraz island, san francisco bay san francisco united states alcatraz island, san francisco bay सैन फ्रांसिस्को की खाड़ी में अलकाट्राज़ द्वीप संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "बाल्बोआ पार्क, सैन डिएगो, कैलिफ़ोर्निया",
+  "place": "San Diego",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/balboa-park-san-diego/",
+  "q": "balboa park, san diego, california san diego united states balboa park, san diego, california बाल्बोआ पार्क, सैन डिएगो, कैलिफ़ोर्निया संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "कॉइट टावर और टेलीग्राफ़ हिल, सैन फ़्रांसिस्को",
+  "place": "San Francisco",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/coit-tower-telegraph-hill/",
+  "q": "coit tower and telegraph hill, san francisco san francisco united states coit tower and telegraph hill, san francisco कॉइट टावर और टेलीग्राफ़ हिल, सैन फ़्रांसिस्को संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "गेटी सेंटर, लॉस एंजेलिस, कैलिफ़ोर्निया",
+  "place": "Los Angeles",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/getty-center/",
+  "q": "the getty center, los angeles, california los angeles united states the getty center, los angeles, california गेटी सेंटर, लॉस एंजेलिस, कैलिफ़ोर्निया संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "गोल्डन गेट ब्रिज, सैन फ़्रांसिस्को",
+  "place": "San Francisco",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/golden-gate-bridge/",
+  "q": "golden gate bridge, san francisco san francisco united states golden gate bridge, san francisco गोल्डन गेट ब्रिज, सैन फ़्रांसिस्को संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "ग्रिफ़िथ वेधशाला, लॉस एंजेलिस",
+  "place": "Los Angeles",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/griffith-observatory/",
+  "q": "griffith observatory, los angeles los angeles united states griffith observatory, los angeles ग्रिफ़िथ वेधशाला, लॉस एंजेलिस संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "हर्स्ट कैसल, सैन सिमियन",
+  "place": "San Simeon",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/hearst-castle/",
+  "q": "hearst castle, san simeon san simeon united states hearst castle, san simeon हर्स्ट कैसल, सैन सिमियन संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "ललित कला महल, सैन फ़्रांसिस्को",
+  "place": "San Francisco",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/palace-of-fine-arts-san-francisco/",
+  "q": "palace of fine arts, san francisco san francisco united states palace of fine arts, san francisco ललित कला महल, सैन फ़्रांसिस्को संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "जायंट फ़ॉरेस्ट, सिक्वोया राष्ट्रीय उद्यान, कैलिफ़ोर्निया",
+  "place": "Sequoia National Park",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/sequoia-giant-forest/",
+  "q": "giant forest, sequoia national park, california sequoia national park united states giant forest, sequoia national park, california जायंट फ़ॉरेस्ट, सिक्वोया राष्ट्रीय उद्यान, कैलिफ़ोर्निया संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "योसेमिटी वैली, योसेमिटी नेशनल पार्क, कैलिफ़ोर्निया",
+  "place": "Yosemite National Park",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/yosemite-valley/",
+  "q": "yosemite valley, yosemite national park, california yosemite national park united states yosemite valley, yosemite national park, california योसेमिटी वैली, योसेमिटी नेशनल पार्क, कैलिफ़ोर्निया संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "माउंट रेनियर राष्ट्रीय उद्यान, वॉशिंगटन",
+  "place": "Washington",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/mount-rainier-national-park/",
+  "q": "mount rainier national park, washington washington united states mount rainier national park, washington माउंट रेनियर राष्ट्रीय उद्यान, वॉशिंगटन संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "माउंट सेंट हेलेंस राष्ट्रीय ज्वालामुखीय स्मारक, वॉशिंगटन",
+  "place": "Washington",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/mount-st-helens/",
+  "q": "mount saint helens national volcanic monument, washington washington united states mount saint helens national volcanic monument, washington माउंट सेंट हेलेंस राष्ट्रीय ज्वालामुखीय स्मारक, वॉशिंगटन संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "सिएटल की स्पेस नीडल और पाइक प्लेस मार्केट",
+  "place": "Seattle",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/seattle-space-needle-pike-place/",
+  "q": "space needle and pike place market, seattle seattle united states space needle and pike place market, seattle सिएटल की स्पेस नीडल और पाइक प्लेस मार्केट संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "डेनाली राष्ट्रीय उद्यान और संरक्षित क्षेत्र, अलास्का का भीतरी हिस्सा",
+  "place": "Alaska",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/denali-national-park/",
+  "q": "denali national park and preserve, interior alaska alaska united states denali national park and preserve, interior alaska डेनाली राष्ट्रीय उद्यान और संरक्षित क्षेत्र, अलास्का का भीतरी हिस्सा संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "क्लॉन्डाइक स्वर्ण दौड़ राष्ट्रीय ऐतिहासिक उद्यान, स्कैगवे, अलास्का",
+  "place": "Skagway",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/klondike-gold-rush-skagway/",
+  "q": "klondike gold rush national historical park, skagway, alaska skagway united states klondike gold rush national historical park, skagway, alaska क्लॉन्डाइक स्वर्ण दौड़ राष्ट्रीय ऐतिहासिक उद्यान, स्कैगवे, अलास्का संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "डायमंड हेड राज्य स्मारक, होनोलूलू",
+  "place": "Honolulu",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/diamond-head-state-monument/",
+  "q": "diamond head state monument, honolulu honolulu united states diamond head state monument, honolulu डायमंड हेड राज्य स्मारक, होनोलूलू संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "हवाई ज्वालामुखी राष्ट्रीय उद्यान, हवाई द्वीप",
+  "place": "Island of Hawaiʻi",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/hawaii-volcanoes-national-park/",
+  "q": "hawaiʻi volcanoes national park, island of hawaiʻi island of hawaiʻi united states hawaiʻi volcanoes national park, island of hawaiʻi हवाई ज्वालामुखी राष्ट्रीय उद्यान, हवाई द्वीप संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "इओलानी महल, होनोलूलू",
+  "place": "Honolulu",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/iolani-palace/",
+  "q": "ʻiolani palace, honolulu honolulu united states ʻiolani palace, honolulu इओलानी महल, होनोलूलू संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "पर्ल हार्बर और यूएसएस एरिज़ोना स्मारक, होनोलूलू, हवाई",
+  "place": "Honolulu",
+  "country": "संयुक्त राज्य अमेरिका",
+  "href": "/hi/pearl-harbor-uss-arizona-memorial/",
+  "q": "pearl harbor and the uss arizona memorial, honolulu, hawaiʻi honolulu united states pearl harbor and the uss arizona memorial, honolulu, hawaiʻi पर्ल हार्बर और यूएसएस एरिज़ोना स्मारक, होनोलूलू, हवाई संयुक्त राज्य अमेरिका"
  }
 ];
