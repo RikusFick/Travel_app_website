@@ -1013,6 +1013,43 @@
         "humantay-lake",
         "choquequirao"
       ]
+    },
+    {
+      "id": "london",
+      "href": "/tips/london/",
+      "title": "Curious stories behind London’s famous landmarks",
+      "teaser": "A Norman fortress, the bus that leapt across Tower Bridge, royal Westminster, a wartime bunker and a tea clipper at Greenwich.",
+      "country": "England",
+      "image": "/img/guides/tower-bridge.jpg",
+      "imageAlt": "Tower Bridge with its two stone towers and blue walkways spanning the Thames",
+      "guides": [
+        "tower-of-london",
+        "tower-bridge",
+        "st-pauls-cathedral",
+        "shakespeares-globe",
+        "westminster-abbey",
+        "houses-of-parliament-big-ben",
+        "churchill-war-rooms",
+        "buckingham-palace",
+        "national-gallery-trafalgar-square",
+        "british-museum",
+        "maritime-greenwich"
+      ]
+    },
+    {
+      "id": "stonehenge-bath-salisbury",
+      "href": "/tips/stonehenge-bath-salisbury/",
+      "title": "Out of London and deep into England’s past",
+      "teaser": "Walk among the stories of Stonehenge and Avebury, see Salisbury’s tall spire and its Magna Carta, and visit the steaming Roman Baths of Bath.",
+      "country": "England",
+      "image": "/img/guides/stonehenge.jpg",
+      "imageAlt": "The standing stones of Stonehenge on green grass beneath a cloudy sky",
+      "guides": [
+        "stonehenge",
+        "salisbury-cathedral",
+        "roman-baths-bath",
+        "avebury"
+      ]
     }
   ]
 }
