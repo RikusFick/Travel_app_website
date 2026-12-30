@@ -5802,5 +5802,698 @@ window.EARWISE_ATTRACTIONS = [
   "country": "England",
   "href": "/de/chester-walls-rows-walk/",
   "q": "chester walls and rows chester england chester walls and rows chesters stadtmauern und rows england"
+ },
+ {
+  "title": "Acadia-Nationalpark, Maine",
+  "place": "Maine",
+  "country": "USA",
+  "href": "/de/acadia-national-park/",
+  "q": "acadia national park, maine maine united states acadia national park, maine acadia-nationalpark, maine usa"
+ },
+ {
+  "title": "Boston Public Library, McKim-Gebäude, Copley Square, Boston",
+  "place": "Boston",
+  "country": "USA",
+  "href": "/de/boston-public-library-copley-square/",
+  "q": "boston public library, mckim building, copley square, boston boston united states boston public library, mckim building, copley square, boston boston public library, mckim-gebäude, copley square, boston usa"
+ },
+ {
+  "title": "Der Freedom Trail in Boston, Massachusetts",
+  "place": "Boston",
+  "country": "USA",
+  "href": "/de/freedom-trail-boston/",
+  "q": "the freedom trail, boston, massachusetts boston united states the freedom trail, boston, massachusetts der freedom trail in boston, massachusetts usa"
+ },
+ {
+  "title": "Harvard Yard, Cambridge, Massachusetts",
+  "place": "Cambridge",
+  "country": "USA",
+  "href": "/de/harvard-yard-cambridge/",
+  "q": "harvard yard, cambridge, massachusetts cambridge united states harvard yard, cambridge, massachusetts harvard yard, cambridge, massachusetts usa"
+ },
+ {
+  "title": "The Breakers, Newport, Rhode Island",
+  "place": "Newport",
+  "country": "USA",
+  "href": "/de/the-breakers-newport/",
+  "q": "the breakers, newport, rhode island newport united states the breakers, newport, rhode island the breakers, newport, rhode island usa"
+ },
+ {
+  "title": "USS Constitution, Charlestown Navy Yard, Boston",
+  "place": "Boston",
+  "country": "USA",
+  "href": "/de/uss-constitution-boston/",
+  "q": "uss constitution, charlestown navy yard, boston boston united states uss constitution, charlestown navy yard, boston uss constitution, charlestown navy yard, boston usa"
+ },
+ {
+  "title": "American Museum of Natural History, New York",
+  "place": "New York",
+  "country": "USA",
+  "href": "/de/american-museum-of-natural-history/",
+  "q": "american museum of natural history, new york new york united states american museum of natural history, new york american museum of natural history, new york usa"
+ },
+ {
+  "title": "Die Brooklyn Bridge in New York",
+  "place": "New York",
+  "country": "USA",
+  "href": "/de/brooklyn-bridge/",
+  "q": "brooklyn bridge, new york new york united states brooklyn bridge, new york die brooklyn bridge in new york usa"
+ },
+ {
+  "title": "Central Park, Manhattan, New York",
+  "place": "New York",
+  "country": "USA",
+  "href": "/de/central-park/",
+  "q": "central park, manhattan, new york new york united states central park, manhattan, new york central park, manhattan, new york usa"
+ },
+ {
+  "title": "Chrysler Building, New York",
+  "place": "New York",
+  "country": "USA",
+  "href": "/de/chrysler-building/",
+  "q": "chrysler building, new york new york united states chrysler building, new york chrysler building, new york usa"
+ },
+ {
+  "title": "Das Empire State Building in New York",
+  "place": "New York",
+  "country": "USA",
+  "href": "/de/empire-state-building/",
+  "q": "empire state building, new york new york united states empire state building, new york das empire state building in new york usa"
+ },
+ {
+  "title": "Grand Central Terminal in New York",
+  "place": "New York",
+  "country": "USA",
+  "href": "/de/grand-central-terminal/",
+  "q": "grand central terminal, new york new york united states grand central terminal, new york grand central terminal in new york usa"
+ },
+ {
+  "title": "Solomon R. Guggenheim Museum, New York",
+  "place": "New York",
+  "country": "USA",
+  "href": "/de/guggenheim-museum-new-york/",
+  "q": "solomon r. guggenheim museum, new york new york united states solomon r. guggenheim museum, new york solomon r. guggenheim museum, new york usa"
+ },
+ {
+  "title": "Das Metropolitan Museum of Art, Fifth Avenue, New York",
+  "place": "New York",
+  "country": "USA",
+  "href": "/de/metropolitan-museum-of-art/",
+  "q": "the metropolitan museum of art, fifth avenue, new york new york united states the metropolitan museum of art, fifth avenue, new york das metropolitan museum of art, fifth avenue, new york usa"
+ },
+ {
+  "title": "New York Public Library, Stephen A. Schwarzman Building, New York",
+  "place": "New York",
+  "country": "USA",
+  "href": "/de/new-york-public-library-main-branch/",
+  "q": "new york public library, stephen a. schwarzman building, new york new york united states new york public library, stephen a. schwarzman building, new york new york public library, stephen a. schwarzman building, new york usa"
+ },
+ {
+  "title": "Niagarafälle: Niagara Falls State Park",
+  "place": "Niagara Falls",
+  "country": "USA",
+  "href": "/de/niagara-falls-state-park/",
+  "q": "niagara falls state park, niagara falls, new york niagara falls united states niagara falls state park, niagara falls, new york niagarafälle: niagara falls state park usa"
+ },
+ {
+  "title": "Rockefeller Center, New York",
+  "place": "New York",
+  "country": "USA",
+  "href": "/de/rockefeller-center/",
+  "q": "rockefeller center, new york new york united states rockefeller center, new york rockefeller center, new york usa"
+ },
+ {
+  "title": "Freiheitsstatue und Ellis Island im Hafen von New York",
+  "place": "New York Harbor",
+  "country": "USA",
+  "href": "/de/statue-of-liberty-ellis-island/",
+  "q": "statue of liberty and ellis island, new york harbor new york harbor united states statue of liberty and ellis island, new york harbor freiheitsstatue und ellis island im hafen von new york usa"
+ },
+ {
+  "title": "Militärakademie der Vereinigten Staaten, West Point, New York",
+  "place": "West Point",
+  "country": "USA",
+  "href": "/de/west-point-military-academy/",
+  "q": "united states military academy, west point, new york west point united states united states military academy, west point, new york militärakademie der vereinigten staaten, west point, new york usa"
+ },
+ {
+  "title": "Historische Stätte des Wohnhauses von Franklin D. Roosevelt, Hyde Park, New York",
+  "place": "Hyde Park",
+  "country": "USA",
+  "href": "/de/fdr-home-hyde-park/",
+  "q": "home of franklin d. roosevelt national historic site, hyde park, new york hyde park united states home of franklin d. roosevelt national historic site, hyde park, new york historische stätte des wohnhauses von franklin d. roosevelt, hyde park, new york usa"
+ },
+ {
+  "title": "Fallingwater, Mill Run, Pennsylvania",
+  "place": "Mill Run",
+  "country": "USA",
+  "href": "/de/fallingwater/",
+  "q": "fallingwater, mill run, pennsylvania mill run united states fallingwater, mill run, pennsylvania fallingwater, mill run, pennsylvania usa"
+ },
+ {
+  "title": "Gettysburg National Military Park, Gettysburg, Pennsylvania",
+  "place": "Gettysburg",
+  "country": "USA",
+  "href": "/de/gettysburg-national-military-park/",
+  "q": "gettysburg national military park, gettysburg, pennsylvania gettysburg united states gettysburg national military park, gettysburg, pennsylvania gettysburg national military park, gettysburg, pennsylvania usa"
+ },
+ {
+  "title": "Independence Hall und Liberty Bell, Philadelphia",
+  "place": "Philadelphia",
+  "country": "USA",
+  "href": "/de/independence-hall-liberty-bell/",
+  "q": "independence hall and the liberty bell, philadelphia philadelphia united states independence hall and the liberty bell, philadelphia independence hall und liberty bell, philadelphia usa"
+ },
+ {
+  "title": "Philadelphia Museum of Art, Philadelphia",
+  "place": "Philadelphia",
+  "country": "USA",
+  "href": "/de/philadelphia-museum-of-art/",
+  "q": "philadelphia museum of art, philadelphia philadelphia united states philadelphia museum of art, philadelphia philadelphia museum of art, philadelphia usa"
+ },
+ {
+  "title": "Valley Forge National Historical Park, Pennsylvania",
+  "place": "Valley Forge",
+  "country": "USA",
+  "href": "/de/valley-forge/",
+  "q": "valley forge national historical park, pennsylvania valley forge united states valley forge national historical park, pennsylvania valley forge national historical park, pennsylvania usa"
+ },
+ {
+  "title": "Nationalfriedhof Arlington, Arlington, Virginia",
+  "place": "Arlington",
+  "country": "USA",
+  "href": "/de/arlington-national-cemetery/",
+  "q": "arlington national cemetery, arlington, virginia arlington united states arlington national cemetery, arlington, virginia nationalfriedhof arlington, arlington, virginia usa"
+ },
+ {
+  "title": "Colonial Williamsburg, Williamsburg, Virginia",
+  "place": "Williamsburg",
+  "country": "USA",
+  "href": "/de/colonial-williamsburg/",
+  "q": "colonial williamsburg, williamsburg, virginia williamsburg united states colonial williamsburg, williamsburg, virginia colonial williamsburg, williamsburg, virginia usa"
+ },
+ {
+  "title": "Fort McHenry National Monument and Historic Shrine, Baltimore",
+  "place": "Baltimore",
+  "country": "USA",
+  "href": "/de/fort-mchenry-baltimore/",
+  "q": "fort mchenry national monument and historic shrine, baltimore baltimore united states fort mchenry national monument and historic shrine, baltimore fort mchenry national monument and historic shrine, baltimore usa"
+ },
+ {
+  "title": "Library of Congress, Thomas-Jefferson-Gebäude, Washington, DC",
+  "place": "Washington, DC",
+  "country": "USA",
+  "href": "/de/library-of-congress-jefferson-building/",
+  "q": "library of congress, thomas jefferson building, washington, dc washington, dc united states library of congress, thomas jefferson building, washington, dc library of congress, thomas-jefferson-gebäude, washington, dc usa"
+ },
+ {
+  "title": "Lincoln Memorial und Reflecting Pool, Washington, DC",
+  "place": "Washington, DC",
+  "country": "USA",
+  "href": "/de/lincoln-memorial-reflecting-pool/",
+  "q": "lincoln memorial and the reflecting pool, washington, dc washington, dc united states lincoln memorial and the reflecting pool, washington, dc lincoln memorial und reflecting pool, washington, dc usa"
+ },
+ {
+  "title": "Monticello, Charlottesville, Virginia",
+  "place": "Charlottesville",
+  "country": "USA",
+  "href": "/de/monticello/",
+  "q": "monticello, charlottesville, virginia charlottesville united states monticello, charlottesville, virginia monticello, charlottesville, virginia usa"
+ },
+ {
+  "title": "George Washingtons Mount Vernon, Fairfax County, Virginia",
+  "place": "Mount Vernon",
+  "country": "USA",
+  "href": "/de/mount-vernon/",
+  "q": "george washington's mount vernon, fairfax county, virginia mount vernon united states george washington's mount vernon, fairfax county, virginia george washingtons mount vernon, fairfax county, virginia usa"
+ },
+ {
+  "title": "Nationales Luft- und Raumfahrtmuseum",
+  "place": "Washington, DC",
+  "country": "USA",
+  "href": "/de/national-air-and-space-museum/",
+  "q": "national air and space museum, national mall, washington, dc washington, dc united states national air and space museum, national mall, washington, dc nationales luft- und raumfahrtmuseum usa"
+ },
+ {
+  "title": "National Archives Building, Pennsylvania Avenue, Washington, DC",
+  "place": "Washington, DC",
+  "country": "USA",
+  "href": "/de/national-archives/",
+  "q": "national archives building, pennsylvania avenue, washington, dc washington, dc united states national archives building, pennsylvania avenue, washington, dc national archives building, pennsylvania avenue, washington, dc usa"
+ },
+ {
+  "title": "National Gallery of Art, Westgebäude, National Mall, Washington, DC",
+  "place": "Washington, DC",
+  "country": "USA",
+  "href": "/de/national-gallery-of-art/",
+  "q": "national gallery of art, west building, national mall, washington, dc washington, dc united states national gallery of art, west building, national mall, washington, dc national gallery of art, westgebäude, national mall, washington, dc usa"
+ },
+ {
+  "title": "National Museum of Natural History, Washington, DC",
+  "place": "Washington, DC",
+  "country": "USA",
+  "href": "/de/smithsonian-national-museum-of-natural-history/",
+  "q": "national museum of natural history, washington, dc washington, dc united states national museum of natural history, washington, dc national museum of natural history, washington, dc usa"
+ },
+ {
+  "title": "Kapitol der Vereinigten Staaten, Washington, DC",
+  "place": "Washington, DC",
+  "country": "USA",
+  "href": "/de/us-capitol/",
+  "q": "united states capitol, washington, dc washington, dc united states united states capitol, washington, dc kapitol der vereinigten staaten, washington, dc usa"
+ },
+ {
+  "title": "Washington Monument, Washington, DC",
+  "place": "Washington, DC",
+  "country": "USA",
+  "href": "/de/washington-monument/",
+  "q": "washington monument, washington, dc washington, dc united states washington monument, washington, dc washington monument, washington, dc usa"
+ },
+ {
+  "title": "Das Weiße Haus in Washington, D.C.",
+  "place": "Washington, DC",
+  "country": "USA",
+  "href": "/de/white-house/",
+  "q": "the white house, washington, dc washington, dc united states the white house, washington, dc das weiße haus in washington, d.c. usa"
+ },
+ {
+  "title": "Biltmore Estate, Asheville, North Carolina",
+  "place": "Asheville",
+  "country": "USA",
+  "href": "/de/biltmore-estate/",
+  "q": "biltmore estate, asheville, north carolina asheville united states biltmore estate, asheville, north carolina biltmore estate, asheville, north carolina usa"
+ },
+ {
+  "title": "Castillo de San Marcos und Altstadt, Saint Augustine, Florida",
+  "place": "Saint Augustine",
+  "country": "USA",
+  "href": "/de/castillo-de-san-marcos-st-augustine/",
+  "q": "castillo de san marcos and the old town, saint augustine, florida saint augustine united states castillo de san marcos and the old town, saint augustine, florida castillo de san marcos und altstadt, saint augustine, florida usa"
+ },
+ {
+  "title": "Charleston und Fort Sumter, South Carolina",
+  "place": "Charleston",
+  "country": "USA",
+  "href": "/de/charleston-fort-sumter/",
+  "q": "charleston and fort sumter, charleston, south carolina charleston united states charleston and fort sumter, charleston, south carolina charleston und fort sumter, south carolina usa"
+ },
+ {
+  "title": "Everglades-Nationalpark, Florida",
+  "place": "Florida",
+  "country": "USA",
+  "href": "/de/everglades-national-park/",
+  "q": "everglades national park, florida florida united states everglades national park, florida everglades-nationalpark, florida usa"
+ },
+ {
+  "title": "Great-Smoky-Mountains-Nationalpark, Tennessee und North Carolina",
+  "place": "Tennessee and North Carolina",
+  "country": "USA",
+  "href": "/de/great-smoky-mountains-national-park/",
+  "q": "great smoky mountains national park, tennessee and north carolina tennessee and north carolina united states great smoky mountains national park, tennessee and north carolina great-smoky-mountains-nationalpark, tennessee und north carolina usa"
+ },
+ {
+  "title": "John F. Kennedy Space Center",
+  "place": "Merritt Island",
+  "country": "USA",
+  "href": "/de/kennedy-space-center/",
+  "q": "john f. kennedy space center, merritt island, florida merritt island united states john f. kennedy space center, merritt island, florida john f. kennedy space center usa"
+ },
+ {
+  "title": "Old Town Key West und das Hemingway-Haus, Key West, Florida",
+  "place": "Key West",
+  "country": "USA",
+  "href": "/de/key-west-hemingway-home-old-town/",
+  "q": "old town key west and the hemingway home, key west, florida key west united states old town key west and the hemingway home, key west, florida old town key west und das hemingway-haus, key west, florida usa"
+ },
+ {
+  "title": "Mammoth-Cave-Nationalpark, Kentucky",
+  "place": "Kentucky",
+  "country": "USA",
+  "href": "/de/mammoth-cave/",
+  "q": "mammoth cave national park, kentucky kentucky united states mammoth cave national park, kentucky mammoth-cave-nationalpark, kentucky usa"
+ },
+ {
+  "title": "Martin Luther King Junior National Historical Park, Atlanta",
+  "place": "Atlanta",
+  "country": "USA",
+  "href": "/de/martin-luther-king-jr-national-historical-park/",
+  "q": "martin luther king, jr. national historical park, atlanta, georgia atlanta united states martin luther king, jr. national historical park, atlanta, georgia martin luther king junior national historical park, atlanta usa"
+ },
+ {
+  "title": "Nationales Museum des Zweiten Weltkriegs, New Orleans, Louisiana",
+  "place": "New Orleans",
+  "country": "USA",
+  "href": "/de/national-wwii-museum-new-orleans/",
+  "q": "the national world war two museum, new orleans, louisiana new orleans united states the national world war two museum, new orleans, louisiana nationales museum des zweiten weltkriegs, new orleans, louisiana usa"
+ },
+ {
+  "title": "Das French Quarter in New Orleans",
+  "place": "New Orleans",
+  "country": "USA",
+  "href": "/de/new-orleans-french-quarter/",
+  "q": "the french quarter, new orleans new orleans united states the french quarter, new orleans das french quarter in new orleans usa"
+ },
+ {
+  "title": "Ca' d'Zan und The Ringling, Sarasota, Florida",
+  "place": "Sarasota",
+  "country": "USA",
+  "href": "/de/ringling-ca-dzan-sarasota/",
+  "q": "ca' d'zan and the ringling, sarasota, florida sarasota united states ca' d'zan and the ringling, sarasota, florida ca' d'zan und the ringling, sarasota, florida usa"
+ },
+ {
+  "title": "Ryman Auditorium, Nashville, Tennessee",
+  "place": "Nashville",
+  "country": "USA",
+  "href": "/de/ryman-auditorium-nashville/",
+  "q": "ryman auditorium, nashville, tennessee nashville united states ryman auditorium, nashville, tennessee ryman auditorium, nashville, tennessee usa"
+ },
+ {
+  "title": "Historisches Viertel von Savannah, Georgia",
+  "place": "Savannah",
+  "country": "USA",
+  "href": "/de/savannah-historic-district/",
+  "q": "savannah historic district, savannah, georgia savannah united states savannah historic district, savannah, georgia historisches viertel von savannah, georgia usa"
+ },
+ {
+  "title": "Vizcaya Museum and Gardens, Miami",
+  "place": "Miami",
+  "country": "USA",
+  "href": "/de/vizcaya-miami/",
+  "q": "vizcaya museum and gardens, miami miami united states vizcaya museum and gardens, miami vizcaya museum and gardens, miami usa"
+ },
+ {
+  "title": "Wright Brothers National Memorial, Kill Devil Hills",
+  "place": "Kill Devil Hills",
+  "country": "USA",
+  "href": "/de/wright-brothers-national-memorial/",
+  "q": "wright brothers national memorial, kill devil hills kill devil hills united states wright brothers national memorial, kill devil hills wright brothers national memorial, kill devil hills usa"
+ },
+ {
+  "title": "Alamo, San Antonio, Texas",
+  "place": "San Antonio",
+  "country": "USA",
+  "href": "/de/the-alamo/",
+  "q": "the alamo, san antonio, texas san antonio united states the alamo, san antonio, texas alamo, san antonio, texas usa"
+ },
+ {
+  "title": "Lyndon B. Johnson Space Center, Houston, Texas",
+  "place": "Houston",
+  "country": "USA",
+  "href": "/de/johnson-space-center-houston/",
+  "q": "lyndon b. johnson space center, houston, texas houston united states lyndon b. johnson space center, houston, texas lyndon b. johnson space center, houston, texas usa"
+ },
+ {
+  "title": "Art Institute of Chicago, Chicago, Illinois",
+  "place": "Chicago",
+  "country": "USA",
+  "href": "/de/art-institute-of-chicago/",
+  "q": "the art institute of chicago, chicago, illinois chicago united states the art institute of chicago, chicago, illinois art institute of chicago, chicago, illinois usa"
+ },
+ {
+  "title": "Cahokia Mounds, historische Stätte in Collinsville, Illinois",
+  "place": "Collinsville",
+  "country": "USA",
+  "href": "/de/cahokia-mounds/",
+  "q": "cahokia mounds state historic site, collinsville, illinois collinsville united states cahokia mounds state historic site, collinsville, illinois cahokia mounds, historische stätte in collinsville, illinois usa"
+ },
+ {
+  "title": "Architekturspaziergang durch den Chicago Loop, Chicago, Illinois",
+  "place": "Chicago",
+  "country": "USA",
+  "href": "/de/chicago-loop-architecture-walk/",
+  "q": "the chicago loop architecture walk, chicago, illinois chicago united states the chicago loop architecture walk, chicago, illinois architekturspaziergang durch den chicago loop, chicago, illinois usa"
+ },
+ {
+  "title": "Field Museum, Chicago",
+  "place": "Chicago",
+  "country": "USA",
+  "href": "/de/field-museum/",
+  "q": "the field museum, chicago chicago united states the field museum, chicago field museum, chicago usa"
+ },
+ {
+  "title": "Frank Lloyd Wright Home and Studio, Oak Park, Illinois",
+  "place": "Oak Park",
+  "country": "USA",
+  "href": "/de/frank-lloyd-wright-home-studio-oak-park/",
+  "q": "frank lloyd wright home and studio, oak park, illinois oak park united states frank lloyd wright home and studio, oak park, illinois frank lloyd wright home and studio, oak park, illinois usa"
+ },
+ {
+  "title": "Gateway Arch und sein Nationalpark",
+  "place": "Saint Louis",
+  "country": "USA",
+  "href": "/de/gateway-arch/",
+  "q": "gateway arch national park, saint louis, missouri saint louis united states gateway arch national park, saint louis, missouri gateway arch und sein nationalpark usa"
+ },
+ {
+  "title": "The Henry Ford: Henry Ford Museum und Greenfield Village, Dearborn",
+  "place": "Dearborn",
+  "country": "USA",
+  "href": "/de/henry-ford-museum-greenfield-village/",
+  "q": "the henry ford: henry ford museum and greenfield village, dearborn dearborn united states the henry ford: henry ford museum and greenfield village, dearborn the henry ford: henry ford museum und greenfield village, dearborn usa"
+ },
+ {
+  "title": "Lincoln Home National Historic Site, Springfield",
+  "place": "Springfield",
+  "country": "USA",
+  "href": "/de/lincoln-home-springfield/",
+  "q": "lincoln home national historic site, springfield springfield united states lincoln home national historic site, springfield lincoln home national historic site, springfield usa"
+ },
+ {
+  "title": "Mackinac Island, Michigan",
+  "place": "Mackinac Island",
+  "country": "USA",
+  "href": "/de/mackinac-island/",
+  "q": "mackinac island, michigan mackinac island united states mackinac island, michigan mackinac island, michigan usa"
+ },
+ {
+  "title": "Millennium Park und Cloud Gate, Chicago, Illinois",
+  "place": "Chicago",
+  "country": "USA",
+  "href": "/de/millennium-park-cloud-gate/",
+  "q": "millennium park and cloud gate, chicago, illinois chicago united states millennium park and cloud gate, chicago, illinois millennium park und cloud gate, chicago, illinois usa"
+ },
+ {
+  "title": "Stone Arch Bridge und Mill City, Minneapolis, Minnesota",
+  "place": "Minneapolis",
+  "country": "USA",
+  "href": "/de/stone-arch-bridge-mill-city-minneapolis/",
+  "q": "stone arch bridge and mill city, minneapolis, minnesota minneapolis united states stone arch bridge and mill city, minneapolis, minnesota stone arch bridge und mill city, minneapolis, minnesota usa"
+ },
+ {
+  "title": "Mount Rushmore, nationale Gedenkstätte in South Dakota",
+  "place": "South Dakota",
+  "country": "USA",
+  "href": "/de/mount-rushmore/",
+  "q": "mount rushmore national memorial, south dakota south dakota united states mount rushmore national memorial, south dakota mount rushmore, nationale gedenkstätte in south dakota usa"
+ },
+ {
+  "title": "Arches-Nationalpark, Moab, Utah",
+  "place": "Moab",
+  "country": "USA",
+  "href": "/de/arches-national-park/",
+  "q": "arches national park, moab, utah moab united states arches national park, moab, utah arches-nationalpark, moab, utah usa"
+ },
+ {
+  "title": "Carlsbad-Caverns-Nationalpark, New Mexico",
+  "place": "New Mexico",
+  "country": "USA",
+  "href": "/de/carlsbad-caverns/",
+  "q": "carlsbad caverns national park, new mexico new mexico united states carlsbad caverns national park, new mexico carlsbad-caverns-nationalpark, new mexico usa"
+ },
+ {
+  "title": "Golden Spike National Historical Park, Promontory Summit",
+  "place": "Promontory Summit",
+  "country": "USA",
+  "href": "/de/golden-spike-national-historical-park/",
+  "q": "golden spike national historical park, promontory summit promontory summit united states golden spike national historical park, promontory summit golden spike national historical park, promontory summit usa"
+ },
+ {
+  "title": "Grand Canyon, Südrand (Grand-Canyon-Nationalpark, Arizona)",
+  "place": "Grand Canyon",
+  "country": "USA",
+  "href": "/de/grand-canyon-south-rim/",
+  "q": "grand canyon, south rim (grand canyon national park, arizona) grand canyon united states grand canyon, south rim (grand canyon national park, arizona) grand canyon, südrand (grand-canyon-nationalpark, arizona) usa"
+ },
+ {
+  "title": "Hoover-Staudamm",
+  "place": "Nevada and Arizona",
+  "country": "USA",
+  "href": "/de/hoover-dam/",
+  "q": "hoover dam, black canyon, nevada and arizona nevada and arizona united states hoover dam, black canyon, nevada and arizona hoover-staudamm usa"
+ },
+ {
+  "title": "Der Las Vegas Strip und seine Geschichte, Las Vegas, Nevada",
+  "place": "Las Vegas",
+  "country": "USA",
+  "href": "/de/las-vegas-strip-history-walk/",
+  "q": "the las vegas strip and its history, las vegas, nevada las vegas united states the las vegas strip and its history, las vegas, nevada der las vegas strip und seine geschichte, las vegas, nevada usa"
+ },
+ {
+  "title": "Mesa Verde und Cliff Palace, Nationalpark Mesa Verde, Colorado",
+  "place": "Mesa Verde",
+  "country": "USA",
+  "href": "/de/mesa-verde-cliff-palace/",
+  "q": "mesa verde and cliff palace, mesa verde national park, colorado mesa verde united states mesa verde and cliff palace, mesa verde national park, colorado mesa verde und cliff palace, nationalpark mesa verde, colorado usa"
+ },
+ {
+  "title": "Meteor Crater bei Winslow, Arizona",
+  "place": "Winslow",
+  "country": "USA",
+  "href": "/de/meteor-crater-arizona/",
+  "q": "meteor crater, near winslow, arizona winslow united states meteor crater, near winslow, arizona meteor crater bei winslow, arizona usa"
+ },
+ {
+  "title": "Rocky-Mountain-Nationalpark, Estes Park, Colorado",
+  "place": "Estes Park",
+  "country": "USA",
+  "href": "/de/rocky-mountain-national-park/",
+  "q": "rocky mountain national park, estes park, colorado estes park united states rocky mountain national park, estes park, colorado rocky-mountain-nationalpark, estes park, colorado usa"
+ },
+ {
+  "title": "Old Faithful und das Upper Geyser Basin, Yellowstone National Park",
+  "place": "Yellowstone",
+  "country": "USA",
+  "href": "/de/yellowstone-old-faithful-grand-prismatic/",
+  "q": "old faithful and the upper geyser basin, yellowstone national park yellowstone united states old faithful and the upper geyser basin, yellowstone national park old faithful und das upper geyser basin, yellowstone national park usa"
+ },
+ {
+  "title": "Zion Canyon, Zion-Nationalpark, Utah",
+  "place": "Zion National Park",
+  "country": "USA",
+  "href": "/de/zion-canyon/",
+  "q": "zion canyon, zion national park, utah zion national park united states zion canyon, zion national park, utah zion canyon, zion-nationalpark, utah usa"
+ },
+ {
+  "title": "Alcatraz in der Bucht von San Francisco",
+  "place": "San Francisco",
+  "country": "USA",
+  "href": "/de/alcatraz-island/",
+  "q": "alcatraz island, san francisco bay san francisco united states alcatraz island, san francisco bay alcatraz in der bucht von san francisco usa"
+ },
+ {
+  "title": "Balboa Park, San Diego, Kalifornien",
+  "place": "San Diego",
+  "country": "USA",
+  "href": "/de/balboa-park-san-diego/",
+  "q": "balboa park, san diego, california san diego united states balboa park, san diego, california balboa park, san diego, kalifornien usa"
+ },
+ {
+  "title": "Coit Tower und Telegraph Hill, San Francisco",
+  "place": "San Francisco",
+  "country": "USA",
+  "href": "/de/coit-tower-telegraph-hill/",
+  "q": "coit tower and telegraph hill, san francisco san francisco united states coit tower and telegraph hill, san francisco coit tower und telegraph hill, san francisco usa"
+ },
+ {
+  "title": "Getty Center, Los Angeles, Kalifornien",
+  "place": "Los Angeles",
+  "country": "USA",
+  "href": "/de/getty-center/",
+  "q": "the getty center, los angeles, california los angeles united states the getty center, los angeles, california getty center, los angeles, kalifornien usa"
+ },
+ {
+  "title": "Golden Gate Bridge, San Francisco",
+  "place": "San Francisco",
+  "country": "USA",
+  "href": "/de/golden-gate-bridge/",
+  "q": "golden gate bridge, san francisco san francisco united states golden gate bridge, san francisco golden gate bridge, san francisco usa"
+ },
+ {
+  "title": "Griffith Observatory, Los Angeles",
+  "place": "Los Angeles",
+  "country": "USA",
+  "href": "/de/griffith-observatory/",
+  "q": "griffith observatory, los angeles los angeles united states griffith observatory, los angeles griffith observatory, los angeles usa"
+ },
+ {
+  "title": "Hearst Castle, San Simeon",
+  "place": "San Simeon",
+  "country": "USA",
+  "href": "/de/hearst-castle/",
+  "q": "hearst castle, san simeon san simeon united states hearst castle, san simeon hearst castle, san simeon usa"
+ },
+ {
+  "title": "Palace of Fine Arts, San Francisco",
+  "place": "San Francisco",
+  "country": "USA",
+  "href": "/de/palace-of-fine-arts-san-francisco/",
+  "q": "palace of fine arts, san francisco san francisco united states palace of fine arts, san francisco palace of fine arts, san francisco usa"
+ },
+ {
+  "title": "Giant Forest, Sequoia-Nationalpark, Kalifornien",
+  "place": "Sequoia National Park",
+  "country": "USA",
+  "href": "/de/sequoia-giant-forest/",
+  "q": "giant forest, sequoia national park, california sequoia national park united states giant forest, sequoia national park, california giant forest, sequoia-nationalpark, kalifornien usa"
+ },
+ {
+  "title": "Yosemite Valley im Yosemite National Park, Kalifornien",
+  "place": "Yosemite National Park",
+  "country": "USA",
+  "href": "/de/yosemite-valley/",
+  "q": "yosemite valley, yosemite national park, california yosemite national park united states yosemite valley, yosemite national park, california yosemite valley im yosemite national park, kalifornien usa"
+ },
+ {
+  "title": "Mount-Rainier-Nationalpark, Washington",
+  "place": "Washington",
+  "country": "USA",
+  "href": "/de/mount-rainier-national-park/",
+  "q": "mount rainier national park, washington washington united states mount rainier national park, washington mount-rainier-nationalpark, washington usa"
+ },
+ {
+  "title": "Nationales Vulkanschutzgebiet Mount Saint Helens, Washington",
+  "place": "Washington",
+  "country": "USA",
+  "href": "/de/mount-st-helens/",
+  "q": "mount saint helens national volcanic monument, washington washington united states mount saint helens national volcanic monument, washington nationales vulkanschutzgebiet mount saint helens, washington usa"
+ },
+ {
+  "title": "Space Needle und Pike Place Market, Seattle",
+  "place": "Seattle",
+  "country": "USA",
+  "href": "/de/seattle-space-needle-pike-place/",
+  "q": "space needle and pike place market, seattle seattle united states space needle and pike place market, seattle space needle und pike place market, seattle usa"
+ },
+ {
+  "title": "Denali Nationalpark und Schutzgebiet, Alaskas Landesinneres",
+  "place": "Alaska",
+  "country": "USA",
+  "href": "/de/denali-national-park/",
+  "q": "denali national park and preserve, interior alaska alaska united states denali national park and preserve, interior alaska denali nationalpark und schutzgebiet, alaskas landesinneres usa"
+ },
+ {
+  "title": "Klondike Gold Rush National Historical Park, Skagway, Alaska",
+  "place": "Skagway",
+  "country": "USA",
+  "href": "/de/klondike-gold-rush-skagway/",
+  "q": "klondike gold rush national historical park, skagway, alaska skagway united states klondike gold rush national historical park, skagway, alaska klondike gold rush national historical park, skagway, alaska usa"
+ },
+ {
+  "title": "Diamond Head State Monument, Honolulu",
+  "place": "Honolulu",
+  "country": "USA",
+  "href": "/de/diamond-head-state-monument/",
+  "q": "diamond head state monument, honolulu honolulu united states diamond head state monument, honolulu diamond head state monument, honolulu usa"
+ },
+ {
+  "title": "Hawaiʻi-Volcanoes-Nationalpark, Insel Hawaiʻi",
+  "place": "Island of Hawaiʻi",
+  "country": "USA",
+  "href": "/de/hawaii-volcanoes-national-park/",
+  "q": "hawaiʻi volcanoes national park, island of hawaiʻi island of hawaiʻi united states hawaiʻi volcanoes national park, island of hawaiʻi hawaiʻi-volcanoes-nationalpark, insel hawaiʻi usa"
+ },
+ {
+  "title": "ʻIolani-Palast, Honolulu",
+  "place": "Honolulu",
+  "country": "USA",
+  "href": "/de/iolani-palace/",
+  "q": "ʻiolani palace, honolulu honolulu united states ʻiolani palace, honolulu ʻiolani-palast, honolulu usa"
+ },
+ {
+  "title": "Pearl Harbor und das USS Arizona Memorial, Honolulu, Hawaii",
+  "place": "Honolulu",
+  "country": "USA",
+  "href": "/de/pearl-harbor-uss-arizona-memorial/",
+  "q": "pearl harbor and the uss arizona memorial, honolulu, hawaiʻi honolulu united states pearl harbor and the uss arizona memorial, honolulu, hawaiʻi pearl harbor und das uss arizona memorial, honolulu, hawaii usa"
  }
 ];
