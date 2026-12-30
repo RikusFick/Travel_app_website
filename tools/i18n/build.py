@@ -36,6 +36,10 @@ from pathlib import Path
 from bs4 import BeautifulSoup, Comment, Doctype, NavigableString, Tag
 
 ROOT = Path(__file__).resolve().parents[2]
+import importlib.util as _footer_util
+_footer_spec = _footer_util.spec_from_file_location("earwise_footer_apps", Path(__file__).with_name("footer_apps.py"))
+FOOTER_APPS = _footer_util.module_from_spec(_footer_spec)
+_footer_spec.loader.exec_module(FOOTER_APPS)
 SITE = "https://getearwise.com"
 _SEO_FILE = ROOT / "i18n" / "seo-overrides.json"
 SEO_OVERRIDES = json.loads(_SEO_FILE.read_text(encoding="utf-8")) if _SEO_FILE.exists() else {}
@@ -537,7 +541,7 @@ def build_page(rel: str, code: str, en_text: str, strings: Strings, gdata: dict,
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(redirect_stub(rel, code, en_text, Translator(strings)), encoding="utf-8")
         return
-    soup = BeautifulSoup(en_text, "html.parser")
+    soup = BeautifulSoup(FOOTER_APPS.protect(en_text), "html.parser")
     t = Translator(strings)
     gid = rel.split("/")[0] if rel.endswith("/index.html") and rel.count("/") == 1 else ""
     CURRENT_GID = gid
@@ -652,6 +656,7 @@ def build_page(rel: str, code: str, en_text: str, strings: Strings, gdata: dict,
         out = out[: m.start()] + "\n    " + picker_html(rel, code, t).rstrip() + out[m.start():]
     if not out.lstrip().lower().startswith("<!doctype"):
         out = "<!doctype html>\n" + out
+    out = FOOTER_APPS.apply_text(out, code)
     dest = ROOT / lang["path"] / rel
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(out, encoding="utf-8")
@@ -843,6 +848,13 @@ def main():
         new = DECLUTTER.apply_text(text)
         if new != text:
             p.write_text(new, encoding="utf-8")
+    for rel in [*pages, "404.html"]:
+        p = ROOT / rel
+        if p.exists():
+            text = p.read_text(encoding="utf-8")
+            new = FOOTER_APPS.apply_text(text, "en")
+            if new != text:
+                p.write_text(new, encoding="utf-8")
     codes = [c for c in ORDER if c != "en" and (not args.only or c in args.only.split(","))]
     totals = {}
     for code in codes:
