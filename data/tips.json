@@ -1086,6 +1086,37 @@
         "us-capitol",
         "library-of-congress-jefferson-building"
       ]
+    },
+    {
+      "id": "san-francisco",
+      "href": "/tips/san-francisco/",
+      "title": "San Francisco, where every view has a story",
+      "teaser": "A bridge built over an old brick fort, an island that began as a bare rock, and a fairground palace the city refused to lose.",
+      "country": "United States",
+      "image": "/img/guides/golden-gate-bridge.jpg",
+      "imageAlt": "Fog covering the tops of the Golden Gate Bridge towers above the water and hills",
+      "guides": [
+        "golden-gate-bridge",
+        "alcatraz-island",
+        "coit-tower-telegraph-hill",
+        "palace-of-fine-arts-san-francisco"
+      ]
+    },
+    {
+      "id": "chicago",
+      "href": "/tips/chicago/",
+      "title": "Chicago rewards people who stop and look",
+      "teaser": "A library that opened inside a water tank, initials hidden in ironwork, and a park built over railway tracks.",
+      "country": "United States",
+      "image": "/img/guides/millennium-park-cloud-gate.jpg",
+      "imageAlt": "Downtown Chicago towers rising above trees, with the edge of Cloud Gate’s mirrored surface on the right",
+      "guides": [
+        "chicago-loop-architecture-walk",
+        "millennium-park-cloud-gate",
+        "art-institute-of-chicago",
+        "field-museum",
+        "frank-lloyd-wright-home-studio-oak-park"
+      ]
     }
   ]
 }
