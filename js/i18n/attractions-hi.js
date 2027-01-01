@@ -6495,5 +6495,355 @@ window.EARWISE_ATTRACTIONS = [
   "country": "संयुक्त राज्य अमेरिका",
   "href": "/hi/pearl-harbor-uss-arizona-memorial/",
   "q": "pearl harbor and the uss arizona memorial, honolulu, hawaiʻi honolulu united states pearl harbor and the uss arizona memorial, honolulu, hawaiʻi पर्ल हार्बर और यूएसएस एरिज़ोना स्मारक, होनोलूलू, हवाई संयुक्त राज्य अमेरिका"
+ },
+ {
+  "title": "एडिनबरा कैसल",
+  "place": "Edinburgh",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/edinburgh-castle/",
+  "q": "edinburgh castle edinburgh scotland edinburgh castle एडिनबरा कैसल स्कॉटलैंड"
+ },
+ {
+  "title": "रॉयल माइल की सैर: गलियाँ, सेंट जाइल्स कैथेड्रल और पुराना नगर",
+  "place": "Edinburgh",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/royal-mile-edinburgh-walk/",
+  "q": "the royal mile walk: the closes, st giles' cathedral and the old town edinburgh scotland the royal mile walk: the closes, st giles' cathedral and the old town रॉयल माइल की सैर: गलियाँ, सेंट जाइल्स कैथेड्रल और पुराना नगर स्कॉटलैंड"
+ },
+ {
+  "title": "पैलेस ऑफ हॉलीरूडहाउस और हॉलीरूड ऐबी",
+  "place": "Edinburgh",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/palace-of-holyroodhouse/",
+  "q": "palace of holyroodhouse and holyrood abbey edinburgh scotland palace of holyroodhouse and holyrood abbey पैलेस ऑफ हॉलीरूडहाउस और हॉलीरूड ऐबी स्कॉटलैंड"
+ },
+ {
+  "title": "आर्थर्स सीट और होलीरूड पार्क",
+  "place": "Edinburgh",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/arthur-seat-holyrood-park/",
+  "q": "arthur's seat and holyrood park edinburgh scotland arthur's seat and holyrood park आर्थर्स सीट और होलीरूड पार्क स्कॉटलैंड"
+ },
+ {
+  "title": "स्कॉटलैंड का राष्ट्रीय संग्रहालय",
+  "place": "Edinburgh",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/national-museum-scotland/",
+  "q": "national museum of scotland edinburgh scotland national museum of scotland स्कॉटलैंड का राष्ट्रीय संग्रहालय स्कॉटलैंड"
+ },
+ {
+  "title": "शाही नौका ब्रिटानिया",
+  "place": "Edinburgh",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/royal-yacht-britannia/",
+  "q": "the royal yacht britannia edinburgh scotland the royal yacht britannia शाही नौका ब्रिटानिया स्कॉटलैंड"
+ },
+ {
+  "title": "कैल्टन हिल",
+  "place": "Edinburgh",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/calton-hill-edinburgh/",
+  "q": "calton hill edinburgh scotland calton hill कैल्टन हिल स्कॉटलैंड"
+ },
+ {
+  "title": "स्कॉटिश नेशनल गैलरी",
+  "place": "Edinburgh",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/scottish-national-gallery/",
+  "q": "scottish national gallery edinburgh scotland scottish national gallery स्कॉटिश नेशनल गैलरी स्कॉटलैंड"
+ },
+ {
+  "title": "फोर्थ ब्रिज",
+  "place": "South Queensferry",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/forth-bridge/",
+  "q": "the forth bridge south queensferry scotland the forth bridge फोर्थ ब्रिज स्कॉटलैंड"
+ },
+ {
+  "title": "रॉसलिन चैपल",
+  "place": "Roslin",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/rosslyn-chapel/",
+  "q": "rosslyn chapel roslin scotland rosslyn chapel रॉसलिन चैपल स्कॉटलैंड"
+ },
+ {
+  "title": "मेलरोज ऐबी",
+  "place": "Melrose",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/melrose-abbey/",
+  "q": "melrose abbey melrose scotland melrose abbey मेलरोज ऐबी स्कॉटलैंड"
+ },
+ {
+  "title": "ऐबट्सफर्ड",
+  "place": "Melrose",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/abbotsford/",
+  "q": "abbotsford melrose scotland abbotsford ऐबट्सफर्ड स्कॉटलैंड"
+ },
+ {
+  "title": "जेडबरा ऐबी",
+  "place": "Jedburgh",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/jedburgh-abbey/",
+  "q": "jedburgh abbey jedburgh scotland jedburgh abbey जेडबरा ऐबी स्कॉटलैंड"
+ },
+ {
+  "title": "केल्विनग्रोव कला गैलरी और संग्रहालय",
+  "place": "Glasgow",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/kelvingrove-glasgow/",
+  "q": "kelvingrove art gallery and museum glasgow scotland kelvingrove art gallery and museum केल्विनग्रोव कला गैलरी और संग्रहालय स्कॉटलैंड"
+ },
+ {
+  "title": "ग्लासगो कैथेड्रल और नेक्रोपोलिस",
+  "place": "Glasgow",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/glasgow-cathedral-necropolis/",
+  "q": "glasgow cathedral and the necropolis glasgow scotland glasgow cathedral and the necropolis ग्लासगो कैथेड्रल और नेक्रोपोलिस स्कॉटलैंड"
+ },
+ {
+  "title": "रिवरसाइड म्यूजियम",
+  "place": "Glasgow",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/riverside-museum-glasgow/",
+  "q": "riverside museum glasgow scotland riverside museum रिवरसाइड म्यूजियम स्कॉटलैंड"
+ },
+ {
+  "title": "बरेल संग्रह",
+  "place": "Glasgow",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/burrell-collection-glasgow/",
+  "q": "the burrell collection glasgow scotland the burrell collection बरेल संग्रह स्कॉटलैंड"
+ },
+ {
+  "title": "कुल्ज़ीन कैसल",
+  "place": "Ayrshire",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/culzean-castle/",
+  "q": "culzean castle ayrshire scotland culzean castle कुल्ज़ीन कैसल स्कॉटलैंड"
+ },
+ {
+  "title": "ब्रोडिक कैसल और कंट्री पार्क",
+  "place": "Isle of Arran",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/brodick-castle-arran/",
+  "q": "brodick castle and country park isle of arran scotland brodick castle and country park ब्रोडिक कैसल और कंट्री पार्क स्कॉटलैंड"
+ },
+ {
+  "title": "न्यू लैनार्क",
+  "place": "New Lanark",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/new-lanark/",
+  "q": "new lanark new lanark scotland new lanark न्यू लैनार्क स्कॉटलैंड"
+ },
+ {
+  "title": "स्टर्लिंग किला",
+  "place": "Stirling",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/stirling-castle/",
+  "q": "stirling castle stirling scotland stirling castle स्टर्लिंग किला स्कॉटलैंड"
+ },
+ {
+  "title": "बैनकबर्न",
+  "place": "Stirling",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/bannockburn/",
+  "q": "bannockburn stirling scotland bannockburn बैनकबर्न स्कॉटलैंड"
+ },
+ {
+  "title": "राष्ट्रीय वालेस स्मारक",
+  "place": "Stirling",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/national-wallace-monument/",
+  "q": "the national wallace monument stirling scotland the national wallace monument राष्ट्रीय वालेस स्मारक स्कॉटलैंड"
+ },
+ {
+  "title": "डून कैसल",
+  "place": "Doune",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/doune-castle/",
+  "q": "doune castle doune scotland doune castle डून कैसल स्कॉटलैंड"
+ },
+ {
+  "title": "फॉलकर्क व्हील",
+  "place": "Falkirk",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/falkirk-wheel/",
+  "q": "the falkirk wheel falkirk scotland the falkirk wheel फॉलकर्क व्हील स्कॉटलैंड"
+ },
+ {
+  "title": "द केल्पीज़",
+  "place": "Falkirk",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/the-kelpies/",
+  "q": "the kelpies falkirk scotland the kelpies द केल्पीज़ स्कॉटलैंड"
+ },
+ {
+  "title": "लिनलिथगो पैलेस",
+  "place": "Linlithgow",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/linlithgow-palace/",
+  "q": "linlithgow palace linlithgow scotland linlithgow palace लिनलिथगो पैलेस स्कॉटलैंड"
+ },
+ {
+  "title": "सेंट एंड्रूज़ कैथेड्रल और सेंट एंड्रूज़ किला",
+  "place": "St Andrews",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/st-andrews-cathedral-castle/",
+  "q": "st andrews cathedral and st andrews castle st andrews scotland st andrews cathedral and st andrews castle सेंट एंड्रूज़ कैथेड्रल और सेंट एंड्रूज़ किला स्कॉटलैंड"
+ },
+ {
+  "title": "डंकल्ड कैथेड्रल",
+  "place": "Dunkeld",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/dunkeld-cathedral/",
+  "q": "dunkeld cathedral dunkeld scotland dunkeld cathedral डंकल्ड कैथेड्रल स्कॉटलैंड"
+ },
+ {
+  "title": "ब्लेयर कैसल",
+  "place": "Blair Atholl",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/blair-castle/",
+  "q": "blair castle blair atholl scotland blair castle ब्लेयर कैसल स्कॉटलैंड"
+ },
+ {
+  "title": "स्कून पैलेस",
+  "place": "Perth",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/scone-palace/",
+  "q": "scone palace perth scotland scone palace स्कून पैलेस स्कॉटलैंड"
+ },
+ {
+  "title": "लॉख लोमंड और ट्रॉसैक्स",
+  "place": "Loch Lomond",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/loch-lomond-trossachs/",
+  "q": "loch lomond and the trossachs loch lomond scotland loch lomond and the trossachs लॉख लोमंड और ट्रॉसैक्स स्कॉटलैंड"
+ },
+ {
+  "title": "अर्कहार्ट किला और लोख नेस",
+  "place": "Loch Ness",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/urquhart-castle-loch-ness/",
+  "q": "urquhart castle and loch ness loch ness scotland urquhart castle and loch ness अर्कहार्ट किला और लोख नेस स्कॉटलैंड"
+ },
+ {
+  "title": "कलोडन का रणक्षेत्र",
+  "place": "Culloden",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/culloden-battlefield/",
+  "q": "culloden battlefield culloden scotland culloden battlefield कलोडन का रणक्षेत्र स्कॉटलैंड"
+ },
+ {
+  "title": "फोर्ट जॉर्ज",
+  "place": "Fort George",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/fort-george/",
+  "q": "fort george fort george scotland fort george फोर्ट जॉर्ज स्कॉटलैंड"
+ },
+ {
+  "title": "ग्लेनको",
+  "place": "Glencoe",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/glencoe/",
+  "q": "glencoe glencoe scotland glencoe ग्लेनको स्कॉटलैंड"
+ },
+ {
+  "title": "आइलन डोनन कैसल",
+  "place": "Dornie",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/eilean-donan-castle/",
+  "q": "eilean donan castle dornie scotland eilean donan castle आइलन डोनन कैसल स्कॉटलैंड"
+ },
+ {
+  "title": "ग्लेनफिनन स्मारक और वायाडक्ट",
+  "place": "Glenfinnan",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/glenfinnan-monument-viaduct/",
+  "q": "glenfinnan monument and viaduct glenfinnan scotland glenfinnan monument and viaduct ग्लेनफिनन स्मारक और वायाडक्ट स्कॉटलैंड"
+ },
+ {
+  "title": "ओल्ड मैन ऑफ स्टॉर और क्विरैंग",
+  "place": "Isle of Skye",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/isle-of-skye-storr-quirang/",
+  "q": "the old man of storr and the quiraing isle of skye scotland the old man of storr and the quiraing ओल्ड मैन ऑफ स्टॉर और क्विरैंग स्कॉटलैंड"
+ },
+ {
+  "title": "डनवीगन कैसल",
+  "place": "Isle of Skye",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/dunvegan-castle/",
+  "q": "dunvegan castle isle of skye scotland dunvegan castle डनवीगन कैसल स्कॉटलैंड"
+ },
+ {
+  "title": "कैलनाइस के खड़े पत्थर",
+  "place": "Isle of Lewis",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/callanish-stones/",
+  "q": "calanais standing stones isle of lewis scotland calanais standing stones कैलनाइस के खड़े पत्थर स्कॉटलैंड"
+ },
+ {
+  "title": "आयोना ऐबी",
+  "place": "Iona",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/iona-abbey/",
+  "q": "iona abbey iona scotland iona abbey आयोना ऐबी स्कॉटलैंड"
+ },
+ {
+  "title": "डनॉटार कैसल",
+  "place": "Stonehaven",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/dunnottar-castle/",
+  "q": "dunnottar castle stonehaven scotland dunnottar castle डनॉटार कैसल स्कॉटलैंड"
+ },
+ {
+  "title": "बालमोरल कैसल",
+  "place": "Aberdeenshire",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/balmoral-castle/",
+  "q": "balmoral castle aberdeenshire scotland balmoral castle बालमोरल कैसल स्कॉटलैंड"
+ },
+ {
+  "title": "क्रैथ्स कैसल और उद्यान",
+  "place": "Aberdeenshire",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/crathes-castle/",
+  "q": "crathes castle and garden aberdeenshire scotland crathes castle and garden क्रैथ्स कैसल और उद्यान स्कॉटलैंड"
+ },
+ {
+  "title": "एल्गिन कैथेड्रल",
+  "place": "Elgin",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/elgin-cathedral/",
+  "q": "elgin cathedral elgin scotland elgin cathedral एल्गिन कैथेड्रल स्कॉटलैंड"
+ },
+ {
+  "title": "स्कारा ब्रे",
+  "place": "Orkney",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/skara-brae/",
+  "q": "skara brae orkney scotland skara brae स्कारा ब्रे स्कॉटलैंड"
+ },
+ {
+  "title": "रिंग ऑफ ब्रॉडगर और स्टोन्स ऑफ स्टेनेस",
+  "place": "Orkney",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/ring-of-brodgar-stenness/",
+  "q": "the ring of brodgar and the stones of stenness orkney scotland the ring of brodgar and the stones of stenness रिंग ऑफ ब्रॉडगर और स्टोन्स ऑफ स्टेनेस स्कॉटलैंड"
+ },
+ {
+  "title": "मेशहाउ",
+  "place": "Orkney",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/maeshowe/",
+  "q": "maeshowe orkney scotland maeshowe मेशहाउ स्कॉटलैंड"
+ },
+ {
+  "title": "सेंट मैग्नस कैथेड्रल",
+  "place": "Kirkwall",
+  "country": "स्कॉटलैंड",
+  "href": "/hi/st-magnus-cathedral-kirkwall/",
+  "q": "st magnus cathedral kirkwall scotland st magnus cathedral सेंट मैग्नस कैथेड्रल स्कॉटलैंड"
  }
 ];

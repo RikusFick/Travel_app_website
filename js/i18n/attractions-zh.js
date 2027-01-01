@@ -6495,5 +6495,355 @@ window.EARWISE_ATTRACTIONS = [
   "country": "美国",
   "href": "/zh/pearl-harbor-uss-arizona-memorial/",
   "q": "pearl harbor and the uss arizona memorial, honolulu, hawaiʻi honolulu united states pearl harbor and the uss arizona memorial, honolulu, hawaiʻi 珍珠港与亚利桑那号战列舰纪念馆，檀香山，夏威夷 美国"
+ },
+ {
+  "title": "爱丁堡城堡",
+  "place": "Edinburgh",
+  "country": "苏格兰",
+  "href": "/zh/edinburgh-castle/",
+  "q": "edinburgh castle edinburgh scotland edinburgh castle 爱丁堡城堡 苏格兰"
+ },
+ {
+  "title": "皇家一英里步行：小巷、圣吉尔斯大教堂与旧城",
+  "place": "Edinburgh",
+  "country": "苏格兰",
+  "href": "/zh/royal-mile-edinburgh-walk/",
+  "q": "the royal mile walk: the closes, st giles' cathedral and the old town edinburgh scotland the royal mile walk: the closes, st giles' cathedral and the old town 皇家一英里步行：小巷、圣吉尔斯大教堂与旧城 苏格兰"
+ },
+ {
+  "title": "荷里路德宫与荷里路德修道院",
+  "place": "Edinburgh",
+  "country": "苏格兰",
+  "href": "/zh/palace-of-holyroodhouse/",
+  "q": "palace of holyroodhouse and holyrood abbey edinburgh scotland palace of holyroodhouse and holyrood abbey 荷里路德宫与荷里路德修道院 苏格兰"
+ },
+ {
+  "title": "亚瑟王座与荷里路德公园",
+  "place": "Edinburgh",
+  "country": "苏格兰",
+  "href": "/zh/arthur-seat-holyrood-park/",
+  "q": "arthur's seat and holyrood park edinburgh scotland arthur's seat and holyrood park 亚瑟王座与荷里路德公园 苏格兰"
+ },
+ {
+  "title": "苏格兰国家博物馆",
+  "place": "Edinburgh",
+  "country": "苏格兰",
+  "href": "/zh/national-museum-scotland/",
+  "q": "national museum of scotland edinburgh scotland national museum of scotland 苏格兰国家博物馆 苏格兰"
+ },
+ {
+  "title": "皇家游艇不列颠尼亚号",
+  "place": "Edinburgh",
+  "country": "苏格兰",
+  "href": "/zh/royal-yacht-britannia/",
+  "q": "the royal yacht britannia edinburgh scotland the royal yacht britannia 皇家游艇不列颠尼亚号 苏格兰"
+ },
+ {
+  "title": "卡尔顿山",
+  "place": "Edinburgh",
+  "country": "苏格兰",
+  "href": "/zh/calton-hill-edinburgh/",
+  "q": "calton hill edinburgh scotland calton hill 卡尔顿山 苏格兰"
+ },
+ {
+  "title": "苏格兰国家美术馆",
+  "place": "Edinburgh",
+  "country": "苏格兰",
+  "href": "/zh/scottish-national-gallery/",
+  "q": "scottish national gallery edinburgh scotland scottish national gallery 苏格兰国家美术馆 苏格兰"
+ },
+ {
+  "title": "福斯桥",
+  "place": "South Queensferry",
+  "country": "苏格兰",
+  "href": "/zh/forth-bridge/",
+  "q": "the forth bridge south queensferry scotland the forth bridge 福斯桥 苏格兰"
+ },
+ {
+  "title": "罗斯林礼拜堂",
+  "place": "Roslin",
+  "country": "苏格兰",
+  "href": "/zh/rosslyn-chapel/",
+  "q": "rosslyn chapel roslin scotland rosslyn chapel 罗斯林礼拜堂 苏格兰"
+ },
+ {
+  "title": "梅尔罗斯修道院",
+  "place": "Melrose",
+  "country": "苏格兰",
+  "href": "/zh/melrose-abbey/",
+  "q": "melrose abbey melrose scotland melrose abbey 梅尔罗斯修道院 苏格兰"
+ },
+ {
+  "title": "阿伯茨福德",
+  "place": "Melrose",
+  "country": "苏格兰",
+  "href": "/zh/abbotsford/",
+  "q": "abbotsford melrose scotland abbotsford 阿伯茨福德 苏格兰"
+ },
+ {
+  "title": "杰德堡修道院",
+  "place": "Jedburgh",
+  "country": "苏格兰",
+  "href": "/zh/jedburgh-abbey/",
+  "q": "jedburgh abbey jedburgh scotland jedburgh abbey 杰德堡修道院 苏格兰"
+ },
+ {
+  "title": "凯尔文格罗夫艺术博物馆",
+  "place": "Glasgow",
+  "country": "苏格兰",
+  "href": "/zh/kelvingrove-glasgow/",
+  "q": "kelvingrove art gallery and museum glasgow scotland kelvingrove art gallery and museum 凯尔文格罗夫艺术博物馆 苏格兰"
+ },
+ {
+  "title": "格拉斯哥大教堂与大墓地",
+  "place": "Glasgow",
+  "country": "苏格兰",
+  "href": "/zh/glasgow-cathedral-necropolis/",
+  "q": "glasgow cathedral and the necropolis glasgow scotland glasgow cathedral and the necropolis 格拉斯哥大教堂与大墓地 苏格兰"
+ },
+ {
+  "title": "河滨博物馆",
+  "place": "Glasgow",
+  "country": "苏格兰",
+  "href": "/zh/riverside-museum-glasgow/",
+  "q": "riverside museum glasgow scotland riverside museum 河滨博物馆 苏格兰"
+ },
+ {
+  "title": "巴勒尔收藏馆",
+  "place": "Glasgow",
+  "country": "苏格兰",
+  "href": "/zh/burrell-collection-glasgow/",
+  "q": "the burrell collection glasgow scotland the burrell collection 巴勒尔收藏馆 苏格兰"
+ },
+ {
+  "title": "卡尔津城堡",
+  "place": "Ayrshire",
+  "country": "苏格兰",
+  "href": "/zh/culzean-castle/",
+  "q": "culzean castle ayrshire scotland culzean castle 卡尔津城堡 苏格兰"
+ },
+ {
+  "title": "布罗迪克城堡与郊野公园",
+  "place": "Isle of Arran",
+  "country": "苏格兰",
+  "href": "/zh/brodick-castle-arran/",
+  "q": "brodick castle and country park isle of arran scotland brodick castle and country park 布罗迪克城堡与郊野公园 苏格兰"
+ },
+ {
+  "title": "新拉纳克",
+  "place": "New Lanark",
+  "country": "苏格兰",
+  "href": "/zh/new-lanark/",
+  "q": "new lanark new lanark scotland new lanark 新拉纳克 苏格兰"
+ },
+ {
+  "title": "斯特灵城堡",
+  "place": "Stirling",
+  "country": "苏格兰",
+  "href": "/zh/stirling-castle/",
+  "q": "stirling castle stirling scotland stirling castle 斯特灵城堡 苏格兰"
+ },
+ {
+  "title": "班诺克本",
+  "place": "Stirling",
+  "country": "苏格兰",
+  "href": "/zh/bannockburn/",
+  "q": "bannockburn stirling scotland bannockburn 班诺克本 苏格兰"
+ },
+ {
+  "title": "华莱士国家纪念塔",
+  "place": "Stirling",
+  "country": "苏格兰",
+  "href": "/zh/national-wallace-monument/",
+  "q": "the national wallace monument stirling scotland the national wallace monument 华莱士国家纪念塔 苏格兰"
+ },
+ {
+  "title": "杜恩城堡",
+  "place": "Doune",
+  "country": "苏格兰",
+  "href": "/zh/doune-castle/",
+  "q": "doune castle doune scotland doune castle 杜恩城堡 苏格兰"
+ },
+ {
+  "title": "福尔柯克轮",
+  "place": "Falkirk",
+  "country": "苏格兰",
+  "href": "/zh/falkirk-wheel/",
+  "q": "the falkirk wheel falkirk scotland the falkirk wheel 福尔柯克轮 苏格兰"
+ },
+ {
+  "title": "凯尔皮斯巨马雕像",
+  "place": "Falkirk",
+  "country": "苏格兰",
+  "href": "/zh/the-kelpies/",
+  "q": "the kelpies falkirk scotland the kelpies 凯尔皮斯巨马雕像 苏格兰"
+ },
+ {
+  "title": "林利斯哥宫",
+  "place": "Linlithgow",
+  "country": "苏格兰",
+  "href": "/zh/linlithgow-palace/",
+  "q": "linlithgow palace linlithgow scotland linlithgow palace 林利斯哥宫 苏格兰"
+ },
+ {
+  "title": "圣安德鲁斯大教堂与城堡",
+  "place": "St Andrews",
+  "country": "苏格兰",
+  "href": "/zh/st-andrews-cathedral-castle/",
+  "q": "st andrews cathedral and st andrews castle st andrews scotland st andrews cathedral and st andrews castle 圣安德鲁斯大教堂与城堡 苏格兰"
+ },
+ {
+  "title": "邓凯尔德大教堂",
+  "place": "Dunkeld",
+  "country": "苏格兰",
+  "href": "/zh/dunkeld-cathedral/",
+  "q": "dunkeld cathedral dunkeld scotland dunkeld cathedral 邓凯尔德大教堂 苏格兰"
+ },
+ {
+  "title": "布莱尔城堡",
+  "place": "Blair Atholl",
+  "country": "苏格兰",
+  "href": "/zh/blair-castle/",
+  "q": "blair castle blair atholl scotland blair castle 布莱尔城堡 苏格兰"
+ },
+ {
+  "title": "斯昆宫",
+  "place": "Perth",
+  "country": "苏格兰",
+  "href": "/zh/scone-palace/",
+  "q": "scone palace perth scotland scone palace 斯昆宫 苏格兰"
+ },
+ {
+  "title": "洛蒙德湖与特罗萨克斯",
+  "place": "Loch Lomond",
+  "country": "苏格兰",
+  "href": "/zh/loch-lomond-trossachs/",
+  "q": "loch lomond and the trossachs loch lomond scotland loch lomond and the trossachs 洛蒙德湖与特罗萨克斯 苏格兰"
+ },
+ {
+  "title": "厄克特城堡与尼斯湖",
+  "place": "Loch Ness",
+  "country": "苏格兰",
+  "href": "/zh/urquhart-castle-loch-ness/",
+  "q": "urquhart castle and loch ness loch ness scotland urquhart castle and loch ness 厄克特城堡与尼斯湖 苏格兰"
+ },
+ {
+  "title": "卡洛登战场",
+  "place": "Culloden",
+  "country": "苏格兰",
+  "href": "/zh/culloden-battlefield/",
+  "q": "culloden battlefield culloden scotland culloden battlefield 卡洛登战场 苏格兰"
+ },
+ {
+  "title": "乔治堡",
+  "place": "Fort George",
+  "country": "苏格兰",
+  "href": "/zh/fort-george/",
+  "q": "fort george fort george scotland fort george 乔治堡 苏格兰"
+ },
+ {
+  "title": "格伦科",
+  "place": "Glencoe",
+  "country": "苏格兰",
+  "href": "/zh/glencoe/",
+  "q": "glencoe glencoe scotland glencoe 格伦科 苏格兰"
+ },
+ {
+  "title": "艾琳多南城堡",
+  "place": "Dornie",
+  "country": "苏格兰",
+  "href": "/zh/eilean-donan-castle/",
+  "q": "eilean donan castle dornie scotland eilean donan castle 艾琳多南城堡 苏格兰"
+ },
+ {
+  "title": "格伦芬南纪念碑与高架桥",
+  "place": "Glenfinnan",
+  "country": "苏格兰",
+  "href": "/zh/glenfinnan-monument-viaduct/",
+  "q": "glenfinnan monument and viaduct glenfinnan scotland glenfinnan monument and viaduct 格伦芬南纪念碑与高架桥 苏格兰"
+ },
+ {
+  "title": "斯托尔老人峰与奎雷因",
+  "place": "Isle of Skye",
+  "country": "苏格兰",
+  "href": "/zh/isle-of-skye-storr-quirang/",
+  "q": "the old man of storr and the quiraing isle of skye scotland the old man of storr and the quiraing 斯托尔老人峰与奎雷因 苏格兰"
+ },
+ {
+  "title": "邓韦根城堡",
+  "place": "Isle of Skye",
+  "country": "苏格兰",
+  "href": "/zh/dunvegan-castle/",
+  "q": "dunvegan castle isle of skye scotland dunvegan castle 邓韦根城堡 苏格兰"
+ },
+ {
+  "title": "卡拉奈斯立石群",
+  "place": "Isle of Lewis",
+  "country": "苏格兰",
+  "href": "/zh/callanish-stones/",
+  "q": "calanais standing stones isle of lewis scotland calanais standing stones 卡拉奈斯立石群 苏格兰"
+ },
+ {
+  "title": "爱奥那修道院",
+  "place": "Iona",
+  "country": "苏格兰",
+  "href": "/zh/iona-abbey/",
+  "q": "iona abbey iona scotland iona abbey 爱奥那修道院 苏格兰"
+ },
+ {
+  "title": "邓诺特城堡",
+  "place": "Stonehaven",
+  "country": "苏格兰",
+  "href": "/zh/dunnottar-castle/",
+  "q": "dunnottar castle stonehaven scotland dunnottar castle 邓诺特城堡 苏格兰"
+ },
+ {
+  "title": "巴尔莫勒尔城堡",
+  "place": "Aberdeenshire",
+  "country": "苏格兰",
+  "href": "/zh/balmoral-castle/",
+  "q": "balmoral castle aberdeenshire scotland balmoral castle 巴尔莫勒尔城堡 苏格兰"
+ },
+ {
+  "title": "克拉瑟斯城堡和花园",
+  "place": "Aberdeenshire",
+  "country": "苏格兰",
+  "href": "/zh/crathes-castle/",
+  "q": "crathes castle and garden aberdeenshire scotland crathes castle and garden 克拉瑟斯城堡和花园 苏格兰"
+ },
+ {
+  "title": "埃尔金大教堂",
+  "place": "Elgin",
+  "country": "苏格兰",
+  "href": "/zh/elgin-cathedral/",
+  "q": "elgin cathedral elgin scotland elgin cathedral 埃尔金大教堂 苏格兰"
+ },
+ {
+  "title": "斯卡拉布雷",
+  "place": "Orkney",
+  "country": "苏格兰",
+  "href": "/zh/skara-brae/",
+  "q": "skara brae orkney scotland skara brae 斯卡拉布雷 苏格兰"
+ },
+ {
+  "title": "布罗德加石环与斯滕内斯立石",
+  "place": "Orkney",
+  "country": "苏格兰",
+  "href": "/zh/ring-of-brodgar-stenness/",
+  "q": "the ring of brodgar and the stones of stenness orkney scotland the ring of brodgar and the stones of stenness 布罗德加石环与斯滕内斯立石 苏格兰"
+ },
+ {
+  "title": "梅斯豪",
+  "place": "Orkney",
+  "country": "苏格兰",
+  "href": "/zh/maeshowe/",
+  "q": "maeshowe orkney scotland maeshowe 梅斯豪 苏格兰"
+ },
+ {
+  "title": "圣马格努斯大教堂",
+  "place": "Kirkwall",
+  "country": "苏格兰",
+  "href": "/zh/st-magnus-cathedral-kirkwall/",
+  "q": "st magnus cathedral kirkwall scotland st magnus cathedral 圣马格努斯大教堂 苏格兰"
  }
 ];

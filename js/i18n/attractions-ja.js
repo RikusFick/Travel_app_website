@@ -6495,5 +6495,355 @@ window.EARWISE_ATTRACTIONS = [
   "country": "アメリカ合衆国",
   "href": "/ja/pearl-harbor-uss-arizona-memorial/",
   "q": "pearl harbor and the uss arizona memorial, honolulu, hawaiʻi honolulu united states pearl harbor and the uss arizona memorial, honolulu, hawaiʻi 真珠湾と戦艦アリゾナ記念館、ホノルル、ハワイ アメリカ合衆国"
+ },
+ {
+  "title": "エディンバラ城",
+  "place": "Edinburgh",
+  "country": "スコットランド",
+  "href": "/ja/edinburgh-castle/",
+  "q": "edinburgh castle edinburgh scotland edinburgh castle エディンバラ城 スコットランド"
+ },
+ {
+  "title": "ロイヤル・マイル散策：路地、セント・ジャイルズ大聖堂と旧市街",
+  "place": "Edinburgh",
+  "country": "スコットランド",
+  "href": "/ja/royal-mile-edinburgh-walk/",
+  "q": "the royal mile walk: the closes, st giles' cathedral and the old town edinburgh scotland the royal mile walk: the closes, st giles' cathedral and the old town ロイヤル・マイル散策：路地、セント・ジャイルズ大聖堂と旧市街 スコットランド"
+ },
+ {
+  "title": "ホリールードハウス宮殿とホリールード修道院",
+  "place": "Edinburgh",
+  "country": "スコットランド",
+  "href": "/ja/palace-of-holyroodhouse/",
+  "q": "palace of holyroodhouse and holyrood abbey edinburgh scotland palace of holyroodhouse and holyrood abbey ホリールードハウス宮殿とホリールード修道院 スコットランド"
+ },
+ {
+  "title": "アーサーズ・シートとホリールード公園",
+  "place": "Edinburgh",
+  "country": "スコットランド",
+  "href": "/ja/arthur-seat-holyrood-park/",
+  "q": "arthur's seat and holyrood park edinburgh scotland arthur's seat and holyrood park アーサーズ・シートとホリールード公園 スコットランド"
+ },
+ {
+  "title": "スコットランド国立博物館",
+  "place": "Edinburgh",
+  "country": "スコットランド",
+  "href": "/ja/national-museum-scotland/",
+  "q": "national museum of scotland edinburgh scotland national museum of scotland スコットランド国立博物館 スコットランド"
+ },
+ {
+  "title": "王室船ブリタニア号",
+  "place": "Edinburgh",
+  "country": "スコットランド",
+  "href": "/ja/royal-yacht-britannia/",
+  "q": "the royal yacht britannia edinburgh scotland the royal yacht britannia 王室船ブリタニア号 スコットランド"
+ },
+ {
+  "title": "カルトン・ヒル",
+  "place": "Edinburgh",
+  "country": "スコットランド",
+  "href": "/ja/calton-hill-edinburgh/",
+  "q": "calton hill edinburgh scotland calton hill カルトン・ヒル スコットランド"
+ },
+ {
+  "title": "スコットランド国立美術館",
+  "place": "Edinburgh",
+  "country": "スコットランド",
+  "href": "/ja/scottish-national-gallery/",
+  "q": "scottish national gallery edinburgh scotland scottish national gallery スコットランド国立美術館 スコットランド"
+ },
+ {
+  "title": "フォース橋",
+  "place": "South Queensferry",
+  "country": "スコットランド",
+  "href": "/ja/forth-bridge/",
+  "q": "the forth bridge south queensferry scotland the forth bridge フォース橋 スコットランド"
+ },
+ {
+  "title": "ロスリン礼拝堂",
+  "place": "Roslin",
+  "country": "スコットランド",
+  "href": "/ja/rosslyn-chapel/",
+  "q": "rosslyn chapel roslin scotland rosslyn chapel ロスリン礼拝堂 スコットランド"
+ },
+ {
+  "title": "メルローズ修道院",
+  "place": "Melrose",
+  "country": "スコットランド",
+  "href": "/ja/melrose-abbey/",
+  "q": "melrose abbey melrose scotland melrose abbey メルローズ修道院 スコットランド"
+ },
+ {
+  "title": "アボッツフォード",
+  "place": "Melrose",
+  "country": "スコットランド",
+  "href": "/ja/abbotsford/",
+  "q": "abbotsford melrose scotland abbotsford アボッツフォード スコットランド"
+ },
+ {
+  "title": "ジェドバラ修道院",
+  "place": "Jedburgh",
+  "country": "スコットランド",
+  "href": "/ja/jedburgh-abbey/",
+  "q": "jedburgh abbey jedburgh scotland jedburgh abbey ジェドバラ修道院 スコットランド"
+ },
+ {
+  "title": "ケルヴィングローヴ美術館・博物館",
+  "place": "Glasgow",
+  "country": "スコットランド",
+  "href": "/ja/kelvingrove-glasgow/",
+  "q": "kelvingrove art gallery and museum glasgow scotland kelvingrove art gallery and museum ケルヴィングローヴ美術館・博物館 スコットランド"
+ },
+ {
+  "title": "グラスゴー大聖堂とネクロポリス",
+  "place": "Glasgow",
+  "country": "スコットランド",
+  "href": "/ja/glasgow-cathedral-necropolis/",
+  "q": "glasgow cathedral and the necropolis glasgow scotland glasgow cathedral and the necropolis グラスゴー大聖堂とネクロポリス スコットランド"
+ },
+ {
+  "title": "リバーサイド博物館",
+  "place": "Glasgow",
+  "country": "スコットランド",
+  "href": "/ja/riverside-museum-glasgow/",
+  "q": "riverside museum glasgow scotland riverside museum リバーサイド博物館 スコットランド"
+ },
+ {
+  "title": "バレル・コレクション",
+  "place": "Glasgow",
+  "country": "スコットランド",
+  "href": "/ja/burrell-collection-glasgow/",
+  "q": "the burrell collection glasgow scotland the burrell collection バレル・コレクション スコットランド"
+ },
+ {
+  "title": "カレイン城",
+  "place": "Ayrshire",
+  "country": "スコットランド",
+  "href": "/ja/culzean-castle/",
+  "q": "culzean castle ayrshire scotland culzean castle カレイン城 スコットランド"
+ },
+ {
+  "title": "ブロディック城とカントリーパーク",
+  "place": "Isle of Arran",
+  "country": "スコットランド",
+  "href": "/ja/brodick-castle-arran/",
+  "q": "brodick castle and country park isle of arran scotland brodick castle and country park ブロディック城とカントリーパーク スコットランド"
+ },
+ {
+  "title": "ニュー・ラナーク",
+  "place": "New Lanark",
+  "country": "スコットランド",
+  "href": "/ja/new-lanark/",
+  "q": "new lanark new lanark scotland new lanark ニュー・ラナーク スコットランド"
+ },
+ {
+  "title": "スターリング城",
+  "place": "Stirling",
+  "country": "スコットランド",
+  "href": "/ja/stirling-castle/",
+  "q": "stirling castle stirling scotland stirling castle スターリング城 スコットランド"
+ },
+ {
+  "title": "バノックバーン",
+  "place": "Stirling",
+  "country": "スコットランド",
+  "href": "/ja/bannockburn/",
+  "q": "bannockburn stirling scotland bannockburn バノックバーン スコットランド"
+ },
+ {
+  "title": "国立ウォレス記念塔",
+  "place": "Stirling",
+  "country": "スコットランド",
+  "href": "/ja/national-wallace-monument/",
+  "q": "the national wallace monument stirling scotland the national wallace monument 国立ウォレス記念塔 スコットランド"
+ },
+ {
+  "title": "ドゥーン城",
+  "place": "Doune",
+  "country": "スコットランド",
+  "href": "/ja/doune-castle/",
+  "q": "doune castle doune scotland doune castle ドゥーン城 スコットランド"
+ },
+ {
+  "title": "フォルカーク・ホイール",
+  "place": "Falkirk",
+  "country": "スコットランド",
+  "href": "/ja/falkirk-wheel/",
+  "q": "the falkirk wheel falkirk scotland the falkirk wheel フォルカーク・ホイール スコットランド"
+ },
+ {
+  "title": "ザ・ケルピーズ",
+  "place": "Falkirk",
+  "country": "スコットランド",
+  "href": "/ja/the-kelpies/",
+  "q": "the kelpies falkirk scotland the kelpies ザ・ケルピーズ スコットランド"
+ },
+ {
+  "title": "リンリスゴー宮殿",
+  "place": "Linlithgow",
+  "country": "スコットランド",
+  "href": "/ja/linlithgow-palace/",
+  "q": "linlithgow palace linlithgow scotland linlithgow palace リンリスゴー宮殿 スコットランド"
+ },
+ {
+  "title": "セント・アンドリュース大聖堂と城",
+  "place": "St Andrews",
+  "country": "スコットランド",
+  "href": "/ja/st-andrews-cathedral-castle/",
+  "q": "st andrews cathedral and st andrews castle st andrews scotland st andrews cathedral and st andrews castle セント・アンドリュース大聖堂と城 スコットランド"
+ },
+ {
+  "title": "ダンケルド大聖堂",
+  "place": "Dunkeld",
+  "country": "スコットランド",
+  "href": "/ja/dunkeld-cathedral/",
+  "q": "dunkeld cathedral dunkeld scotland dunkeld cathedral ダンケルド大聖堂 スコットランド"
+ },
+ {
+  "title": "ブレア城",
+  "place": "Blair Atholl",
+  "country": "スコットランド",
+  "href": "/ja/blair-castle/",
+  "q": "blair castle blair atholl scotland blair castle ブレア城 スコットランド"
+ },
+ {
+  "title": "スクーン宮殿",
+  "place": "Perth",
+  "country": "スコットランド",
+  "href": "/ja/scone-palace/",
+  "q": "scone palace perth scotland scone palace スクーン宮殿 スコットランド"
+ },
+ {
+  "title": "ローモンド湖とトロサックス",
+  "place": "Loch Lomond",
+  "country": "スコットランド",
+  "href": "/ja/loch-lomond-trossachs/",
+  "q": "loch lomond and the trossachs loch lomond scotland loch lomond and the trossachs ローモンド湖とトロサックス スコットランド"
+ },
+ {
+  "title": "アーカート城とネス湖",
+  "place": "Loch Ness",
+  "country": "スコットランド",
+  "href": "/ja/urquhart-castle-loch-ness/",
+  "q": "urquhart castle and loch ness loch ness scotland urquhart castle and loch ness アーカート城とネス湖 スコットランド"
+ },
+ {
+  "title": "カロデン古戦場",
+  "place": "Culloden",
+  "country": "スコットランド",
+  "href": "/ja/culloden-battlefield/",
+  "q": "culloden battlefield culloden scotland culloden battlefield カロデン古戦場 スコットランド"
+ },
+ {
+  "title": "フォート・ジョージ",
+  "place": "Fort George",
+  "country": "スコットランド",
+  "href": "/ja/fort-george/",
+  "q": "fort george fort george scotland fort george フォート・ジョージ スコットランド"
+ },
+ {
+  "title": "グレンコー",
+  "place": "Glencoe",
+  "country": "スコットランド",
+  "href": "/ja/glencoe/",
+  "q": "glencoe glencoe scotland glencoe グレンコー スコットランド"
+ },
+ {
+  "title": "アイリーン・ドナン城",
+  "place": "Dornie",
+  "country": "スコットランド",
+  "href": "/ja/eilean-donan-castle/",
+  "q": "eilean donan castle dornie scotland eilean donan castle アイリーン・ドナン城 スコットランド"
+ },
+ {
+  "title": "グレンフィナン記念碑と高架橋",
+  "place": "Glenfinnan",
+  "country": "スコットランド",
+  "href": "/ja/glenfinnan-monument-viaduct/",
+  "q": "glenfinnan monument and viaduct glenfinnan scotland glenfinnan monument and viaduct グレンフィナン記念碑と高架橋 スコットランド"
+ },
+ {
+  "title": "オールド・マン・オブ・ストーとクイラング",
+  "place": "Isle of Skye",
+  "country": "スコットランド",
+  "href": "/ja/isle-of-skye-storr-quirang/",
+  "q": "the old man of storr and the quiraing isle of skye scotland the old man of storr and the quiraing オールド・マン・オブ・ストーとクイラング スコットランド"
+ },
+ {
+  "title": "ダンヴェーガン城",
+  "place": "Isle of Skye",
+  "country": "スコットランド",
+  "href": "/ja/dunvegan-castle/",
+  "q": "dunvegan castle isle of skye scotland dunvegan castle ダンヴェーガン城 スコットランド"
+ },
+ {
+  "title": "カラナイス立石群",
+  "place": "Isle of Lewis",
+  "country": "スコットランド",
+  "href": "/ja/callanish-stones/",
+  "q": "calanais standing stones isle of lewis scotland calanais standing stones カラナイス立石群 スコットランド"
+ },
+ {
+  "title": "アイオナ修道院",
+  "place": "Iona",
+  "country": "スコットランド",
+  "href": "/ja/iona-abbey/",
+  "q": "iona abbey iona scotland iona abbey アイオナ修道院 スコットランド"
+ },
+ {
+  "title": "ダノター城",
+  "place": "Stonehaven",
+  "country": "スコットランド",
+  "href": "/ja/dunnottar-castle/",
+  "q": "dunnottar castle stonehaven scotland dunnottar castle ダノター城 スコットランド"
+ },
+ {
+  "title": "バルモラル城",
+  "place": "Aberdeenshire",
+  "country": "スコットランド",
+  "href": "/ja/balmoral-castle/",
+  "q": "balmoral castle aberdeenshire scotland balmoral castle バルモラル城 スコットランド"
+ },
+ {
+  "title": "クラスィス城と庭園",
+  "place": "Aberdeenshire",
+  "country": "スコットランド",
+  "href": "/ja/crathes-castle/",
+  "q": "crathes castle and garden aberdeenshire scotland crathes castle and garden クラスィス城と庭園 スコットランド"
+ },
+ {
+  "title": "エルギン大聖堂",
+  "place": "Elgin",
+  "country": "スコットランド",
+  "href": "/ja/elgin-cathedral/",
+  "q": "elgin cathedral elgin scotland elgin cathedral エルギン大聖堂 スコットランド"
+ },
+ {
+  "title": "スカラ・ブレイ",
+  "place": "Orkney",
+  "country": "スコットランド",
+  "href": "/ja/skara-brae/",
+  "q": "skara brae orkney scotland skara brae スカラ・ブレイ スコットランド"
+ },
+ {
+  "title": "ブロッガーの環状列石とステネスの立石",
+  "place": "Orkney",
+  "country": "スコットランド",
+  "href": "/ja/ring-of-brodgar-stenness/",
+  "q": "the ring of brodgar and the stones of stenness orkney scotland the ring of brodgar and the stones of stenness ブロッガーの環状列石とステネスの立石 スコットランド"
+ },
+ {
+  "title": "メイズハウ",
+  "place": "Orkney",
+  "country": "スコットランド",
+  "href": "/ja/maeshowe/",
+  "q": "maeshowe orkney scotland maeshowe メイズハウ スコットランド"
+ },
+ {
+  "title": "セント・マグナス大聖堂",
+  "place": "Kirkwall",
+  "country": "スコットランド",
+  "href": "/ja/st-magnus-cathedral-kirkwall/",
+  "q": "st magnus cathedral kirkwall scotland st magnus cathedral セント・マグナス大聖堂 スコットランド"
  }
 ];

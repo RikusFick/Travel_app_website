@@ -6495,5 +6495,355 @@ window.EARWISE_ATTRACTIONS = [
   "country": "США",
   "href": "/ru/pearl-harbor-uss-arizona-memorial/",
   "q": "pearl harbor and the uss arizona memorial, honolulu, hawaiʻi honolulu united states pearl harbor and the uss arizona memorial, honolulu, hawaiʻi пёрл-харбор и мемориал линкора «аризона», гонолулу, гавайи сша"
+ },
+ {
+  "title": "Эдинбургский замок",
+  "place": "Edinburgh",
+  "country": "Шотландия",
+  "href": "/ru/edinburgh-castle/",
+  "q": "edinburgh castle edinburgh scotland edinburgh castle эдинбургский замок шотландия"
+ },
+ {
+  "title": "Прогулка по Королевской миле: переулки, собор Сент-Джайлс и Старый город",
+  "place": "Edinburgh",
+  "country": "Шотландия",
+  "href": "/ru/royal-mile-edinburgh-walk/",
+  "q": "the royal mile walk: the closes, st giles' cathedral and the old town edinburgh scotland the royal mile walk: the closes, st giles' cathedral and the old town прогулка по королевской миле: переулки, собор сент-джайлс и старый город шотландия"
+ },
+ {
+  "title": "Холирудский дворец и аббатство Холируд",
+  "place": "Edinburgh",
+  "country": "Шотландия",
+  "href": "/ru/palace-of-holyroodhouse/",
+  "q": "palace of holyroodhouse and holyrood abbey edinburgh scotland palace of holyroodhouse and holyrood abbey холирудский дворец и аббатство холируд шотландия"
+ },
+ {
+  "title": "Артурс-Сит и парк Холируд",
+  "place": "Edinburgh",
+  "country": "Шотландия",
+  "href": "/ru/arthur-seat-holyrood-park/",
+  "q": "arthur's seat and holyrood park edinburgh scotland arthur's seat and holyrood park артурс-сит и парк холируд шотландия"
+ },
+ {
+  "title": "Национальный музей Шотландии",
+  "place": "Edinburgh",
+  "country": "Шотландия",
+  "href": "/ru/national-museum-scotland/",
+  "q": "national museum of scotland edinburgh scotland national museum of scotland национальный музей шотландии шотландия"
+ },
+ {
+  "title": "Королевская яхта Британия",
+  "place": "Edinburgh",
+  "country": "Шотландия",
+  "href": "/ru/royal-yacht-britannia/",
+  "q": "the royal yacht britannia edinburgh scotland the royal yacht britannia королевская яхта британия шотландия"
+ },
+ {
+  "title": "Калтон-Хилл",
+  "place": "Edinburgh",
+  "country": "Шотландия",
+  "href": "/ru/calton-hill-edinburgh/",
+  "q": "calton hill edinburgh scotland calton hill калтон-хилл шотландия"
+ },
+ {
+  "title": "Шотландская национальная галерея",
+  "place": "Edinburgh",
+  "country": "Шотландия",
+  "href": "/ru/scottish-national-gallery/",
+  "q": "scottish national gallery edinburgh scotland scottish national gallery шотландская национальная галерея шотландия"
+ },
+ {
+  "title": "Мост Форт-Бридж",
+  "place": "South Queensferry",
+  "country": "Шотландия",
+  "href": "/ru/forth-bridge/",
+  "q": "the forth bridge south queensferry scotland the forth bridge мост форт-бридж шотландия"
+ },
+ {
+  "title": "Рослинская часовня",
+  "place": "Roslin",
+  "country": "Шотландия",
+  "href": "/ru/rosslyn-chapel/",
+  "q": "rosslyn chapel roslin scotland rosslyn chapel рослинская часовня шотландия"
+ },
+ {
+  "title": "Аббатство Мелроз",
+  "place": "Melrose",
+  "country": "Шотландия",
+  "href": "/ru/melrose-abbey/",
+  "q": "melrose abbey melrose scotland melrose abbey аббатство мелроз шотландия"
+ },
+ {
+  "title": "Абботсфорд",
+  "place": "Melrose",
+  "country": "Шотландия",
+  "href": "/ru/abbotsford/",
+  "q": "abbotsford melrose scotland abbotsford абботсфорд шотландия"
+ },
+ {
+  "title": "Аббатство Джедборо",
+  "place": "Jedburgh",
+  "country": "Шотландия",
+  "href": "/ru/jedburgh-abbey/",
+  "q": "jedburgh abbey jedburgh scotland jedburgh abbey аббатство джедборо шотландия"
+ },
+ {
+  "title": "Художественная галерея и музей Келвингроув",
+  "place": "Glasgow",
+  "country": "Шотландия",
+  "href": "/ru/kelvingrove-glasgow/",
+  "q": "kelvingrove art gallery and museum glasgow scotland kelvingrove art gallery and museum художественная галерея и музей келвингроув шотландия"
+ },
+ {
+  "title": "Собор Глазго и Некрополь",
+  "place": "Glasgow",
+  "country": "Шотландия",
+  "href": "/ru/glasgow-cathedral-necropolis/",
+  "q": "glasgow cathedral and the necropolis glasgow scotland glasgow cathedral and the necropolis собор глазго и некрополь шотландия"
+ },
+ {
+  "title": "Музей Риверсайд",
+  "place": "Glasgow",
+  "country": "Шотландия",
+  "href": "/ru/riverside-museum-glasgow/",
+  "q": "riverside museum glasgow scotland riverside museum музей риверсайд шотландия"
+ },
+ {
+  "title": "Коллекция Баррелла",
+  "place": "Glasgow",
+  "country": "Шотландия",
+  "href": "/ru/burrell-collection-glasgow/",
+  "q": "the burrell collection glasgow scotland the burrell collection коллекция баррелла шотландия"
+ },
+ {
+  "title": "Замок Калзин",
+  "place": "Ayrshire",
+  "country": "Шотландия",
+  "href": "/ru/culzean-castle/",
+  "q": "culzean castle ayrshire scotland culzean castle замок калзин шотландия"
+ },
+ {
+  "title": "Замок Бродик и загородный парк",
+  "place": "Isle of Arran",
+  "country": "Шотландия",
+  "href": "/ru/brodick-castle-arran/",
+  "q": "brodick castle and country park isle of arran scotland brodick castle and country park замок бродик и загородный парк шотландия"
+ },
+ {
+  "title": "Нью-Ланарк",
+  "place": "New Lanark",
+  "country": "Шотландия",
+  "href": "/ru/new-lanark/",
+  "q": "new lanark new lanark scotland new lanark нью-ланарк шотландия"
+ },
+ {
+  "title": "Замок Стерлинг",
+  "place": "Stirling",
+  "country": "Шотландия",
+  "href": "/ru/stirling-castle/",
+  "q": "stirling castle stirling scotland stirling castle замок стерлинг шотландия"
+ },
+ {
+  "title": "Баннокберн",
+  "place": "Stirling",
+  "country": "Шотландия",
+  "href": "/ru/bannockburn/",
+  "q": "bannockburn stirling scotland bannockburn баннокберн шотландия"
+ },
+ {
+  "title": "Национальный монумент Уоллеса",
+  "place": "Stirling",
+  "country": "Шотландия",
+  "href": "/ru/national-wallace-monument/",
+  "q": "the national wallace monument stirling scotland the national wallace monument национальный монумент уоллеса шотландия"
+ },
+ {
+  "title": "Замок Дун",
+  "place": "Doune",
+  "country": "Шотландия",
+  "href": "/ru/doune-castle/",
+  "q": "doune castle doune scotland doune castle замок дун шотландия"
+ },
+ {
+  "title": "Фолкеркское колесо",
+  "place": "Falkirk",
+  "country": "Шотландия",
+  "href": "/ru/falkirk-wheel/",
+  "q": "the falkirk wheel falkirk scotland the falkirk wheel фолкеркское колесо шотландия"
+ },
+ {
+  "title": "Келпи",
+  "place": "Falkirk",
+  "country": "Шотландия",
+  "href": "/ru/the-kelpies/",
+  "q": "the kelpies falkirk scotland the kelpies келпи шотландия"
+ },
+ {
+  "title": "Линлитгоуский дворец",
+  "place": "Linlithgow",
+  "country": "Шотландия",
+  "href": "/ru/linlithgow-palace/",
+  "q": "linlithgow palace linlithgow scotland linlithgow palace линлитгоуский дворец шотландия"
+ },
+ {
+  "title": "Собор и замок Сент-Эндрюс",
+  "place": "St Andrews",
+  "country": "Шотландия",
+  "href": "/ru/st-andrews-cathedral-castle/",
+  "q": "st andrews cathedral and st andrews castle st andrews scotland st andrews cathedral and st andrews castle собор и замок сент-эндрюс шотландия"
+ },
+ {
+  "title": "Данкелдский собор",
+  "place": "Dunkeld",
+  "country": "Шотландия",
+  "href": "/ru/dunkeld-cathedral/",
+  "q": "dunkeld cathedral dunkeld scotland dunkeld cathedral данкелдский собор шотландия"
+ },
+ {
+  "title": "Замок Блэр",
+  "place": "Blair Atholl",
+  "country": "Шотландия",
+  "href": "/ru/blair-castle/",
+  "q": "blair castle blair atholl scotland blair castle замок блэр шотландия"
+ },
+ {
+  "title": "Скунский дворец",
+  "place": "Perth",
+  "country": "Шотландия",
+  "href": "/ru/scone-palace/",
+  "q": "scone palace perth scotland scone palace скунский дворец шотландия"
+ },
+ {
+  "title": "Лох-Ломонд и Троссакс",
+  "place": "Loch Lomond",
+  "country": "Шотландия",
+  "href": "/ru/loch-lomond-trossachs/",
+  "q": "loch lomond and the trossachs loch lomond scotland loch lomond and the trossachs лох-ломонд и троссакс шотландия"
+ },
+ {
+  "title": "Замок Аркарт и озеро Лох-Несс",
+  "place": "Loch Ness",
+  "country": "Шотландия",
+  "href": "/ru/urquhart-castle-loch-ness/",
+  "q": "urquhart castle and loch ness loch ness scotland urquhart castle and loch ness замок аркарт и озеро лох-несс шотландия"
+ },
+ {
+  "title": "Поле битвы при Каллодене",
+  "place": "Culloden",
+  "country": "Шотландия",
+  "href": "/ru/culloden-battlefield/",
+  "q": "culloden battlefield culloden scotland culloden battlefield поле битвы при каллодене шотландия"
+ },
+ {
+  "title": "Форт-Джордж",
+  "place": "Fort George",
+  "country": "Шотландия",
+  "href": "/ru/fort-george/",
+  "q": "fort george fort george scotland fort george форт-джордж шотландия"
+ },
+ {
+  "title": "Гленко",
+  "place": "Glencoe",
+  "country": "Шотландия",
+  "href": "/ru/glencoe/",
+  "q": "glencoe glencoe scotland glencoe гленко шотландия"
+ },
+ {
+  "title": "Замок Эйлен-Донан",
+  "place": "Dornie",
+  "country": "Шотландия",
+  "href": "/ru/eilean-donan-castle/",
+  "q": "eilean donan castle dornie scotland eilean donan castle замок эйлен-донан шотландия"
+ },
+ {
+  "title": "Памятник и виадук Гленфиннана",
+  "place": "Glenfinnan",
+  "country": "Шотландия",
+  "href": "/ru/glenfinnan-monument-viaduct/",
+  "q": "glenfinnan monument and viaduct glenfinnan scotland glenfinnan monument and viaduct памятник и виадук гленфиннана шотландия"
+ },
+ {
+  "title": "Олд-Мэн-оф-Сторр и Куиранг",
+  "place": "Isle of Skye",
+  "country": "Шотландия",
+  "href": "/ru/isle-of-skye-storr-quirang/",
+  "q": "the old man of storr and the quiraing isle of skye scotland the old man of storr and the quiraing олд-мэн-оф-сторр и куиранг шотландия"
+ },
+ {
+  "title": "Замок Данвеган",
+  "place": "Isle of Skye",
+  "country": "Шотландия",
+  "href": "/ru/dunvegan-castle/",
+  "q": "dunvegan castle isle of skye scotland dunvegan castle замок данвеган шотландия"
+ },
+ {
+  "title": "Стоячие камни Каланайса",
+  "place": "Isle of Lewis",
+  "country": "Шотландия",
+  "href": "/ru/callanish-stones/",
+  "q": "calanais standing stones isle of lewis scotland calanais standing stones стоячие камни каланайса шотландия"
+ },
+ {
+  "title": "Аббатство Айона",
+  "place": "Iona",
+  "country": "Шотландия",
+  "href": "/ru/iona-abbey/",
+  "q": "iona abbey iona scotland iona abbey аббатство айона шотландия"
+ },
+ {
+  "title": "Замок Данноттар",
+  "place": "Stonehaven",
+  "country": "Шотландия",
+  "href": "/ru/dunnottar-castle/",
+  "q": "dunnottar castle stonehaven scotland dunnottar castle замок данноттар шотландия"
+ },
+ {
+  "title": "Замок Балморал",
+  "place": "Aberdeenshire",
+  "country": "Шотландия",
+  "href": "/ru/balmoral-castle/",
+  "q": "balmoral castle aberdeenshire scotland balmoral castle замок балморал шотландия"
+ },
+ {
+  "title": "Замок и сад Кратес",
+  "place": "Aberdeenshire",
+  "country": "Шотландия",
+  "href": "/ru/crathes-castle/",
+  "q": "crathes castle and garden aberdeenshire scotland crathes castle and garden замок и сад кратес шотландия"
+ },
+ {
+  "title": "Элгинский собор",
+  "place": "Elgin",
+  "country": "Шотландия",
+  "href": "/ru/elgin-cathedral/",
+  "q": "elgin cathedral elgin scotland elgin cathedral элгинский собор шотландия"
+ },
+ {
+  "title": "Скара-Брей",
+  "place": "Orkney",
+  "country": "Шотландия",
+  "href": "/ru/skara-brae/",
+  "q": "skara brae orkney scotland skara brae скара-брей шотландия"
+ },
+ {
+  "title": "Круг Бродгара и Камни Стеннесса",
+  "place": "Orkney",
+  "country": "Шотландия",
+  "href": "/ru/ring-of-brodgar-stenness/",
+  "q": "the ring of brodgar and the stones of stenness orkney scotland the ring of brodgar and the stones of stenness круг бродгара и камни стеннесса шотландия"
+ },
+ {
+  "title": "Мейсхау",
+  "place": "Orkney",
+  "country": "Шотландия",
+  "href": "/ru/maeshowe/",
+  "q": "maeshowe orkney scotland maeshowe мейсхау шотландия"
+ },
+ {
+  "title": "Собор Святого Магнуса",
+  "place": "Kirkwall",
+  "country": "Шотландия",
+  "href": "/ru/st-magnus-cathedral-kirkwall/",
+  "q": "st magnus cathedral kirkwall scotland st magnus cathedral собор святого магнуса шотландия"
  }
 ];

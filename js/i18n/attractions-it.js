@@ -6495,5 +6495,355 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Stati Uniti",
   "href": "/it/pearl-harbor-uss-arizona-memorial/",
   "q": "pearl harbor and the uss arizona memorial, honolulu, hawaiʻi honolulu united states pearl harbor and the uss arizona memorial, honolulu, hawaiʻi pearl harbor e il memoriale della uss arizona, honolulu, hawaii stati uniti"
+ },
+ {
+  "title": "Castello di Edimburgo",
+  "place": "Edinburgh",
+  "country": "Scozia",
+  "href": "/it/edinburgh-castle/",
+  "q": "edinburgh castle edinburgh scotland edinburgh castle castello di edimburgo scozia"
+ },
+ {
+  "title": "Passeggiata sul Royal Mile: vicoli, cattedrale di St Giles e Città Vecchia",
+  "place": "Edinburgh",
+  "country": "Scozia",
+  "href": "/it/royal-mile-edinburgh-walk/",
+  "q": "the royal mile walk: the closes, st giles' cathedral and the old town edinburgh scotland the royal mile walk: the closes, st giles' cathedral and the old town passeggiata sul royal mile: vicoli, cattedrale di st giles e città vecchia scozia"
+ },
+ {
+  "title": "Palazzo di Holyroodhouse e abbazia di Holyrood",
+  "place": "Edinburgh",
+  "country": "Scozia",
+  "href": "/it/palace-of-holyroodhouse/",
+  "q": "palace of holyroodhouse and holyrood abbey edinburgh scotland palace of holyroodhouse and holyrood abbey palazzo di holyroodhouse e abbazia di holyrood scozia"
+ },
+ {
+  "title": "Arthur's Seat e Holyrood Park",
+  "place": "Edinburgh",
+  "country": "Scozia",
+  "href": "/it/arthur-seat-holyrood-park/",
+  "q": "arthur's seat and holyrood park edinburgh scotland arthur's seat and holyrood park arthur's seat e holyrood park scozia"
+ },
+ {
+  "title": "Museo Nazionale di Scozia",
+  "place": "Edinburgh",
+  "country": "Scozia",
+  "href": "/it/national-museum-scotland/",
+  "q": "national museum of scotland edinburgh scotland national museum of scotland museo nazionale di scozia scozia"
+ },
+ {
+  "title": "Lo yacht reale Britannia",
+  "place": "Edinburgh",
+  "country": "Scozia",
+  "href": "/it/royal-yacht-britannia/",
+  "q": "the royal yacht britannia edinburgh scotland the royal yacht britannia lo yacht reale britannia scozia"
+ },
+ {
+  "title": "Calton Hill",
+  "place": "Edinburgh",
+  "country": "Scozia",
+  "href": "/it/calton-hill-edinburgh/",
+  "q": "calton hill edinburgh scotland calton hill calton hill scozia"
+ },
+ {
+  "title": "Galleria Nazionale Scozzese",
+  "place": "Edinburgh",
+  "country": "Scozia",
+  "href": "/it/scottish-national-gallery/",
+  "q": "scottish national gallery edinburgh scotland scottish national gallery galleria nazionale scozzese scozia"
+ },
+ {
+  "title": "Il ponte sul Forth",
+  "place": "South Queensferry",
+  "country": "Scozia",
+  "href": "/it/forth-bridge/",
+  "q": "the forth bridge south queensferry scotland the forth bridge il ponte sul forth scozia"
+ },
+ {
+  "title": "Cappella di Rosslyn",
+  "place": "Roslin",
+  "country": "Scozia",
+  "href": "/it/rosslyn-chapel/",
+  "q": "rosslyn chapel roslin scotland rosslyn chapel cappella di rosslyn scozia"
+ },
+ {
+  "title": "Abbazia di Melrose",
+  "place": "Melrose",
+  "country": "Scozia",
+  "href": "/it/melrose-abbey/",
+  "q": "melrose abbey melrose scotland melrose abbey abbazia di melrose scozia"
+ },
+ {
+  "title": "Abbotsford",
+  "place": "Melrose",
+  "country": "Scozia",
+  "href": "/it/abbotsford/",
+  "q": "abbotsford melrose scotland abbotsford abbotsford scozia"
+ },
+ {
+  "title": "Abbazia di Jedburgh",
+  "place": "Jedburgh",
+  "country": "Scozia",
+  "href": "/it/jedburgh-abbey/",
+  "q": "jedburgh abbey jedburgh scotland jedburgh abbey abbazia di jedburgh scozia"
+ },
+ {
+  "title": "Galleria d'arte e museo Kelvingrove",
+  "place": "Glasgow",
+  "country": "Scozia",
+  "href": "/it/kelvingrove-glasgow/",
+  "q": "kelvingrove art gallery and museum glasgow scotland kelvingrove art gallery and museum galleria d'arte e museo kelvingrove scozia"
+ },
+ {
+  "title": "La cattedrale di Glasgow e la Necropoli",
+  "place": "Glasgow",
+  "country": "Scozia",
+  "href": "/it/glasgow-cathedral-necropolis/",
+  "q": "glasgow cathedral and the necropolis glasgow scotland glasgow cathedral and the necropolis la cattedrale di glasgow e la necropoli scozia"
+ },
+ {
+  "title": "Museo Riverside",
+  "place": "Glasgow",
+  "country": "Scozia",
+  "href": "/it/riverside-museum-glasgow/",
+  "q": "riverside museum glasgow scotland riverside museum museo riverside scozia"
+ },
+ {
+  "title": "La collezione Burrell",
+  "place": "Glasgow",
+  "country": "Scozia",
+  "href": "/it/burrell-collection-glasgow/",
+  "q": "the burrell collection glasgow scotland the burrell collection la collezione burrell scozia"
+ },
+ {
+  "title": "Castello di Culzean",
+  "place": "Ayrshire",
+  "country": "Scozia",
+  "href": "/it/culzean-castle/",
+  "q": "culzean castle ayrshire scotland culzean castle castello di culzean scozia"
+ },
+ {
+  "title": "Castello e parco di Brodick",
+  "place": "Isle of Arran",
+  "country": "Scozia",
+  "href": "/it/brodick-castle-arran/",
+  "q": "brodick castle and country park isle of arran scotland brodick castle and country park castello e parco di brodick scozia"
+ },
+ {
+  "title": "New Lanark",
+  "place": "New Lanark",
+  "country": "Scozia",
+  "href": "/it/new-lanark/",
+  "q": "new lanark new lanark scotland new lanark new lanark scozia"
+ },
+ {
+  "title": "Castello di Stirling",
+  "place": "Stirling",
+  "country": "Scozia",
+  "href": "/it/stirling-castle/",
+  "q": "stirling castle stirling scotland stirling castle castello di stirling scozia"
+ },
+ {
+  "title": "Bannockburn",
+  "place": "Stirling",
+  "country": "Scozia",
+  "href": "/it/bannockburn/",
+  "q": "bannockburn stirling scotland bannockburn bannockburn scozia"
+ },
+ {
+  "title": "Monumento Nazionale a Wallace",
+  "place": "Stirling",
+  "country": "Scozia",
+  "href": "/it/national-wallace-monument/",
+  "q": "the national wallace monument stirling scotland the national wallace monument monumento nazionale a wallace scozia"
+ },
+ {
+  "title": "Castello di Doune",
+  "place": "Doune",
+  "country": "Scozia",
+  "href": "/it/doune-castle/",
+  "q": "doune castle doune scotland doune castle castello di doune scozia"
+ },
+ {
+  "title": "La Ruota di Falkirk",
+  "place": "Falkirk",
+  "country": "Scozia",
+  "href": "/it/falkirk-wheel/",
+  "q": "the falkirk wheel falkirk scotland the falkirk wheel la ruota di falkirk scozia"
+ },
+ {
+  "title": "I Kelpies",
+  "place": "Falkirk",
+  "country": "Scozia",
+  "href": "/it/the-kelpies/",
+  "q": "the kelpies falkirk scotland the kelpies i kelpies scozia"
+ },
+ {
+  "title": "Palazzo di Linlithgow",
+  "place": "Linlithgow",
+  "country": "Scozia",
+  "href": "/it/linlithgow-palace/",
+  "q": "linlithgow palace linlithgow scotland linlithgow palace palazzo di linlithgow scozia"
+ },
+ {
+  "title": "La cattedrale e il castello di St Andrews",
+  "place": "St Andrews",
+  "country": "Scozia",
+  "href": "/it/st-andrews-cathedral-castle/",
+  "q": "st andrews cathedral and st andrews castle st andrews scotland st andrews cathedral and st andrews castle la cattedrale e il castello di st andrews scozia"
+ },
+ {
+  "title": "Cattedrale di Dunkeld",
+  "place": "Dunkeld",
+  "country": "Scozia",
+  "href": "/it/dunkeld-cathedral/",
+  "q": "dunkeld cathedral dunkeld scotland dunkeld cathedral cattedrale di dunkeld scozia"
+ },
+ {
+  "title": "Castello di Blair",
+  "place": "Blair Atholl",
+  "country": "Scozia",
+  "href": "/it/blair-castle/",
+  "q": "blair castle blair atholl scotland blair castle castello di blair scozia"
+ },
+ {
+  "title": "Palazzo di Scone",
+  "place": "Perth",
+  "country": "Scozia",
+  "href": "/it/scone-palace/",
+  "q": "scone palace perth scotland scone palace palazzo di scone scozia"
+ },
+ {
+  "title": "Loch Lomond e Trossachs",
+  "place": "Loch Lomond",
+  "country": "Scozia",
+  "href": "/it/loch-lomond-trossachs/",
+  "q": "loch lomond and the trossachs loch lomond scotland loch lomond and the trossachs loch lomond e trossachs scozia"
+ },
+ {
+  "title": "Castello di Urquhart e Loch Ness",
+  "place": "Loch Ness",
+  "country": "Scozia",
+  "href": "/it/urquhart-castle-loch-ness/",
+  "q": "urquhart castle and loch ness loch ness scotland urquhart castle and loch ness castello di urquhart e loch ness scozia"
+ },
+ {
+  "title": "Campo di battaglia di Culloden",
+  "place": "Culloden",
+  "country": "Scozia",
+  "href": "/it/culloden-battlefield/",
+  "q": "culloden battlefield culloden scotland culloden battlefield campo di battaglia di culloden scozia"
+ },
+ {
+  "title": "Fort George",
+  "place": "Fort George",
+  "country": "Scozia",
+  "href": "/it/fort-george/",
+  "q": "fort george fort george scotland fort george fort george scozia"
+ },
+ {
+  "title": "Glencoe",
+  "place": "Glencoe",
+  "country": "Scozia",
+  "href": "/it/glencoe/",
+  "q": "glencoe glencoe scotland glencoe glencoe scozia"
+ },
+ {
+  "title": "Castello di Eilean Donan",
+  "place": "Dornie",
+  "country": "Scozia",
+  "href": "/it/eilean-donan-castle/",
+  "q": "eilean donan castle dornie scotland eilean donan castle castello di eilean donan scozia"
+ },
+ {
+  "title": "Monumento e viadotto di Glenfinnan",
+  "place": "Glenfinnan",
+  "country": "Scozia",
+  "href": "/it/glenfinnan-monument-viaduct/",
+  "q": "glenfinnan monument and viaduct glenfinnan scotland glenfinnan monument and viaduct monumento e viadotto di glenfinnan scozia"
+ },
+ {
+  "title": "Old Man of Storr e Quiraing",
+  "place": "Isle of Skye",
+  "country": "Scozia",
+  "href": "/it/isle-of-skye-storr-quirang/",
+  "q": "the old man of storr and the quiraing isle of skye scotland the old man of storr and the quiraing old man of storr e quiraing scozia"
+ },
+ {
+  "title": "Castello di Dunvegan",
+  "place": "Isle of Skye",
+  "country": "Scozia",
+  "href": "/it/dunvegan-castle/",
+  "q": "dunvegan castle isle of skye scotland dunvegan castle castello di dunvegan scozia"
+ },
+ {
+  "title": "Pietre erette di Calanais",
+  "place": "Isle of Lewis",
+  "country": "Scozia",
+  "href": "/it/callanish-stones/",
+  "q": "calanais standing stones isle of lewis scotland calanais standing stones pietre erette di calanais scozia"
+ },
+ {
+  "title": "Abbazia di Iona",
+  "place": "Iona",
+  "country": "Scozia",
+  "href": "/it/iona-abbey/",
+  "q": "iona abbey iona scotland iona abbey abbazia di iona scozia"
+ },
+ {
+  "title": "Castello di Dunnottar",
+  "place": "Stonehaven",
+  "country": "Scozia",
+  "href": "/it/dunnottar-castle/",
+  "q": "dunnottar castle stonehaven scotland dunnottar castle castello di dunnottar scozia"
+ },
+ {
+  "title": "Castello di Balmoral",
+  "place": "Aberdeenshire",
+  "country": "Scozia",
+  "href": "/it/balmoral-castle/",
+  "q": "balmoral castle aberdeenshire scotland balmoral castle castello di balmoral scozia"
+ },
+ {
+  "title": "Castello e giardino di Crathes",
+  "place": "Aberdeenshire",
+  "country": "Scozia",
+  "href": "/it/crathes-castle/",
+  "q": "crathes castle and garden aberdeenshire scotland crathes castle and garden castello e giardino di crathes scozia"
+ },
+ {
+  "title": "Cattedrale di Elgin",
+  "place": "Elgin",
+  "country": "Scozia",
+  "href": "/it/elgin-cathedral/",
+  "q": "elgin cathedral elgin scotland elgin cathedral cattedrale di elgin scozia"
+ },
+ {
+  "title": "Skara Brae",
+  "place": "Orkney",
+  "country": "Scozia",
+  "href": "/it/skara-brae/",
+  "q": "skara brae orkney scotland skara brae skara brae scozia"
+ },
+ {
+  "title": "Cerchio di Brodgar e Pietre di Stenness",
+  "place": "Orkney",
+  "country": "Scozia",
+  "href": "/it/ring-of-brodgar-stenness/",
+  "q": "the ring of brodgar and the stones of stenness orkney scotland the ring of brodgar and the stones of stenness cerchio di brodgar e pietre di stenness scozia"
+ },
+ {
+  "title": "Maeshowe",
+  "place": "Orkney",
+  "country": "Scozia",
+  "href": "/it/maeshowe/",
+  "q": "maeshowe orkney scotland maeshowe maeshowe scozia"
+ },
+ {
+  "title": "Cattedrale di San Magnus",
+  "place": "Kirkwall",
+  "country": "Scozia",
+  "href": "/it/st-magnus-cathedral-kirkwall/",
+  "q": "st magnus cathedral kirkwall scotland st magnus cathedral cattedrale di san magnus scozia"
  }
 ];
