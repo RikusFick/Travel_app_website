@@ -439,5 +439,13 @@
  "You already have this guide, so there's nothing to pay.": "このガイドはすでにご購入済みのため、お支払いは不要です。",
  "You already have this pass, so there's nothing to pay.": "このパスはすでにご購入済みのため、お支払いは不要です。",
   "{n} destination": "{n}か国",
-  "{n} destinations": "{n}か国"
+  "{n} destinations": "{n}か国",
+ "Scotland": "スコットランド",
+ "Earwise audio guides across Scotland in many languages: Edinburgh, Glasgow, Stirling, the Highlands, Skye and Orkney. Stories that play as you arrive.": "スコットランドのEarwiseオーディオガイドを多言語で提供：エディンバラ、グラスゴー、スターリング、ハイランド、スカイ島、オークニー。到着すると物語が再生されます。",
+ "Skyline of Edinburgh, Scotland": "スコットランド、エディンバラの街並み",
+ "Edinburgh, Lothians & Scottish Borders": "エディンバラ、ロージアンとスコティッシュ・ボーダーズ",
+ "Glasgow, Ayrshire, Arran & Lanarkshire": "グラスゴー、エアシャー、アランとラナークシャー",
+ "Stirling, Fife, Perthshire & Loch Lomond": "スターリング、ファイフ、パースシャーとロッホ・ローモンド",
+ "Highlands, Skye & Western Isles": "ハイランズ、スカイ島と西部諸島",
+ "Aberdeenshire, North East & Orkney": "アバディーンシャー、北東部とオークニー"
 }
