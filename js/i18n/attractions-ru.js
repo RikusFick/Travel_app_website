@@ -477,7 +477,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "roman forum palatine hill rome via sacra arch of titus vesta senate house augustus italy forum & palatine римский форум и палатин италия"
  },
  {
-  "title": "Navona, Trevi & the Spanish Steps",
+  "title": "Пьяцца Навона, фонтан Треви и Испанская лестница",
   "place": "Rome",
   "country": "Италия",
   "href": "/ru/trevi-spanish-steps-navona-walk/",
@@ -617,7 +617,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "museo egizio turin egyptian museum kha merit ellesyia drovetti king list italy museo egizio египетский музей италия"
  },
  {
-  "title": "Naples",
+  "title": "Неаполь",
   "place": "Naples",
   "country": "Италия",
   "href": "/ru/naples-centre-mann/",
@@ -1499,7 +1499,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "konya mevlana rumi seljuk mosque museum turkey konya & mevlana конья: музей мевляны и сельджукские памятники турция"
  },
  {
-  "title": "Ankara: Anatolian Civilizations",
+  "title": "Анкара: Музей анатолийских цивилизаций",
   "place": "Ankara",
   "country": "Турция",
   "href": "/ru/ankara-anatolian-civilizations/",
@@ -2143,7 +2143,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "great sphinx and valley temples giza egypt great sphinx and valley temples, giza большой сфинкс и нижние храмы, гиза египет"
  },
  {
-  "title": "Grand Egyptian Museum: Grand Hall & Staircase",
+  "title": "Большой Египетский музей: Большой зал и парадная лестница",
   "place": "Giza",
   "country": "Египет",
   "href": "/ru/gem-grand-hall/",
@@ -2171,7 +2171,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "egyptian museum tahrir square cairo egypt egyptian museum, tahrir square, cairo египетский музей, площадь тахрир, каир египет"
  },
  {
-  "title": "NMEC: The Royal Mummies Hall",
+  "title": "НМЕЦ: Зал царских мумий",
   "place": "Cairo",
   "country": "Египет",
   "href": "/ru/nmec-royal-mummies/",
@@ -2213,14 +2213,14 @@ window.EARWISE_ATTRACTIONS = [
   "q": "sultan hassan mosque madrasa cairo egypt sultan hassan mosque-madrasa мечеть-медресе султана хасана египет"
  },
  {
-  "title": "Al-Muizz Street North, Islamic Cairo",
+  "title": "Улица аль-Муизз (север), Исламский Каир",
   "place": "Cairo",
   "country": "Египет",
   "href": "/ru/islamic-cairo-muizz-north/",
   "q": "al muizz street north islamic cairo egypt al-muizz street north, islamic cairo al-muizz street north, islamic cairo египет"
  },
  {
-  "title": "Al-Muizz Street South, Islamic Cairo",
+  "title": "Улица аль-Муизз (юг), Исламский Каир",
   "place": "Cairo",
   "country": "Египет",
   "href": "/ru/islamic-cairo-muizz-south/",
@@ -2507,7 +2507,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "ras mohammed national park sinai egypt ras mohammed national park, sinai национальный парк рас-мохаммед, синай египет"
  },
  {
-  "title": "Siwa: Temple of the Oracle",
+  "title": "Сива: Храм Оракула",
   "place": "Siwa",
   "country": "Египет",
   "href": "/ru/siwa-oracle-aghurmi/",
@@ -2759,7 +2759,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "cape point peninsula south africa cape point мыс кейп-пойнт и мыс доброй надежды юар"
  },
  {
-  "title": "Cape Town centre",
+  "title": "Центр Кейптауна",
   "place": "Cape Town",
   "country": "ЮАР",
   "href": "/ru/cape-town-centre/",
