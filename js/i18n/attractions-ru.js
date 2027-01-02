@@ -6845,5 +6845,355 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Шотландия",
   "href": "/ru/st-magnus-cathedral-kirkwall/",
   "q": "st magnus cathedral kirkwall scotland st magnus cathedral собор святого магнуса шотландия"
+ },
+ {
+  "title": "Тринити-колледж в Дублине и Келлская книга",
+  "place": "Dublin",
+  "country": "Ирландия",
+  "href": "/ru/trinity-college-book-of-kells/",
+  "q": "trinity college dublin and the book of kells dublin ireland trinity college dublin and the book of kells тринити-колледж в дублине и келлская книга ирландия"
+ },
+ {
+  "title": "Гиннесс Сторхаус",
+  "place": "Dublin",
+  "country": "Ирландия",
+  "href": "/ru/guinness-storehouse/",
+  "q": "guinness storehouse dublin ireland guinness storehouse гиннесс сторхаус ирландия"
+ },
+ {
+  "title": "Дублинский замок",
+  "place": "Dublin",
+  "country": "Ирландия",
+  "href": "/ru/dublin-castle/",
+  "q": "dublin castle dublin ireland dublin castle дублинский замок ирландия"
+ },
+ {
+  "title": "Килмейнемская тюрьма",
+  "place": "Dublin",
+  "country": "Ирландия",
+  "href": "/ru/kilmainham-gaol/",
+  "q": "kilmainham gaol dublin ireland kilmainham gaol килмейнемская тюрьма ирландия"
+ },
+ {
+  "title": "Собор Крайст-Чёрч",
+  "place": "Dublin",
+  "country": "Ирландия",
+  "href": "/ru/christ-church-cathedral-dublin/",
+  "q": "christ church cathedral, dublin dublin ireland christ church cathedral, dublin собор крайст-чёрч ирландия"
+ },
+ {
+  "title": "Собор Святого Патрика",
+  "place": "Dublin",
+  "country": "Ирландия",
+  "href": "/ru/st-patricks-cathedral-dublin/",
+  "q": "st patrick's cathedral, dublin dublin ireland st patrick's cathedral, dublin собор святого патрика ирландия"
+ },
+ {
+  "title": "Национальный музей Ирландии, археология",
+  "place": "Dublin",
+  "country": "Ирландия",
+  "href": "/ru/national-museum-ireland-archaeology/",
+  "q": "national museum of ireland, archaeology dublin ireland national museum of ireland, archaeology национальный музей ирландии, археология ирландия"
+ },
+ {
+  "title": "Библиотека Честера Битти",
+  "place": "Dublin",
+  "country": "Ирландия",
+  "href": "/ru/chester-beatty-library/",
+  "q": "chester beatty dublin ireland chester beatty библиотека честера битти ирландия"
+ },
+ {
+  "title": "Кладбище Гласневин",
+  "place": "Dublin",
+  "country": "Ирландия",
+  "href": "/ru/glasnevin-cemetery/",
+  "q": "glasnevin cemetery dublin ireland glasnevin cemetery кладбище гласневин ирландия"
+ },
+ {
+  "title": "Прогулка по скалам Хоута",
+  "place": "Howth",
+  "country": "Ирландия",
+  "href": "/ru/howth-cliff-walk/",
+  "q": "howth head and harbour howth ireland howth head and harbour прогулка по скалам хоута ирландия"
+ },
+ {
+  "title": "Прогулка по георгианскому Дублину",
+  "place": "Dublin",
+  "country": "Ирландия",
+  "href": "/ru/dublin-georgian-walk/",
+  "q": "dublin georgian walk dublin ireland dublin georgian walk прогулка по георгианскому дублину ирландия"
+ },
+ {
+  "title": "Ньюгрейндж и Бру-на-Бойн",
+  "place": "County Meath",
+  "country": "Ирландия",
+  "href": "/ru/newgrange-bru-na-boinne/",
+  "q": "newgrange and brú na bóinne county meath ireland newgrange and brú na bóinne ньюгрейндж и бру-на-бойн ирландия"
+ },
+ {
+  "title": "Холм Тара",
+  "place": "County Meath",
+  "country": "Ирландия",
+  "href": "/ru/hill-of-tara/",
+  "q": "hill of tara county meath ireland hill of tara холм тара ирландия"
+ },
+ {
+  "title": "Замок Трим",
+  "place": "Trim",
+  "country": "Ирландия",
+  "href": "/ru/trim-castle/",
+  "q": "trim castle trim ireland trim castle замок трим ирландия"
+ },
+ {
+  "title": "Монастербойс",
+  "place": "County Louth",
+  "country": "Ирландия",
+  "href": "/ru/monasterboice/",
+  "q": "monasterboice county louth ireland monasterboice монастербойс ирландия"
+ },
+ {
+  "title": "Глендалох",
+  "place": "County Wicklow",
+  "country": "Ирландия",
+  "href": "/ru/glendalough/",
+  "q": "glendalough county wicklow ireland glendalough глендалох ирландия"
+ },
+ {
+  "title": "Пауэрскорт",
+  "place": "Enniskerry",
+  "country": "Ирландия",
+  "href": "/ru/powerscourt-estate-gardens/",
+  "q": "powerscourt estate and gardens enniskerry ireland powerscourt estate and gardens пауэрскорт ирландия"
+ },
+ {
+  "title": "Замок Килкенни",
+  "place": "Kilkenny",
+  "country": "Ирландия",
+  "href": "/ru/kilkenny-castle/",
+  "q": "kilkenny castle kilkenny ireland kilkenny castle замок килкенни ирландия"
+ },
+ {
+  "title": "Скала Кашел",
+  "place": "Cashel",
+  "country": "Ирландия",
+  "href": "/ru/rock-of-cashel/",
+  "q": "rock of cashel cashel ireland rock of cashel скала кашел ирландия"
+ },
+ {
+  "title": "Замок Каир",
+  "place": "Cahir",
+  "country": "Ирландия",
+  "href": "/ru/cahir-castle/",
+  "q": "cahir castle cahir ireland cahir castle замок каир ирландия"
+ },
+ {
+  "title": "Викингский треугольник Уотерфорда",
+  "place": "Waterford",
+  "country": "Ирландия",
+  "href": "/ru/waterford-viking-triangle/",
+  "q": "waterford viking triangle waterford ireland waterford viking triangle викингский треугольник уотерфорда ирландия"
+ },
+ {
+  "title": "Маяк Хук",
+  "place": "Hook Peninsula",
+  "country": "Ирландия",
+  "href": "/ru/hook-lighthouse/",
+  "q": "hook lighthouse hook peninsula ireland hook lighthouse маяк хук ирландия"
+ },
+ {
+  "title": "Прогулка по Средневековой миле Килкенни",
+  "place": "Kilkenny",
+  "country": "Ирландия",
+  "href": "/ru/kilkenny-medieval-mile-walk/",
+  "q": "kilkenny medieval mile walk kilkenny ireland kilkenny medieval mile walk прогулка по средневековой миле килкенни ирландия"
+ },
+ {
+  "title": "Замок Бларни и его сады",
+  "place": "Blarney",
+  "country": "Ирландия",
+  "href": "/ru/blarney-castle/",
+  "q": "blarney castle and gardens blarney ireland blarney castle and gardens замок бларни и его сады ирландия"
+ },
+ {
+  "title": "Коб и «Титаник-экспириенс»",
+  "place": "Cobh",
+  "country": "Ирландия",
+  "href": "/ru/cobh-titanic-experience/",
+  "q": "cobh and the titanic experience cobh ireland cobh and the titanic experience коб и «титаник-экспириенс» ирландия"
+ },
+ {
+  "title": "Город Корк: Шандон и собор Святого Финбарра",
+  "place": "Cork",
+  "country": "Ирландия",
+  "href": "/ru/cork-city-shandon/",
+  "q": "cork city: shandon and st fin barre's cathedral cork ireland cork city: shandon and st fin barre's cathedral город корк: шандон и собор святого финбарра ирландия"
+ },
+ {
+  "title": "Форт Чарльз, Кинсейл",
+  "place": "Kinsale",
+  "country": "Ирландия",
+  "href": "/ru/charles-fort-kinsale/",
+  "q": "charles fort, kinsale kinsale ireland charles fort, kinsale форт чарльз, кинсейл ирландия"
+ },
+ {
+  "title": "Национальный парк Килларни и дом Макросс",
+  "place": "Killarney",
+  "country": "Ирландия",
+  "href": "/ru/killarney-national-park-muckross/",
+  "q": "killarney national park and muckross house killarney ireland killarney national park and muckross house национальный парк килларни и дом макросс ирландия"
+ },
+ {
+  "title": "Ущелье Данло",
+  "place": "Killarney",
+  "country": "Ирландия",
+  "href": "/ru/gap-of-dunloe/",
+  "q": "gap of dunloe killarney ireland gap of dunloe ущелье данло ирландия"
+ },
+ {
+  "title": "Скеллиг-Майкл",
+  "place": "County Kerry",
+  "country": "Ирландия",
+  "href": "/ru/skellig-michael/",
+  "q": "skellig michael county kerry ireland skellig michael скеллиг-майкл ирландия"
+ },
+ {
+  "title": "Полуостров Дингл и Сли-Хед",
+  "place": "Dingle Peninsula",
+  "country": "Ирландия",
+  "href": "/ru/dingle-peninsula-slea-head/",
+  "q": "dingle peninsula and slea head dingle peninsula ireland dingle peninsula and slea head полуостров дингл и сли-хед ирландия"
+ },
+ {
+  "title": "Кольцо Керри",
+  "place": "County Kerry",
+  "country": "Ирландия",
+  "href": "/ru/ring-of-kerry/",
+  "q": "ring of kerry county kerry ireland ring of kerry кольцо керри ирландия"
+ },
+ {
+  "title": "Утёсы Мохер",
+  "place": "County Clare",
+  "country": "Ирландия",
+  "href": "/ru/cliffs-of-moher/",
+  "q": "cliffs of moher county clare ireland cliffs of moher утёсы мохер ирландия"
+ },
+ {
+  "title": "Замок Банратти и фольклорный парк",
+  "place": "Bunratty",
+  "country": "Ирландия",
+  "href": "/ru/bunratty-castle-folk-park/",
+  "q": "bunratty castle and folk park bunratty ireland bunratty castle and folk park замок банратти и фольклорный парк ирландия"
+ },
+ {
+  "title": "Беррен и дольмен Пулнаброун",
+  "place": "The Burren",
+  "country": "Ирландия",
+  "href": "/ru/the-burren-poulnabrone/",
+  "q": "the burren and poulnabrone dolmen the burren ireland the burren and poulnabrone dolmen беррен и дольмен пулнаброун ирландия"
+ },
+ {
+  "title": "Аранские острова: Дун-Энгус (Инишмор)",
+  "place": "Inis Mór",
+  "country": "Ирландия",
+  "href": "/ru/aran-islands-dun-aonghasa/",
+  "q": "aran islands: dún aonghasa (inis mór) inis mór ireland aran islands: dún aonghasa (inis mór) аранские острова: дун-энгус (инишмор) ирландия"
+ },
+ {
+  "title": "Аббатство Кайлмор",
+  "place": "Connemara",
+  "country": "Ирландия",
+  "href": "/ru/kylemore-abbey/",
+  "q": "kylemore abbey connemara ireland kylemore abbey аббатство кайлмор ирландия"
+ },
+ {
+  "title": "Национальный парк Коннемара",
+  "place": "Connemara",
+  "country": "Ирландия",
+  "href": "/ru/connemara-national-park/",
+  "q": "connemara national park connemara ireland connemara national park национальный парк коннемара ирландия"
+ },
+ {
+  "title": "Клифден и Скай-роуд",
+  "place": "Clifden",
+  "country": "Ирландия",
+  "href": "/ru/clifden-sky-road/",
+  "q": "clifden and the sky road clifden ireland clifden and the sky road клифден и скай-роуд ирландия"
+ },
+ {
+  "title": "Кро-Патрик",
+  "place": "County Mayo",
+  "country": "Ирландия",
+  "href": "/ru/croagh-patrick/",
+  "q": "croagh patrick county mayo ireland croagh patrick кро-патрик ирландия"
+ },
+ {
+  "title": "Остров Акилл",
+  "place": "Achill Island",
+  "country": "Ирландия",
+  "href": "/ru/achill-island/",
+  "q": "achill island achill island ireland achill island остров акилл ирландия"
+ },
+ {
+  "title": "Прогулка по Латинскому кварталу Голуэя",
+  "place": "Galway",
+  "country": "Ирландия",
+  "href": "/ru/galway-latin-quarter-walk/",
+  "q": "galway latin quarter walk galway ireland galway latin quarter walk прогулка по латинскому кварталу голуэя ирландия"
+ },
+ {
+  "title": "Скалы Слив-Лиг",
+  "place": "County Donegal",
+  "country": "Ирландия",
+  "href": "/ru/slieve-league-cliffs/",
+  "q": "sliabh liag (slieve league) cliffs county donegal ireland sliabh liag (slieve league) cliffs скалы слив-лиг ирландия"
+ },
+ {
+  "title": "Замок Гленвеа и национальный парк",
+  "place": "County Donegal",
+  "country": "Ирландия",
+  "href": "/ru/glenveagh-castle-national-park/",
+  "q": "glenveagh castle and national park county donegal ireland glenveagh castle and national park замок гленвеа и национальный парк ирландия"
+ },
+ {
+  "title": "Замок Донегол",
+  "place": "Donegal",
+  "country": "Ирландия",
+  "href": "/ru/donegal-castle/",
+  "q": "donegal castle donegal ireland donegal castle замок донегол ирландия"
+ },
+ {
+  "title": "Малин-Хед",
+  "place": "County Donegal",
+  "country": "Ирландия",
+  "href": "/ru/malin-head/",
+  "q": "malin head county donegal ireland malin head малин-хед ирландия"
+ },
+ {
+  "title": "Мегалитическое кладбище Карроумор",
+  "place": "County Sligo",
+  "country": "Ирландия",
+  "href": "/ru/carrowmore-megalithic-cemetery/",
+  "q": "carrowmore megalithic cemetery county sligo ireland carrowmore megalithic cemetery мегалитическое кладбище карроумор ирландия"
+ },
+ {
+  "title": "Нокнари и керн королевы Медб",
+  "place": "County Sligo",
+  "country": "Ирландия",
+  "href": "/ru/knocknarea-queen-maeves-cairn/",
+  "q": "knocknarea and queen maeve's cairn county sligo ireland knocknarea and queen maeve's cairn нокнари и керн королевы медб ирландия"
+ },
+ {
+  "title": "Клонмакнойс",
+  "place": "County Offaly",
+  "country": "Ирландия",
+  "href": "/ru/clonmacnoise/",
+  "q": "clonmacnoise county offaly ireland clonmacnoise клонмакнойс ирландия"
+ },
+ {
+  "title": "Замок Атлон",
+  "place": "Athlone",
+  "country": "Ирландия",
+  "href": "/ru/athlone-castle/",
+  "q": "athlone castle athlone ireland athlone castle замок атлон ирландия"
  }
 ];

@@ -40413,5 +40413,2007 @@
   },
   "tagline": "La cathédrale la plus septentrionale de Grande-Bretagne, aux Orcades",
   "title": "Cathédrale Saint-Magnus"
+ },
+ "trinity-college-book-of-kells": {
+  "stops": {
+   "1": {
+    "title": "La Front Gate et le Front Square",
+    "line": "Bienvenue à Trinity College Dublin.",
+    "paragraphs": [
+     "Bienvenue à Trinity College Dublin. La reine Élisabeth première accorda au collège sa charte royale en 1592, et la Dublin Corporation fournit le terrain, juste à l’est de la vieille ville fortifiée, sur le site de l’ancien prieuré de All Hallows. Les Dublinois, laïcs comme clercs, qui défendirent le projet croyaient qu’une université aiderait l’Irlande à partager le savoir de l’Europe et renforcerait ici la Réforme protestante.",
+     "Oxford, Cambridge et des universités du continent influencèrent l’organisation de la nouvelle institution. Pourtant, dès ses débuts, Trinity se gouverna comme un corps indépendant, dirigé par un provost, c’est-à-dire un prévôt, et des fellows. Ce fut le premier collège de l’université de Dublin, qui délivre les diplômes, et il finit par en être le seul. Le domaine s’étendait bien au-delà de ce que la poignée de fellows et d’étudiants pouvait utiliser, si bien que les bâtiments de brique élevés dans les années 1590 n’occupaient qu’une fraction de l’actuel Front Square.",
+     "Deux fois au dix-septième siècle, le collège frôla la ruine. Après le soulèvement de 1641, le gouvernement central s’effondra, et pendant les troubles de 1689 à 1691, les bâtiments furent transformés en caserne jacobite. La bibliothèque, elle, fut épargnée.",
+     "Le dix-huitième siècle apporta la richesse et de grandes constructions. Le Parlement, qui siégeait en face, sur College Green, apporta un soutien généreux, et la West Front, le corps de bâtiment qui abrite la porte principale, fut construite entre 1752 et 1759. Beaucoup des grands hommes politiques et écrivains irlandais de ce siècle étudièrent ici, parmi eux Jonathan Swift, Edmund Burke et Oliver Goldsmith.",
+     "Les cinquante premières années virent aussi la communauté grandir régulièrement. Des dotations arrivèrent, parmi lesquelles des domaines fonciers, de nouvelles places de fellow furent créées, un programme d’études fut établi, et des statuts furent rédigés pour régir le fonctionnement du collège. L’un de ses tout premiers anciens élèves, James Ussher, devint connu dans toute l’Europe comme savant, et sa réputation contribua à faire connaître Trinity."
+    ]
+   },
+   "2": {
+    "title": "Le Campanile",
+    "line": "Le clocher au milieu du Front Square s’appelle le Campanile."
+   },
+   "3": {
+    "title": "La chapelle et l’Examination Hall",
+    "line": "Deux bâtiments classiques se font face sur les côtés nord et sud du Front Square."
+   },
+   "4": {
+    "title": "Le Library Square et l’Old Library",
+    "line": "Le long bâtiment à côté de vous est l’Old Library."
+   },
+   "5": {
+    "title": "Le Livre de Kells",
+    "line": "Le Livre de Kells est un manuscrit des quatre Évangiles, écrit en latin sur du vélin, c’est-à-dire de la peau de veau préparée."
+   },
+   "6": {
+    "title": "La Long Room",
+    "line": "Au-dessus de la Treasury s’étend la Long Room, une longue galerie bordée de hautes bibliothèques en chêne."
+   },
+   "7": {
+    "title": "Les Rubrics",
+    "line": "La rangée de bâtiments en briques rouges que voici est connue sous le nom de Rubrics."
+   }
+  },
+  "tagline": "La plus ancienne université d’Irlande et le Livre de Kells",
+  "title": "Trinity College Dublin et le Livre de Kells"
+ },
+ "guinness-storehouse": {
+  "stops": {
+   "1": {
+    "title": "Le bâtiment du Storehouse",
+    "line": "Bienvenue au Guinness Storehouse, qui se trouve dans l’enceinte de la brasserie de St James’s Gate.",
+    "paragraphs": [
+     "Bienvenue au Guinness Storehouse, qui se trouve dans l’enceinte de la brasserie de St James’s Gate. Le bâtiment que vous voyez a commencé sa vie comme atelier de fermentation, où la levure était ajoutée au brassin. Son architecture suit l’école de Chicago, et de lourdes poutres d’acier portent la structure.",
+     "En 1988, la fermentation a été déplacée vers une autre partie du site de la brasserie. Plus tard, il a été décidé de transformer l’ancien bâtiment en Guinness Storehouse.",
+     "Le Storehouse a ouvert au public en 2000.",
+     "Au fil des ans, cet ancien bâtiment industriel a été rénové à plusieurs reprises, si bien que son passé industriel côtoie une ambiance moderne. Sur ses sept étages, les visiteurs suivent l’histoire de la bière, rencontrent Arthur Guinness et découvrent son héritage, les ingrédients, l’art du brassage, le transport et la tonnellerie."
+    ]
+   },
+   "2": {
+    "title": "Arthur Guinness et le bail",
+    "line": "Guinness doit ses débuts à Arthur Guinness, né en 1725 près de Celbridge, dans le comté de Kildare."
+   },
+   "3": {
+    "title": "Le porter et la croissance de la brasserie",
+    "line": "L’ale fut la première bière brassée par Arthur, et son commerce prospéra bientôt."
+   },
+   "4": {
+    "title": "La harpe et l’étiquette",
+    "line": "Pendant 170 ans, Guinness compta sur le bouche-à-oreille et ne fit jamais de publicité, laissant la qualité de la bière faire le travail."
+   },
+   "5": {
+    "title": "Les ingrédients et le transport de la bière",
+    "line": "Guinness est fabriquée à partir de quatre ingrédients : l’eau, l’orge, le houblon et la levure."
+   },
+   "6": {
+    "title": "La Guinness pression et le Storehouse",
+    "line": "Vers le milieu du vingtième siècle, de plus en plus de buveurs se tournèrent vers la bière pression, servie froide, contrairement à la bière en bouteille."
+   }
+  },
+  "tagline": "L’histoire de Guinness à St James’s Gate, depuis un bail de 1759"
+ },
+ "dublin-castle": {
+  "stops": {
+   "1": {
+    "title": "L’Upper Castle Yard",
+    "line": "Bienvenue au château de Dublin.",
+    "paragraphs": [
+     "Bienvenue au château de Dublin. Pendant plus de sept siècles, de 1204 à 1922, le pouvoir anglais, puis britannique, en Irlande a été dirigé d’ici. Pendant la plupart de ces années, le vice-roi vivait ici comme représentant du monarque britannique en Irlande, et le château servait de centre pour les cérémonies et l’administration.",
+     "Le château de Dublin a commencé comme une forteresse médiévale, élevée sur ordre du roi Jean d’Angleterre. Quatre tours se dressaient à ses angles, reliées par de hautes courtines qui enfermaient un grand espace ouvert au milieu. Il s’élevait sur un terrain plus haut où les Vikings s’étaient installés autrefois, et l’ancien château se trouvait à peu près là où s’étend l’Upper Castle Yard.",
+     "Là où se dresse aujourd’hui la Bedford Tower, s’élevait jadis la porte normande d’origine. Cette porte réunissait deux corps de garde et un bâtiment de prison, et elle était défendue par une herse et un pont-levis. Dublin doit son propre nom à ce lieu même. Le château fut construit à côté d’une mare sombre, appelée Dubh Linn en irlandais, sur le cours inférieur de la rivière Poddle, et la Poddle coule encore sous l’ensemble du château.",
+     "À différentes époques au fil des siècles, le château fut une forteresse pour les soldats, une prison, un trésor et un lieu où siégeaient des tribunaux. Jusqu’en avril 1684, la forteresse médiévale resta en grande partie intacte, mais un grand incendie endommagea alors gravement une grande partie du bâtiment."
+    ]
+   },
+   "2": {
+    "title": "La Record Tower",
+    "line": "La Record Tower est la grande tour ronde du château médiéval."
+   },
+   "3": {
+    "title": "Les State Apartments",
+    "line": "Après l’incendie de 1684, le château fut reconstruit au cours de la fin du dix-septième et du dix-huitième siècle."
+   },
+   "4": {
+    "title": "Le St Patrick’s Hall",
+    "line": "Le St Patrick’s Hall est le plus grandiose des State Apartments."
+   },
+   "5": {
+    "title": "La Chapel Royal",
+    "line": "La Chapel Royal fut ajoutée au château au début du dix-neuvième siècle et se dresse dans le Lower Castle Yard."
+   },
+   "6": {
+    "title": "La remise de 1922",
+    "line": "Le seize janvier 1922, le dernier vice-roi remit le château à Michael Collins, qui agissait pour le gouvernement d’une Irlande qui venait de devenir indépendante."
+   }
+  },
+  "tagline": "De la forteresse du roi Jean au siège géorgien du pouvoir",
+  "title": "Château de Dublin"
+ },
+ "kilmainham-gaol": {
+  "stops": {
+   "1": {
+    "title": "L'entrée et la nouvelle prison du comté",
+    "line": "Bienvenue à Kilmainham Gaol.",
+    "paragraphs": [
+     "Bienvenue à Kilmainham Gaol. La prison a accueilli ses premiers détenus en 1796, lorsqu'elle est devenue la nouvelle prison du comté de Dublin, et elle a cessé de servir de prison en 1924. Au fil de ces années, des milliers d'hommes, de femmes et d'enfants sont passés par ses cellules, certains pour de petits délits et d'autres pour leur rôle dans de grands événements de l'histoire irlandaise.",
+     "Au début, on l'appelait la New Gaol, un nom qui la distinguait de la prison plus ancienne qu'elle remplaçait, laquelle se trouvait à l'emplacement actuel de Mount Brown. Au dix-huitième siècle, les prisons étaient souvent des lieux chaotiques. Hommes, femmes et enfants étaient enfermés côte à côte, les geôliers traitaient les prisonniers avec cruauté, et les conditions favorisaient les maladies. John Howard a mené un mouvement de réforme des prisons, qui protestait contre ces défauts et réclamait que chaque prisonnier ait une cellule pour lui seul, ainsi qu'une meilleure hygiène et des conditions plus saines. La construction a commencé en 1786. La facture de la prison achevée, payée par le Grand Jury du comté de Dublin, s'est élevée à 22.000 livres. John Trail en a dessiné les plans. Les constructeurs ont choisi Gallows Hill, non loin de l'ancienne prison. Comme le terrain y était plus élevé, l'eau s'écoulait plus facilement, et l'on espérait qu'un air plus frais circulerait à l'intérieur. Les constructeurs ont surtout utilisé du calcaire et du granit. Le corps central de la façade abritait les geôliers, et les cellules se trouvaient dans deux ailes.",
+     "Au-dessus de la porte de l'entrée, cinq figures tortueuses semblables à des monstres sont sculptées, et on les a décrites comme des dragons, des démons, des serpents ou une hydre. Une explication relie ces sculptures à cinq crimes graves. Ce sont le meurtre, le viol, le vol, la trahison et la piraterie. Des exécutions publiques par pendaison ont eu lieu juste devant cette porte jusqu'à la fin du dix-neuvième siècle. On peut encore y voir des traces des ferrures de la potence. Autour de la prison court un épais mur d'enceinte, haut d'environ 9 à 15 mètres selon l'endroit.",
+     "La prison est l'une des plus grandes prisons inoccupées d'Europe, et c'est un National Monument, protégé par la loi."
+    ]
+   },
+   "2": {
+    "title": "Les cellules et la vie en prison",
+    "line": "Les prisonniers de Kilmainham menaient une vie dure."
+   },
+   "3": {
+    "title": "L'aile est",
+    "line": "L'aile est est le grand hall lumineux de la partie victorienne de la prison."
+   },
+   "4": {
+    "title": "Les prisonniers politiques",
+    "line": "La plupart des personnes enfermées à Kilmainham étaient des délinquants ordinaires, mais la prison a aussi détenu des personnes engagées dans la lutte de l'Irlande pour l'indépendance."
+   },
+   "5": {
+    "title": "La cour des casseurs de pierres",
+    "line": "Cette cour fermée est connue sous le nom de cour des casseurs de pierres."
+   },
+   "6": {
+    "title": "Sauvetage et restauration",
+    "line": "À la fin des années 1950, la prison était tombée en ruine."
+   }
+  },
+  "tagline": "La prison du comté au cœur de la lutte de l'Irlande"
+ },
+ "christ-church-cathedral-dublin": {
+  "stops": {
+   "1": {
+    "title": "La cathédrale vue de l'extérieur",
+    "line": "Bienvenue à la cathédrale Christ Church, dont le nom officiel est la cathédrale de la Sainte-Trinité.",
+    "paragraphs": [
+     "Bienvenue à la cathédrale Christ Church, dont le nom officiel est la cathédrale de la Sainte-Trinité. Selon le plus ancien document manuscrit, une église se dressait à cet endroit vers 1028. Ses fondateurs étaient Dúnán, le premier évêque de Dublin, et Sitriuc, qui régnait sur Dublin en tant que roi norrois, et cette première église viking relevait probablement de l'autorité de l'archevêque de Canterbury.",
+     "La cathédrale se dresse dans ce qui était le cœur du Dublin médiéval. En 1152, l'église était devenue partie intégrante de l'Église irlandaise, et dans les dix années suivantes, Laurence O'Toole, qui devint plus tard le saint patron de Dublin, fut nommé archevêque.",
+     "Laurence O'Toole entreprit de réformer la cathédrale et fit venir les chanoines réguliers de saint Augustin, créant un prieuré cathédral. Le prieuré dura jusqu'à la Réforme, et son culte suivait la pratique en usage à Salisbury, en Angleterre. Il œuvra aussi comme artisan de paix entre les habitants de Dublin et les Anglo-Normands, dont Strongbow, après la prise de la ville en 1170.",
+     "Une grande partie de l'aspect de la cathédrale date des années 1870. Entre 1871 et 1878, l'architecte George Edmund Street dirigea une importante restauration. Le distillateur de whiskey de Dublin Henry Roe la finança, donnant 230.000 livres pour sauver la cathédrale. En 1871, l'Église d'Irlande fut séparée de l'État, et dès lors les laïcs eurent la charge de veiller sur le bâtiment. Un conseil de la cathédrale composé de laïcs et de membres du clergé fut créé pour travailler aux côtés du chapitre des chanoines."
+    ]
+   },
+   "2": {
+    "title": "La nef",
+    "line": "La nef est la longue partie occidentale de l'église, où se rassemble la congrégation."
+   },
+   "3": {
+    "title": "Le chœur et le tombeau de Strongbow",
+    "line": "Le tombeau dit tombeau de Strongbow rappelle Richard de Clare, le seigneur anglo-normand surnommé Strongbow."
+   },
+   "4": {
+    "title": "La crypte",
+    "line": "Sous la cathédrale s'étend la crypte, une longue suite de voûtes de pierre du douzième siècle."
+   },
+   "5": {
+    "title": "Rois, prétendants et vaisselle de communion",
+    "line": "En 1487, sous le règne d'Henri sept, Christ Church vit le couronnement de Lambert Simnel, un prétendant au trône d'Angleterre, qui fut présenté comme Édouard six."
+   },
+   "6": {
+    "title": "Les cloches",
+    "line": "Christ Church est célèbre pour les cloches suspendues dans son beffroi."
+   }
+  },
+  "tagline": "La plus ancienne cathédrale de Dublin, fondée par un roi viking",
+  "title": "Cathédrale Christ Church"
+ },
+ "st-patricks-cathedral-dublin": {
+  "stops": {
+   "1": {
+    "title": "Le parc Saint-Patrick et la cathédrale",
+    "line": "Bienvenue à la cathédrale Saint-Patrick, qui sert de cathédrale nationale de l'Église d'Irlande.",
+    "paragraphs": [
+     "Bienvenue à la cathédrale Saint-Patrick, qui sert de cathédrale nationale de l'Église d'Irlande. Dans sa forme et sa taille actuelles, le bâtiment date des années 1220 à 1259. La légende dit qu'elle se dresse à l'endroit où se trouvait autrefois un ancien puits, un puits que saint Patrick lui-même aurait utilisé.",
+     "La tradition veut que saint Patrick ait apporté le christianisme en Irlande, bien que l'on sache très peu de choses certaines sur sa vie. Les récits disent que saint Patrick passa par Dublin au cinquième siècle. En 1901, alors que des ouvriers travaillaient à côté de la cathédrale, ils découvrirent six dalles funéraires celtes, qui furent plus tard datées du dixième siècle. Sous l'une de ces grandes pierres se trouvaient ce qui semblait être les restes d'un ancien puits, peut-être le puits même lié à saint Patrick. Ensemble, ces découvertes témoignent de mille ans d'utilisation ou plus. Dès 890, un document écrit mentionne une église à cet endroit, que Grégoire, roi d'Écosse, vint voir.",
+     "L'église antérieure sur le site était probablement en bois. Lorsque les Normands arrivèrent en Irlande en 1169, ils apportèrent de nouveaux savoir-faire dans la construction des églises. L'archevêque John Comyn fit de Saint-Patrick une cathédrale en 1191, alors que ce n'était encore qu'une petite église en bois au-delà des nouveaux remparts de la ville. On ne sait pas clairement pourquoi il le fit, car les villes médiévales n'avaient presque jamais deux cathédrales. Une possibilité est qu'il espérait une nouvelle cathédrale libre de l'influence de la ville et des chanoines augustiniens de Christ Church.",
+     "Dublin est inhabituelle en ce qu'elle possède deux cathédrales médiévales. En 1300, Saint-Patrick et Christ Church signèrent un accord, la Pacis Compositio, qui définissait leurs relations et reconnaissait leur statut commun."
+    ]
+   },
+   "2": {
+    "title": "La nef",
+    "line": "La cathédrale fut construite dans le style gothique, en forme de croix."
+   },
+   "3": {
+    "title": "La porte de la Réconciliation",
+    "line": "La vieille porte en bois qui se trouve ici est connue sous le nom de porte de la Réconciliation."
+   },
+   "4": {
+    "title": "Jonathan Swift",
+    "line": "Jonathan Swift, l'auteur des Voyages de Gulliver, fut doyen de la cathédrale Saint-Patrick, et il est enterré ici."
+   },
+   "5": {
+    "title": "La chapelle de la Vierge",
+    "line": "La chapelle de la Vierge fut ajoutée à la cathédrale en 1270, à son extrémité orientale."
+   },
+   "6": {
+    "title": "Le chœur et la tour de Minot",
+    "line": "Le chœur de Saint-Patrick a une longue tradition."
+   }
+  },
+  "tagline": "La cathédrale de Swift et la porte de la Réconciliation",
+  "title": "Cathédrale Saint-Patrick"
+ },
+ "national-museum-ireland-archaeology": {
+  "stops": {
+   "1": {
+    "title": "Le bâtiment de Kildare Street",
+    "line": "Bienvenue au Musée national d'Irlande, sur Kildare Street, où le musée conserve ses collections archéologiques.",
+    "paragraphs": [
+     "Bienvenue au Musée national d'Irlande, sur Kildare Street, où le musée conserve ses collections archéologiques. Deux architectes originaires de Cork, Thomas Newenham Deane et son fils Thomas Manly Deane, ont conçu le bâtiment, et le public y est entré pour la première fois lors de son ouverture en 1890.",
+     "Le musée en tant qu'institution remonte plus loin que le bâtiment. Son histoire commence le quatorze août 1877, lorsque le Parlement adopta une loi créant le Musée des sciences et des arts de Dublin, et que les bâtiments et les collections de la Royal Dublin Society passèrent entre les mains de l'État. Des collections de la Royal Irish Academy et de Trinity College Dublin furent ajoutées plus tard.",
+     "En construisant le nouveau bâtiment, ses créateurs mirent en valeur le savoir-faire de leur époque en Irlande, en Grande-Bretagne et en Europe. À l'intérieur se trouvaient des pièces de monnaie, des médailles et d'importantes antiquités irlandaises ayant appartenu à la Royal Irish Academy, parmi lesquelles la broche de Tara et le calice d'Ardagh. Des objets provenant de Trinity College Dublin et du Service géologique d'Irlande trouvèrent aussi place dans le bâtiment. Au cours du siècle suivant, l'institution fut rebaptisée deux fois. En 1908, elle retira le mot Dublin de son nom et devint un musée national des sciences et des arts. Puis, en 1921, elle prit le nom qu'elle porte encore aujourd'hui, le Musée national d'Irlande.",
+     "Par son style, le bâtiment est palladien victorien, et il a souvent été comparé à l'Altes Museum de Karl Schinkel à Berlin, construit dans les années 1820. Son entrée à colonnade révèle clairement ces influences classiques. Les objets anciens irlandais sont conservés principalement dans la collection archéologique du musée, qui compte aujourd'hui plus de deux millions d'objets. Après la fondation de l'État libre d'Irlande en 1922, Leinster House, juste à côté, fut choisi pour abriter le nouveau parlement, et certaines salles d'exposition de Kildare Street furent réquisitionnées pour faire de la place au personnel du musée qui y avait travaillé."
+    ]
+   },
+   "2": {
+    "title": "La rotonde",
+    "line": "Juste après l'entrée, vous arrivez dans la rotonde à coupole, un espace qui s'élève à 20 mètres de haut."
+   },
+   "3": {
+    "title": "L'Irlande préhistorique et l'or",
+    "line": "Les premiers habitants de l'Irlande étaient des chasseurs-cueilleurs, vers 7000 avant Jésus-Christ."
+   },
+   "4": {
+    "title": "Le Trésor",
+    "line": "Le Trésor conserve les grands trésors de l'Irlande du haut Moyen Âge."
+   },
+   "5": {
+    "title": "Les corps des tourbières",
+    "line": "L'exposition Royauté et Sacrifice est construite autour des restes de personnes trouvées dans les tourbières d'Irlande."
+   },
+   "6": {
+    "title": "L'Irlande viking et l'Irlande médiévale",
+    "line": "Dans l'exposition sur l'Irlande viking, les objets qui ont survécu racontent l'histoire de l'époque viking."
+   }
+  },
+  "tagline": "L'or irlandais, le calice d'Ardagh et la broche de Tara",
+  "title": "Musée national d'Irlande, Archéologie"
+ },
+ "chester-beatty-library": {
+  "stops": {
+   "1": {
+    "title": "Le bâtiment de la tour de l'horloge",
+    "line": "Bienvenue au Chester Beatty.",
+    "paragraphs": [
+     "Bienvenue au Chester Beatty. La collection est conservée dans le bâtiment de la tour de l'horloge, qui remonte au dix-huitième siècle. Une extension destinée aux expositions se dresse à côté, construite dans les années 1990. La tour de l'horloge est assez ancienne pour figurer sur un plan de Dublin que John Rocque publia en 1756, et son plan en forme de U y ressemble beaucoup à celui d'aujourd'hui. À l'intérieur, il y a deux étages. L'entrée est orientée au nord, et un seul couloir longe le côté ouest de chaque aile.",
+     "Le bâtiment devant vous est le résultat du remaniement de cette structure antérieure. La façade nord et un étage supérieur construit en brique semblent dater du début du dix-neuvième siècle. Personne n'a consigné par écrit qui a conçu ces changements, mais les archives architecturales irlandaises sont presque certaines que Francis Johnston, l'un des principaux architectes d'Irlande à l'époque, a réalisé la nouvelle conception. Johnston occupa le poste d'architecte en chef du Board of Works, à partir de 1805 et jusqu'à sa mort en 1829. Une tour de l'horloge de conception semblable, à la caserne Griffith sur South Circular Road, autrefois le Richmond Bridewell, est également son œuvre.",
+     "Au dix-neuvième siècle, les Royal Engineers utilisèrent le bâtiment comme bureau de l'artillerie. Au début de l'existence de l'État irlandais, il servit de bureaux aux commissaires du fisc. Ensuite, il resta vide pendant plus de quinze ans et tomba en ruine.",
+     "Au début des années 1990, des travaux de restauration commencèrent, guidés par les recommandations établies par les archives architecturales irlandaises. La tour de l'horloge en bois fut réparée et remise en place. Les ouvriers réinstallèrent aussi le mécanisme d'horlogerie du début du dix-neuvième siècle et l'équipèrent d'un dispositif qui le remonte électroniquement. De simples corniches moulurées furent également remises en place."
+    ]
+   },
+   "2": {
+    "title": "Chester Beatty, le collectionneur",
+    "line": "Sir Alfred Chester Beatty vécut de 1875 à 1968, et peu de collectionneurs du vingtième siècle furent plus grands."
+   },
+   "3": {
+    "title": "La collection",
+    "line": "Les collections du musée comptent plus de 25.000 objets, rassemblés du monde entier."
+   },
+   "4": {
+    "title": "De Londres à Dublin",
+    "line": "En 1934, dans sa demeure londonienne, Baroda House, Beatty transforma les écuries et les dépendances en bibliothèque."
+   },
+   "5": {
+    "title": "Les galeries et le jardin sur le toit",
+    "line": "L'extension à côté du bâtiment de la tour de l'horloge fut conçue pour abriter les collections du Chester Beatty."
+   }
+  },
+  "tagline": "La collection mondiale de manuscrits d'un ingénieur des mines",
+  "title": "Bibliothèque Chester Beatty"
+ },
+ "glasnevin-cemetery": {
+  "stops": {
+   "1": {
+    "title": "Les portes du cimetière",
+    "line": "Bienvenue au cimetière de Glasnevin, le cimetière national d'Irlande.",
+    "paragraphs": [
+     "Bienvenue au cimetière de Glasnevin, le cimetière national d'Irlande. Des personnes de toutes conditions y ont été enterrées, aux côtés des noms célèbres de l'histoire irlandaise. Près d'un million et demi de personnes reposent dans son enceinte.",
+     "Glasnevin est à la fois un cimetière en activité et un lieu de mémoire nationale, et des funérailles y ont lieu en même temps que les visites de ceux qui viennent se souvenir.",
+     "Le cimetière couvre 124 acres, soit environ 50 hectares, avec une variété de concessions et de caveaux familiaux. C'est un cimetière-jardin victorien qui s'est agrandi pour inclure des concessions plus récentes de type pelouse et des jardins du souvenir, et la tour ronde s'élève au-dessus des tombes.",
+     "L'histoire de Glasnevin commence par une lutte pour la liberté religieuse. C'est l'histoire de la façon dont les catholiques irlandais en vinrent à avoir leur propre lieu de sépulture, où ils pouvaient être inhumés selon les rites de leur foi."
+    ]
+   },
+   "2": {
+    "title": "La campagne d'O'Connell pour les droits funéraires",
+    "line": "Avant la fondation de Glasnevin, les catholiques d'Irlande n'avaient pas le droit d'avoir leurs propres cimetières."
+   },
+   "3": {
+    "title": "La première inhumation",
+    "line": "Le cimetière de Goldenbridge se révéla très prospère, et la demande ainsi que l'espace limité qui y régnait conduisirent à l'ouverture du cimetière de Glasnevin en 1832."
+   },
+   "4": {
+    "title": "La tour O'Connell et la crypte",
+    "line": "La haute tour ronde du cimetière fut construite pour commémorer Daniel O'Connell."
+   },
+   "5": {
+    "title": "La lutte pour l'indépendance",
+    "line": "Glasnevin abrite les tombes de beaucoup des hommes et des femmes qui combattirent pour l'indépendance de l'Irlande."
+   },
+   "6": {
+    "title": "Un lieu de repos pour tous",
+    "line": "Dès le début, Glasnevin fut fondé sur un principe d'égalité."
+   }
+  },
+  "tagline": "Le cimetière national d'Irlande, fondé en 1832",
+  "title": "Cimetière de Glasnevin"
+ },
+ "howth-cliff-walk": {
+  "stops": {
+   "1": {
+    "title": "Le port de Howth",
+    "line": "Bienvenue à Howth.",
+    "paragraphs": [
+     "Bienvenue à Howth. Ce village de pêcheurs se trouve à la pointe de sa propre péninsule, sur la rive nord de la baie de Dublin. Les Vikings s'installèrent le long de cette côte, et l'on pense que le nom du village est un mot en vieux norrois signifiant cap.",
+     "Le port est entouré de jetées de pierre qui abritent les bateaux de pêche et une marina. De l'autre côté de l'eau se trouve Ireland's Eye, une petite île au nord. Le promontoire est relié au continent par une plage surélevée formée après l'ère glaciaire, et sur son côté nord-ouest, la roche devient du calcaire.",
+     "Le port que vous voyez date du début du dix-neuvième siècle. Son histoire est faite de tempêtes, d'ingénierie et de la fortune changeante des ports de Dublin."
+    ]
+   },
+   "2": {
+    "title": "La construction du port",
+    "line": "La Poste s'inquiétait depuis longtemps du service postal à travers la mer d'Irlande."
+   },
+   "3": {
+    "title": "Le phare de la jetée est",
+    "line": "Le phare au bout de la jetée est fut construit pour guider les navires vers le nouveau port."
+   },
+   "4": {
+    "title": "Le débarquement d'armes de 1914",
+    "line": "Le vingt-six juillet 1914, le port de Howth fut le théâtre d'un événement célèbre, le débarquement d'armes de Howth."
+   },
+   "5": {
+    "title": "L'abbaye et la tour Martello",
+    "line": "Au-dessus du port se dressent les ruines de l'abbaye Sainte-Marie."
+   },
+   "6": {
+    "title": "Les falaises de Howth Head",
+    "line": "Le sentier des falaises longe le côté sud de Howth Head, haut au-dessus de la mer."
+   }
+  },
+  "tagline": "Un port de pêche, un débarquement d'armes et les falaises",
+  "title": "Sentier des falaises de Howth"
+ },
+ "dublin-georgian-walk": {
+  "stops": {
+   "1": {
+    "title": "Merrion Square",
+    "line": "Bienvenue à Merrion Square, l'une des grandes places géorgiennes de Dublin.",
+    "paragraphs": [
+     "Bienvenue à Merrion Square, l'une des grandes places géorgiennes de Dublin. Des maisons de ville géorgiennes en brique rouge bordent trois de ses côtés. Sur le côté ouest, vous pouvez voir la façade sur jardin de Leinster House.",
+     "Pour comprendre comment la place a commencé, regardez vers cette maison. James FitzGerald, comte de Kildare, choisit cet endroit pour une grande résidence urbaine, et en 1745 la première pierre de sa nouvelle maison fut posée. L'architecte était Richard Castle. Lorsque le comte fut fait duc de Leinster en 1766, la maison prit le nom de Leinster House.",
+     "Les jardins à l'arrière de la maison descendaient jusqu'à Merrion Lane, une route étroite. Au-delà de cette route s'étendait un terrain ouvert et non bâti qui appartenait au vicomte Fitzwilliam de Merrion. Selon une histoire, un ami fit un jour remarquer que le nouveau manoir se trouvait dans un quartier de la ville qui n'avait rien de chic. Le comte aurait répondu que, où qu'il aille, les gens le suivraient.",
+     "Le domaine des Fitzwilliam vit une occasion dans ce nouveau voisin. Il commença à encourager la construction sur Merrion Lane, et le chemin fut transformé en rue. À partir de 1752, le nom de Merrion Square apparaît dans les registres de loyers du domaine, ce qui laisse penser qu'une sorte de place était déjà envisagée, bien que la construction ait avancé lentement pendant les années 1750. Un plan de Jonathan Barker, daté de 1762, montre la place tracée pour la première fois. Le vingt-cinq mars de cette année-là, le domaine accorda des baux de construction pour les cinq premiers terrains. Ceux-ci se trouvaient à l'extrémité ouest du côté nord.",
+     "Promenez-vous et vous verrez des maisons typiques du Dublin géorgien. À l'intérieur de beaucoup d'entre elles, il y a de fins stucs aux plafonds, ainsi que de belles cheminées et de beaux escaliers. Le milieu de la plupart des places géorgiennes fut aménagé en jardin dès le début, mais ici le centre resta non bâti pendant que les maisons s'élevaient tout autour. Le Parlement vota en 1791 une loi qui autorisait la clôture de ce terrain central, et à partir de cette année-là le parc, d'environ cinq hectares, commença à prendre forme. Les progrès furent rapides. En 1794, les arbres et les arbustes avaient tous été plantés, et les premières grilles étaient posées.",
+     "Pendant longtemps, le parc resta une propriété privée. En 1930, l'Église catholique l'acheta, avec l'intention d'y construire une cathédrale. Ce projet ne se réalisa jamais, et en 1974 le docteur Ryan, alors archevêque de Dublin, loua le terrain à la Dublin Corporation afin qu'il serve de parc public. Depuis le réaménagement des années 1970, des sculptures ont été ajoutées au parc. Parmi elles se trouve un buste en bronze de Michael Collins par Dick Joynt, arrivé en 1990. Vous remarquerez peut-être aussi de vieux réverbères sauvés de divers endroits de la ville. Ensemble, ils racontent l'histoire de l'éclairage public de Dublin.",
+     "Quelques écrivains célèbres ont vécu ici. Oscar Wilde avait sa demeure au numéro un, tandis que le poète William Butler Yeats vivait au numéro quatre-vingt-deux."
+    ]
+   },
+   "2": {
+    "title": "Le mémorial d'Oscar Wilde",
+    "line": "Dans un coin du parc, face à la maison où Wilde grandit, se dresse son mémorial.",
+    "paragraphs": [
+     "Dans un coin du parc, face à la maison où Wilde grandit, se dresse son mémorial. Il fut inauguré en 1997, et il fut réalisé par le sculpteur Danny Osborne.",
+     "Au centre, Wilde est allongé sur un gros bloc de quartz blanc. Sa veste est sculptée dans du jade néphrite vert foncé, et son col est fait de thulite norvégienne rose. Du granit perle bleu forme son pantalon, et ses chaussures sont en granit noir poli. Il a l'air à l'aise, étendu dans une pose détendue.",
+     "Sur des piliers à côté de lui se dressent deux figures de bronze plus petites. L'une est sa femme, Constance Lloyd. L'autre est un torse masculin qui représente Dionysos, le dieu grec lié au vin et au théâtre.",
+     "Des vers des poèmes de Wilde sont gravés sur les piliers. Le Guinness Ireland Group finança le mémorial, et il fut inauguré par Merlin Holland, le petit-fils de Wilde. Osborne espérait montrer les deux faces du caractère de Wilde, le côté joyeux et le côté triste. Allongé sur son bloc, Wilde regarde droit vers la maison de son enfance. Son père était sir William Wilde, un chirurgien qui collectionnait aussi le folklore irlandais."
+    ]
+   },
+   "3": {
+    "title": "St Stephen's Green",
+    "line": "St Stephen's Green est un parc public en plein centre de Dublin, et il couvre environ neuf hectares.",
+    "paragraphs": [
+     "St Stephen's Green est un parc public en plein centre de Dublin, et il couvre environ neuf hectares. Des bâtiments géorgiens et victoriens l'entourent, et les Dublinois le comptent parmi les espaces verts qu'ils aiment le plus.",
+     "Il y a longtemps, c'était un terrain communal marécageux, sans clôture ni mur autour. Le nom vient de l'église Saint-Étienne. Au Moyen Âge, cette église servait de chapelle à un hôpital pour lépreux. En 1663, la ville réserva le milieu du terrain pour qu'il reste ouvert, et divisa le reste en parcelles à bâtir. L'année suivante, en 1664, le parc fut nivelé et un mur de pierre fut construit tout autour. Les gens entraient par une porte principale du côté ouest, et à l'intérieur du mur courait un chemin de gravier, bordé d'ormes et de tilleuls.",
+     "Pendant le siècle et demi suivant, le parc garda cette forme. Au dix-huitième siècle, il devint un lieu à la mode pour la promenade. Pendant ce temps, le milieu ouvert servait de pâturage pour le bétail et de terrain de parade, et de temps à autre on y tenait des rassemblements publics et des divertissements.",
+     "Au dix-neuvième siècle, le parc était tombé en mauvais état. Pendant un temps, seules les personnes munies d'une clé pouvaient y entrer, si bien que c'était en fait un parc privé. Sir Arthur Guinness, qui devint plus tard lord Ardilaun, raconta par la suite qu'il rêvait d'ouvrir le parc à tout le monde depuis sa plus tendre jeunesse. Il apura les dettes qui pesaient sur lui et fit voter une loi du Parlement en 1877. En vertu de cette loi, les commissaires aux travaux publics devinrent responsables du parc, et il suivit lui-même de très près le nouveau projet.",
+     "J. F. Fuller et William Sheppard établirent le projet. Pour donner un peu de relief au terrain plat, le plan ajouta un lac, une cascade et des rocailles faites pour ressembler à de la pierre naturelle. Ces éléments furent créés par James Pulham and Son, une entreprise de Broxbourne. Le vingt-sept juillet 1880, le parc nouvellement aménagé fut ouvert au public.",
+     "Le lac est formé de deux bassins peu profonds, et une petite île plantée d'arbres se trouve dans celui de l'ouest. L'eau y arrive par tuyau depuis le Grand Canal jusqu'au sommet de la falaise rocheuse. De là, elle dévale dans le lac, puis elle est renvoyée par tuyau vers le canal. Le poète William Butler Yeats se souvenait que, lorsqu'il vivait tout près à Merrion Square, il faisait le tour du parc presque tous les jours.",
+     "Plusieurs sculptures se dressent aujourd'hui dans le parc, parmi lesquelles une sculpture commémorative de James Joyce et une œuvre de Henry Moore. L'aménagement victorien a été conservé, et de nombreux arbres et arbustes ont été plantés partout. Plus de 3,5 kilomètres de chemins traversent le parc."
+    ]
+   },
+   "4": {
+    "title": "L'arc des fusiliers",
+    "line": "À l'angle de St Stephen's Green, face à Grafton Street, se dresse l'arc des fusiliers.",
+    "paragraphs": [
+     "À l'angle de St Stephen's Green, face à Grafton Street, se dresse l'arc des fusiliers. Il rappelle les hommes des Royal Dublin Fusiliers qui perdirent la vie pendant la seconde guerre des Boers en Afrique du Sud.",
+     "Howard Pentland, qui travaillait pour le Board of Works, établit les plans. Le dix-neuf août 1907, le duc de Connaught inaugura le mémorial. La construction eut lieu en 1906 et 1907. L'arc est fait de granit du comté de Wicklow, avec des panneaux de calcaire, et il a la forme d'un arc de triomphe de la Rome antique.",
+     "Pendant la guerre des Boers, 212 fusiliers perdirent la vie. L'arc rend hommage aux officiers, aux sous-officiers et aux simples soldats qui moururent. Leurs noms sont gravés sous la voûte de l'arc.",
+     "À cet angle, l'arc sert aussi d'entrée principale au parc. Selon la tradition, les grilles furent coulées à partir de canons pris au combat. La sculpture de la pierre fut réalisée par Laverty and Son, des tailleurs de pierre de Belfast.",
+     "Une inscription latine sur l'arc dit qu'en 1907 Dublin éleva ce monument à ses soldats les plus braves. Le long de la frise, vous pouvez lire les noms de champs de bataille, parmi lesquels Colenso et Ladysmith."
+    ]
+   },
+   "5": {
+    "title": "Grafton Street",
+    "line": "Depuis St Stephen's Green, Grafton Street part vers le nord en direction de College Green.",
+    "paragraphs": [
+     "Depuis St Stephen's Green, Grafton Street part vers le nord en direction de College Green. C'est l'une des rues commerçantes les plus connues d'Irlande.",
+     "La rue reçut officiellement son nom en 1708, en l'honneur de la famille FitzRoy, les ducs de Grafton. En 1712, la municipalité réunit l'argent pour transformer Grafton Street en une chaussée pavée et surélevée, et après cela les maisons s'élevèrent rapidement. À l'époque médiévale, ce secteur était une terre agricole située hors des murs de la ville. Un chemin de campagne allait de St Stephen's Green jusqu'à Hoggen Green, qui s'appelle aujourd'hui College Green.",
+     "Lorsque John Rocque publia sa carte de Dublin en 1756, Grafton Street était déjà bâtie sur toute sa longueur, et des gens riches et à la mode avaient commencé à s'y installer. C'est dans cette rue que le futur duc de Wellington alla à l'école. Il fréquenta la Whyte's Academy, qui se trouvait là où le café Bewley's ouvrit plus tard. L'académie fut fondée en 1758. Parmi ses autres élèves figuraient le poète Thomas Moore et Robert Emmet, membre des Irlandais unis.",
+     "La famille Colley vivait aussi dans la rue, et elle prit plus tard le nom de Wellesley. En 1760, Richard, marquis de Wellesley, naquit ici, sur Grafton Street. Son frère cadet était Arthur, qui devint le duc de Wellington.",
+     "En 1794 fut construit le pont de Carlisle, le pont que nous connaissons aujourd'hui sous le nom de pont O'Connell. Il fit de Grafton Street un axe important nord-sud, et l'argent commença à affluer dans les commerces d'ici. Certains magasins devinrent des emblèmes de la rue, comme Brown Thomas, qui ouvrit en 1848, et Bewley's, qui ouvrit en 1926.",
+     "Au fil des ans, la rue abrita des hôtels, des écoles, un cinéma et même des bains turcs. Il y avait aussi des boutiques qui vendaient des instruments de musique, des livres et des horloges. Switzer and Company débuta comme boutique de tailleur en 1838 et occupa plus tard tout un pâté de maisons. Le bijoutier Weir's arriva en 1869. En 1911, l'architecte Richard Caulfield Orpen dessina le Grafton Street Picture House, l'un des premiers cinémas du comté, qui resta ouvert jusqu'en 1973."
+    ]
+   }
+  },
+  "tagline": "Merrion Square, St Stephen's Green et Grafton Street",
+  "title": "Promenade géorgienne à Dublin"
+ },
+ "newgrange-bru-na-boinne": {
+  "stops": {
+   "1": {
+    "title": "Le méandre de la Boyne",
+    "line": "Bienvenue à Brú na Bóinne, le grand paysage préhistorique niché dans le méandre de la rivière Boyne.",
+    "paragraphs": [
+     "Bienvenue à Brú na Bóinne, le grand paysage préhistorique niché dans le méandre de la rivière Boyne. Ce nom se traduit généralement par le palais, ou la demeure, de la Boyne. Toute visite de Newgrange et de Knowth commence à ce centre d’accueil, et d’ici une navette emmène les visiteurs jusqu’aux monuments.",
+     "Dans cette partie de l’Irlande, aucun paysage archéologique n’est plus riche que le bien du patrimoine mondial de Brú na Bóinne. Ses monuments les plus connus sont les grands tombeaux à couloir de Knowth, Newgrange et Dowth, élevés vers 3200 avant Jésus-Christ. Peu de sites néolithiques, où que ce soit dans le monde, ont plus d’importance que ces tombes cérémonielles, et ensemble ils renferment plus d’art mégalithique que tout autre groupe d’Europe occidentale.",
+     "En 1993, Brú na Bóinne a été inscrit sur la liste du patrimoine mondial. Autour des trois grands tumulus funéraires se trouvent une quarantaine de tombes à couloir plus petites. Dans leur ensemble, ils forment un paysage funéraire chargé de sens rituel, et plus tard, il attira des monuments de l’âge du fer, de l’époque paléochrétienne et du Moyen Âge.",
+     "La zone protégée couvre 780 hectares. Outre les trois grandes tombes, environ 90 monuments recensés sont dispersés sur la crête qui domine la Boyne et sur les terres basses et la plaine inondable plus proches de la rivière. Entre la Boyne et la rivière Mattock, plus petite, s’étend la crête où se trouve le site, à environ 40 kilomètres au nord de Dublin.",
+     "En contrebas de la crête de Newgrange, sur son versant sud, le terrain descend vers la Boyne en une série de terrasses fluviales, et la rivière décrit ici un large méandre en forme de U. Pendant l’été sec de 2018, des relevés aériens ont repéré sur cette plaine inondable de nombreux sites jusque-là inconnus, parmi lesquels des henges et les traces de bâtiments en bois. D’après ces indices, la plaine inondable semble avoir été le cœur d’un vaste paysage cérémoniel."
+    ]
+   },
+   "2": {
+    "title": "Le grand tumulus",
+    "line": "Des trois grandes tombes, Newgrange est la plus connue."
+   },
+   "3": {
+    "title": "La pierre d’entrée",
+    "line": "Couchée à plat devant l’entrée se trouve la pierre gravée la plus célèbre de Newgrange."
+   },
+   "4": {
+    "title": "Le couloir",
+    "line": "L’entrée de Newgrange est tournée vers le sud-est."
+   },
+   "5": {
+    "title": "La chambre",
+    "line": "Au bout du couloir se trouve la chambre funéraire."
+   },
+   "6": {
+    "title": "Le solstice d’hiver",
+    "line": "Newgrange est célèbre pour un phénomène qui se produit autour du solstice d’hiver, le jour le plus court de l’année."
+   },
+   "7": {
+    "title": "Knowth et Dowth",
+    "line": "Newgrange est l’un des trois grands tombeaux à couloir du méandre de la Boyne."
+   }
+  },
+  "tagline": "Le tombeau à couloir où le soleil d’hiver éclaire la chambre",
+  "title": "Newgrange et Brú na Bóinne"
+ },
+ "hill-of-tara": {
+  "stops": {
+   "1": {
+    "title": "La colline royale",
+    "line": "Bienvenue sur la colline de Tara, l’ancienne colline royale du comté de Meath.",
+    "paragraphs": [
+     "Bienvenue sur la colline de Tara, l’ancienne colline royale du comté de Meath. Les gens ont accordé de la valeur à cette colline depuis la fin de l’âge de la pierre, l’époque où un tombeau à couloir fut élevé ici. Ce n’est que plus tard, à l’âge du fer, entre environ 600 avant Jésus-Christ et 400 après Jésus-Christ, qu’elle prit une réelle importance. Cette importance dura jusqu’aux premiers temps chrétiens, quand Tara était au sommet de sa renommée comme le lieu où régnaient les hauts rois d’Irlande.",
+     "Tara se dresse sur une crête calcaire orientée du nord au sud, longue d’environ deux kilomètres. Elle offre de vastes vues sur la campagne environnante et se détache nettement dans le paysage. Plus de 30 monuments sont visibles sur la colline, et beaucoup d’autres ont été découverts grâce à des prospections géophysiques détaillées.",
+     "Selon la tradition, saint Patrick vint lui-même à Tara au cinquième siècle. Au cours des siècles suivants, à mesure que le christianisme s’imposait, l’importance de Tara devint symbolique. Il ne reste rien aujourd’hui de ses salles et de ses palais ; seuls les terrassements subsistent.",
+     "Les monuments connus sur la colline vont du Néolithique au haut Moyen Âge. Une église chrétienne se dressait sur la colline au plus tard depuis le douzième siècle. En 1822, l’église du sommet fut reconstruite, et elle sert aujourd’hui de centre d’accueil.",
+     "Au dix-neuvième siècle, les nationalistes culturels en vinrent à voir Tara comme la capitale d’une Irlande qui se gouvernait elle-même, et le poète W. B. Yeats la décrivit comme le lieu le plus consacré du pays. Le chef nationaliste Daniel O’Connell y rassembla une immense réunion publique en 1843 pour soutenir l’autonomie irlandaise. Depuis ces pentes douces, le regard porte vers des lieux célèbres ailleurs dans la vallée de la Boyne, comme les cairns de Loughcrew, la colline de Slane et le château de Trim."
+    ]
+   },
+   "2": {
+    "title": "Le Mound of the Hostages",
+    "line": "Parmi les monuments encore visibles à Tara, le Mound of the Hostages, le tertre des otages, est celui qui remonte le plus loin dans le temps."
+   },
+   "3": {
+    "title": "Ráith na Ríogh",
+    "line": "Aucun monument de Tara n’est plus grand que Ráith na Ríogh, le fort des rois."
+   },
+   "4": {
+    "title": "Le Forradh et le Lia Fáil",
+    "line": "Le Forradh est un tertre au sommet plat d’environ 36 mètres de diamètre, situé dans une enceinte à deux talus."
+   },
+   "5": {
+    "title": "Le Rath of the Synods",
+    "line": "Juste au nord de Ráith na Ríogh se trouve le Rath of the Synods, le fort des synodes, Ráith na Seanadh en irlandais."
+   },
+   "6": {
+    "title": "La salle des banquets",
+    "line": "À l’extrémité nord de la colline s’étend un long terrassement appelé Teach Miodhchuarta, la salle des banquets."
+   }
+  },
+  "tagline": "La colline royale des hauts rois d’Irlande"
+ },
+ "trim-castle": {
+  "stops": {
+   "1": {
+    "title": "Le château et la ville",
+    "line": "Bienvenue à Trim Castle, qui se dresse au bord de la rivière Boyne, sur sa rive sud, dans le comté de Meath.",
+    "paragraphs": [
+     "Bienvenue à Trim Castle, qui se dresse au bord de la rivière Boyne, sur sa rive sud, dans le comté de Meath. Trim est une ville historique qui possède un ensemble exceptionnellement riche de bâtiments médiévaux, et ce château en est le fleuron.",
+     "Aucune forteresse anglo-normande d’Irlande n’est plus grande que celle-ci. Sa construction prit à Hugh de Lacy et à ceux qui lui succédèrent environ 30 ans. Elle occupe un terrain élevé au-dessus d’un gué sur la Boyne. En irlandais, la ville s’appelle Baile Átha Troim, ce qui signifie la ville du gué où poussaient des sureaux, et c’est de là que vient son nom anglais.",
+     "Ce passage avait de l’importance bien avant qu’un château ne soit construit. Dès le cinquième siècle, un chef avait ici un fort, et un monastère ancien se trouvait à proximité. Environ 40 kilomètres séparent le gué de la mer d’Irlande. Les premières défenses normandes ici sont décrites dans un poème médiéval, La Chanson de Dermot et du comte.",
+     "En 1172, le roi Henri le Second d’Angleterre fit de son baron Hugh de Lacy le seigneur de Meath, et il lui confia aussi Dublin. Henri craignait que Richard de Clare, dit Strongbow, un autre de ses barons, ne se taille un royaume rival en Irlande. Il donna donc Meath à de Lacy pour contrebalancer le pouvoir de Strongbow dans le Leinster.",
+     "Plutôt que Drogheda, de Lacy choisit Trim comme centre de sa nouvelle seigneurie. Ses premières défenses prirent la forme d’une enceinte circulaire, un fort avec un talus de terre, une palissade de bois et un fossé à l’extérieur. La fouille a daté cette enceinte de 1172. Plus tard, de Lacy quitta l’Irlande, laissant le château entre les mains de l’un de ses principaux lieutenants, Hugh Tyrrel, le baron de Castleknock. Puis, en 1174, le château de bois fut attaqué et incendié par les troupes de Ruaidrí Ua Conchobair, roi de Connacht et dernier haut roi d’Irlande, et ceux qui le tenaient durent s’enfuir. Peu après, Ua Conchobair se retira, et bientôt le château fut réparé ou reconstruit. L’année suivante, on commença à bâtir un château de pierre destiné à durer."
+    ]
+   },
+   "2": {
+    "title": "Le grand donjon",
+    "line": "Au cœur de Trim Castle se dresse un immense donjon de trois étages."
+   },
+   "3": {
+    "title": "À l’intérieur du donjon",
+    "line": "Personne n’a vécu dans le donjon depuis plus de 800 ans, et aujourd’hui il se dresse en ruine, sans mobilier ni décoration."
+   },
+   "4": {
+    "title": "Les courtines et les portes",
+    "line": "Une courtine, coupée par plusieurs tours et un châtelet, entoure le donjon et défendait une surface d’environ trois acres, soit à peu près 1,2 hectare."
+   },
+   "5": {
+    "title": "La grande salle et les seigneurs suivants",
+    "line": "Le château entra dans sa phase de croissance suivante vers le passage du treizième au quatorzième siècle."
+   },
+   "6": {
+    "title": "Rois, parlements et histoire ultérieure",
+    "line": "Au cours du quinzième siècle, le Parlement irlandais tint des séances à Trim Castle, très probablement dans la grande salle."
+   }
+  },
+  "tagline": "Le plus grand château anglo-normand d’Irlande, au bord de la Boyne"
+ },
+ "monasterboice": {
+  "stops": {
+   "1": {
+    "title": "Le monastère de saint Buithe",
+    "line": "Bienvenue à Monasterboice, dans le comté de Louth, l'un des grands sites du christianisme ancien d'Irlande.",
+    "paragraphs": [
+     "Bienvenue à Monasterboice, dans le comté de Louth, l'un des grands sites du christianisme ancien d'Irlande. Saint Buithe, aussi connu sous le nom de saint Boetius, a fondé l'établissement monastique ici au sixième siècle. C'était un saint irlandais des premiers temps, mort vers 520, et il avait des liens étroits avec saint Colum Cille, l'un des plus grands saints d'Irlande.",
+     "Le nom de Monasterboice vient de Mainistir Bhuithe, le monastère de Buithe. Une grande communauté de moines s'est développée ici, et le lieu est devenu célèbre pour la prière chrétienne, le savoir et le travail artistique. Les églises, la tour ronde et les croix qui subsistent laissent deviner l'importance de l'établissement.",
+     "Un récit sur Buithe raconte qu'un homme décapité sur l'ordre du haut roi d'Irlande fut ramené à la vie par le saint. Selon la suite du récit, l'homme consacra le reste de sa vie à entretenir le jardin du monastère, ici même. Plus tard, la tête de Buithe lui-même fut vénérée plus que toute autre relique que possédait le monastère. Puis, en 1520, environ mille ans après la mort du saint, elle fut volée dans l'église.",
+     "Monasterboice était connu pour le savoir et l'écriture du christianisme ancien. La notice nécrologique de Flann Mainistreach, un clerc d'ici mort en 1056, le montre clairement. Dans les annales, il est décrit comme le lecteur de Monasterboice, versé dans la sagesse, la littérature, l'histoire, la poésie et les sciences.",
+     "Les Vikings attaquèrent et pillèrent le monastère en 968. En 1097, un incendie se déclara dans le clocher, brûlant les livres et une grande partie des trésors qui y étaient conservés. Lorsque l'abbaye de Mellifont fut fondée tout près en 1142, Monasterboice avait déjà commencé à perdre de son importance. La tour ronde et les églises sont aujourd'hui un monument national appartenant à l'État et protégé par les lois sur les monuments nationaux, et l'on enterre encore des personnes dans le cimetière autour des ruines."
+    ]
+   },
+   "2": {
+    "title": "La tour ronde",
+    "line": "La tour ronde de Monasterboice s'élève haut au-dessus du cimetière."
+   },
+   "3": {
+    "title": "Les églises",
+    "line": "Deux églises en ruine se dressent dans l'enceinte de Monasterboice."
+   },
+   "4": {
+    "title": "La croix de Muiredach",
+    "line": "La croix de Muiredach, aussi connue sous le nom de Croix du Sud, est souvent décrite comme la plus belle haute croix d'Irlande."
+   },
+   "5": {
+    "title": "La Haute Croix",
+    "line": "La Haute Croix, aussi connue sous le nom de Croix de l'Ouest, se dresse près du pied de la tour ronde."
+   }
+  },
+  "tagline": "La tour ronde et les hautes croix du monastère de saint Buithe"
+ },
+ "glendalough": {
+  "stops": {
+   "1": {
+    "title": "Le vallon des deux lacs",
+    "line": "Bienvenue à Glendalough, une vallée creusée par la glace, nichée au cœur des montagnes de Wicklow.",
+    "paragraphs": [
+     "Bienvenue à Glendalough, une vallée creusée par la glace, nichée au cœur des montagnes de Wicklow. La forme irlandaise du nom, Gleann Dá Loch, vous dit ce qu'il signifie : le vallon aux deux lacs. La vallée comme les traces laissées en elle par les glaciers remontent à la dernière période glaciaire. Avec ses versants abrupts, semblables à des falaises, et son fond plat, Glendalough est un bel exemple de vallée en U creusée par un glacier. Entre les deux lacs s'étend un large cône de déjection peu élevé, fait de matériaux charriés par l'eau depuis la haute vallée au sud de Glendalough.",
+     "Au sixième siècle, saint Kevin, l'un des saints les plus vénérés d'Irlande, fonda ici un monastère. La communauté qu'il établit à Glendalough devint l'un des centres religieux les plus connus d'Europe.",
+     "Plus tard au sixième siècle, Kevin traversa les montagnes depuis Hollywood jusqu'à Glendalough. L'itinéraire qu'il suivit par la suite devint célèbre sous le nom de St Kevin's Way, le chemin de saint Kevin. Grâce en partie à ce sentier, Glendalough se développa rapidement, et en moins de cent ans, un ermitage solitaire était devenu l'un des sites monastiques les plus importants d'Irlande.",
+     "Selon la tradition, la première demeure de Kevin à Glendalough se trouvait près du lac supérieur, non loin du fond de la vallée. Pendant sept ans, il y vécut seul, en ermite. Kevin était profondément religieux, et il était aussi célèbre pour son amour des animaux et des plantes. Une histoire raconte qu'un ange vint trouver Kevin, porteur d'un message de Dieu. Dans ce message, Dieu proposait d'aplanir les montagnes et de les transformer en plaines fertiles, afin qu'un grand monastère ici ne manque jamais de nourriture. L'histoire dit que Kevin refusa, parce qu'il se souciait des animaux qui vivaient dans la vallée.",
+     "Kevin mourut vers 617 ou 618. À la fin du huitième siècle, un remarquable établissement monastique s'était développé ici, assez grand pour faire vivre de nombreuses personnes : des moines, ainsi qu'une grande communauté laïque de paysans, de bergers et d'ouvriers."
+    ]
+   },
+   "2": {
+    "title": "La porte",
+    "line": "Le monastère principal de Glendalough se trouve à l'écart du lac supérieur, plus près de l'entrée de la vallée."
+   },
+   "3": {
+    "title": "La tour ronde",
+    "line": "Peu de tours rondes en Irlande sont aussi hautes, ou aussi bien conservées, que celle de Glendalough."
+   },
+   "4": {
+    "title": "La cathédrale",
+    "line": "La cathédrale, qui selon la tradition était dédiée à saint Pierre et à saint Paul, est le plus grand bâtiment de Glendalough."
+   },
+   "5": {
+    "title": "L'église de saint Kevin",
+    "line": "Peu de bâtiments à Glendalough sont aussi connus que l'église de saint Kevin, avec son minuscule clocher perché sur le toit de pierre."
+   },
+   "6": {
+    "title": "La maison des prêtres",
+    "line": "La maison des prêtres est un minuscule bâtiment roman datant du milieu du douzième siècle."
+   },
+   "7": {
+    "title": "Le lac supérieur et Reefert",
+    "line": "Le lac supérieur se trouve près du fond de la vallée, entouré de montagnes abruptes."
+   }
+  },
+  "tagline": "La cité monastique de saint Kevin dans le vallon des deux lacs"
+ },
+ "powerscourt-estate-gardens": {
+  "stops": {
+   "1": {
+    "title": "Du château au manoir",
+    "line": "Bienvenue à Powerscourt, l'un des plus beaux domaines d'Irlande.",
+    "paragraphs": [
+     "Bienvenue à Powerscourt, l'un des plus beaux domaines d'Irlande. Il se trouve dans les montagnes de Wicklow, près du village d'Enniskerry. Lorsque les Anglo-Normands arrivèrent en Irlande à la fin du douzième siècle, ce fut d'abord pour eux un lieu d'importance stratégique.",
+     "Là où se dresse Powerscourt House, il y avait autrefois un château du treizième siècle. Il appartenait à la famille Le Poer, et Powerscourt tire son nom d'elle. C'est avec ce château du treizième siècle, il y a plus de 800 ans, que commença l'histoire de Powerscourt.",
+     "Au cours des siècles suivants, de puissantes familles irlandaises, parmi lesquelles les O'Toole et les Fitzgerald, se disputèrent le château et ses terres. Bientôt, les O'Toole s'étaient emparés des terres des Le Poer.",
+     "Dans l'Irlande du seizième siècle, le contrôle de la terre était une affaire dure et souvent violente. Phelim O'Toole, chef du clan O'Toole, changeait sans cesse de camp tandis que la reine Élisabeth Première d'Angleterre et les clans de Wicklow s'affrontaient encore et encore. En 1603, un groupe d'Anglais piégea le chef du clan, alors âgé de quatre-vingts ans, près de son château, et il fut tué dans un endroit appelé le Killing Hollow, dans la vallée de la Tour, près de la tour du Poivrier.",
+     "Plus tard en 1603, un nouveau chapitre s'ouvrit à Powerscourt, lorsque Richard Wingfield reçut le château de Powerscourt et son domaine en récompense de ses exploits de soldat. Il fut fait chevalier et nommé maréchal d'Irlande. Dès lors, la famille Wingfield, les vicomtes Powerscourt, posséda le domaine. La famille Slazenger est propriétaire du domaine depuis les années 1960, et les Wingfield comme les Slazenger restent étroitement liés à Powerscourt."
+    ]
+   },
+   "2": {
+    "title": "La maison",
+    "line": "Au cours du dix-huitième siècle, Lord Powerscourt espérait laisser sa marque et prouver sa place dans la société."
+   },
+   "3": {
+    "title": "Les terrasses et le jardin italien",
+    "line": "Les jardins de Powerscourt couvrent 47 acres, soit environ 19 hectares, de jardins ordonnés, de terrasses, de statues et de lacs."
+   },
+   "4": {
+    "title": "Le jardin clos",
+    "line": "Peu de parties des jardins de Powerscourt sont plus anciennes que le jardin clos, et il porte une longue histoire."
+   },
+   "5": {
+    "title": "Le jardin japonais, la vallée de la Tour et les arbres",
+    "line": "Le jardin japonais de Powerscourt possède des plantes authentiques et une pagode pittoresque."
+   },
+   "6": {
+    "title": "La cascade",
+    "line": "La cascade de Powerscourt se trouve à environ six kilomètres des jardins et fait partie du domaine de Powerscourt."
+   }
+  },
+  "tagline": "Un manoir palladien et des jardins dans les montagnes de Wicklow",
+  "title": "Powerscourt"
+ },
+ "kilkenny-castle": {
+  "stops": {
+   "1": {
+    "title": "Le château au bord de la Nore",
+    "line": "Bienvenue au château de Kilkenny, un château au cœur de la ville de Kilkenny.",
+    "paragraphs": [
+     "Bienvenue au château de Kilkenny, un château au cœur de la ville de Kilkenny. Élevé au douzième siècle, il servit pendant près de 600 ans de résidence principale aux Butler, qui furent comtes, marquis et ducs d'Ormond. Pendant que cette puissante famille régnait ici, Kilkenny devint une ville active et animée.",
+     "Le château se dresse sur une hauteur qui contrôlait un passage important de la rivière Nore. Peu de bâtiments en Irlande ont été habités sans interruption aussi longtemps que le château de Kilkenny. Il fut fondé peu après la conquête de l'Irlande par les Normands, et au fil de huit siècles, il a été reconstruit, agrandi et adapté à mesure que les circonstances et les usages changeaient.",
+     "Bien avant que le château n'existe, Kilkenny comptait d'importants établissements, et la région servait de base à la dynastie des Mac Giolla Phádraig. Les tout premiers débuts du château remontent à un fort de terre et de bois élevé par Richard de Clare, dit Strongbow, qui mena l'invasion anglo-normande de l'Irlande. Ce fort date du début des années 1170.",
+     "Malgré sa position forte, le premier fort ne dura pas longtemps : Domhnall Ó Briain, le roi de Thomond, le détruisit peu après. Lorsque de Clare mourut quelques années plus tard, ses terres, ainsi que la seigneurie de Leinster, revinrent avec le temps à Isabel, sa fille et héritière, quand elle épousa William Marshal. Marshal était un chevalier célèbre qui construisit énormément, élevant châteaux, villes et abbayes sur ses immenses terres en Irlande, au pays de Galles, en Angleterre et en Normandie."
+    ]
+   },
+   "2": {
+    "title": "La forteresse normande",
+    "line": "Le château que vous voyez aujourd'hui commença avec Marshal."
+   },
+   "3": {
+    "title": "Les Butler d'Ormond",
+    "line": "Les Butler arrivèrent en Irlande à la fin du douzième siècle, lorsque Theobald FitzWalter accompagna le prince Jean lors de sa tournée dans le pays."
+   },
+   "4": {
+    "title": "Sièges et reconstruction",
+    "line": "Dans les années 1640, Kilkenny était la capitale de la Confédération irlandaise, et c'était aussi là que vivait le duc d'Ormond."
+   },
+   "5": {
+    "title": "Le château victorien et ses pièces",
+    "line": "Entrez dans le château de Kilkenny et vous trouverez des pièces meublées et ornées de tableaux à peu près comme elles l'étaient il y a quelque 200 ans."
+   },
+   "6": {
+    "title": "La galerie de peinture et le parc",
+    "line": "Dans l'aile est du château, vous trouverez la magnifique galerie de peinture."
+   }
+  },
+  "tagline": "La forteresse des Butler au-dessus de la rivière Nore"
+ },
+ "rock-of-cashel": {
+  "stops": {
+   "1": {
+    "title": "Le rocher et les rois du Munster",
+    "line": "Bienvenue au Rock of Cashel.",
+    "paragraphs": [
+     "Bienvenue au Rock of Cashel. Il se dresse sur un spectaculaire affleurement calcaire dans le comté de Tipperary, au cœur des riches terres agricoles appelées le Golden Vale. Aucun autre lieu d'Irlande ne possède un ensemble plus impressionnant de bâtiments du Moyen Âge. De nombreux monuments couronnent le Rocher. On y trouve une haute tour ronde et une haute croix, une chapelle de style roman et une cathédrale construite dans le style gothique. Tout près se trouvent la salle où vivaient les vicaires choraux et une maison-tour du quinzième siècle.",
+     "En tant que centre de pouvoir, le Rocher prit de l'importance à la fin du quatrième siècle ou au début du cinquième. Vers cette époque, le clan des Eóganacht s'imposa à la tête du Munster. L'un de leurs rois, Conall Corc, est traditionnellement considéré comme le fondateur de la royauté de Cashel.",
+     "À ses débuts, les rois du Munster régnaient depuis le Rocher. Selon la légende, saint Patrick vint lui-même sur le Rocher, dans l'espoir de convertir le roi Aenghus au christianisme. La tradition raconte aussi comment saint Patrick baptisa ici les petits-fils de Conall Corc. D'après l'histoire, le baptême tourna mal pour le roi, Óengus mac Nad Froích. Le saint portait une crosse à l'extrémité pointue, et celle-ci traversa le pied d'Óengus. Pensant que cette douleur devait être une partie nécessaire du rite, Óengus la supporta sans un mot. La royauté de Cashel avait une particularité : beaucoup des hommes qui l'exercèrent servaient aussi l'Église.",
+     "La mythologie irlandaise raconte une autre histoire sur le Rocher. Un conte dit que le Diable arracha d'un coup de dents un énorme morceau du Devil's Bit Mountain, à quelque 30 kilomètres au nord de Cashel, alors qu'il tentait d'échapper à saint Patrick. En s'envolant vers le sud, dit l'histoire, il recracha le morceau, qui retomba et devint le Rock of Cashel, là où il se trouve aujourd'hui.",
+     "Vers la fin du dixième siècle, la royauté de Cashel passa des Eóganacht aux Dál Cais, un clan établi autour de Killaloe, dans le comté de Clare. Brian Boru, membre des Dál Cais, devint roi de Cashel en 978, succédant à son frère. Aucun roi du Munster avant lui n'était devenu haut roi d'Irlande. Brian mourut à la bataille de Clontarf en 1014."
+    ]
+   },
+   "2": {
+    "title": "La salle des vicaires choraux et la croix de saint Patrick",
+    "line": "En 1101, Muircheartach Ua Briain, l'arrière-petit-fils de Brian Boru, remit le Rock of Cashel au clergé."
+   },
+   "3": {
+    "title": "La tour ronde",
+    "line": "Aucun bâtiment encore debout sur le Rock of Cashel n'est plus ancien que la tour ronde, et elle date peut-être de 1101, l'année où le site fut remis à l'Église."
+   },
+   "4": {
+    "title": "La chapelle de Cormac",
+    "line": "La chapelle qui porte le nom de Cormac Mac Cárthaigh fut élevée par ce roi du Desmond dans les années 1127 à 1134."
+   },
+   "5": {
+    "title": "La cathédrale",
+    "line": "La cathédrale Saint-Patrick est une grande église gothique en forme de croix, construite entre environ 1230 et 1270."
+   },
+   "6": {
+    "title": "Le chœur et la maison-tour",
+    "line": "Le maître-autel de la cathédrale se trouvait autrefois dans le chœur, à son extrémité est."
+   },
+   "7": {
+    "title": "Le cimetière et le paysage autour du Rocher",
+    "line": "Peu de cimetières encore en usage en Irlande sont plus anciens que celui qui entoure ces bâtiments."
+   }
+  },
+  "tagline": "Le rocher royal du Munster et ses bâtiments médiévaux"
+ },
+ "cahir-castle": {
+  "stops": {
+   "1": {
+    "title": "Le château de l'île",
+    "line": "Bienvenue au château de Cahir, l'un des plus grands châteaux d'Irlande et l'un des mieux conservés.",
+    "paragraphs": [
+     "Bienvenue au château de Cahir, l'un des plus grands châteaux d'Irlande et l'un des mieux conservés. Il s'élève fièrement sur une île rocheuse de la rivière Suir, dans la ville de Cahir, au comté de Tipperary.",
+     "L'histoire de Cahir commence bien avant qu'un château ne se dresse ici. Des bâtisseurs irlandais autochtones avaient élevé des défenses en pierre à cet endroit bien avant que les chevaliers normands ne débarquent pour la première fois à Wexford en 1169.",
+     "L'une des plus anciennes mentions d'un fort à cet endroit figure dans un manuscrit que la famille Mac Firbisigh rédigea au quatorzième siècle, en s'appuyant sur d'anciens récits transmis oralement. Badamair, une femme dont on se souvient encore comme de la première femme de Cahir, possédait le fort de pierre au troisième siècle, selon le Grand Livre de Lecan. Selon ce livre, un ennemi de son chef attaqua le fort, et Badamair fut tuée. Le fort, connu sous le nom de Ráth Badhamhrach, aurait été détruit lors de cette attaque.",
+     "Les châteaux construits en pierre arrivèrent en Irlande avec les Normands. La famille Worcester commença à fortifier cette île au début du treizième siècle, et c'est à ce moment-là que le château de Cahir prit naissance. Leur but était de renforcer leur contrôle sur la région et sur le trafic fluvial qui passait au pied de ses murs. Dressé sur une île rocheuse, il devait offrir un spectacle impressionnant.",
+     "À l'époque de sa construction, le château de Cahir utilisait les idées les plus avancées en matière de conception défensive, et une grande partie du bâtiment d'origine subsiste."
+    ]
+   },
+   "2": {
+    "title": "Le premier château et les Butler",
+    "line": "Construit au treizième siècle, le château devint la forteresse des puissants Butler."
+   },
+   "3": {
+    "title": "Le siège de 1599",
+    "line": "Parmi les événements les plus intéressants de l'histoire du château figure celui de 1599, sous le règne de la reine Élisabeth Première."
+   },
+   "4": {
+    "title": "La porte et le donjon",
+    "line": "Plusieurs éléments du château attirent le regard, parmi lesquels la herse : une lourde grille que l'on pouvait abaisser pour fermer la porte."
+   },
+   "5": {
+    "title": "La salle des banquets",
+    "line": "La salle des banquets se trouve au cœur du château."
+   },
+   "6": {
+    "title": "Cromwell, restauration et cinéma",
+    "line": "Cinquante ans après le siège de 1599, un autre nom célèbre entra dans l'histoire de Cahir."
+   }
+  },
+  "tagline": "La forteresse des Butler sur une île rocheuse de la rivière Suir"
+ },
+ "waterford-viking-triangle": {
+  "stops": {
+   "1": {
+    "title": "La fondation viking",
+    "line": "Bienvenue à Waterford, une ville du sud-est de l'Irlande, au fond du port de Waterford.",
+    "paragraphs": [
+     "Bienvenue à Waterford, une ville du sud-est de l'Irlande, au fond du port de Waterford. Aucune ville de la République d'Irlande n'est plus ancienne. Des Vikings venus de Norvège la fondèrent en 914, si bien que la ville a plus de 1 100 ans.",
+     "Le nom de Waterford vient du vieux norrois Veðrafjǫrðr, qui signifie port d'hiver, ou port des béliers.",
+     "En 914, les Vikings s'installèrent de nouveau en Irlande, cette fois à Waterford. Au début, jusqu'en 917, le jarl Ottar les dirigeait, puis Ragnall, de la dynastie des Uí Ímair, prit la relève.",
+     "Les Annales d'Ulster rapportent que la première rencontre de l'Irlande avec les nouveaux venus scandinaves, plus connus sous le nom de Vikings, eut lieu en 795. Cette année-là, des pillards débarquèrent sur l'île de Rathlin, au large du comté d'Antrim, et attaquèrent l'église qui s'y trouvait.",
+     "Avec le temps, les colons norrois et les Irlandais nouèrent des relations et se marièrent. Leurs descendants, des personnes d'ascendance mixte irlandaise et norroise, sont connus sous le nom d'Hiberno-Norrois, ou Norrois-Gaëls. Beaucoup étaient probablement bilingues et parlaient à la fois le vieux norrois et l'irlandais. Cette culture mixte produisit aussi un style artistique hiberno-norrois caractéristique dans la bijouterie et le travail des métaux."
+    ]
+   },
+   "2": {
+    "title": "La tour de Reginald",
+    "line": "La tour de Reginald est le monument emblématique de Waterford, et c'est le plus ancien bâtiment civique d'Irlande."
+   },
+   "3": {
+    "title": "La tour comme atelier monétaire, prison et musée",
+    "line": "Au cours de sa longue histoire, la tour de Reginald a servi de tour de guet, d'atelier monétaire, de prison et d'entrepôt de munitions."
+   },
+   "4": {
+    "title": "Les remparts de la ville et Greyfriars",
+    "line": "Des six tours des remparts médiévaux de la ville qui subsistent, la tour de Reginald est la plus grande."
+   },
+   "5": {
+    "title": "Le Musée médiéval",
+    "line": "Le Musée médiéval est le seul musée d'Irlande construit spécialement pour l'histoire médiévale."
+   },
+   "6": {
+    "title": "Le palais de l'Évêque et Christ Church",
+    "line": "Le dix-huitième siècle apporta une grande prospérité à Waterford, et beaucoup des bâtiments remarquables de la ville datent de cette époque."
+   }
+  },
+  "tagline": "La plus ancienne ville d'Irlande, des Vikings aux rues géorgiennes"
+ },
+ "hook-lighthouse": {
+  "stops": {
+   "1": {
+    "title": "Le promontoire et saint Dubhán",
+    "line": "Bienvenue au phare de Hook, parfois appelé phare de Hook Head.",
+    "paragraphs": [
+     "Bienvenue au phare de Hook, parfois appelé phare de Hook Head. Il se dresse à Hook Head, là où la péninsule de Hook, dans le comté de Wexford, s'avance dans la mer. Peu de phares dans le monde sont plus anciens, et la tour d'ici a été construite spécialement à cet effet il y a environ 800 ans. Il marque l'entrée est du port de Waterford, là où le réseau fluvial connu sous le nom des Trois Sœurs rejoint la mer.",
+     "Le nom irlandais du promontoire, Rinn Dubháin, signifie la pointe de saint Dubhán. Mais duán, un mot irlandais qui lui ressemble beaucoup, signifie hameçon, et c'est de là que vient le nom anglais du lieu. Les habitants l'appellent le Hook.",
+     "Selon la tradition, un missionnaire nommé Dubhán, qui œuvrait dans la région de Wexford, installa ici une sorte de feu de signalisation dès le cinquième siècle. D'après l'histoire, Dubhán et les moines qui l'accompagnaient passaient des nuits à entretenir un feu sur le promontoire pour avertir les marins des dangers.",
+     "Pendant de nombreuses années, des moines d'un petit monastère de la péninsule auraient entretenu des feux d'avertissement et des fanaux, signalant aux marins les rochers dangereux autour du promontoire. En regardant depuis le balcon au sommet de la tour, vous voyez les eaux autour du promontoire. On a appelé ces eaux le cimetière des 1 000 navires, et parmi les épaves figurait le grand vaisseau amiral cromwellien Great Lewis, au dix-septième siècle.",
+     "Les Commissaires des phares irlandais, l'autorité des phares de l'île d'Irlande, exploitent le phare, et ils gèrent plus de soixante-cinq phares autour des côtes irlandaises."
+    ]
+   },
+   "2": {
+    "title": "Guillaume le Maréchal et la tour",
+    "line": "La tour du phare qui se dresse ici date du treizième siècle."
+   },
+   "3": {
+    "title": "À l'intérieur de la tour",
+    "line": "La tour compte quatre étages, et ses murs atteignent jusqu'à quatre mètres d'épaisseur par endroits."
+   },
+   "4": {
+    "title": "Les moines et la lumière",
+    "line": "Les premières personnes à s'occuper de la lumière furent un petit groupe de moines, qui avaient un petit monastère sur la péninsule."
+   },
+   "5": {
+    "title": "Gardiens, combustible et signaux de brume",
+    "line": "Une nouvelle lanterne fut installée au sommet de la tour en 1671, remplaçant l'ancien feu de signalisation."
+   },
+   "6": {
+    "title": "L'automatisation et la mer autour du Hook",
+    "line": "En 1911, un mécanisme d'horlogerie transforma la lumière fixe en lumière à éclats."
+   }
+  },
+  "tagline": "Le phare médiéval à la pointe de la péninsule de Hook"
+ },
+ "kilkenny-medieval-mile-walk": {
+  "stops": {
+   "1": {
+    "title": "Le Mile médiéval",
+    "line": "Bienvenue à Kilkenny, une ville médiévale compacte dans le sud-est de l'Irlande.",
+    "paragraphs": [
+     "Bienvenue à Kilkenny, une ville médiévale compacte dans le sud-est de l'Irlande. L'une des meilleures et des plus distinctives caractéristiques de Kilkenny est sa compacité, si bien que presque tout ce qu'elle offre peut être découvert à pied. Le tronçon de rues historiques entre la cathédrale et le château est connu sous le nom de Mile médiéval.",
+     "Kilkenny était l'ancienne capitale du royaume d'Ossory. Son nom vient de l'irlandais Cill Chainnigh, qui signifie l'église de Cainneach, ou Canice.",
+     "Guillaume le Maréchal fonda Kilkenny comme ville anglo-normande. Il traça High Street, avec des parcelles pour des maisons le long de la rue. Celles-ci étaient appelées parcelles de bourgeois : des lopins de terre que les hommes libres d'une ville dotée d'une charte recevaient afin de pouvoir construire une maison. Chaque parcelle était aussi large que la façade de sa maison. Derrière la maison, elle s'étendait vers les remparts de la ville, parfois sur une assez grande distance.",
+     "Irishtown, qui était beaucoup plus ancienne, s'étendait autour de la cathédrale Saint-Canice, au-delà de la zone gouvernée par les Normands. Les Normands plaçaient généralement un grand château de pierre à une extrémité d'une ville et une cathédrale à l'autre. Ici, le Maréchal construisit le château et fonda la Hightown.",
+     "Kilkenny reçut une charte royale du roi Jacques Premier en 1609, et avec elle le statut de cité. Entre 1642 et 1648, une sorte de parlement non officiel appelé la Confédération de Kilkenny donna à l'Irlande une certaine stabilité et apporta la prospérité à la ville."
+    ]
+   },
+   "2": {
+    "title": "La cathédrale Saint-Canice et la tour ronde",
+    "line": "Les chrétiens prient sur le site de la cathédrale Saint-Canice depuis le sixième siècle.",
+    "paragraphs": [
+     "Les chrétiens prient sur le site de la cathédrale Saint-Canice depuis le sixième siècle. Un monastère chrétien primitif se dressait autrefois à cet endroit. La tradition dit que saint Canice le fonda au sixième siècle comme maison fille de l'abbaye d'Aghaboe, qui se trouve à environ 30 kilomètres au nord de Kilkenny.",
+     "Saint Canice était un ami proche de saint Colomba, qui fonda le monastère d'Iona. Selon une histoire, saint Colomba fut un jour surpris en mer par une tempête, et il confia calmement la prière à son ami Canice, loin de là, à Aghaboe. Dans sa hâte de rejoindre l'église et de prier, Canice se leva de son repas si soudainement que l'une de ses chaussures glissa, et la tempête prit fin aussitôt.",
+     "Au moins trois églises antérieures semblent s'être dressées là où se trouve aujourd'hui la cathédrale. Les spécialistes pensent que la colline sous la cathédrale était le centre du premier grand établissement de Kilkenny.",
+     "Le bâtiment actuel date du treizième siècle. Il est construit en calcaire, dans le style gothique primitif. Aucun document contemporain sur la construction ne subsiste, mais la cathédrale semble avoir été bâtie en deux phases. L'évêque Hugh de Mapilton est nommé dans le plus ancien document comme le premier fondateur. Le chœur, les transepts et la tour au-dessus de la croisée étaient probablement son œuvre, tandis que la nef fut achevée à l'époque de l'évêque Geoffrey de St Leger. Elle fut achevée vers 1285.",
+     "En 1332, la tour centrale s'effondra. L'effondrement est lié au procès de Dame Alice Kyteler pour sorcellerie, l'épisode le plus célèbre du passé médiéval de Kilkenny. Des pierres tombèrent dans le chœur et les chapelles latérales. Plus tard, l'évêque Ledrede répara la cathédrale et fit installer une magnifique grande fenêtre à l'extrémité est."
+    ]
+   },
+   "3": {
+    "title": "L'enclos de la cathédrale",
+    "line": "À côté de la cathédrale se dresse une tour ronde, le signe le plus clair que Saint-Canice est un important lieu religieux depuis les temps anciens.",
+    "paragraphs": [
+     "À côté de la cathédrale se dresse une tour ronde, le signe le plus clair que Saint-Canice est un important lieu religieux depuis les temps anciens. Une référence indique pour elle une date au milieu du neuvième siècle, ce qui en ferait le plus ancien bâtiment encore debout de la ville. Elle mesure environ 30 mètres de haut.",
+     "La tour fut construite au-dessus de sépultures assez récentes, et ses fondations sont remarquablement peu profondes. En 1846 et 1847, la base de la tour fut fouillée, ce qui confirma que les fondations n'ont qu'environ 0,6 mètre de profondeur. Sous un dallage, on trouva les squelettes de deux adultes et de deux enfants. La tour penche un peu, et comme ses fondations sont si peu profondes, il est remarquable qu'elle tienne encore debout.",
+     "Aucun enclos de cathédrale médiéval n'est conservé en Irlande en meilleur état que celui de Saint-Canice. Le doyenné se trouve juste à l'extérieur des portes principales. C'est une grande maison géorgienne construite en 1729, et c'est encore la demeure du doyen d'Ossory. Ses grilles en fer forgé provenaient à l'origine du manoir des Shee, dans Parliament Street, une maison du seizième siècle appelée plus tard Confederation Hall, car le gouvernement confédéré d'Irlande l'utilisait comme lieu de réunion.",
+     "Le vicariat et la bibliothèque se trouvent dans le cimetière. La bibliothèque de Saint-Canice intègre les ruines du château de Blackrath, qui remontent à 1280. En 1539, Lady Margaret Butler, comtesse d'Ormond, fonda ici une école de grammaire. Dans les années 1690, le bâtiment fut transformé en bibliothèque.",
+     "Au fond du cimetière se dresse un petit bâtiment élevé dans les années 1750, à la demande de l'évêque Pococke. On l'appelle la salle d'habillage, ou parfois la maison d'été. Une cheminée au sous-sol alimentait un système de conduits, qui chauffait les bancs en bois du rez-de-chaussée. La porte nord de la cathédrale associe un portail roman arrondi à un arc brisé de style gothique."
+    ]
+   },
+   "4": {
+    "title": "La maison Rothe",
+    "line": "La maison et le jardin Rothe, au cœur de Kilkenny, sont la seule demeure urbaine de marchand du début du dix-septième siècle conservée en Irlande.",
+    "paragraphs": [
+     "La maison et le jardin Rothe, au cœur de Kilkenny, sont la seule demeure urbaine de marchand du début du dix-septième siècle conservée en Irlande. Elle fut construite entre 1594 et 1610.",
+     "John Rothe et sa femme, Rose Archer, vivaient et faisaient autrefois des affaires ici. Ils appartenaient à l'une des familles de marchands les plus riches et les plus influentes de Kilkenny. Lorsqu'ils se marièrent, deux des principales familles de marchands de Kilkenny furent unies. Ils eurent onze enfants, et leur maisonnée était animée par la vie sociale, les affaires et la politique. Ils construisirent ce grand manoir pour montrer leur rang dans la société, comme signe de leur richesse et de leur position.",
+     "Le bâtiment se compose de trois maisons de trois étages, reliées par des cours pavées. Avant de construire ici, John et Rose vivaient dans Back Lane, aujourd'hui appelée Kieran Street, plus près de l'église Sainte-Marie.",
+     "Avant l'arrivée de la famille Rothe, cette parcelle abritait une maison de marchand appartenant à l'abbé de l'abbaye de Duiske, la maison cistercienne de Graiguenamanagh. Un puits dans le jardin subsiste de cette époque. Après la suppression des monastères, la parcelle revint au comte d'Ormond.",
+     "Lorsque le roi Jacques Premier accorda à Kilkenny sa charte de cité, John Rothe devint l'un des premiers échevins. John mourut vers 1620 ou 1621. Peter, son fils aîné, hérita de la plus grande partie du domaine, tandis que sa veuve Rose continua de vivre dans la deuxième maison. Plus tard, Peter entra dans la politique nationale comme membre du parlement.",
+     "Pendant que Kilkenny servait de siège à la Confédération catholique, un drapeau appartenant à la Confédération finit caché derrière des boiseries dans la maison Rothe. Il y fut découvert plus tard. Le Musée national d'Irlande conserve le drapeau original, tandis que la maison en expose une copie."
+    ]
+   },
+   "5": {
+    "title": "Le jardin des Rothe",
+    "line": "Derrière les maisons, vous traversez les cours pavées pour atteindre un magnifique jardin clos, rendu à sa splendeur d'origine.",
+    "paragraphs": [
+     "Derrière les maisons, vous traversez les cours pavées pour atteindre un magnifique jardin clos, rendu à sa splendeur d'origine. Son dessin montre l'influence du style de la Renaissance, que John Rothe aurait vu lors de ses voyages en Europe.",
+     "Le jardin, qui s'étend jusqu'aux remparts de la ville, comprend un verger, des jardins d'herbes et de légumes, un pigeonnier et un puits. Il y aurait aussi eu une maison d'été, surélevée pour que le jardinier puisse voir l'ensemble du jardin.",
+     "Un jardin bien conçu mettait en valeur le rang et le goût de son propriétaire. Outre la production de nourriture, il comptait comme lieu privé pour faire des affaires et recevoir des invités.",
+     "En 2008, des fouilles archéologiques ont révélé la disposition d'origine du jardin, ainsi que plus de 2 000 objets et les graines et le pollen de plantes du dix-septième siècle. Parmi les trouvailles figuraient des objets exotiques comme de la poterie espagnole et de la verrerie allemande, ainsi que des pièces de monnaie, des boucles de chaussures et des épingles à cheveux de la vie quotidienne.",
+     "Le jardin a été restauré avec grand soin. Des variétés anciennes de nombreux légumes et herbes, ainsi que des fruits et des fleurs semblables à ceux du dix-septième siècle, y poussent aujourd'hui. S'y promener aujourd'hui donne une bonne idée du jardin à l'époque de la famille Rothe.",
+     "Après l'arrivée de Cromwell à Kilkenny, les Rothe furent envoyés dans l'ouest de l'Irlande, et Peter Rothe y mourut en 1654. Au cours des siècles suivants, la maison fut négligée. Vers la fin du dix-huitième siècle, elle servit de brasserie et de malterie, et ensuite elle fut utilisée comme école. À diverses époques, le site abrita aussi une fonderie de fer, un pub, une boucherie et un abattoir."
+    ]
+   },
+   "6": {
+    "title": "L'hospice des Shee et la Black Abbey",
+    "line": "Vous trouverez l'hospice des Shee dans Rose Inn Street.",
+    "paragraphs": [
+     "Vous trouverez l'hospice des Shee dans Rose Inn Street. Sir Richard Shee, avec sa femme, fonda cet hospice en 1582. Il donnait un foyer à douze personnes pauvres, moitié hommes, moitié femmes. Il s'appelait à l'origine l'Hôpital de Jésus.",
+     "Selon les lois brehonnes de l'Irlande ancienne, les chefs de territoires avaient le devoir de prendre soin des personnes malades ou sans abri. Plus tard, les monastères reprirent ce devoir. Ils nourrissaient et abritaient les voyageurs, et offraient des soins à plus long terme aux infirmes et aux personnes âgées vivant dans la pauvreté. Après la dissolution des monastères en 1541, rien ne fut prévu pour poursuivre leur œuvre de charité, si bien qu'elle dépendait de la bonne volonté des autres.",
+     "Plus tard, les catholiques utilisèrent le bâtiment comme chapelle, et en 1837 il servit d'hôpital. Au début des années 1900, il était devenu une boutique. Le bâtiment passa à la municipalité de Kilkenny en 1978, et il fut alors restauré.",
+     "Fondée en 1225, la Black Abbey est l'église et le prieuré de la Très Sainte Trinité. On appelait les dominicains les frères noirs, et c'est de là que vient le nom de l'abbaye. Parmi tous les prieurés dominicains d'Irlande, c'est la fondation d'origine la plus ancienne encore en place.",
+     "La communauté du prieuré souffrit beaucoup en 1349, lorsque la peste bubonique, la Peste noire, éclata. En 1558, sous le règne d'Élisabeth Première, la Couronne confisqua la propriété. Entre 1642 et 1649, la Confédération catholique irlandaise s'appuya fortement sur la Black Abbey. La Black Abbey fut reconsacrée le dimanche de la Trinité, le 22 mai 1864, et rouverte au culte."
+    ]
+   },
+   "7": {
+    "title": "L'église Sainte-Marie et le Tholsel",
+    "line": "Guillaume le Maréchal construisit l'église Sainte-Marie et la donna aux habitants de Kilkenny pour qu'elle serve d'église paroissiale.",
+    "paragraphs": [
+     "Guillaume le Maréchal construisit l'église Sainte-Marie et la donna aux habitants de Kilkenny pour qu'elle serve d'église paroissiale. Les familles de la ville étaient autorisées à enterrer leurs morts dans l'église, une chose habituellement réservée aux personnes du plus haut rang de la royauté et de l'Église. Depuis, l'église est devenue un musée. Sa collection de sépultures médiévales et de tombeaux de la Renaissance raconte l'histoire des personnes qui y sont enterrées.",
+     "Vers 1560, une riche famille de marchands, les Rothe, ajouta une chapelle chantrerie au transept nord de Sainte-Marie. Elle était dédiée à l'archange Michel. John Rothe et Rose Archer, de la maison Rothe, y sont enterrés avec leur famille, aux côtés d'autres marchands catholiques.",
+     "À travers des sols vitrés dans le musée, on peut voir les fondations d'une tour massive et le tracé de l'église paroissiale, ainsi que de petits objets perdus par les visiteurs et les fidèles au fil des siècles. Le musée raconte aussi l'histoire du procès d'Alice Kyteler en 1324.",
+     "Tout près, dans High Street, se trouve le Tholsel, l'un des bâtiments les plus connus de Kilkenny. On le prend souvent pour un bâtiment médiéval, pourtant il fut élevé en 1761. Le nom Tholsel est composé de deux mots anciens. L'un est toll, qui signifie une taxe, et l'autre est sell, qui signifie une échoppe ou un siège. D'une certaine manière, il fonctionnait comme un bureau de douane moderne.",
+     "Depuis que Kilkenny était devenue une ville fortifiée, les marchands qui y apportaient des marchandises devaient payer un péage, et cet argent servait à payer les remparts, les ponts, les pavages et les bâtiments. La plus ancienne mention d'un péage figure dans le Liber Primus, le Premier Livre de Kilkenny, et elle concerne des travaux sur un Tholsel en 1517.",
+     "Le bâtiment actuel remplaça un édifice antérieur au même endroit. Il fut construit dans le style néoclassique, avec un rez-de-chaussée à arcades où pouvaient se tenir des marchés, et une salle d'assemblée au premier étage. Un incendie ravagea le Tholsel le 20 septembre 1985, mais les chartes de la ville du dix-septième siècle furent sauvées, et le bâtiment fut restauré et rouvert en 1987."
+    ]
+   }
+  },
+  "tagline": "Les rues marchandes, la cathédrale et les vieilles demeures de Kilkenny"
+ },
+ "blarney-castle": {
+  "stops": {
+   "1": {
+    "title": "La maison-tour des MacCarthy",
+    "line": "Bienvenue au château de Blarney, situé à environ huit kilomètres au nord-ouest de la ville de Cork.",
+    "paragraphs": [
+     "Bienvenue au château de Blarney, situé à environ huit kilomètres au nord-ouest de la ville de Cork. Le château appartient à un type appelé maison-tour : une demeure fortifiée élevée par des seigneurs gaéliques et des familles anglo-irlandaises des années 1400 aux années 1600. La plupart des bâtiments de ce type comptent quatre ou cinq étages, et chaque niveau abrite généralement une ou deux pièces principales ainsi que quelques chambres plus petites.",
+     "Ici, à Blarney, la maison-tour est exceptionnellement grande, et au moins deux tours distinctes furent réunies pour la former. La plus tardive des deux tours date du seizième siècle. Sur la face nord du château, un joint droit et vertical dans la maçonnerie marque l’endroit où les parties ancienne et nouvelle furent réunies.",
+     "Les murs ont environ cinq mètres et demi d’épaisseur à la base, et ils s’inclinent peu à peu vers l’intérieur en s’élevant. Cela rendait le bâtiment plus stable. Cela a peut-être aussi aidé à la défense, car un objet lâché du sommet rebondissait sur le mur incliné et était projeté vers l’extérieur, en direction d’un assaillant.",
+     "Le château fut construit par les MacCarthy de Muskerry, l’une des grandes familles gaéliques du Munster. Les MacCarthy tinrent Blarney pendant des siècles, et leur histoire est étroitement liée à la célèbre pierre au sommet de la tour.",
+     "Autour du château courait autrefois un mur défensif, qui entourait une surface d’environ huit acres connue sous le nom de bawn. Quand le danger menaçait, les animaux et les gens pouvaient s’abriter dans le bawn, et en temps de paix c’était un lieu de travail animé pour les forgerons, les tanneurs, les tailleurs de pierre, les bûcherons, les charpentiers, les bouchers et les cuisiniers. Il ne reste rien aujourd’hui de ce mur extérieur, mais le mur de pierre près du Jardin des poisons suit le même tracé."
+    ]
+   },
+   "2": {
+    "title": "La pierre de Blarney",
+    "line": "Au sommet de la tour se trouve la pierre de Blarney, connue comme la Pierre de l’éloquence."
+   },
+   "3": {
+    "title": "Les pièces à l’intérieur du château",
+    "line": "À l’intérieur du château, un escalier en colimaçon dans la tour la plus ancienne monte en passant devant une série de pièces."
+   },
+   "4": {
+    "title": "L’entrée, le cachot et les grottes",
+    "line": "Sur le chemin du château, sous la tour de guet, un chenil et une guérite surveillaient autrefois l’entrée."
+   },
+   "5": {
+    "title": "Le Rock Close",
+    "line": "Sur le côté est du château se trouve le Rock Close, la partie la plus ancienne des jardins."
+   },
+   "6": {
+    "title": "Les jardins et les arbres",
+    "line": "Entre les grilles d’entrée et le lac s’étendent environ soixante acres de jardins, d’arboretums et d’allées, reliés par un réseau de sentiers."
+   },
+   "7": {
+    "title": "Blarney House",
+    "line": "L’histoire ultérieure du domaine fut marquée par la guerre et la confiscation."
+   }
+  },
+  "tagline": "La maison-tour des MacCarthy et la pierre de l’éloquence"
+ },
+ "cobh-titanic-experience": {
+  "stops": {
+   "1": {
+    "title": "Cobh et Queenstown",
+    "line": "Bienvenue à Cobh, une ville portuaire située sur la Great Island, dans le port de Cork, à environ trente minutes à l’est de la ville de Cork.",
+    "paragraphs": [
+     "Bienvenue à Cobh, une ville portuaire située sur la Great Island, dans le port de Cork, à environ trente minutes à l’est de la ville de Cork. Le port de Cork est l’un des plus grands ports naturels du monde. La ville est bâtie sur une colline escarpée, qui offre de vastes vues sur le port et les îles qui l’entourent.",
+     "La ville s’appelait autrefois Queenstown. Elle reçut ce nom après une visite de la reine Victoria en 1849, puis reprit plus tard son nom irlandais, Cobh. L’architecture de la ville est typiquement victorienne, avec des rangées de maisons colorées qui grimpent les pentes au-dessus de l’eau.",
+     "Pendant bien plus de cent ans, les personnes qui quittaient l’Irlande passèrent par ce port sur le chemin de l’étranger. Sur les quelque six millions d’Irlandais partis pour l’Amérique du Nord entre 1848 et 1950, plus de deux millions commencèrent leur voyage à Cobh. Ils embarquaient en foule sur ces quais, faisant leurs adieux à leurs familles et aux foyers qu’ils connaissaient.",
+     "Cobh est aussi étroitement liée à deux des navires les plus célèbres du début du vingtième siècle. Elle fut la dernière escale du Titanic en avril 1912, et trois ans plus tard, les survivants du Lusitania furent ramenés à terre ici. Le front de mer, la cathédrale et les monuments de la ville gardent ces histoires vivantes.",
+     "Aujourd’hui, Cobh est une escale appréciée des navires de croisière, qui y accostent pendant les mois d’été. Les jours de croisière, une fanfare joue parfois sur le quai, et les habitants agitent des mouchoirs blancs au départ des navires."
+    ]
+   },
+   "2": {
+    "title": "La dernière escale du Titanic",
+    "line": "À cette époque, la ville s’appelait Queenstown, et ce fut le dernier arrêt du RMS Titanic avant de poursuivre sa route depuis l’Irlande vers l’Amérique."
+   },
+   "3": {
+    "title": "Le bâtiment de la White Star Line",
+    "line": "Le Titanic Experience occupe le bâtiment historique de la White Star Line, l’endroit même d’où partirent les derniers passagers du navire."
+   },
+   "4": {
+    "title": "Les passagers de Queenstown",
+    "line": "Les 123 passagers qui embarquèrent à Queenstown venaient de milieux très divers."
+   },
+   "5": {
+    "title": "La cathédrale Saint-Colman",
+    "line": "La cathédrale Saint-Colman, la cathédrale catholique du diocèse, s’élève au centre de Cobh et domine le port de Cork."
+   },
+   "6": {
+    "title": "Le mémorial du Lusitania",
+    "line": "Un mémorial dédié à ceux qui moururent à bord du Lusitania se dresse au milieu de la place de la ville."
+   }
+  },
+  "tagline": "La ville portuaire qui fut la dernière escale du Titanic"
+ },
+ "cork-city-shandon": {
+  "stops": {
+   "1": {
+    "title": "Shandon et l'église Sainte-Anne",
+    "line": "Bienvenue à Shandon, un quartier historique au nord de la ville de Cork, sur un terrain en pente au-dessus de la rivière Lee.",
+    "paragraphs": [
+     "Bienvenue à Shandon, un quartier historique au nord de la ville de Cork, sur un terrain en pente au-dessus de la rivière Lee. Son monument le plus connu est l'église Sainte-Anne, dont la haute tour se voit depuis de nombreux endroits de la ville.",
+     "Sainte-Anne appartient à l'Église d'Irlande, et l'on y célèbre le culte, au centre de Cork, depuis plus de trois siècles. Aucune autre église de la ville de Cork n'a été utilisée plus longtemps sans interruption. Depuis 1722, elle accueille des offices hebdomadaires et conserve une communauté active.",
+     "L'église se dresse à l'emplacement d'une église plus ancienne, Sainte-Marie, qui fut détruite par un incendie pendant le siège de Cork en 1690. Les fonts baptismaux de Sainte-Anne provenaient de cette église antérieure. Les fonts portent la date de 1629. Ils ont survécu à l'incendie, ont été installés dans la nouvelle église, et des bébés y sont baptisés depuis près de quatre siècles. Parmi les personnes baptisées à ces fonts figurait Mary Aikenhead, qui fonda plus tard les Sœurs irlandaises de la Charité et devint très connue.",
+     "Des auteurs l'ont qualifiée d'église la plus importante de toutes les époques dans la ville de Cork et ses environs. Elle figure aussi parmi les principales églises d'Irlande du début du dix-huitième siècle, et peu d'autres conservent encore les cloches qu'elles ont reçues au cours de ce siècle.",
+     "La Greencoat School se dressait autrefois derrière Sainte-Anne. Elle fut fondée en 1716 pour instruire les enfants de familles pauvres. Les garçons apprenaient à lire, à écrire et à tenir des comptes, tandis que les filles apprenaient le tricot, la couture et le filage. Des statues d'un garçon et d'une fille en uniforme scolaire, surnommés Bob et Joan, se tenaient autrefois près des grilles de l'école. Aujourd'hui, elles sont conservées à l'intérieur de la tour."
+    ]
+   },
+   "2": {
+    "title": "À l'intérieur de Sainte-Anne",
+    "line": "À l'intérieur de Sainte-Anne, le plafond est une voûte en berceau de bois de l'époque victorienne."
+   },
+   "3": {
+    "title": "Les cloches de Shandon",
+    "line": "Les huit cloches de Shandon furent fabriquées en 1750 par Abel Rudhall, de Gloucester, un célèbre fondeur de cloches de son temps."
+   },
+   "4": {
+    "title": "La tour de Shandon et le Four Faced Liar",
+    "line": "La tour de Sainte-Anne est surmontée d'une girouette dorée en forme de saumon, parfois appelée simplement poisson."
+   },
+   "5": {
+    "title": "Saint Finbarr et l'ancienne cathédrale",
+    "line": "Au sud de la ville de Cork se dresse la cathédrale Saint-Finbarr, à l'endroit considéré comme le berceau de Cork."
+   },
+   "6": {
+    "title": "La cathédrale de William Burges",
+    "line": "Un concours pour la nouvelle cathédrale attira 63 projets, et en 1862, William Burges fut choisi comme architecte."
+   }
+  },
+  "tagline": "Les cloches et la tour de Shandon, et la cathédrale Saint-Finbarr"
+ },
+ "charles-fort-kinsale": {
+  "stops": {
+   "1": {
+    "title": "La forteresse en étoile au-dessus du port de Kinsale",
+    "line": "Bienvenue à Charles Fort, une immense forteresse en forme d'étoile de la fin du dix-septième siècle, qui domine le port de Kinsale dans le comté de Cork.",
+    "paragraphs": [
+     "Bienvenue à Charles Fort, une immense forteresse en forme d'étoile de la fin du dix-septième siècle, qui domine le port de Kinsale dans le comté de Cork. Elle se trouve à Summercove, à environ trois kilomètres de la ville historique de Kinsale.",
+     "Peu de sites militaires en Irlande sont aussi vastes que Charles Fort, et son histoire touche à certains des moments clés du passé du pays. Pendant les guerres williamites, la garnison résista à un siège pendant treize jours avant de se rendre. Bien plus tard, pendant la guerre civile au début des années 1920, des troupes opposées au traité y mirent le feu en battant en retraite.",
+     "Malgré cette histoire, la forteresse est bien conservée. L'ampleur même du lieu est impressionnante, et certaines parties des défenses extérieures s'élèvent jusqu'à seize mètres. Debout sur les remparts, vous pouvez regarder au loin sur le port de Kinsale, tandis que des voiliers passent au pied des murs.",
+     "Avant la forteresse, une place forte plus ancienne appelée le château de Ringcurran se dressait sur ce terrain, et pendant de nombreuses années, elle joua un rôle dans les combats et les sièges autour de Kinsale. Le nom rend hommage au roi Charles deux.",
+     "Le site couvre environ douze acres, soit près de cinq hectares. À l'intérieur des murs se trouvent des casernes, des entrepôts, une poudrière et des espaces ouverts où les soldats faisaient autrefois l'exercice. Les bâtiments et les murs montrent comment une grande garnison vivait et travaillait ici pendant plus de deux siècles."
+    ]
+   },
+   "2": {
+    "title": "La conception de la forteresse",
+    "line": "Charles Fort fut construit à la fin du dix-septième siècle et achevé en 1682."
+   },
+   "3": {
+    "title": "Le siège de 1690",
+    "line": "Lorsque Jacques deux monta sur le trône en 1685, des événements se mirent en marche qui menèrent au conflit appelé la guerre des Deux Rois."
+   },
+   "4": {
+    "title": "La vie à l'intérieur de la forteresse",
+    "line": "Après le siège, des réparations furent effectuées pour renforcer les parties de la forteresse qui s'étaient révélées faibles."
+   },
+   "5": {
+    "title": "Les bastions et les remparts",
+    "line": "Chacun des cinq bastions de Charles Fort porte son propre nom."
+   },
+   "6": {
+    "title": "La guerre civile et après",
+    "line": "Charles Fort resta une caserne de l'armée britannique jusqu'en 1921, date à laquelle les forces britanniques l'abandonnèrent après le traité anglo-irlandais."
+   }
+  },
+  "tagline": "La forteresse en étoile au-dessus du port de Kinsale"
+ },
+ "killarney-national-park-muckross": {
+  "stops": {
+   "1": {
+    "title": "Le parc national de Killarney et ses lacs",
+    "line": "Bienvenue dans le parc national de Killarney.",
+    "paragraphs": [
+     "Bienvenue dans le parc national de Killarney. Vous êtes dans le sud-ouest du comté de Kerry, juste à côté de la ville de Killarney. Sur ses 10 000 hectares se rejoignent montagnes, lacs, bois et cascades.",
+     "Au sud et à l'ouest de la ville s'étend une vaste zone de montagnes accidentées. Parmi elles se trouvent les MacGillycuddy's Reeks, la plus haute chaîne d'Irlande. Au pied de ces sommets s'étalent les célèbres lacs de Killarney. Outre les lacs, le parc englobe les anciens domaines de Kenmare et de Muckross.",
+     "En 1932, le domaine de Muckross fut offert à l'État irlandais pour devenir le premier parc national du pays, et pendant un temps, il fut appelé parc commémoratif Bourn Vincent. Il a un parc jumeau à l'étranger : le parc national des Glaciers, dans l'État américain du Montana. L'UNESCO l'a également désigné réserve de biosphère, reconnaissant ainsi la conservation et la recherche menées ici.",
+     "De nombreux sites historiques se trouvent dans le parc. Parmi eux figurent Muckross House and Gardens et Killarney House and Gardens, ainsi que le château de Ross et d'anciennes mines de cuivre. Il y a aussi le monastère de l'île d'Innisfallen et l'abbaye de Muckross. On y trouve également de vieux ponts de pierre, comme le pont de Brickeen et l'Old Weir Bridge.",
+     "Certaines zones du parc sont restées en grande partie intactes pendant plusieurs siècles, si bien que de nombreuses sortes de plantes et d'animaux indigènes y prospèrent. Une plante rare ici est la fougère de Killarney. Elle est délicate, avec des feuilles transparentes, et pousse dans des endroits humides et ombragés près des cascades et sous des rochers en surplomb. Elle était autrefois répandue autour de Killarney, mais elle a été gravement décimée au dix-neuvième siècle, lorsque des plantes vivantes étaient cueillies et vendues pendant l'engouement victorien pour les fougères."
+    ]
+   },
+   "2": {
+    "title": "Muckross House",
+    "line": "Muckross House est un manoir victorien situé au milieu du parc national de Killarney."
+   },
+   "3": {
+    "title": "Les jardins de Muckross",
+    "line": "Lorsque les Herbert achevèrent Muckross House en 1843, les travaux d'aménagement des jardins actuels commencèrent probablement à peu près à la même époque."
+   },
+   "4": {
+    "title": "Les fermes traditionnelles de Muckross",
+    "line": "Les fermes traditionnelles de Muckross vous ramènent à l'Irlande rurale des années 1930 et 1940, un monde très différent."
+   },
+   "5": {
+    "title": "L'abbaye de Muckross",
+    "line": "On appelle cet endroit l'abbaye de Muckross, mais en réalité c'était un couvent de frères."
+   },
+   "6": {
+    "title": "La cascade de Torc",
+    "line": "La cascade de Torc se trouve dans le parc national de Killarney, au pied de la montagne Torc, à environ sept kilomètres de la ville de Killarney."
+   },
+   "7": {
+    "title": "Le cerf élaphe et la forêt d'ifs",
+    "line": "Les cerfs élaphes du parc national de Killarney sont le dernier troupeau indigène de leur espèce qui subsiste en Irlande."
+   },
+   "8": {
+    "title": "Le château de Ross",
+    "line": "Le château de Ross est construit au bord d'une anse du Lough Leane, le plus grand des lacs de Killarney, à environ trois kilomètres du centre de la ville de Killarney."
+   }
+  },
+  "tagline": "Des lacs, des bois et un manoir victorien à Killarney"
+ },
+ "gap-of-dunloe": {
+  "stops": {
+   "1": {
+    "title": "Le Gap of Dunloe",
+    "line": "Bienvenue au Gap of Dunloe, un célèbre col de montagne à l'ouest de Killarney, dans le comté de Kerry.",
+    "paragraphs": [
+     "Bienvenue au Gap of Dunloe, un célèbre col de montagne à l'ouest de Killarney, dans le comté de Kerry. La nature a formé cette gorge, qui s'étend sur environ onze kilomètres. Elle serpente entre Purple Mountain, sur son côté oriental, et, à l'ouest, les MacGillycuddy's Reeks, où se trouve le plus haut sommet d'Irlande.",
+     "Le Gap a été creusé par la glace. Des glaciers au mouvement lent ont taillé un col étroit entre les deux chaînes de montagnes, et en se déplaçant, la glace a façonné les versants escarpés et le fond plat de la vallée. Les montagnes de part et d'autre sont accidentées et dénudées, et leurs rochers et leurs falaises s'élèvent bien au-dessus de la route.",
+     "La rivière Loe traverse la vallée et relie une chaîne de petits lacs le long du col. Le paysage est sauvage et ouvert, avec de la roche nue, de la bruyère et des ruisseaux de montagne.",
+     "Vous pouvez découvrir ici ce paysage sauvage à pied, à vélo, à cheval ou à bord d'un jaunting car, la traditionnelle voiture à cheval de Killarney. De nombreux visiteurs combinent l'excursion avec une promenade en bateau sur les lacs.",
+     "Le Gap s'étend à peu près du nord au sud. En partant de l'extrémité nord, la route monte à travers la vallée vers le sommet du col, puis redescend du côté sud."
+    ]
+   },
+   "2": {
+    "title": "Le nom Dunloe",
+    "line": "Dunloe est une forme anglicisée de l'irlandais Dún Lóich, que l'on peut traduire par le fort, ou la place forte, d'un homme appelé Lóch."
+   },
+   "3": {
+    "title": "Kate Kearney's Cottage",
+    "line": "Kate Kearney's Cottage se trouve à l'entrée nord du Gap of Dunloe, à la bordure orientale des MacGillycuddy's Reeks."
+   },
+   "4": {
+    "title": "Les lacs du Gap",
+    "line": "Dans le Gap se trouvent cinq petits lacs, situés l'un après l'autre le long de la vallée."
+   },
+   "5": {
+    "title": "Le sommet du Gap",
+    "line": "Le sommet du Gap est le point le plus haut de la route à travers le col."
+   },
+   "6": {
+    "title": "L'extrémité sud et Lord Brandon's Cottage",
+    "line": "Au-delà du sommet du Gap, la vallée descend vers le sud."
+   }
+  },
+  "tagline": "Le col de montagne entre les Reeks et Purple Mountain"
+ },
+ "skellig-michael": {
+  "stops": {
+   "1": {
+    "title": "Le rocher dans l'Atlantique",
+    "line": "Bienvenue sur Skellig Michael, une île rocheuse escarpée de l'océan Atlantique, à environ douze kilomètres au large de la côte du comté de Kerry.",
+    "paragraphs": [
+     "Bienvenue sur Skellig Michael, une île rocheuse escarpée de l'océan Atlantique, à environ douze kilomètres au large de la côte du comté de Kerry. Tout en haut du rocher se dresse un monastère du haut Moyen Âge, et un seul autre lieu de la République d'Irlande partage le statut de l'île en tant que site du patrimoine mondial de l'UNESCO.",
+     "Avec son monastère bien conservé et un ermitage solitaire accroché au rocher, Skellig Michael offre un cadre plus spectaculaire que tout autre monastère du haut Moyen Âge en Irlande. Parce que l'île est si éloignée du continent, les vestiges monastiques ont bien survécu, et les visiteurs peuvent encore admirer l'habileté et l'endurance des moines.",
+     "L'UNESCO a inscrit l'île sur la Liste du patrimoine mondial en 1996. Elle a qualifié le site d'exemple unique d'établissement religieux ancien, montrant les formes extrêmes de la vie monastique chrétienne mieux que nulle part ailleurs.",
+     "Le mot sceillic signifie rocher, en particulier un rocher escarpé. Les deux îles Skellig, Great Skellig, ou Skellig Michael, et Little Skellig, s'élèvent à 218 mètres au-dessus de l'océan. Elles sont faites de vieux grès rouge, la même roche dure qui forme les montagnes du sud-ouest du Kerry et de l'ouest du Cork.",
+     "Ces roches étaient à l'origine des sédiments déposés au Dévonien, il y a quelque quatre cents millions d'années, et furent plus tard plissées et transformées lors d'une période de formation de montagnes environ cent millions d'années après. Lorsque le niveau de la mer monta, les profondes anses du sud-ouest de l'Irlande se formèrent, et les Skellig furent séparées du continent."
+    ]
+   },
+   "2": {
+    "title": "Le débarcadère et la route du phare",
+    "line": "Les bateaux accostent sur le côté oriental de l'île, à un débarcadère appelé Blind Man's Cove."
+   },
+   "3": {
+    "title": "Le monastère au sommet",
+    "line": "Le monastère se dresse sur une terrasse près du sommet de l'île, abrité par la roche du Pic Nord."
+   },
+   "4": {
+    "title": "Les huttes en forme de ruche",
+    "line": "Dans le Jardin inférieur des moines, une courte volée de marches descend vers l'un des plus anciens accès au monastère."
+   },
+   "5": {
+    "title": "L'église et les oratoires",
+    "line": "L'église Saint-Michel est le seul bâtiment du monastère construit avec du mortier."
+   },
+   "6": {
+    "title": "L'ermitage du Pic Sud",
+    "line": "Le Pic Sud s'élève au-dessus de Christ's Saddle, le creux entre les deux sommets de l'île."
+   },
+   "7": {
+    "title": "Les phares, les oiseaux et l'histoire ultérieure",
+    "line": "Une fois les moines partis, des pèlerins commencèrent à visiter l'île, et pendant que les Lois pénales étaient en vigueur, les catholiques y trouvèrent refuge."
+   }
+  },
+  "tagline": "Le monastère insulaire sur un rocher dans l'Atlantique"
+ },
+ "dingle-peninsula-slea-head": {
+  "stops": {
+   "1": {
+    "title": "La péninsule de Dingle",
+    "line": "Bienvenue sur la péninsule de Dingle, appelée Corca Dhuibhne en irlandais.",
+    "paragraphs": [
+     "Bienvenue sur la péninsule de Dingle, appelée Corca Dhuibhne en irlandais. C'est la plus septentrionale des grandes péninsules de la côte sud-ouest de l'Irlande, et elle s'avance sur environ quarante-huit kilomètres dans l'océan Atlantique.",
+     "Des montagnes parcourent le milieu de la péninsule comme une colonne vertébrale. Elles commencent par la chaîne de Slieve Mish à l'est et se poursuivent jusqu'à la chaîne de Brandon au nord-ouest. Avec 952 mètres, le mont Brandon est le deuxième plus haut sommet d'Irlande. Plus au sud-ouest, des collines plus douces relient les montagnes de Brandon au mont Eagle, et au-delà se trouvent les falaises maritimes de Slea Head et de Dunmore Head. Dunmore Head est souvent appelé le point le plus occidental de l'Irlande continentale.",
+     "Le paysage est façonné par une grande variété de roches et de structures formées au cours de 485 millions d'années de l'histoire de la Terre. Des falaises abruptes affrontent les vagues de l'Atlantique, des criques abritées et des plages de sable s'étendent entre des promontoires rocheux, et de petits champs séparés par de bas murs de pierre couvrent les versants.",
+     "Des hommes vivent sur la péninsule depuis près de six mille ans. En raison de sa position isolée, plus de deux mille monuments historiques subsistent dans le paysage, notamment des pierres dressées, des forts et de petits bâtiments en pierre.",
+     "Pendant des générations, les agriculteurs ont retiré les pierres de leurs champs pour pouvoir y cultiver, et les ont assemblées en murs de pierre sèche, en chemins et en maisons. Dans les années 1800, alors que plus de gens que jamais vivaient ici, l'agriculture s'est étendue sur des terres plus hautes pour produire de la nourriture. Quand le soleil est bas et lumineux, on peut encore distinguer des rangées d'anciennes buttes de pommes de terre appelées lazy beds, laissées à l'abandon après la Grande Famine des années 1840."
+    ]
+   },
+   "2": {
+    "title": "La ville de Dingle",
+    "line": "Dingle, ou Daingean Uí Chúis, est la principale ville de la péninsule."
+   },
+   "3": {
+    "title": "Slea Head",
+    "line": "La route de Slea Head forme une boucle qui commence et se termine à Dingle et fait partie du Wild Atlantic Way."
+   },
+   "4": {
+    "title": "Le fort de Dunbeg",
+    "line": "Le fort de Dunbeg, ou Dún Beag, se dresse sur un promontoire étroit au bord des falaises, sur la côte sud-ouest de la péninsule."
+   },
+   "5": {
+    "title": "Dunquin et les îles Blasket",
+    "line": "À l'extrémité la plus occidentale de la péninsule de Dingle se trouvent les îles Blasket, un groupe d'îles célèbre pour sa beauté sauvage."
+   },
+   "6": {
+    "title": "L'oratoire de Gallarus",
+    "line": "L'oratoire de Gallarus se dresse dans la campagne du côté nord de la péninsule, avec le mont Brandon qui s'élève derrière lui et les eaux du port de Smerwick devant."
+   },
+   "7": {
+    "title": "Kilmalkedar et les premiers sites religieux",
+    "line": "Kilmalkedar, ou Cill Maoilchéadair, est un ancien site religieux à peu de distance de Gallarus."
+   }
+  },
+  "tagline": "Slea Head, l'oratoire de Gallarus et les îles Blasket"
+ },
+ "ring-of-kerry": {
+  "stops": {
+   "1": {
+    "title": "Le Ring of Kerry et la péninsule d'Iveragh",
+    "line": "Bienvenue sur le Ring of Kerry, la célèbre route panoramique autour de la péninsule d'Iveragh, dans le comté de Kerry.",
+    "paragraphs": [
+     "Bienvenue sur le Ring of Kerry, la célèbre route panoramique autour de la péninsule d'Iveragh, dans le comté de Kerry. L'itinéraire s'étend sur plus de deux cents kilomètres autour de la péninsule, en passant par des montagnes, des lacs, des plages et de petits villages côtiers.",
+     "De toutes les péninsules du sud-ouest de l'Irlande, Iveragh est la plus grande. En son centre s'élèvent les MacGillycuddy's Reeks, et le plus haut sommet de cette chaîne, le Carrauntoohil, est aussi la plus haute montagne du pays. Depuis ces sommets, le terrain descend brusquement jusqu'aux rivages de l'Atlantique.",
+     "Beaucoup de visiteurs commencent le circuit à Killarney, même s'il est possible de le rejoindre depuis des villes comme Killorglin, Kenmare et Cahersiveen. L'itinéraire complet se parcourt en environ trois à quatre heures de route sans arrêt, mais beaucoup de visiteurs prévoient beaucoup plus de temps, afin de pouvoir s'arrêter aux points de vue, dans les villes et sur les sites historiques.",
+     "En chemin, la route passe par des villages côtiers comme Glenbeigh, Waterville et Sneem, et par des bourgs de marché comme Killorglin et Cahersiveen. L'itinéraire longe la côte atlantique, la baie de Dingle et la baie de Kenmare.",
+     "Le Ring of Kerry est riche en histoire et en archéologie. Le long du parcours se trouvent d'anciens forts de pierre, des cercles de pierres, des ruines de châteaux et la demeure de Daniel O'Connell. La péninsule est aussi connue pour sa géologie, avec des traces d'anciens glaciers et d'activité volcanique, ainsi que des empreintes fossiles de certains des premiers animaux à quatre pattes à avoir marché sur la terre ferme."
+    ]
+   },
+   "2": {
+    "title": "Kenmare",
+    "line": "Kenmare est une ville patrimoniale sur les rives de la baie de Kenmare, dans l'angle sud-est de la péninsule d'Iveragh."
+   },
+   "3": {
+    "title": "Le fort de Staigue",
+    "line": "Le fort de Staigue se dresse dans une vallée de montagne, à peu de distance à l'intérieur des terres depuis la côte sud de la péninsule."
+   },
+   "4": {
+    "title": "Derrynane et Daniel O'Connell",
+    "line": "Derrynane House se trouve à la pointe sud de la péninsule d'Iveragh."
+   },
+   "5": {
+    "title": "Waterville et Ballinskelligs",
+    "line": "Waterville est un village balnéaire sur la côte sud-ouest de la péninsule d'Iveragh, situé entre l'océan Atlantique et le lac de Lough Currane."
+   },
+   "6": {
+    "title": "Cahersiveen et Valentia",
+    "line": "Cahersiveen est un bourg de marché sur la côte nord-ouest de la péninsule d'Iveragh."
+   },
+   "7": {
+    "title": "Killorglin et la côte nord",
+    "line": "Killorglin est un bourg de marché sur la rivière Laune, dans le nord de la péninsule d'Iveragh."
+   }
+  },
+  "tagline": "Le circuit panoramique de la péninsule d'Iveragh"
+ },
+ "cliffs-of-moher": {
+  "stops": {
+   "1": {
+    "title": "Le centre d'accueil dans la colline",
+    "line": "Bienvenue aux falaises de Moher, qui se dressent sur la côte atlantique du comté de Clare, non loin du village de Liscannor.",
+    "paragraphs": [
+     "Bienvenue aux falaises de Moher, qui se dressent sur la côte atlantique du comté de Clare, non loin du village de Liscannor. Ici, la terre s'élève haut au-dessus d'un tronçon sauvage du rivage atlantique. Par temps clair, la vue porte loin au large vers les îles d'Aran et la baie de Galway, et vers le sud en direction de la péninsule de Dingle, dans le comté de Kerry.",
+     "Le bâtiment où vous êtes arrivé est inhabituel, car la majeure partie en est cachée. En 1992, un concours national d'architecture a été organisé pour trouver un projet de nouveau centre d'accueil, et il a été remporté par un cabinet d'architectes de Cork avec un projet qui dissimulait le bâtiment sous la colline. L'idée était de réduire son effet sur la vue des falaises qu'ont les visiteurs. Le nouveau centre a ouvert en 2007.",
+     "Le centre d'accueil est construit dans la colline avec une structure semblable à une grotte, et ses équipements et expositions sont aménagés sous terre. Sa conception écologique a un impact visuel minimal sur le paysage, ce qui convient à l'étendue dégagée de la côte.",
+     "Au cœur du centre se trouve un espace d'exposition circulaire coiffé d'un dôme, de vingt-cinq mètres de diamètre. Il raconte l'histoire des falaises à travers leur géologie, leur faune et leur histoire humaine, et il s'inspire aussi d'histoires de tout le comté de Clare. Le dôme est organisé en quatre espaces thématiques : Océan, Roche, Nature et Homme.",
+     "Dans une projection, un fou de Bassan plonge du haut de la falaise dans la mer, offrant aux visiteurs un aperçu du monde sous-marin, puis remonte en passant devant le piton rocheux et la tour d'O'Brien. La bande sonore a été composée par le musicien local Davy Spillane.",
+     "Le centre se trouve au sein d'une zone protégée beaucoup plus vaste. En 2011, l'UNESCO a reconnu le Burren et les falaises de Moher comme Géoparc mondial. Un géoparc est une zone dont les roches et les traditions locales présentent un intérêt particulier, et où le développement durable, l'éducation et le patrimoine sont soutenus grâce à une collaboration étroite avec les habitants."
+    ]
+   },
+   "2": {
+    "title": "La plateforme principale et les falaises du sud",
+    "line": "Depuis la zone d'observation principale, les falaises s'étendent vers le sud, et au loin vous pouvez distinguer le promontoire de Hag's Head."
+   },
+   "3": {
+    "title": "La géologie de la paroi de la falaise",
+    "line": "Si vous regardez la paroi de la falaise, vous pouvez distinguer des bandes de roche distinctes, superposées les unes aux autres, appelées strates."
+   },
+   "4": {
+    "title": "La plateforme sud, Goat Island et le piton rocheux",
+    "line": "La plateforme sud offre une belle vue sur Goat Island, où vit une colonie de macareux, et sur le piton rocheux sous la tour d'O'Brien."
+   },
+   "5": {
+    "title": "La tour d'O'Brien",
+    "line": "La tour d'O'Brien se dresse sur un promontoire au-dessus des falaises."
+   },
+   "6": {
+    "title": "La plateforme nord et Knockardakin",
+    "line": "La plateforme nord se trouve près du point le plus haut des falaises, une colline appelée Knockardakin, qui culmine à deux cent quatorze mètres au-dessus du niveau de la mer."
+   },
+   "7": {
+    "title": "L'histoire d'une attraction touristique",
+    "line": "Bien avant l'arrivée des touristes victoriens, cette côte a joué un rôle dans un moment dramatique de l'histoire."
+   },
+   "8": {
+    "title": "Hag's Head",
+    "line": "Loin au sud, les falaises se terminent à Hag's Head."
+   }
+  },
+  "tagline": "Falaises marines, cités d'oiseaux de mer et une tour victorienne"
+ },
+ "bunratty-castle-folk-park": {
+  "stops": {
+   "1": {
+    "title": "Le château au bord du Shannon",
+    "line": "Bienvenue au château de Bunratty et à son parc folklorique, juste à côté de la route entre Limerick et Ennis, à environ dix minutes de l'aéroport de Shannon.",
+    "paragraphs": [
+     "Bienvenue au château de Bunratty et à son parc folklorique, juste à côté de la route entre Limerick et Ennis, à environ dix minutes de l'aéroport de Shannon. Ici, plus de six cents ans d'histoire irlandaise s'élèvent des rives du fleuve Shannon. Le château se dresse à côté du parc folklorique, une reconstitution de la vie villageoise et campagnarde dans l'Irlande du dix-neuvième siècle, et ensemble ils racontent comment on vivait dans cette partie du Clare.",
+     "Bunratty tire son nom de l'irlandais Caisleán Bhun Raithe. Cela signifie le château où le Raithe rejoint la mer. Il se trouve près de l'endroit où une rivière, autrefois appelée Raithe, se jette dans le vaste estuaire du Shannon.",
+     "Le site a une très longue histoire. L'histoire commence en 970, lorsque les Vikings établirent un camp commercial à cet endroit. Depuis, quatre châteaux ont été bâtis ici, et le bâtiment devant vous est le quatrième. Au fil de plusieurs siècles, les châteaux précédents furent construits, détruits et reconstruits.",
+     "Vers 1250, le Normand Robert de Muscegros choisit ce méandre de la rivière comme emplacement de sa forteresse, et la première place forte fut élevée. Ce premier château était très différent du bâtiment de pierre devant vous. C'était une motte de terre surmontée d'une tour en bois. Plus tard, la terre passa aux mains de Thomas de Clare, qui fit bâtir le premier château en pierre. Autour de lui, Bunratty devint une ville médiévale d'environ mille habitants.",
+     "Vinrent ensuite des temps troublés. Des combats éclatèrent entre les Irlandais et les Normands, et en 1318, Richard, le fils de Thomas, perdit la vie. L'établissement fut détruit dans le même conflit. La Couronne anglaise le fit reconstruire, mais en 1332, les O'Brien et les MacNamara le démolirent une fois de plus. Pendant plus de vingt ans, le lieu resta désert. Il fut ensuite reconstruit, et demeura dès lors fermement sous contrôle irlandais."
+    ]
+   },
+   "2": {
+    "title": "Les bâtisseurs et les seigneurs de Bunratty",
+    "line": "Le château que vous voyez aujourd'hui fut en grande partie construit vers 1425 par la puissante famille MacNamara."
+   },
+   "3": {
+    "title": "Les pièces du château",
+    "line": "Bunratty est une maison-tour irlandaise typique, de forme rectangulaire."
+   },
+   "4": {
+    "title": "Le parc folklorique et la ferme du Shannon",
+    "line": "Le parc folklorique de Bunratty entoure le château et s'étend sur vingt-six acres de la campagne du Clare."
+   },
+   "5": {
+    "title": "Les fermes au toit de chaume",
+    "line": "Les fermes au toit de chaume du parc folklorique montrent à quel point la vie différait selon les régions du pays."
+   },
+   "6": {
+    "title": "La rue du village",
+    "line": "Au cœur du parc folklorique de Bunratty se trouve la rue du village."
+   },
+   "7": {
+    "title": "Bunratty House et le jardin clos",
+    "line": "Bunratty House se dresse à l'extrémité nord du parc folklorique."
+   }
+  },
+  "tagline": "Un château du quinzième siècle et un vieux village vivant"
+ },
+ "the-burren-poulnabrone": {
+  "stops": {
+   "1": {
+    "title": "Le dolmen de Poulnabrone",
+    "line": "Bienvenue dans le Burren, un paysage de calcaire gris clair au nord du comté de Clare.",
+    "paragraphs": [
+     "Bienvenue dans le Burren, un paysage de calcaire gris clair au nord du comté de Clare. En son cœur, sur le haut plateau calcaire, se dresse le dolmen de Poulnabrone, l'un des monuments anciens les plus saisissants d'Irlande. Il se trouve à environ huit kilomètres au sud du village côtier de Ballyvaughan.",
+     "Poulnabrone appartient à un type de monument appelé tombe à portail. Dans ce type, deux grandes pierres dressées, les pierres du portail, se tiennent de chaque côté d'une entrée, et une énorme dalle de couverture repose en biais sur elles. À l'arrière du monument, une autre pierre est posée à plat sur le sol. C'était probablement une seconde dalle de couverture, autrefois placée sous la principale pour couvrir la partie arrière de la tombe. Personne ne sait exactement quand, mais à un moment du passé, cette partie arrière s'est effondrée.",
+     "Les bâtisseurs ont posé la tombe sur le dallage calcaire nu, et un bas monticule de pierres a été entassé tout autour. Le monticule aidait probablement à maintenir les pierres dressées en place. Sans lui, seul le poids de la dalle de couverture les maintient en position. Les pierres dressées ne sont pas enfoncées dans les profondes fissures qui traversent une grande partie du calcaire ici. Pour les dalles du monument, les bâtisseurs ont utilisé du calcaire prélevé dans le dallage tout autour.",
+     "Le nom du Burren vient du mot irlandais boíreann, qui signifie lieu rocheux. Pourtant, le Burren a aussi été appelé roche fertile, car il est célèbre pour son paysage et sa flore inhabituelle. Le monument et la roche qui l'entoure racontent ensemble une histoire qui remonte à des milliers d'années, bien avant le début de l'histoire écrite."
+    ]
+   },
+   "2": {
+    "title": "Les bâtisseurs et les gens de la tombe",
+    "line": "Poulnabrone était plus qu'un monument."
+   },
+   "3": {
+    "title": "Le dallage calcaire",
+    "line": "Regardez la roche sous vos pieds et autour de vous."
+   },
+   "4": {
+    "title": "Comment le Burren s'est formé",
+    "line": "Les forces géologiques façonnent le paysage du Burren depuis des centaines de millions d'années."
+   },
+   "5": {
+    "title": "Les fleurs du Burren",
+    "line": "Le Burren est bien connu pour ses fleurs sauvages."
+   },
+   "6": {
+    "title": "Mullaghmore et le parc national du Burren",
+    "line": "Dans l'angle sud-est du Burren, le parc national du Burren couvre mille huit cents hectares."
+   },
+   "7": {
+    "title": "Forts de pierre et anciens habitats",
+    "line": "Non loin de Poulnabrone se dresse Caherconnell, un fort circulaire en pierre sur la ferme de la famille Davoren."
+   }
+  },
+  "tagline": "Dalles calcaires, fleurs sauvages et une tombe à portail néolithique"
+ },
+ "aran-islands-dun-aonghasa": {
+  "stops": {
+   "1": {
+    "title": "Kilronan et la traversée vers Inis Mór",
+    "line": "Bienvenue à Inis Mór, la plus grande des trois îles d'Aran.",
+    "paragraphs": [
+     "Bienvenue à Inis Mór, la plus grande des trois îles d'Aran. Ces îles se trouvent dans l'Atlantique, à l'entrée de la baie de Galway, au large de la côte du comté de Galway. Inis Mór, Inis Meáin et Inis Oírr forment le groupe, et ensemble elles ont une culture et un caractère bien à elles.",
+     "En irlandais, Inis Mór signifie grande île. Des trois, c'est la plus visitée et la plus développée, et des gens y vivent toute l'année. Les îles sont connues pour leurs murs bâtis en calcaire, leurs plages de sable doré et leurs falaises escarpées au-dessus de la mer. La langue irlandaise y est encore parlée, et les artisans insulaires pratiquent toujours les métiers traditionnels.",
+     "La plupart des visiteurs arrivent en ferry. La traversée depuis Rossaveel, dans le Connemara, dure environ quarante minutes et fonctionne toute l'année. Une traversée plus longue, d'environ quatre-vingt-dix minutes, part des quais de la ville de Galway, mais ce service est saisonnier. Des ferries partent aussi de Doolin, dans le comté de Clare, et de petits avions desservent les îles depuis l'aéroport du Connemara, à Inverin. Les horaires des ferries peuvent changer selon la météo.",
+     "Depuis le port des ferries de Kilronan, les visiteurs peuvent louer des vélos, ou prendre une carriole à poney ou un bus touristique pour explorer l'île. La destination principale pour beaucoup est Dún Aonghasa, à environ sept kilomètres à l'ouest.",
+     "Le pull d'Aran tire son nom de ces îles, où il est tricoté depuis de nombreuses générations. Les insulaires étaient pêcheurs et agriculteurs, et le pull convenait bien à leur vie, car il tenait chaud et aidait à protéger de la pluie. Les motifs des pulls étaient soigneusement gardés au sein des familles, et ils servaient parfois à aider à identifier des pêcheurs disparus en mer."
+    ]
+   },
+   "2": {
+    "title": "Le centre des visiteurs de Kilmurvey",
+    "line": "Votre visite du monument commence au centre des visiteurs de Dún Aonghasa."
+   },
+   "3": {
+    "title": "Dún Aonghasa, le fort de la falaise",
+    "line": "Dún Aonghasa se dresse tout au bord d'une falaise abrupte au-dessus de la mer, face à l'Atlantique."
+   },
+   "4": {
+    "title": "Les murs et le bord de la falaise",
+    "line": "En franchissant les murs de Dún Aonghasa, vous atteignez la partie intérieure du fort, près du bord de la falaise."
+   },
+   "5": {
+    "title": "Dún Dúchathair, le Fort Noir",
+    "line": "Sur la côte sud d'Inis Mór se dresse Dún Dúchathair, connu sous le nom de Fort Noir."
+   },
+   "6": {
+    "title": "Dún Eochla et les forts de pierre de l'île",
+    "line": "Dún Eochla, qui signifie le fort d'Eochaill, est un fort de pierre du haut Moyen Âge."
+   },
+   "7": {
+    "title": "Na Seacht dTeampaill et les églises de l'île",
+    "line": "Les pèlerins du Moyen Âge appréciaient probablement ce lieu, Na Seacht dTeampaill, plus que tout autre lieu de pèlerinage des îles d'Aran."
+   }
+  },
+  "tagline": "Un fort de pierre au bord d'une falaise, sur la plus grande des îles d'Aran"
+ },
+ "kylemore-abbey": {
+  "stops": {
+   "1": {
+    "title": "Le château au bord du lac",
+    "line": "Bienvenue à l'abbaye de Kylemore, au cœur du Connemara, dans le comté de Galway, à un peu plus d'une heure de la ville de Galway.",
+    "paragraphs": [
+     "Bienvenue à l'abbaye de Kylemore, au cœur du Connemara, dans le comté de Galway, à un peu plus d'une heure de la ville de Galway. Aujourd'hui, l'abbaye est à la fois un monastère bénédictin et un lieu qui accueille les visiteurs, entourée de mille acres de pentes montagneuses. Beaucoup de gens la connaissent grâce à une vue célèbre : un château de style baronial qui se reflète dans les eaux d'un lac du Connemara.",
+     "Le bâtiment fut d'abord connu sous le nom de château de Kylemore, et il fut construit en 1868. Le nom d'abbaye de Kylemore ne commença à être utilisé que dans les années 1920, après l'arrivée d'une communauté de religieuses. La propriété appartient désormais au Kylemore Trust, un organisme à but non lucratif dirigé sous la conduite des religieuses bénédictines. Chaque année, des milliers de visiteurs et de pèlerins viennent ici et sont accueillis.",
+     "Le lac devant l'abbaye est le Pollacappul Lough. Depuis la rive, la pierre grise du château se dresse devant les pentes boisées qui se trouvent derrière, et le reflet dans l'eau est une vue bien connue de l'ouest de l'Irlande.",
+     "Le domaine propose des promenades dans les bois et au bord du lac, de beaux bâtiments et un grand jardin clos. Des conférences sur l'histoire ont lieu dans l'abbaye, et des visites guidées du jardin clos ont lieu pendant l'été.",
+     "À partir du vingt-six octobre, l'abbaye de Kylemore est ouverte sept jours sur sept, de dix heures du matin à cinq heures de l'après-midi, et la dernière entrée pour le parcours des visiteurs est à quatre heures."
+    ]
+   },
+   "2": {
+    "title": "Mitchell et Margaret Henry",
+    "line": "L'histoire de Kylemore commence avec un couple marié."
+   },
+   "3": {
+    "title": "Les pièces du château",
+    "line": "Le parcours des visiteurs à Kylemore raconte l'histoire de l'abbaye de génération en génération."
+   },
+   "4": {
+    "title": "L'église néogothique et le mausolée",
+    "line": "Une petite église de style néogothique se dresse à quelques pas de l'abbaye."
+   },
+   "5": {
+    "title": "Les religieuses bénédictines",
+    "line": "Les religieuses bénédictines de Kylemore ont une longue histoire, qui remonte à six siècles et s'étend sur trois pays."
+   },
+   "6": {
+    "title": "Le jardin clos victorien",
+    "line": "À environ un kilomètre à l'ouest de l'abbaye se trouve le jardin clos victorien, qui s'étend sur six acres."
+   }
+  },
+  "tagline": "Un château victorien au bord d'un lac, aujourd'hui une abbaye bénédictine"
+ },
+ "connemara-national-park": {
+  "stops": {
+   "1": {
+    "title": "Le centre des visiteurs de Letterfrack",
+    "line": "Bienvenue dans le parc national du Connemara, qui se trouve dans la partie nord-ouest du Connemara, dans le comté de Galway.",
+    "paragraphs": [
+     "Bienvenue dans le parc national du Connemara, qui se trouve dans la partie nord-ouest du Connemara, dans le comté de Galway. Environ deux mille hectares de montagnes, de tourbières, de landes, de prairies et de bois composent le parc. Une description bien connue de la région parle du Connemara comme d'un état de lumière, avec un ciel qui change sans cesse, de la roche nue et des tourbières en fleur.",
+     "Près du village de Letterfrack, sur la route qui relie Clifden et Leenane, vous trouverez le centre des visiteurs et l'entrée principale du parc. Vous pouvez entrer dans le parc et dans le centre des visiteurs sans payer, et le stationnement est gratuit lui aussi. À l'intérieur du centre des visiteurs, il y a des expositions et un spectacle audiovisuel, ainsi qu'un salon de thé ouvert en saison.",
+     "Le centre des visiteurs est fermé tous les lundis et mardis, sauf les lundis fériés, et il est aussi fermé le jour de Noël et le jour de la Saint-Étienne. Le parc lui-même reste ouvert les lundis et mardis, tout comme les sentiers de randonnée. Le terrain du parc est fermé pendant les alertes météo orange et rouge, il est donc utile de consulter les prévisions avant de partir.",
+     "Il y a quatre sentiers de randonnée dans le parc. Sur les sentiers du bas, les chemins sont bien entretenus, avec des passerelles en bois ou des marches. Plus haut, l'itinéraire vers le sommet de Diamond Hill devient raide et accidenté. Les chiens sont les bienvenus dans le parc, mais doivent être tenus en laisse.",
+     "Le village de Letterfrack, au fond de la baie de Ballynakill, se trouve au pied de Diamond Hill. Vers 1850, peu après la Grande Famine, le village fut développé par James et Mary Ellis. Ils étaient quakers et de riches négociants en textile de Bradford, en Angleterre."
+    ]
+   },
+   "2": {
+    "title": "Les terres du parc et leur histoire",
+    "line": "Le parc fut ouvert au public en 1980."
+   },
+   "3": {
+    "title": "Les sentiers du bas et Ellis Wood",
+    "line": "Les sentiers du bas du parc sont des promenades douces à travers bois, tourbières et prairies."
+   },
+   "4": {
+    "title": "La montée de Diamond Hill",
+    "line": "La pièce maîtresse du parc est le sentier de montagne de Diamond Hill."
+   },
+   "5": {
+    "title": "Le sommet de Diamond Hill",
+    "line": "Pour beaucoup de randonneurs, atteindre le sommet de Diamond Hill est un moment particulier de la visite."
+   },
+   "6": {
+    "title": "Les Twelve Bens et la faune du parc",
+    "line": "Quatre montagnes du parc, Benbaun, Bencullagh, Benbrack et Muckanaght, appartiennent aux Twelve Bens, une chaîne appelée Beanna Beola en irlandais."
+   }
+  },
+  "tagline": "Montagnes, tourbières et le sentier de Diamond Hill dans le Connemara"
+ },
+ "clifden-sky-road": {
+  "stops": {
+   "1": {
+    "title": "Clifden, la capitale du Connemara",
+    "line": "Bienvenue à Clifden, une ville sur la côte du comté de Galway, à environ soixante-dix-huit kilomètres au nord-ouest de la ville de Galway.",
+    "paragraphs": [
+     "Bienvenue à Clifden, une ville sur la côte du comté de Galway, à environ soixante-dix-huit kilomètres au nord-ouest de la ville de Galway. Clifden est la plus grande ville du Connemara, et on l'appelle souvent la capitale du Connemara. Son nom irlandais, An Clochán, signifie les pierres de gué.",
+     "La ville se trouve au pied des Twelve Bens, avec vue sur l'océan Atlantique. Elle est tracée en forme de losange, et ses rues sont remplies de petites boutiques, de cafés, de restaurants et de pubs. La ville est une base appréciée pour explorer les montagnes, la côte et les plages du Connemara.",
+     "Clifden a été fondée par John D'Arcy au début du dix-neuvième siècle. Un guide de voyage du dix-neuvième siècle décrivait la croissance de la ville : en 1815, il n'y avait qu'une seule maison, mais quarante ans plus tard, il y en avait quatre cents. D'Arcy, l'un des plus grands propriétaires fonciers du district, comprit combien une ville et un port de mer seraient utiles dans ce coin reculé de l'Irlande. Il proposa des baux sur des parcelles à bâtir, accompagnées de quatre acres de terrain de montagne, pour un faible loyer annuel.",
+     "À cette époque, les nécessités quotidiennes de la vie devaient être achetées à environ cinquante kilomètres, et il n'y avait ni marché ni moyen d'exporter les produits locaux. La nouvelle ville changea cela, et elle grandit rapidement.",
+     "Le même guide disait que Clifden se trouvait sur un terrain élevé au fond du port d'Ardbear, une anse de la baie de Clifden, avec des montagnes qui s'élevaient derrière elle en forme d'immense amphithéâtre.",
+     "Aujourd'hui, Clifden est connue pour son festival des arts en septembre, et pour le Connemara Pony Show, qui a lieu chaque année en août."
+    ]
+   },
+   "2": {
+    "title": "Le quai et la Beach Road",
+    "line": "En quittant la ville par la Beach Road, le chemin descend vers le quai."
+   },
+   "3": {
+    "title": "Le château de Clifden",
+    "line": "Le château de Clifden fut construit par le fondateur de Clifden, John D'Arcy, vers 1810, et il fut autrefois sa demeure."
+   },
+   "4": {
+    "title": "La Sky Road",
+    "line": "La Sky Road est une boucle d'environ seize kilomètres qui commence et se termine à Clifden, avec de belles vues tout au long du parcours."
+   },
+   "5": {
+    "title": "Monument Hill et le monument à D'Arcy",
+    "line": "Sur la colline au-dessus de la Beach Road se trouve un monument à John D'Arcy, qui fonda Clifden et construisit aussi le château de Clifden."
+   },
+   "6": {
+    "title": "La station Marconi et l'atterrissage d'Alcock et Brown",
+    "line": "Au sud de Clifden, dans la tourbière de Derrigimlagh, se trouvent les vestiges d'une station de radio construite par Marconi."
+   }
+  },
+  "tagline": "Une ville du Connemara, une boucle côtière et deux premières atlantiques"
+ },
+ "croagh-patrick": {
+  "stops": {
+   "1": {
+    "title": "Murrisk, au pied de la montagne",
+    "line": "Bienvenue au Croagh Patrick, dans le comté de Mayo, à environ huit ou neuf kilomètres à l'ouest de Westport, au-dessus du village de Murrisk.",
+    "paragraphs": [
+     "Bienvenue au Croagh Patrick, dans le comté de Mayo, à environ huit ou neuf kilomètres à l'ouest de Westport, au-dessus du village de Murrisk. La montagne s'élève à sept cent soixante-cinq mètres, et elle domine la baie de Clew et le littoral occidental. C'est l'un des sites les plus célèbres de Mayo.",
+     "Dans la région, la montagne est connue sous le nom de Reek. Son nom plus ancien était Cruachan Aigli. Cruachan signifie une montagne conique, et Aigli signifie aigle, et le nom désignait aussi la région plus large.",
+     "Le Croagh Patrick est considéré comme la montagne sacrée de l'Irlande. La montagne était peut-être un lieu sacré même à l'époque païenne, quand on pense que les gens se réunissaient ici pour marquer le début des moissons. La tradition chrétienne dit qu'en l'an 441, saint Patrick, le saint patron de l'Irlande, passa quarante jours à jeûner au sommet.",
+     "Au pied de la montagne, à Murrisk, se trouve le centre d'information du Croagh Patrick, en face du Mémorial national de la Famine. Randonneurs, grimpeurs, pèlerins et visiteurs se retrouvent ici, et le centre propose des douches, des casiers, un restaurant et des informations sur la région.",
+     "La montée est difficile, et le temps peut changer pendant l'ascension. Il peut faire très froid au sommet, c'est pourquoi des chaussures solides et des vêtements chauds sont recommandés. Le sentier, connu sous le nom de Cosán Phádraig, ou le chemin de Patrick, mène de Murrisk vers le haut de la montagne."
+    ]
+   },
+   "2": {
+    "title": "Le Mémorial national de la Famine",
+    "line": "Près du rivage à Murrisk se trouve le Mémorial national de la Famine, un hommage à tous ceux qui ont perdu la vie lors de la Grande Famine des années 1800."
+   },
+   "3": {
+    "title": "L'abbaye de Murrisk",
+    "line": "Les ruines de l'abbaye de Murrisk se trouvent à peu de distance du village."
+   },
+   "4": {
+    "title": "La montée et les stations du Reek",
+    "line": "Le sentier qui monte au Croagh Patrick commence près de la statue de saint Patrick, à quelques centaines de mètres sur la montagne."
+   },
+   "5": {
+    "title": "Le sommet et l'oratoire",
+    "line": "Une petite chapelle se dresse au sommet, et les jours de pèlerinage, la messe y est célébrée et les confessions y sont entendues."
+   },
+   "6": {
+    "title": "Le pèlerinage à travers les siècles",
+    "line": "La plus ancienne mention connue du Croagh Patrick vient de Tírechán, un évêque du septième siècle, qui écrivit sur saint Patrick."
+   }
+  },
+  "tagline": "La montagne sacrée au-dessus de la baie de Clew et saint Patrick"
+ },
+ "achill-island": {
+  "stops": {
+   "1": {
+    "title": "Le pont Michael Davitt et Achill Sound",
+    "line": "Bienvenue sur l'île d'Achill, ou Oileán Acaill, la plus grande île au large de la côte irlandaise.",
+    "paragraphs": [
+     "Bienvenue sur l'île d'Achill, ou Oileán Acaill, la plus grande île au large de la côte irlandaise. L'île mesure environ vingt-quatre kilomètres sur dix-neuf kilomètres, et elle est reliée au continent par un pont depuis la péninsule de Corraun. Des collines balayées par le vent, couvertes de tourbière, descendent vers de hautes falaises et des plages de sable, et l'île compte deux sommets principaux, Slievemore et Croaghaun.",
+     "Les gens vivent sur Achill depuis très longtemps, et il existe des traces d'occupation remontant jusqu'à cinq mille ans. Des tombes mégalithiques de cette époque se dressent encore à Slievemore. Plus tard, à l'âge du fer, les gens construisirent des forts sur les promontoires, et on en a trouvé des traces le long de l'Atlantic Drive et sur Achill Beg, une petite île toute proche.",
+     "Pendant des centaines d'années, un bac transporta les gens à travers l'étroit chenal, bien que de forts courants et des vents pussent rendre la traversée dangereuse. À marée basse, il était possible de marcher ou de monter à cheval dans l'eau peu profonde. Cependant, la marée montait vite, et parfois des personnes et des chevaux étaient perdus.",
+     "L'idée d'un pont fut envisagée pour la première fois au début des années 1880. Les travaux du pont commencèrent en 1886 et s'achevèrent l'année suivante, et on lui donna le nom de Michael Davitt. Dans les années 1930, le pont était très usé. Il fut démoli en 1947 et reconstruit, et le nouveau pont fut achevé en janvier 1949. Le pont mesure environ deux cent vingt-cinq mètres de long, et il pivote encore pour laisser passer les bateaux et les yawls traditionnels.",
+     "La ligne de chemin de fer depuis Westport atteignit Achill Sound en 1894, et l'ancien bâtiment de la gare sert aujourd'hui d'auberge de jeunesse. En 1934, la ligne fut fermée, mais elle fut rouverte pour peu de temps en 1937. Aujourd'hui, les cyclistes et les marcheurs peuvent suivre la Great Western Greenway, un chemin de quarante-deux kilomètres qui suit l'ancien tracé du chemin de fer entre Achill et Westport."
+    ]
+   },
+   "2": {
+    "title": "Le château de Kildownet",
+    "line": "Le château de Kildownet, aussi appelé château de Kildamhnait, se dresse sur la côte sud-est d'Achill."
+   },
+   "3": {
+    "title": "L'Atlantic Drive et Keel",
+    "line": "L'Atlantic Drive est une route panoramique d'environ quarante kilomètres qui traverse certains des plus beaux paysages de l'île."
+   },
+   "4": {
+    "title": "La baie de Keem et les requins pèlerins",
+    "line": "La baie de Keem se trouve à l'extrémité ouest d'Achill, sous les pentes d'Achill Head."
+   },
+   "5": {
+    "title": "Le village abandonné de Slievemore",
+    "line": "Près de Dugort, au pied de la montagne de Slievemore, qui atteint six cent soixante et onze mètres, se trouve le village abandonné."
+   },
+   "6": {
+    "title": "La Mission d'Achill à Dugort",
+    "line": "À Dugort, la Mission d'Achill, aussi connue sous le nom de Colonie, est l'un des sites historiques les plus connus de l'île."
+   },
+   "7": {
+    "title": "Les tragédies dont on se souvient à Achill",
+    "line": "Achill a connu plusieurs tragédies, dont on se souvient avec tristesse sur l'île."
+   }
+  },
+  "tagline": "La plus grande île d'Irlande, ses plages, ses falaises et ses villages"
+ },
+ "galway-latin-quarter-walk": {
+  "stops": {
+   "1": {
+    "title": "Shop Street et la cité marchande",
+    "line": "Bienvenue à Galway, la ville où la rivière Corrib rejoint la baie de Galway.",
+    "paragraphs": [
+     "Bienvenue à Galway, la ville où la rivière Corrib rejoint la baie de Galway. Cette promenade vous mène à travers le Quartier latin, le centre historique de Galway. Le quartier se trouve entre l'Arche espagnole et Quay Street à une extrémité, et Middle Street et Cross Street à l'autre. Des rues pavées, de vieux bâtiments, des boutiques, des cafés et des pubs lui donnent son caractère.",
+     "Galway se trouve à un endroit qui était un important comptoir commercial sur la côte ouest au Moyen Âge. En 1124, le roi du Connacht, Tairrdelbach Ua Conchobair, construisit ici un fort appelé Dún Bhun na Gaillimhe, ce qui signifie le fort à l'embouchure du Gaillimh. Une petite agglomération se développa autour du fort.",
+     "En 1230, les Anglo-Normands arrivèrent dans l'ouest de l'Irlande. Sous Richard de Burgo, ils prirent le fort, et en 1232 ils construisirent un château de pierre, connu sous le nom de château de Bungalvy. À partir de 1270 environ, on commença à construire des remparts, et cela permit aux nouveaux colons de fonder une ville. Chaque colon reçut une parcelle de terrain pour y bâtir une maison, et à la fin des années 1320, la ville comptait plus de deux cents de ces parcelles.",
+     "En 1484, Galway fut érigée en cité par le roi Richard trois d'Angleterre, et ses habitants reçurent le droit de choisir leur propre maire. Le premier maire fut Peter Lynch, et la même année, la Corporation de Galway fut créée. Cela marqua le début de l'époque des Tribus de Galway. Il s'agissait de quatorze familles marchandes, pour la plupart d'origine normande, qui contrôlèrent la ville pendant des siècles.",
+     "Au seizième siècle, Galway était devenue l'un des plus beaux ports de commerce du royaume."
+    ]
+   },
+   "2": {
+    "title": "Le château des Lynch",
+    "line": "On pense que le château des Lynch fut construit à la fin du quinzième siècle.",
+    "paragraphs": [
+     "On pense que le château des Lynch fut construit à la fin du quinzième siècle. C'est l'ancienne demeure familiale la plus élaborée de la ville, et c'est le seul bâtiment non religieux de son époque qui soit encore debout à Galway. Aujourd'hui, il sert de banque.",
+     "Parmi les Tribus, la famille Lynch était l'une des plus puissantes. La famille arriva en Irlande en 1185, et le premier Lynch qui s'installa à Galway épousa un membre de la famille Mareschal. En cent soixante-neuf ans, la famille fournit quatre-vingt-quatre maires de Galway. Les Lynch contribuèrent à obtenir pour Galway le droit d'élire un maire, et à faire de Saint-Nicolas une collégiale indépendante.",
+     "De nombreux bâtiments de la ville portent les armoiries des Lynch. À l'intérieur de l'église Saint-Nicolas, la chapelle des Lynch présente leurs armoiries, et une fenêtre et un tombeau y commémorent aussi la famille. Sur la carte illustrée de Galway réalisée en 1651, le château des Lynch est représenté avec ses créneaux bien visibles, un signe de son rang élevé.",
+     "Le bâtiment est un bel exemple de maison de ville d'un marchand, avec des décorations de pierre sculptée autour de ses fenêtres et de sa porte. Ses solides murs de pierre reflètent la richesse des familles marchandes qui vivaient dans des maisons comme celle-ci, près des marchés et du port.",
+     "Le château se dresse sur Shop Street, l'une des rues principales de la vieille ville, où les marchands faisaient autrefois du commerce et où acheteurs et musiciens remplissent aujourd'hui la rue."
+    ]
+   },
+   "3": {
+    "title": "La collégiale Saint-Nicolas",
+    "line": "La collégiale Saint-Nicolas est l'église paroissiale médiévale de Galway.",
+    "paragraphs": [
+     "La collégiale Saint-Nicolas est l'église paroissiale médiévale de Galway. Les premières fondations de l'église furent posées vers l'époque où l'on commença les remparts de la ville, dans les années 1270. La plus ancienne mention connue de l'église date de 1320.",
+     "L'église est dédiée à saint Nicolas de Myre, le saint patron des marins, un choix approprié pour un port de commerce. En 1485, le pape Innocent huit confirma son statut de collégiale, desservie par un collège de clercs.",
+     "La chronologie de l'église rapporte une visite de Christophe Colomb en 1477, avant son voyage vers les Amériques. Dans les années 1500, l'église fut agrandie par les familles marchandes, les Tribus de Galway. Des fonts baptismaux datant de la fin du seizième siècle sont encore utilisés.",
+     "En 1652, le siège de Galway par les troupes de Cromwell prit fin, et certains monuments de l'église furent mutilés à cette époque. Les siècles suivants apportèrent de nouveaux éléments, notamment des pierres tombales des années 1700, des monuments régimentaires des Connaught Rangers des années 1800 et des vitraux installés dans les années 1890. En 1898, une horloge à trois cadrans fut installée dans le clocher. Les cloches d'origine, datant des années 1590, furent refondues dans les années 1930.",
+     "L'église est toujours un lieu de culte, et c'est l'un des bâtiments historiques les plus importants de Galway."
+    ]
+   },
+   "4": {
+    "title": "Kirwan's Lane et Quay Street",
+    "line": "Juste à côté de Cross Street se trouve Kirwan's Lane, où l'on peut voir une partie du patrimoine médiéval de Galway.",
+    "paragraphs": [
+     "Juste à côté de Cross Street se trouve Kirwan's Lane, où l'on peut voir une partie du patrimoine médiéval de Galway. Pendant de nombreuses années, la ruelle fut en ruine, mais elle a été restaurée depuis. Les travaux pour réaménager la ruelle et lui rendre son caractère médiéval commencèrent en 1993, et de nombreux éléments du Moyen Âge sont encore conservés dans les bâtiments.",
+     "La ruelle porte le nom de la famille Kirwan, l'une des Tribus de Galway. Contrairement à la plupart des Tribus, les Kirwan sont considérés comme d'origine gaélique. Ils étaient installés à Galway dès le règne d'Henri six, et ils étaient connus comme des marchands prospères. Le nom survit dans ce vieux nom de rue.",
+     "À la fin du dix-huitième siècle, Richard Martin fit construire dans la ruelle un théâtre de cent places pour sa femme. Le théâtre connut de nombreuses représentations, et parmi ceux qui se produisirent sur sa scène figuraient le chef rebelle Theobald Wolfe Tone, Richard Martin lui-même et sa femme. Deux couvents se trouvaient aussi dans la ruelle.",
+     "Au coin de la rue, Quay Street descend vers la rivière. C'est l'une des rues les plus animées de Galway, bordée de boutiques, de restaurants et de pubs, et elle est souvent remplie de musiciens de rue. Le court tronçon pavé connu sous le nom de High Street est bordé de petites boutiques insolites.",
+     "Les ruelles et les rues du Quartier latin suivent le tracé de la ville médiévale, et s'y promener donne une idée des rues étroites de l'ancienne cité fortifiée."
+    ]
+   },
+   "5": {
+    "title": "La Salle du Comte Rouge",
+    "line": "Au centre de Galway, la Salle du Comte Rouge est un site archéologique du Moyen Âge.",
+    "paragraphs": [
+     "Au centre de Galway, la Salle du Comte Rouge est un site archéologique du Moyen Âge. Elle remonte au treizième siècle, et elle est liée à la famille de Burgo, les seigneurs anglo-normands qui fondèrent Galway. Cette salle fut le premier bâtiment public de la ville. On y percevait les impôts, on y rendait la justice et on y donnait des banquets. Autrement dit, elle réunissait les fonctions d'un bureau des impôts, d'un tribunal et d'un hôtel de ville.",
+     "Elle porte le nom de Richard de Burgo, comte d'Ulster, que l'on appelait le Comte Rouge. Il était le petit-fils de l'homme qui fonda la ville. Elle fut construite à un moment donné à la fin du treizième ou au début du quatorzième siècle.",
+     "Plus tard, les de Burgo perdirent le pouvoir au profit des familles marchandes de Galway. La salle fut laissée vide et tomba en ruine, et au fil des siècles, elle fut ensevelie et des bâtiments furent construits par-dessus. En 1997, il était prévu d'étendre les bureaux voisins sur ce site, et des archéologues de l'Office des travaux publics découvrirent les vestiges.",
+     "Une grande fouille mit au jour plus de onze mille objets. Les plans d'extension furent modifiés afin que le site puisse être préservé. La salle est aujourd'hui protégée par des panneaux de verre, avec une passerelle d'observation et un éclairage, et des panneaux d'information expliquent le site.",
+     "Vous pouvez visiter la Salle du Comte Rouge toute l'année, du lundi au vendredi, et l'entrée est gratuite. Entre juin et septembre, des visites guidées gratuites à pied sur le Galway médiéval partent de la salle les mardis et jeudis après-midi."
+    ]
+   },
+   "6": {
+    "title": "L'Arche espagnole et le Long Walk",
+    "line": "L'Arche espagnole se dresse sur la rive de la rivière Corrib, là où la rivière se jette dans la baie de Galway.",
+    "paragraphs": [
+     "L'Arche espagnole se dresse sur la rive de la rivière Corrib, là où la rivière se jette dans la baie de Galway. L'arche date de 1584 et fut ajoutée au rempart médiéval de la ville, qui allait de la tour de Martin jusqu'à la rive de la rivière. Son but était de défendre les quais, où les navires chargeaient et déchargeaient leurs marchandises. Elle fut construite alors que Wylliam Martin était maire de Galway, et au début, on l'appelait Ceann an Bhalla, ce qui signifie la tête du rempart.",
+     "Le nom d'Arche espagnole vint plus tard. On pense qu'il fait référence au commerce entre Galway et l'Espagne, et aux navires espagnols qui accostaient ici. Au Moyen Âge, des navires venus d'Europe apportaient aux quais des cargaisons comme du vin et des épices.",
+     "En 1755, l'arche fut en partie détruite par un tsunami provoqué par le grand tremblement de terre de Lisbonne. Au cours du dix-huitième siècle, la famille Eyre prolongea les quais et créa le Long Walk. Elle construisit aussi des arches pour que les gens puissent aller de la ville aux nouveaux quais.",
+     "À côté de l'arche se trouve le Musée de la ville de Galway. L'ancien musée, dans la maison Comerford à côté de l'Arche espagnole, fut fondé en 1971, en commençant par une collection de pierres médiévales. Il ferma en 2004, et le nouveau musée, construit spécialement, ouvrit en avril 2007. Le musée est fermé du vingt-quatre au vingt-neuf décembre, et le jour de l'An.",
+     "Le Long Walk est une rangée de hautes maisons le long de la rivière, et c'est un endroit apprécié pour se promener au bord de l'eau, avec vue sur le vieux Claddagh, sur la rive opposée."
+    ]
+   },
+   "7": {
+    "title": "Le Quartier latin aujourd'hui",
+    "line": "Aujourd'hui, le Quartier latin est le centre animé de Galway.",
+    "paragraphs": [
+     "Aujourd'hui, le Quartier latin est le centre animé de Galway. Ses rues pavées sont bordées de boutiques, de galeries, de cafés, de restaurants et de pubs, et il y a souvent de la musique dans les rues. Les sessions de musique traditionnelle et les groupes en concert font régulièrement partie de la vie ici.",
+     "Le quartier accueille une partie de nombreux festivals de la ville, du Festival international des huîtres et des fruits de mer de Galway au Festival de littérature Cúirt. Galway est bien connue pour ses festivals et ses événements, notamment le Festival international des arts de Galway, les courses de Galway et le défilé de Macnas à Halloween.",
+     "La Wild Atlantic Way est la longue route côtière qui suit l'ouest de l'Irlande, et Galway est la seule ville sur son parcours. Galway mêle un esprit vif et créatif à une riche histoire, et de nombreux visiteurs commencent ici leurs excursions vers le Connemara et les îles d'Aran.",
+     "Les rues du Quartier latin sont en grande partie piétonnes, et tout le quartier se découvre facilement à pied. Tout près, le Musée de la ville de Galway et l'Arche espagnole sont faciles d'accès, et la promenade le long de la rivière offre de belles vues sur l'eau et les vieilles maisons du Long Walk.",
+     "Du fort médiéval et de la ville fortifiée aux familles marchandes et aux rues animées d'aujourd'hui, le Quartier latin raconte l'histoire de Galway sur plus de huit cents ans."
+    ]
+   }
+  },
+  "tagline": "Rues médiévales, familles marchandes et l'Arche espagnole"
+ },
+ "slieve-league-cliffs": {
+  "stops": {
+   "1": {
+    "title": "La plateforme panoramique de Bunglass",
+    "line": "Bienvenue à Sliabh Liag, plus connu en anglais sous le nom de falaises de Slieve League, sur la côte sud-ouest du Donegal.",
+    "paragraphs": [
+     "Bienvenue à Sliabh Liag, plus connu en anglais sous le nom de falaises de Slieve League, sur la côte sud-ouest du Donegal. En irlandais, Sliabh Liag signifie la montagne des piliers de pierre, ce qui convient bien aux hautes parois rocheuses qui se dressent ici au-dessus de l'océan.",
+     "La plateforme panoramique de Bunglass, près du parking supérieur, est l'endroit classique pour voir les falaises. D'ici, le terrain descend abruptement vers la mer, et la ligne des falaises s'éloigne vers le nord-ouest, un promontoire derrière l'autre. En regardant au-delà de la baie du Donegal, la vue porte vers les montagnes de Sligo, et par temps clair elle s'étend loin le long de la côte.",
+     "Les falaises sont un point emblématique de la Wild Atlantic Way, la longue route côtière qui suit le littoral occidental de l'Irlande. La côte ici paraît isolée et sauvage, avec des pâturages à moutons, des routes étroites et de petits villages de pêcheurs à proximité.",
+     "La montagne de Sliabh Liag est un vaste espace de hautes terres. Ses pentes couvrent environ cinq mille acres, depuis le village de Teelin, au pied du versant oriental, jusqu'à Malin Beag à l'ouest. Autrefois, Teelin était le principal port du sud-ouest du Donegal, assez important pour figurer sur certaines cartes très anciennes de l'Irlande.",
+     "La météo joue un grand rôle dans toute visite. La brume et les nuages bas peuvent arriver rapidement de l'Atlantique et cacher entièrement les falaises, tandis que par un matin calme et lumineux, les couleurs de la roche et de la mer ressortent nettement. Les falaises sont pour la plupart sans clôture, et les bords sont abrupts et exposés au vent."
+    ]
+   },
+   "2": {
+    "title": "La face des falaises",
+    "line": "Regardez la face des falaises et vous verrez comment la montagne a été taillée par la mer."
+   },
+   "3": {
+    "title": "La roche, la glace et le façonnage des falaises",
+    "line": "Les roches de Sliabh Liag sont très anciennes."
+   },
+   "4": {
+    "title": "Le signe Éire près de Bunglass",
+    "line": "Près de l'aire panoramique de Bunglass se trouve un grand signe fait de pierres posées au sol, qui forme le mot Éire, le nom irlandais de l'Irlande."
+   },
+   "5": {
+    "title": "Le chemin des pèlerins depuis Teelin",
+    "line": "Sur le versant oriental de Sliabh Liag, au-dessus du village de Teelin, un sentier rocailleux grimpe la pente verte de la montagne."
+   },
+   "6": {
+    "title": "Ermites, pèlerins et une pierre de messe",
+    "line": "Des traces d'un monastère paléochrétien subsistent le long du chemin des pèlerins, notamment les murs écroulés de petites cabanes en forme de ruche."
+   },
+   "7": {
+    "title": "One Man's Pass et la crête sommitale",
+    "line": "Au-dessus des falaises court une crête étroite appelée One Man's Pass."
+   }
+  },
+  "tagline": "Des falaises de piliers de pierre sur la côte sauvage du Donegal",
+  "title": "Slieve League Cliffs"
+ },
+ "glenveagh-castle-national-park": {
+  "stops": {
+   "1": {
+    "title": "Le centre d'accueil et le début de la vallée",
+    "line": "Bienvenue au parc national de Glenveagh, situé au cœur du comté de Donegal, entouré des collines rudes et sauvages de la chaîne de Derryveagh.",
+    "paragraphs": [
+     "Bienvenue au parc national de Glenveagh, situé au cœur du comté de Donegal, entouré des collines rudes et sauvages de la chaîne de Derryveagh. Il prend soin d'une vaste étendue de collines, d'eau, de tourbières et d'arbres, et une longue vallée creusée par la glace le traverse en son milieu, abritant le lac sombre appelé Lough Veagh.",
+     "Le centre d'accueil est le point de départ de la plupart des visites. Chaque jour, il propose des expositions gratuites, avec de courts films, sur des sujets tels que les parcs nationaux d'Irlande, le retour de l'aigle royal et les expulsions de Derryveagh. C'est aussi un lieu où découvrir l'histoire, le patrimoine et le travail de conservation du parc.",
+     "Depuis le centre d'accueil, une navette longe la vallée jusqu'au château de Glenveagh et à ses jardins, au bord du lac. D'autres préfèrent marcher le long du sentier de la vallée, qui descend le long de celle-ci, afin que l'histoire de la nature et du passé de Glenveagh se révèle à eux pas à pas. Bien avant l'arrivée des premiers habitants, la glace avait déjà façonné cette vallée, et il y avait ici des ruisseaux, des cascades et des bois.",
+     "Le parc propose des sentiers pour tous les âges et toutes les capacités, depuis de doux chemins au bord du lac jusqu'à des itinéraires dans les collines. Les collines elles-mêmes sont rudes et isolées, et elles conviennent aux randonneurs expérimentés. Les chiens sont les bienvenus dans le parc, à condition de rester en laisse.",
+     "Un parc national existe avant tout pour protéger la nature, et l'entretien du territoire va de pair avec la possibilité pour chacun de profiter du grand air. À l'exception de la semaine de Noël, le parc reste ouvert toute l'année, même s'il pratique des horaires plus courts en hiver, entre novembre et février."
+    ]
+   },
+   "2": {
+    "title": "La vallée glaciaire et le Lough Veagh",
+    "line": "La vallée de Glenveagh est une vallée glaciaire, façonnée par la glace, aux versants abrupts et au lac long et étroit."
+   },
+   "3": {
+    "title": "Les expulsions de Derryveagh",
+    "line": "La vallée de Glenveagh n'a pas toujours été vide d'habitants."
+   },
+   "4": {
+    "title": "Le château de Glenveagh",
+    "line": "Le château de Glenveagh se dresse au bord du Lough Veagh, gris contre les montagnes et le lac."
+   },
+   "5": {
+    "title": "L'intérieur du château et ses propriétaires",
+    "line": "À la mort de John George Adair, Cornelia prit elle-même la direction du domaine, et dans les années 1890 elle commença à y chasser le cerf."
+   },
+   "6": {
+    "title": "Les jardins du château",
+    "line": "Les jardins autour du château de Glenveagh sont considérés comme l'un des paysages horticoles les plus remarquables d'Irlande."
+   },
+   "7": {
+    "title": "La faune et l'aigle royal",
+    "line": "Le parc national de Glenveagh est un refuge pour une grande variété d'animaux et d'oiseaux."
+   }
+  },
+  "tagline": "Un château victorien, des jardins et une vallée sauvage dans le Donegal"
+ },
+ "donegal-castle": {
+  "stops": {
+   "1": {
+    "title": "Le château au bord de la rivière Eske",
+    "line": "Bienvenue à Donegal Castle, au cœur même de Donegal Town.",
+    "paragraphs": [
+     "Bienvenue à Donegal Castle, au cœur même de Donegal Town. Le château se dresse au bord de la rivière Eske, près de l'endroit où la rivière se jette dans la baie du Donegal, et il veille sur la ville depuis plus de cinq cents ans.",
+     "Donegal Castle est considéré comme l'un des grands châteaux gaéliques d'Irlande. Il fut construit par les chefs O'Donnell au quinzième siècle comme forteresse personnelle, et il devint plus tard la demeure de colons anglais qui en firent une résidence confortable.",
+     "Le château se compose d'un donjon rectangulaire, ou maison-tour, du quinzième siècle, avec une aile plus tardive de style jacobéen construite à côté. Un petit corps de garde à l'entrée reprend le dessin du donjon. La plupart de la maçonnerie fut bâtie en calcaire local, avec un peu de grès.",
+     "L'ensemble est entouré d'un mur d'enceinte du dix-septième siècle. De l'extérieur, la différence entre la haute tour sobre et l'aile du manoir, plus élégante, est facile à voir, et elle reflète les deux grandes périodes de l'histoire du château.",
+     "Le nom Donegal, en irlandais Dún na nGall, signifie le fort des étrangers. Il pourrait venir d'une forteresse viking de la région, détruite en 1159, bien qu'aucune preuve archéologique de cette ancienne forteresse n'ait été trouvée.",
+     "Pendant une grande partie des dix-neuvième et vingtième siècles, de larges parties du château restèrent en ruine, jusqu'à ce que des réparations dans les années 1990 le rendent de nouveau prêt à accueillir les visiteurs."
+    ]
+   },
+   "2": {
+    "title": "La place forte des O'Donnell",
+    "line": "Le clan O'Donnell, connu sous le nom de seigneurs de Tír Conaill, tenait Donegal Castle comme place forte, et il comptait parmi les principales familles gaéliques d'Irlande."
+   },
+   "3": {
+    "title": "Guerre, incendie et la fuite des comtes",
+    "line": "À la fin du seizième siècle, les O'Donnell furent entraînés dans la guerre de Neuf Ans, la grande lutte entre les seigneurs gaéliques de l'Ulster et la couronne anglaise."
+   },
+   "4": {
+    "title": "Sir Basil Brooke et le manoir",
+    "line": "Pendant la Plantation de l'Ulster, en 1616, un capitaine anglais nommé sir Basil Brooke prit la charge de seigneur de Donegal Castle."
+   },
+   "5": {
+    "title": "La cheminée de Brooke",
+    "line": "L'un des éléments les plus remarquables de Donegal Castle est la cheminée sculptée commandée par sir Basil Brooke."
+   },
+   "6": {
+    "title": "Ruine, restauration et le château",
+    "line": "Sous la famille Gore, le château tomba en ruine au début du dix-huitième siècle."
+   }
+  },
+  "tagline": "La forteresse des O'Donnell et un manoir jacobéen dans le Donegal"
+ },
+ "malin-head": {
+  "stops": {
+   "1": {
+    "title": "Banba's Crown, la pointe nord",
+    "line": "Bienvenue à Malin Head.",
+    "paragraphs": [
+     "Bienvenue à Malin Head. De tous les points de l'Irlande continentale, c'est celui qui se trouve le plus au nord. Il est dans le townland d'Ardmalin, sur la péninsule d'Inishowen du comté de Donegal, à environ seize kilomètres au nord du village de Malin.",
+     "Malin Head est connu pour son paysage accidenté, ses falaises et ses plages de sable. Le point le plus septentrional du cap s'appelle Dunaldragh. L'île d'Inishtrahull se trouve plus au nord, à environ dix kilomètres au nord-est du promontoire.",
+     "Le promontoire donne son nom à Malin, l'une des zones maritimes utilisées dans les bulletins météo pour la navigation. Les relevés météorologiques de Malin Head remontent à la fin du dix-neuvième siècle, et les mesures d'ici comptent parmi celles utilisées dans les prévisions destinées aux marins. À côté de la station des garde-côtes, une nouvelle station météorologique fut érigée en 1955.",
+     "En raison de sa position exposée sur la côte, Malin Head est connu pour ses vents forts et ses tempêtes pendant une grande partie de l'année. Les étés sont doux, et les hivers apportent des journées fraîches et des nuits vives.",
+     "Cette pointe nord a longtemps été un lieu de veille et de signalisation. Les anciens bâtiments autour de Banba's Crown racontent l'histoire des tours de signalisation, des stations de sémaphore et des débuts de la radio, et ils font de Malin Head un lieu à la fois de beauté naturelle et d'histoire des communications."
+    ]
+   },
+   "2": {
+    "title": "La tour de signalisation",
+    "line": "Sur la colline de Banba's Crown se dresse une tour carrée en pierre, souvent appelée la Tour ou Lloyd's Tower."
+   },
+   "3": {
+    "title": "La station de sémaphore de Lloyd's",
+    "line": "Dans les années 1880, la station de signalisation abandonnée de Malin Head fut remise en service par Lloyd's of London comme station de sémaphore entre les navires et la côte."
+   },
+   "4": {
+    "title": "Marconi et Malin Head Radio",
+    "line": "Au début du vingtième siècle, Malin Head joua un rôle dans les débuts de l'histoire de la radio."
+   },
+   "5": {
+    "title": "La vue vers Inishtrahull",
+    "line": "Depuis Banba's Crown, regardez vers le nord-est et vous pourrez voir l'île d'Inishtrahull, avec son phare."
+   },
+   "6": {
+    "title": "Hell's Hole et les falaises",
+    "line": "Le long des falaises de Malin Head se trouve Hell's Hole, une profonde caverne dans la roche où la marée s'engouffre avec une grande force."
+   },
+   "7": {
+    "title": "Devil's Bridge et les plages surélevées",
+    "line": "Près de Hell's Hole se trouve Devil's Bridge, une arche naturelle de roche sur la côte."
+   }
+  },
+  "tagline": "Pointe nord de l'Irlande, tours de signalisation et vues sur l'Atlantique"
+ },
+ "carrowmore-megalithic-cemetery": {
+  "stops": {
+   "1": {
+    "title": "Le centre d'accueil de Carrowmore",
+    "line": "Bienvenue au cimetière mégalithique de Carrowmore, un ensemble d'anciennes tombes en pierre dans le comté de Sligo, près de la route connue sous le nom de Wild Atlantic Way.",
+    "paragraphs": [
+     "Bienvenue au cimetière mégalithique de Carrowmore, un ensemble d'anciennes tombes en pierre dans le comté de Sligo, près de la route connue sous le nom de Wild Atlantic Way. Peu d'endroits en Europe abritent un ensemble de monuments préhistoriques aussi important que celui-ci. Aucun autre groupe de tombes de l'âge de pierre en Irlande n'est plus grand ni plus ancien : plus de trente monuments se dressent encore ici, et ils remontent à près de six mille ans.",
+     "Carrowmore appartient à une zone plus vaste appelée le paysage des tombes à couloir du Sligo, que l'Irlande a inscrite sur sa liste indicative de sites en vue du statut de patrimoine mondial de l'UNESCO. C'est aussi l'un des quatre grands ensembles de monuments construits en Irlande dans le style des tombes à couloir. Les trois autres ensembles célèbres sont Carrowkeel, également dans le Sligo, ainsi que Loughcrew et Brú na Bóinne, tous deux dans le Meath.",
+     "Le centre d'accueil présente le site et son archéologie. Un centre d'accueil récemment rénové a été officiellement inauguré le 1er avril 2026, avec une interprétation améliorée, une meilleure accessibilité, des équipements modernisés et un abri utilisable par tous les temps. Un cottage restauré près des tombes abrite une petite exposition sur le site.",
+     "Carrowmore se trouve à environ quatre kilomètres du centre de la ville de Sligo, sur la route de Strandhill. Le cimetière se visite à pied, à travers les champs et les sentiers entre les monuments. Le sol peut être irrégulier, car les tombes se dressent dans des pâturages ouverts.",
+     "Depuis le site, les collines et les montagnes environnantes encadrent le paysage, et la silhouette caractéristique de Knocknarea s'élève à l'ouest."
+    ]
+   },
+   "2": {
+    "title": "Un paysage de tombes à couloir",
+    "line": "Le cimetière s'étend sur près d'un kilomètre carré de terrain."
+   },
+   "3": {
+    "title": "Les tombes satellites",
+    "line": "Les monuments plus petits de Carrowmore sont souvent appelés cercles de blocs avec des dolmens centraux."
+   },
+   "4": {
+    "title": "Listoghil, le monument central",
+    "line": "Listoghil, aussi connu sous le nom de Carrowmore 51, est le monument central et le plus grand de Carrowmore."
+   },
+   "5": {
+    "title": "Rites funéraires et mobilier funéraire",
+    "line": "Les tombes de Carrowmore étaient des lieux où les morts étaient déposés, et les restes qui y ont été trouvés nous renseignent sur les croyances des personnes qui les ont construites."
+   },
+   "6": {
+    "title": "Recherche, folklore et paysage",
+    "line": "Savants et visiteurs étudient Carrowmore depuis très longtemps."
+   }
+  },
+  "tagline": "Cercles de pierres et tombes anciennes dans les champs du Sligo"
+ },
+ "knocknarea-queen-maeves-cairn": {
+  "stops": {
+   "1": {
+    "title": "Le départ du Queen Maeve Trail",
+    "line": "Bienvenue à Knocknarea, une grande colline imposante à l'ouest de la ville de Sligo, sur la péninsule de Cúil Irra, dans le comté de Sligo.",
+    "paragraphs": [
+     "Bienvenue à Knocknarea, une grande colline imposante à l'ouest de la ville de Sligo, sur la péninsule de Cúil Irra, dans le comté de Sligo. Knocknarea mesure environ trois cent vingt-sept mètres de haut. Elle a des falaises calcaires abruptes et domine la côte atlantique.",
+     "Au sommet de la colline se trouve Queen Maeve's Cairn, l'un des plus grands cairns de pierre d'Irlande, que l'on pense cacher une tombe à couloir de l'époque néolithique. Le sentier qui monte jusqu'au sommet porte le nom de Queen Maeve Trail.",
+     "Le sentier grimpe le flanc de la colline depuis le parking. La première partie suit un chemin à travers des terres agricoles et une forêt, puis une longue série de marches en bois monte à travers les arbres jusqu'au versant dégagé. Il y a plus de cinq cents marches sur la montée.",
+     "La montée principale depuis le côté de Strandhill fait environ deux kilomètres et demi dans chaque sens et s'élève d'environ trois cents mètres. Le chemin est raide par endroits et inégal sous les pieds, avec des pierres instables, de la boue et de la roche à nu près du sommet. La montée prend généralement environ quarante-cinq minutes à une heure.",
+     "Knocknarea est une hauteur exposée, et le temps au sommet peut être très différent du temps sur la côte en contrebas. Les nuages et le vent peuvent arriver rapidement, et par temps brumeux, les vues depuis le sommet peuvent disparaître complètement."
+    ]
+   },
+   "2": {
+    "title": "La montée et la colline calcaire",
+    "line": "Knocknarea est une colline calcaire, avec des falaises calcaires abruptes, et elle se dresse sur la péninsule de Cúil Irra, dominant la côte atlantique."
+   },
+   "3": {
+    "title": "Queen Maeve's Cairn",
+    "line": "Au sommet de Knocknarea se dresse Queen Maeve's Cairn, un énorme monticule de pierres."
+   },
+   "4": {
+    "title": "La reine Medb et les légendes",
+    "line": "Le cairn est lié par la légende à la reine Medb, la reine légendaire du Connacht qui apparaît dans le cycle d'Ulster des récits irlandais."
+   },
+   "5": {
+    "title": "Les monuments du sommet et l'enceinte",
+    "line": "Outre le grand cairn, le sommet de Knocknarea abrite d'autres monuments anciens."
+   },
+   "6": {
+    "title": "La vue depuis le sommet",
+    "line": "Depuis le sommet de Knocknarea, la vue s'étend dans toutes les directions."
+   }
+  },
+  "tagline": "Une colline calcaire couronnée par le cairn d'une reine légendaire"
+ },
+ "clonmacnoise": {
+  "stops": {
+   "1": {
+    "title": "Arrivée à Clonmacnoise",
+    "line": "Bienvenue à Clonmacnoise, un ancien établissement monastique au bord du fleuve Shannon, dans le comté d'Offaly.",
+    "paragraphs": [
+     "Bienvenue à Clonmacnoise, un ancien établissement monastique au bord du fleuve Shannon, dans le comté d'Offaly. Peu d'anciens sites monastiques d'Irlande ont laissé un ensemble de ruines aussi vaste que celui-ci. En langue irlandaise, il s'appelle Cluain Mhic Nóis. Traduit en anglais, le nom est généralement compris comme les fils de Nós et leur prairie.",
+     "Saint Ciarán, dont le père était charpentier, c'est-à-dire un artisan habile, fonda le monastère vers l'an 548. Il fut bâti sur un esker, une longue crête de gravier déposée par les glaciers, qui domine de vastes tourbières traversées par le Shannon. Autrefois, l'endroit se trouvait au croisement des principales routes d'Irlande : les voyageurs qui allaient du nord au sud le long du Shannon croisaient ici ceux qui allaient d'est en ouest le long des crêtes de gravier.",
+     "Cette position centrale aida Clonmacnoise à devenir un grand centre de religion, de savoir, de commerce, d'artisanat et d'influence politique. Le monastère devint un grand foyer de savoir, où venaient des étudiants de nombreuses régions d'Europe. En tant que lieu de sépulture de saint Ciarán, il attire des pèlerins depuis près de mille cinq cents ans.",
+     "À l'intérieur du centre des visiteurs, vous trouverez une petite salle de cinéma pour les projections audiovisuelles, des expositions qui expliquent le site, certaines des dalles funéraires et les trois hautes croix. Des copies de ces croix occupent aujourd'hui les emplacements où se dressaient autrefois les originaux dans l'enclos.",
+     "Les ruines comprennent une cathédrale, des tours rondes, des hautes croix, des églises et une grande collection de dalles funéraires chrétiennes anciennes."
+    ]
+   },
+   "2": {
+    "title": "Un monastère qui grandit comme une ville",
+    "line": "De nombreux laïcs ordinaires vivaient ici aux côtés des moines, si bien que l'établissement ressemblait davantage à une petite ville qu'à un simple monastère."
+   },
+   "3": {
+    "title": "La cathédrale et l'arche des murmures",
+    "line": "De toutes les églises du site, la cathédrale est la plus grande."
+   },
+   "4": {
+    "title": "La croix des Écritures",
+    "line": "La croix des Écritures compte parmi les hautes croix les mieux conservées d'Irlande."
+   },
+   "5": {
+    "title": "La croix nord et la croix sud",
+    "line": "Deux autres hautes croix se dressent dans l'enclos de Clonmacnoise."
+   },
+   "6": {
+    "title": "Les dalles funéraires et l'église de saint Ciarán",
+    "line": "Un très grand nombre de dalles funéraires subsistent à Clonmacnoise, réalisées entre environ le huitième et le douzième siècle."
+   },
+   "7": {
+    "title": "La tour ronde et Temple Finghin",
+    "line": "Une grande partie du sommet de la tour ronde de Clonmacnoise a disparu, mais elle reste un bon exemple des tours rondes, ou clochers isolés, typiques des sites ecclésiastiques irlandais."
+   },
+   "8": {
+    "title": "L'église des nonnes et le château",
+    "line": "À environ cinq cents mètres à l'est, au-delà du cimetière, se dresse l'église des nonnes."
+   }
+  },
+  "tagline": "Hautes croix, tours rondes et cité monastique au bord du fleuve"
+ },
+ "athlone-castle": {
+  "stops": {
+   "1": {
+    "title": "Le château sur le Shannon",
+    "line": "Bienvenue à Athlone Castle, au cœur d'Athlone, dans le comté de Westmeath.",
+    "paragraphs": [
+     "Bienvenue à Athlone Castle, au cœur d'Athlone, dans le comté de Westmeath. Le château se dresse sur la rive ouest du fleuve Shannon, à l'un des points de passage les plus importants du plus long fleuve d'Irlande.",
+     "En 1210, Athlone Castle fut élevé comme place forte royale, gardant un endroit clé où l'on pouvait traverser le Shannon à gué. Le roi Jean d'Angleterre ordonna le château de pierre, et son gouverneur en chef en Irlande, l'évêque John de Gray de Norwich, le fit construire. Son but était de protéger le passage et de donner aux Normands un point d'appui à partir duquel avancer vers l'ouest, dans le Connacht.",
+     "Pendant des siècles, celui qui tenait Athlone contrôlait un passage important du Shannon vers l'ouest de l'Irlande.",
+     "Ce n'est pas la première forteresse à s'être dressée à cet endroit. Le premier château attesté ici était en bois, élevé en 1129 par Toirrdelbach Ua Conchobair, le roi de Connacht, qui construisit aussi un pont sur le fleuve.",
+     "Au fil des siècles, le château a été modifié et renforcé de nombreuses fois. Il comprend encore des parties du château de 1210, ainsi que des ajouts réalisés au fur et à mesure de l'évolution de la guerre. Il présente de nombreux traits d'une fortification de l'époque napoléonienne, lorsqu'il fut remodelé pour défendre le passage."
+    ]
+   },
+   "2": {
+    "title": "Du fort de bois au donjon de pierre",
+    "line": "L'évêque John de Gray dépensa cent vingt-neuf livres en 1210 pour construire Athlone Castle, en le plaçant là où se dressait déjà une ancienne butte de terre, appelée motte."
+   },
+   "3": {
+    "title": "Murailles, tours tambour et la Présidence",
+    "line": "À la fin du treizième siècle, les défenses du château furent grandement améliorées."
+   },
+   "4": {
+    "title": "Les sièges d'Athlone",
+    "line": "De 1689 à 1691, l'Irlande devint un champ de bataille dans une guerre européenne plus vaste."
+   },
+   "5": {
+    "title": "Incendie, caserne et remodelage",
+    "line": "Les murailles extérieures et les tours du château furent gravement endommagées par les tirs pendant les sièges de 1690 et 1691."
+   },
+   "6": {
+    "title": "Le château devenu centre des visiteurs",
+    "line": "L'Old Athlone Society installa un musée à l'intérieur du château en 1967, présentant des objets sur la ville, la région environnante et la vie populaire locale."
+   }
+  },
+  "tagline": "Une forteresse du Shannon et le grand siège de 1691"
  }
 }

@@ -6845,5 +6845,355 @@ window.EARWISE_ATTRACTIONS = [
   "country": "苏格兰",
   "href": "/zh/st-magnus-cathedral-kirkwall/",
   "q": "st magnus cathedral kirkwall scotland st magnus cathedral 圣马格努斯大教堂 苏格兰"
+ },
+ {
+  "title": "都柏林圣三一学院与凯尔经",
+  "place": "Dublin",
+  "country": "爱尔兰",
+  "href": "/zh/trinity-college-book-of-kells/",
+  "q": "trinity college dublin and the book of kells dublin ireland trinity college dublin and the book of kells 都柏林圣三一学院与凯尔经 爱尔兰"
+ },
+ {
+  "title": "吉尼斯仓库",
+  "place": "Dublin",
+  "country": "爱尔兰",
+  "href": "/zh/guinness-storehouse/",
+  "q": "guinness storehouse dublin ireland guinness storehouse 吉尼斯仓库 爱尔兰"
+ },
+ {
+  "title": "都柏林城堡",
+  "place": "Dublin",
+  "country": "爱尔兰",
+  "href": "/zh/dublin-castle/",
+  "q": "dublin castle dublin ireland dublin castle 都柏林城堡 爱尔兰"
+ },
+ {
+  "title": "基尔梅纳姆监狱",
+  "place": "Dublin",
+  "country": "爱尔兰",
+  "href": "/zh/kilmainham-gaol/",
+  "q": "kilmainham gaol dublin ireland kilmainham gaol 基尔梅纳姆监狱 爱尔兰"
+ },
+ {
+  "title": "基督堂大教堂",
+  "place": "Dublin",
+  "country": "爱尔兰",
+  "href": "/zh/christ-church-cathedral-dublin/",
+  "q": "christ church cathedral, dublin dublin ireland christ church cathedral, dublin 基督堂大教堂 爱尔兰"
+ },
+ {
+  "title": "圣帕特里克大教堂",
+  "place": "Dublin",
+  "country": "爱尔兰",
+  "href": "/zh/st-patricks-cathedral-dublin/",
+  "q": "st patrick's cathedral, dublin dublin ireland st patrick's cathedral, dublin 圣帕特里克大教堂 爱尔兰"
+ },
+ {
+  "title": "爱尔兰国家博物馆考古馆",
+  "place": "Dublin",
+  "country": "爱尔兰",
+  "href": "/zh/national-museum-ireland-archaeology/",
+  "q": "national museum of ireland, archaeology dublin ireland national museum of ireland, archaeology 爱尔兰国家博物馆考古馆 爱尔兰"
+ },
+ {
+  "title": "切斯特·比替图书馆",
+  "place": "Dublin",
+  "country": "爱尔兰",
+  "href": "/zh/chester-beatty-library/",
+  "q": "chester beatty dublin ireland chester beatty 切斯特·比替图书馆 爱尔兰"
+ },
+ {
+  "title": "格拉斯内文公墓",
+  "place": "Dublin",
+  "country": "爱尔兰",
+  "href": "/zh/glasnevin-cemetery/",
+  "q": "glasnevin cemetery dublin ireland glasnevin cemetery 格拉斯内文公墓 爱尔兰"
+ },
+ {
+  "title": "豪斯悬崖步道",
+  "place": "Howth",
+  "country": "爱尔兰",
+  "href": "/zh/howth-cliff-walk/",
+  "q": "howth head and harbour howth ireland howth head and harbour 豪斯悬崖步道 爱尔兰"
+ },
+ {
+  "title": "都柏林乔治亚式街区漫步",
+  "place": "Dublin",
+  "country": "爱尔兰",
+  "href": "/zh/dublin-georgian-walk/",
+  "q": "dublin georgian walk dublin ireland dublin georgian walk 都柏林乔治亚式街区漫步 爱尔兰"
+ },
+ {
+  "title": "纽格莱奇与布鲁纳博因",
+  "place": "County Meath",
+  "country": "爱尔兰",
+  "href": "/zh/newgrange-bru-na-boinne/",
+  "q": "newgrange and brú na bóinne county meath ireland newgrange and brú na bóinne 纽格莱奇与布鲁纳博因 爱尔兰"
+ },
+ {
+  "title": "塔拉山",
+  "place": "County Meath",
+  "country": "爱尔兰",
+  "href": "/zh/hill-of-tara/",
+  "q": "hill of tara county meath ireland hill of tara 塔拉山 爱尔兰"
+ },
+ {
+  "title": "特里姆城堡",
+  "place": "Trim",
+  "country": "爱尔兰",
+  "href": "/zh/trim-castle/",
+  "q": "trim castle trim ireland trim castle 特里姆城堡 爱尔兰"
+ },
+ {
+  "title": "莫纳斯特博伊斯",
+  "place": "County Louth",
+  "country": "爱尔兰",
+  "href": "/zh/monasterboice/",
+  "q": "monasterboice county louth ireland monasterboice 莫纳斯特博伊斯 爱尔兰"
+ },
+ {
+  "title": "格伦达洛",
+  "place": "County Wicklow",
+  "country": "爱尔兰",
+  "href": "/zh/glendalough/",
+  "q": "glendalough county wicklow ireland glendalough 格伦达洛 爱尔兰"
+ },
+ {
+  "title": "鲍尔斯科特",
+  "place": "Enniskerry",
+  "country": "爱尔兰",
+  "href": "/zh/powerscourt-estate-gardens/",
+  "q": "powerscourt estate and gardens enniskerry ireland powerscourt estate and gardens 鲍尔斯科特 爱尔兰"
+ },
+ {
+  "title": "基尔肯尼城堡",
+  "place": "Kilkenny",
+  "country": "爱尔兰",
+  "href": "/zh/kilkenny-castle/",
+  "q": "kilkenny castle kilkenny ireland kilkenny castle 基尔肯尼城堡 爱尔兰"
+ },
+ {
+  "title": "卡舍尔岩",
+  "place": "Cashel",
+  "country": "爱尔兰",
+  "href": "/zh/rock-of-cashel/",
+  "q": "rock of cashel cashel ireland rock of cashel 卡舍尔岩 爱尔兰"
+ },
+ {
+  "title": "卡希尔城堡",
+  "place": "Cahir",
+  "country": "爱尔兰",
+  "href": "/zh/cahir-castle/",
+  "q": "cahir castle cahir ireland cahir castle 卡希尔城堡 爱尔兰"
+ },
+ {
+  "title": "沃特福德维京三角区",
+  "place": "Waterford",
+  "country": "爱尔兰",
+  "href": "/zh/waterford-viking-triangle/",
+  "q": "waterford viking triangle waterford ireland waterford viking triangle 沃特福德维京三角区 爱尔兰"
+ },
+ {
+  "title": "胡克灯塔",
+  "place": "Hook Peninsula",
+  "country": "爱尔兰",
+  "href": "/zh/hook-lighthouse/",
+  "q": "hook lighthouse hook peninsula ireland hook lighthouse 胡克灯塔 爱尔兰"
+ },
+ {
+  "title": "基尔肯尼中世纪一英里漫步",
+  "place": "Kilkenny",
+  "country": "爱尔兰",
+  "href": "/zh/kilkenny-medieval-mile-walk/",
+  "q": "kilkenny medieval mile walk kilkenny ireland kilkenny medieval mile walk 基尔肯尼中世纪一英里漫步 爱尔兰"
+ },
+ {
+  "title": "布拉尼城堡与花园",
+  "place": "Blarney",
+  "country": "爱尔兰",
+  "href": "/zh/blarney-castle/",
+  "q": "blarney castle and gardens blarney ireland blarney castle and gardens 布拉尼城堡与花园 爱尔兰"
+ },
+ {
+  "title": "科夫与泰坦尼克体验馆",
+  "place": "Cobh",
+  "country": "爱尔兰",
+  "href": "/zh/cobh-titanic-experience/",
+  "q": "cobh and the titanic experience cobh ireland cobh and the titanic experience 科夫与泰坦尼克体验馆 爱尔兰"
+ },
+ {
+  "title": "科克市区：尚登与圣芬巴尔大教堂",
+  "place": "Cork",
+  "country": "爱尔兰",
+  "href": "/zh/cork-city-shandon/",
+  "q": "cork city: shandon and st fin barre's cathedral cork ireland cork city: shandon and st fin barre's cathedral 科克市区：尚登与圣芬巴尔大教堂 爱尔兰"
+ },
+ {
+  "title": "金塞尔查尔斯堡",
+  "place": "Kinsale",
+  "country": "爱尔兰",
+  "href": "/zh/charles-fort-kinsale/",
+  "q": "charles fort, kinsale kinsale ireland charles fort, kinsale 金塞尔查尔斯堡 爱尔兰"
+ },
+ {
+  "title": "基拉尼国家公园与马克罗斯庄园",
+  "place": "Killarney",
+  "country": "爱尔兰",
+  "href": "/zh/killarney-national-park-muckross/",
+  "q": "killarney national park and muckross house killarney ireland killarney national park and muckross house 基拉尼国家公园与马克罗斯庄园 爱尔兰"
+ },
+ {
+  "title": "邓洛峡谷",
+  "place": "Killarney",
+  "country": "爱尔兰",
+  "href": "/zh/gap-of-dunloe/",
+  "q": "gap of dunloe killarney ireland gap of dunloe 邓洛峡谷 爱尔兰"
+ },
+ {
+  "title": "圣迈克尔岩岛",
+  "place": "County Kerry",
+  "country": "爱尔兰",
+  "href": "/zh/skellig-michael/",
+  "q": "skellig michael county kerry ireland skellig michael 圣迈克尔岩岛 爱尔兰"
+ },
+ {
+  "title": "丁格尔半岛与斯莱角",
+  "place": "Dingle Peninsula",
+  "country": "爱尔兰",
+  "href": "/zh/dingle-peninsula-slea-head/",
+  "q": "dingle peninsula and slea head dingle peninsula ireland dingle peninsula and slea head 丁格尔半岛与斯莱角 爱尔兰"
+ },
+ {
+  "title": "凯里之环",
+  "place": "County Kerry",
+  "country": "爱尔兰",
+  "href": "/zh/ring-of-kerry/",
+  "q": "ring of kerry county kerry ireland ring of kerry 凯里之环 爱尔兰"
+ },
+ {
+  "title": "莫赫悬崖",
+  "place": "County Clare",
+  "country": "爱尔兰",
+  "href": "/zh/cliffs-of-moher/",
+  "q": "cliffs of moher county clare ireland cliffs of moher 莫赫悬崖 爱尔兰"
+ },
+ {
+  "title": "班拉蒂城堡与民俗公园",
+  "place": "Bunratty",
+  "country": "爱尔兰",
+  "href": "/zh/bunratty-castle-folk-park/",
+  "q": "bunratty castle and folk park bunratty ireland bunratty castle and folk park 班拉蒂城堡与民俗公园 爱尔兰"
+ },
+ {
+  "title": "巴伦高原与波尔纳布朗石棚墓",
+  "place": "The Burren",
+  "country": "爱尔兰",
+  "href": "/zh/the-burren-poulnabrone/",
+  "q": "the burren and poulnabrone dolmen the burren ireland the burren and poulnabrone dolmen 巴伦高原与波尔纳布朗石棚墓 爱尔兰"
+ },
+ {
+  "title": "阿伦群岛：邓安格斯堡（伊尼什莫尔岛）",
+  "place": "Inis Mór",
+  "country": "爱尔兰",
+  "href": "/zh/aran-islands-dun-aonghasa/",
+  "q": "aran islands: dún aonghasa (inis mór) inis mór ireland aran islands: dún aonghasa (inis mór) 阿伦群岛：邓安格斯堡（伊尼什莫尔岛） 爱尔兰"
+ },
+ {
+  "title": "凯尔莫尔修道院",
+  "place": "Connemara",
+  "country": "爱尔兰",
+  "href": "/zh/kylemore-abbey/",
+  "q": "kylemore abbey connemara ireland kylemore abbey 凯尔莫尔修道院 爱尔兰"
+ },
+ {
+  "title": "康尼马拉国家公园",
+  "place": "Connemara",
+  "country": "爱尔兰",
+  "href": "/zh/connemara-national-park/",
+  "q": "connemara national park connemara ireland connemara national park 康尼马拉国家公园 爱尔兰"
+ },
+ {
+  "title": "克利夫登与天空之路",
+  "place": "Clifden",
+  "country": "爱尔兰",
+  "href": "/zh/clifden-sky-road/",
+  "q": "clifden and the sky road clifden ireland clifden and the sky road 克利夫登与天空之路 爱尔兰"
+ },
+ {
+  "title": "克罗帕特里克山",
+  "place": "County Mayo",
+  "country": "爱尔兰",
+  "href": "/zh/croagh-patrick/",
+  "q": "croagh patrick county mayo ireland croagh patrick 克罗帕特里克山 爱尔兰"
+ },
+ {
+  "title": "阿基尔岛",
+  "place": "Achill Island",
+  "country": "爱尔兰",
+  "href": "/zh/achill-island/",
+  "q": "achill island achill island ireland achill island 阿基尔岛 爱尔兰"
+ },
+ {
+  "title": "戈尔韦拉丁区漫步",
+  "place": "Galway",
+  "country": "爱尔兰",
+  "href": "/zh/galway-latin-quarter-walk/",
+  "q": "galway latin quarter walk galway ireland galway latin quarter walk 戈尔韦拉丁区漫步 爱尔兰"
+ },
+ {
+  "title": "斯利夫利格悬崖",
+  "place": "County Donegal",
+  "country": "爱尔兰",
+  "href": "/zh/slieve-league-cliffs/",
+  "q": "sliabh liag (slieve league) cliffs county donegal ireland sliabh liag (slieve league) cliffs 斯利夫利格悬崖 爱尔兰"
+ },
+ {
+  "title": "格伦维城堡与国家公园",
+  "place": "County Donegal",
+  "country": "爱尔兰",
+  "href": "/zh/glenveagh-castle-national-park/",
+  "q": "glenveagh castle and national park county donegal ireland glenveagh castle and national park 格伦维城堡与国家公园 爱尔兰"
+ },
+ {
+  "title": "多尼戈尔城堡",
+  "place": "Donegal",
+  "country": "爱尔兰",
+  "href": "/zh/donegal-castle/",
+  "q": "donegal castle donegal ireland donegal castle 多尼戈尔城堡 爱尔兰"
+ },
+ {
+  "title": "马林角",
+  "place": "County Donegal",
+  "country": "爱尔兰",
+  "href": "/zh/malin-head/",
+  "q": "malin head county donegal ireland malin head 马林角 爱尔兰"
+ },
+ {
+  "title": "卡罗莫尔巨石墓群",
+  "place": "County Sligo",
+  "country": "爱尔兰",
+  "href": "/zh/carrowmore-megalithic-cemetery/",
+  "q": "carrowmore megalithic cemetery county sligo ireland carrowmore megalithic cemetery 卡罗莫尔巨石墓群 爱尔兰"
+ },
+ {
+  "title": "诺克纳里与梅芙女王的石冢",
+  "place": "County Sligo",
+  "country": "爱尔兰",
+  "href": "/zh/knocknarea-queen-maeves-cairn/",
+  "q": "knocknarea and queen maeve's cairn county sligo ireland knocknarea and queen maeve's cairn 诺克纳里与梅芙女王的石冢 爱尔兰"
+ },
+ {
+  "title": "克朗麦克诺伊斯",
+  "place": "County Offaly",
+  "country": "爱尔兰",
+  "href": "/zh/clonmacnoise/",
+  "q": "clonmacnoise county offaly ireland clonmacnoise 克朗麦克诺伊斯 爱尔兰"
+ },
+ {
+  "title": "阿斯隆城堡",
+  "place": "Athlone",
+  "country": "爱尔兰",
+  "href": "/zh/athlone-castle/",
+  "q": "athlone castle athlone ireland athlone castle 阿斯隆城堡 爱尔兰"
  }
 ];

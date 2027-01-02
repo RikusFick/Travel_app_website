@@ -9780,6 +9780,506 @@
       "price": 1.99,
       "currency": "EUR",
       "free": false
+    },
+    {
+      "id": "trinity-college-book-of-kells",
+      "title": "Trinity College Dublin and the Book of Kells",
+      "country": "ireland",
+      "place": "Dublin",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "guinness-storehouse",
+      "title": "Guinness Storehouse",
+      "country": "ireland",
+      "place": "Dublin",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "dublin-castle",
+      "title": "Dublin Castle",
+      "country": "ireland",
+      "place": "Dublin",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "kilmainham-gaol",
+      "title": "Kilmainham Gaol",
+      "country": "ireland",
+      "place": "Dublin",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "christ-church-cathedral-dublin",
+      "title": "Christ Church Cathedral, Dublin",
+      "country": "ireland",
+      "place": "Dublin",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "st-patricks-cathedral-dublin",
+      "title": "St Patrick's Cathedral, Dublin",
+      "country": "ireland",
+      "place": "Dublin",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "national-museum-ireland-archaeology",
+      "title": "National Museum of Ireland, Archaeology",
+      "country": "ireland",
+      "place": "Dublin",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "chester-beatty-library",
+      "title": "Chester Beatty",
+      "country": "ireland",
+      "place": "Dublin",
+      "stops": 5,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "glasnevin-cemetery",
+      "title": "Glasnevin Cemetery",
+      "country": "ireland",
+      "place": "Dublin",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "howth-cliff-walk",
+      "title": "Howth Head and Harbour",
+      "country": "ireland",
+      "place": "Howth",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "dublin-georgian-walk",
+      "title": "Dublin Georgian walk",
+      "country": "ireland",
+      "place": "Dublin",
+      "stops": 5,
+      "price": 0,
+      "currency": "EUR",
+      "free": true
+    },
+    {
+      "id": "newgrange-bru-na-boinne",
+      "title": "Newgrange and Brú na Bóinne",
+      "country": "ireland",
+      "place": "County Meath",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "hill-of-tara",
+      "title": "Hill of Tara",
+      "country": "ireland",
+      "place": "County Meath",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "trim-castle",
+      "title": "Trim Castle",
+      "country": "ireland",
+      "place": "Trim",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "monasterboice",
+      "title": "Monasterboice",
+      "country": "ireland",
+      "place": "County Louth",
+      "stops": 5,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "glendalough",
+      "title": "Glendalough",
+      "country": "ireland",
+      "place": "County Wicklow",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "powerscourt-estate-gardens",
+      "title": "Powerscourt Estate and Gardens",
+      "country": "ireland",
+      "place": "Enniskerry",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "kilkenny-castle",
+      "title": "Kilkenny Castle",
+      "country": "ireland",
+      "place": "Kilkenny",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "rock-of-cashel",
+      "title": "Rock of Cashel",
+      "country": "ireland",
+      "place": "Cashel",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "cahir-castle",
+      "title": "Cahir Castle",
+      "country": "ireland",
+      "place": "Cahir",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "waterford-viking-triangle",
+      "title": "Waterford Viking Triangle",
+      "country": "ireland",
+      "place": "Waterford",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "hook-lighthouse",
+      "title": "Hook Lighthouse",
+      "country": "ireland",
+      "place": "Hook Peninsula",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "kilkenny-medieval-mile-walk",
+      "title": "Kilkenny Medieval Mile Walk",
+      "country": "ireland",
+      "place": "Kilkenny",
+      "stops": 7,
+      "price": 0,
+      "currency": "EUR",
+      "free": true
+    },
+    {
+      "id": "blarney-castle",
+      "title": "Blarney Castle and Gardens",
+      "country": "ireland",
+      "place": "Blarney",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "cobh-titanic-experience",
+      "title": "Cobh and the Titanic Experience",
+      "country": "ireland",
+      "place": "Cobh",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "cork-city-shandon",
+      "title": "Cork City: Shandon and St Fin Barre's Cathedral",
+      "country": "ireland",
+      "place": "Cork",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "charles-fort-kinsale",
+      "title": "Charles Fort, Kinsale",
+      "country": "ireland",
+      "place": "Kinsale",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "killarney-national-park-muckross",
+      "title": "Killarney National Park and Muckross House",
+      "country": "ireland",
+      "place": "Killarney",
+      "stops": 8,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "gap-of-dunloe",
+      "title": "Gap of Dunloe",
+      "country": "ireland",
+      "place": "Killarney",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "skellig-michael",
+      "title": "Skellig Michael",
+      "country": "ireland",
+      "place": "County Kerry",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "dingle-peninsula-slea-head",
+      "title": "Dingle Peninsula and Slea Head",
+      "country": "ireland",
+      "place": "Dingle Peninsula",
+      "stops": 7,
+      "price": 3.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "ring-of-kerry",
+      "title": "Ring of Kerry",
+      "country": "ireland",
+      "place": "County Kerry",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "cliffs-of-moher",
+      "title": "Cliffs of Moher",
+      "country": "ireland",
+      "place": "County Clare",
+      "stops": 8,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "bunratty-castle-folk-park",
+      "title": "Bunratty Castle and Folk Park",
+      "country": "ireland",
+      "place": "Bunratty",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "the-burren-poulnabrone",
+      "title": "The Burren and Poulnabrone Dolmen",
+      "country": "ireland",
+      "place": "The Burren",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "aran-islands-dun-aonghasa",
+      "title": "Aran Islands: Dún Aonghasa (Inis Mór)",
+      "country": "ireland",
+      "place": "Inis Mór",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "kylemore-abbey",
+      "title": "Kylemore Abbey",
+      "country": "ireland",
+      "place": "Connemara",
+      "stops": 6,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "connemara-national-park",
+      "title": "Connemara National Park",
+      "country": "ireland",
+      "place": "Connemara",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "clifden-sky-road",
+      "title": "Clifden and the Sky Road",
+      "country": "ireland",
+      "place": "Clifden",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "croagh-patrick",
+      "title": "Croagh Patrick",
+      "country": "ireland",
+      "place": "County Mayo",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "achill-island",
+      "title": "Achill Island",
+      "country": "ireland",
+      "place": "Achill Island",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "galway-latin-quarter-walk",
+      "title": "Galway Latin Quarter Walk",
+      "country": "ireland",
+      "place": "Galway",
+      "stops": 7,
+      "price": 0,
+      "currency": "EUR",
+      "free": true
+    },
+    {
+      "id": "slieve-league-cliffs",
+      "title": "Sliabh Liag (Slieve League) Cliffs",
+      "country": "ireland",
+      "place": "County Donegal",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "glenveagh-castle-national-park",
+      "title": "Glenveagh Castle and National Park",
+      "country": "ireland",
+      "place": "County Donegal",
+      "stops": 7,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "donegal-castle",
+      "title": "Donegal Castle",
+      "country": "ireland",
+      "place": "Donegal",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "malin-head",
+      "title": "Malin Head",
+      "country": "ireland",
+      "place": "County Donegal",
+      "stops": 7,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "carrowmore-megalithic-cemetery",
+      "title": "Carrowmore Megalithic Cemetery",
+      "country": "ireland",
+      "place": "County Sligo",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "knocknarea-queen-maeves-cairn",
+      "title": "Knocknarea and Queen Maeve's Cairn",
+      "country": "ireland",
+      "place": "County Sligo",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "clonmacnoise",
+      "title": "Clonmacnoise",
+      "country": "ireland",
+      "place": "County Offaly",
+      "stops": 8,
+      "price": 2.99,
+      "currency": "EUR",
+      "free": false
+    },
+    {
+      "id": "athlone-castle",
+      "title": "Athlone Castle",
+      "country": "ireland",
+      "place": "Athlone",
+      "stops": 6,
+      "price": 1.99,
+      "currency": "EUR",
+      "free": false
     }
   ]
 }

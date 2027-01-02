@@ -6845,5 +6845,355 @@ window.EARWISE_ATTRACTIONS = [
   "country": "スコットランド",
   "href": "/ja/st-magnus-cathedral-kirkwall/",
   "q": "st magnus cathedral kirkwall scotland st magnus cathedral セント・マグナス大聖堂 スコットランド"
+ },
+ {
+  "title": "ダブリンのトリニティ・カレッジとケルズの書",
+  "place": "Dublin",
+  "country": "アイルランド",
+  "href": "/ja/trinity-college-book-of-kells/",
+  "q": "trinity college dublin and the book of kells dublin ireland trinity college dublin and the book of kells ダブリンのトリニティ・カレッジとケルズの書 アイルランド"
+ },
+ {
+  "title": "ギネス・ストアハウス",
+  "place": "Dublin",
+  "country": "アイルランド",
+  "href": "/ja/guinness-storehouse/",
+  "q": "guinness storehouse dublin ireland guinness storehouse ギネス・ストアハウス アイルランド"
+ },
+ {
+  "title": "ダブリン城",
+  "place": "Dublin",
+  "country": "アイルランド",
+  "href": "/ja/dublin-castle/",
+  "q": "dublin castle dublin ireland dublin castle ダブリン城 アイルランド"
+ },
+ {
+  "title": "キルメインハム刑務所",
+  "place": "Dublin",
+  "country": "アイルランド",
+  "href": "/ja/kilmainham-gaol/",
+  "q": "kilmainham gaol dublin ireland kilmainham gaol キルメインハム刑務所 アイルランド"
+ },
+ {
+  "title": "クライストチャーチ大聖堂",
+  "place": "Dublin",
+  "country": "アイルランド",
+  "href": "/ja/christ-church-cathedral-dublin/",
+  "q": "christ church cathedral, dublin dublin ireland christ church cathedral, dublin クライストチャーチ大聖堂 アイルランド"
+ },
+ {
+  "title": "聖パトリック大聖堂",
+  "place": "Dublin",
+  "country": "アイルランド",
+  "href": "/ja/st-patricks-cathedral-dublin/",
+  "q": "st patrick's cathedral, dublin dublin ireland st patrick's cathedral, dublin 聖パトリック大聖堂 アイルランド"
+ },
+ {
+  "title": "アイルランド国立博物館考古学部門",
+  "place": "Dublin",
+  "country": "アイルランド",
+  "href": "/ja/national-museum-ireland-archaeology/",
+  "q": "national museum of ireland, archaeology dublin ireland national museum of ireland, archaeology アイルランド国立博物館考古学部門 アイルランド"
+ },
+ {
+  "title": "チェスター・ビーティー・ライブラリー",
+  "place": "Dublin",
+  "country": "アイルランド",
+  "href": "/ja/chester-beatty-library/",
+  "q": "chester beatty dublin ireland chester beatty チェスター・ビーティー・ライブラリー アイルランド"
+ },
+ {
+  "title": "グラスネヴィン墓地",
+  "place": "Dublin",
+  "country": "アイルランド",
+  "href": "/ja/glasnevin-cemetery/",
+  "q": "glasnevin cemetery dublin ireland glasnevin cemetery グラスネヴィン墓地 アイルランド"
+ },
+ {
+  "title": "ハウスクリフト散策",
+  "place": "Howth",
+  "country": "アイルランド",
+  "href": "/ja/howth-cliff-walk/",
+  "q": "howth head and harbour howth ireland howth head and harbour ハウスクリフト散策 アイルランド"
+ },
+ {
+  "title": "ダブリンのジョージアン様式散策",
+  "place": "Dublin",
+  "country": "アイルランド",
+  "href": "/ja/dublin-georgian-walk/",
+  "q": "dublin georgian walk dublin ireland dublin georgian walk ダブリンのジョージアン様式散策 アイルランド"
+ },
+ {
+  "title": "ニューグレンジとブルー・ナ・ボーニャ",
+  "place": "County Meath",
+  "country": "アイルランド",
+  "href": "/ja/newgrange-bru-na-boinne/",
+  "q": "newgrange and brú na bóinne county meath ireland newgrange and brú na bóinne ニューグレンジとブルー・ナ・ボーニャ アイルランド"
+ },
+ {
+  "title": "タラの丘",
+  "place": "County Meath",
+  "country": "アイルランド",
+  "href": "/ja/hill-of-tara/",
+  "q": "hill of tara county meath ireland hill of tara タラの丘 アイルランド"
+ },
+ {
+  "title": "トリム城",
+  "place": "Trim",
+  "country": "アイルランド",
+  "href": "/ja/trim-castle/",
+  "q": "trim castle trim ireland trim castle トリム城 アイルランド"
+ },
+ {
+  "title": "モナスターボイス",
+  "place": "County Louth",
+  "country": "アイルランド",
+  "href": "/ja/monasterboice/",
+  "q": "monasterboice county louth ireland monasterboice モナスターボイス アイルランド"
+ },
+ {
+  "title": "グレンダロッホ",
+  "place": "County Wicklow",
+  "country": "アイルランド",
+  "href": "/ja/glendalough/",
+  "q": "glendalough county wicklow ireland glendalough グレンダロッホ アイルランド"
+ },
+ {
+  "title": "パワーズコート",
+  "place": "Enniskerry",
+  "country": "アイルランド",
+  "href": "/ja/powerscourt-estate-gardens/",
+  "q": "powerscourt estate and gardens enniskerry ireland powerscourt estate and gardens パワーズコート アイルランド"
+ },
+ {
+  "title": "キルケニー城",
+  "place": "Kilkenny",
+  "country": "アイルランド",
+  "href": "/ja/kilkenny-castle/",
+  "q": "kilkenny castle kilkenny ireland kilkenny castle キルケニー城 アイルランド"
+ },
+ {
+  "title": "ロック・オブ・キャシェル",
+  "place": "Cashel",
+  "country": "アイルランド",
+  "href": "/ja/rock-of-cashel/",
+  "q": "rock of cashel cashel ireland rock of cashel ロック・オブ・キャシェル アイルランド"
+ },
+ {
+  "title": "ケア城",
+  "place": "Cahir",
+  "country": "アイルランド",
+  "href": "/ja/cahir-castle/",
+  "q": "cahir castle cahir ireland cahir castle ケア城 アイルランド"
+ },
+ {
+  "title": "ウォーターフォード・ヴァイキング・トライアングル",
+  "place": "Waterford",
+  "country": "アイルランド",
+  "href": "/ja/waterford-viking-triangle/",
+  "q": "waterford viking triangle waterford ireland waterford viking triangle ウォーターフォード・ヴァイキング・トライアングル アイルランド"
+ },
+ {
+  "title": "フック灯台",
+  "place": "Hook Peninsula",
+  "country": "アイルランド",
+  "href": "/ja/hook-lighthouse/",
+  "q": "hook lighthouse hook peninsula ireland hook lighthouse フック灯台 アイルランド"
+ },
+ {
+  "title": "キルケニー・メディバル・マイル散策",
+  "place": "Kilkenny",
+  "country": "アイルランド",
+  "href": "/ja/kilkenny-medieval-mile-walk/",
+  "q": "kilkenny medieval mile walk kilkenny ireland kilkenny medieval mile walk キルケニー・メディバル・マイル散策 アイルランド"
+ },
+ {
+  "title": "ブラーニー城と庭園",
+  "place": "Blarney",
+  "country": "アイルランド",
+  "href": "/ja/blarney-castle/",
+  "q": "blarney castle and gardens blarney ireland blarney castle and gardens ブラーニー城と庭園 アイルランド"
+ },
+ {
+  "title": "コーヴとタイタニック・エクスペリエンス",
+  "place": "Cobh",
+  "country": "アイルランド",
+  "href": "/ja/cobh-titanic-experience/",
+  "q": "cobh and the titanic experience cobh ireland cobh and the titanic experience コーヴとタイタニック・エクスペリエンス アイルランド"
+ },
+ {
+  "title": "コーク市街：シャンドンと聖フィンバー大聖堂",
+  "place": "Cork",
+  "country": "アイルランド",
+  "href": "/ja/cork-city-shandon/",
+  "q": "cork city: shandon and st fin barre's cathedral cork ireland cork city: shandon and st fin barre's cathedral コーク市街：シャンドンと聖フィンバー大聖堂 アイルランド"
+ },
+ {
+  "title": "チャールズ砦、キンセール",
+  "place": "Kinsale",
+  "country": "アイルランド",
+  "href": "/ja/charles-fort-kinsale/",
+  "q": "charles fort, kinsale kinsale ireland charles fort, kinsale チャールズ砦、キンセール アイルランド"
+ },
+ {
+  "title": "キラーニー国立公園とマクロス・ハウス",
+  "place": "Killarney",
+  "country": "アイルランド",
+  "href": "/ja/killarney-national-park-muckross/",
+  "q": "killarney national park and muckross house killarney ireland killarney national park and muckross house キラーニー国立公園とマクロス・ハウス アイルランド"
+ },
+ {
+  "title": "ダンロー峡谷",
+  "place": "Killarney",
+  "country": "アイルランド",
+  "href": "/ja/gap-of-dunloe/",
+  "q": "gap of dunloe killarney ireland gap of dunloe ダンロー峡谷 アイルランド"
+ },
+ {
+  "title": "スケリグ・マイケル",
+  "place": "County Kerry",
+  "country": "アイルランド",
+  "href": "/ja/skellig-michael/",
+  "q": "skellig michael county kerry ireland skellig michael スケリグ・マイケル アイルランド"
+ },
+ {
+  "title": "ディングル半島とスリー・ヘッド",
+  "place": "Dingle Peninsula",
+  "country": "アイルランド",
+  "href": "/ja/dingle-peninsula-slea-head/",
+  "q": "dingle peninsula and slea head dingle peninsula ireland dingle peninsula and slea head ディングル半島とスリー・ヘッド アイルランド"
+ },
+ {
+  "title": "リング・オブ・ケリー",
+  "place": "County Kerry",
+  "country": "アイルランド",
+  "href": "/ja/ring-of-kerry/",
+  "q": "ring of kerry county kerry ireland ring of kerry リング・オブ・ケリー アイルランド"
+ },
+ {
+  "title": "モハーの断崖",
+  "place": "County Clare",
+  "country": "アイルランド",
+  "href": "/ja/cliffs-of-moher/",
+  "q": "cliffs of moher county clare ireland cliffs of moher モハーの断崖 アイルランド"
+ },
+ {
+  "title": "バンラッティ城と民俗公園",
+  "place": "Bunratty",
+  "country": "アイルランド",
+  "href": "/ja/bunratty-castle-folk-park/",
+  "q": "bunratty castle and folk park bunratty ireland bunratty castle and folk park バンラッティ城と民俗公園 アイルランド"
+ },
+ {
+  "title": "バレン高原とポールナブローン・ドルメン",
+  "place": "The Burren",
+  "country": "アイルランド",
+  "href": "/ja/the-burren-poulnabrone/",
+  "q": "the burren and poulnabrone dolmen the burren ireland the burren and poulnabrone dolmen バレン高原とポールナブローン・ドルメン アイルランド"
+ },
+ {
+  "title": "アラン諸島：ドゥーン・エンガス（イニシュモア）",
+  "place": "Inis Mór",
+  "country": "アイルランド",
+  "href": "/ja/aran-islands-dun-aonghasa/",
+  "q": "aran islands: dún aonghasa (inis mór) inis mór ireland aran islands: dún aonghasa (inis mór) アラン諸島：ドゥーン・エンガス（イニシュモア） アイルランド"
+ },
+ {
+  "title": "カイルモア修道院",
+  "place": "Connemara",
+  "country": "アイルランド",
+  "href": "/ja/kylemore-abbey/",
+  "q": "kylemore abbey connemara ireland kylemore abbey カイルモア修道院 アイルランド"
+ },
+ {
+  "title": "コニマラ国立公園",
+  "place": "Connemara",
+  "country": "アイルランド",
+  "href": "/ja/connemara-national-park/",
+  "q": "connemara national park connemara ireland connemara national park コニマラ国立公園 アイルランド"
+ },
+ {
+  "title": "クリフデンとスカイ・ロード",
+  "place": "Clifden",
+  "country": "アイルランド",
+  "href": "/ja/clifden-sky-road/",
+  "q": "clifden and the sky road clifden ireland clifden and the sky road クリフデンとスカイ・ロード アイルランド"
+ },
+ {
+  "title": "クロー・パトリック",
+  "place": "County Mayo",
+  "country": "アイルランド",
+  "href": "/ja/croagh-patrick/",
+  "q": "croagh patrick county mayo ireland croagh patrick クロー・パトリック アイルランド"
+ },
+ {
+  "title": "アキル島",
+  "place": "Achill Island",
+  "country": "アイルランド",
+  "href": "/ja/achill-island/",
+  "q": "achill island achill island ireland achill island アキル島 アイルランド"
+ },
+ {
+  "title": "ゴールウェイ、ラテン地区の散歩",
+  "place": "Galway",
+  "country": "アイルランド",
+  "href": "/ja/galway-latin-quarter-walk/",
+  "q": "galway latin quarter walk galway ireland galway latin quarter walk ゴールウェイ、ラテン地区の散歩 アイルランド"
+ },
+ {
+  "title": "スリーヴ・リーグの断崖",
+  "place": "County Donegal",
+  "country": "アイルランド",
+  "href": "/ja/slieve-league-cliffs/",
+  "q": "sliabh liag (slieve league) cliffs county donegal ireland sliabh liag (slieve league) cliffs スリーヴ・リーグの断崖 アイルランド"
+ },
+ {
+  "title": "グレンヴェア城と国立公園",
+  "place": "County Donegal",
+  "country": "アイルランド",
+  "href": "/ja/glenveagh-castle-national-park/",
+  "q": "glenveagh castle and national park county donegal ireland glenveagh castle and national park グレンヴェア城と国立公園 アイルランド"
+ },
+ {
+  "title": "ドニゴール城",
+  "place": "Donegal",
+  "country": "アイルランド",
+  "href": "/ja/donegal-castle/",
+  "q": "donegal castle donegal ireland donegal castle ドニゴール城 アイルランド"
+ },
+ {
+  "title": "マリン・ヘッド",
+  "place": "County Donegal",
+  "country": "アイルランド",
+  "href": "/ja/malin-head/",
+  "q": "malin head county donegal ireland malin head マリン・ヘッド アイルランド"
+ },
+ {
+  "title": "キャロウモア巨石墓群",
+  "place": "County Sligo",
+  "country": "アイルランド",
+  "href": "/ja/carrowmore-megalithic-cemetery/",
+  "q": "carrowmore megalithic cemetery county sligo ireland carrowmore megalithic cemetery キャロウモア巨石墓群 アイルランド"
+ },
+ {
+  "title": "ノックナリーとメイヴ女王のケルン",
+  "place": "County Sligo",
+  "country": "アイルランド",
+  "href": "/ja/knocknarea-queen-maeves-cairn/",
+  "q": "knocknarea and queen maeve's cairn county sligo ireland knocknarea and queen maeve's cairn ノックナリーとメイヴ女王のケルン アイルランド"
+ },
+ {
+  "title": "クロンマクノイズ",
+  "place": "County Offaly",
+  "country": "アイルランド",
+  "href": "/ja/clonmacnoise/",
+  "q": "clonmacnoise county offaly ireland clonmacnoise クロンマクノイズ アイルランド"
+ },
+ {
+  "title": "アスローン城",
+  "place": "Athlone",
+  "country": "アイルランド",
+  "href": "/ja/athlone-castle/",
+  "q": "athlone castle athlone ireland athlone castle アスローン城 アイルランド"
  }
 ];

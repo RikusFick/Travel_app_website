@@ -1,0 +1,802 @@
+[
+  {
+    "id": "trinity-college-book-of-kells",
+    "title": "Trinity College Dublin and the Book of Kells",
+    "place": "Dublin",
+    "region": "ireland-dublin",
+    "stops": 7,
+    "minutes": 11,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "guinness-storehouse",
+    "title": "Guinness Storehouse",
+    "place": "Dublin",
+    "region": "ireland-dublin",
+    "stops": 6,
+    "minutes": 11,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "dublin-castle",
+    "title": "Dublin Castle",
+    "place": "Dublin",
+    "region": "ireland-dublin",
+    "stops": 6,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "kilmainham-gaol",
+    "title": "Kilmainham Gaol",
+    "place": "Dublin",
+    "region": "ireland-dublin",
+    "stops": 6,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "christ-church-cathedral-dublin",
+    "title": "Christ Church Cathedral, Dublin",
+    "place": "Dublin",
+    "region": "ireland-dublin",
+    "stops": 6,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "st-patricks-cathedral-dublin",
+    "title": "St Patrick's Cathedral, Dublin",
+    "place": "Dublin",
+    "region": "ireland-dublin",
+    "stops": 6,
+    "minutes": 11,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "national-museum-ireland-archaeology",
+    "title": "National Museum of Ireland, Archaeology",
+    "place": "Dublin",
+    "region": "ireland-dublin",
+    "stops": 6,
+    "minutes": 11,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "chester-beatty-library",
+    "title": "Chester Beatty",
+    "place": "Dublin",
+    "region": "ireland-dublin",
+    "stops": 5,
+    "minutes": 9,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "glasnevin-cemetery",
+    "title": "Glasnevin Cemetery",
+    "place": "Dublin",
+    "region": "ireland-dublin",
+    "stops": 6,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "howth-cliff-walk",
+    "title": "Howth Head and Harbour",
+    "place": "Howth",
+    "region": "ireland-dublin",
+    "stops": 6,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "dublin-georgian-walk",
+    "title": "Dublin Georgian walk",
+    "place": "Dublin",
+    "region": "ireland-dublin",
+    "stops": 5,
+    "minutes": 11,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  },
+  {
+    "id": "newgrange-bru-na-boinne",
+    "title": "Newgrange and Brú na Bóinne",
+    "place": "County Meath",
+    "region": "ireland-ancient-east",
+    "stops": 7,
+    "minutes": 12,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "hill-of-tara",
+    "title": "Hill of Tara",
+    "place": "County Meath",
+    "region": "ireland-ancient-east",
+    "stops": 6,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "trim-castle",
+    "title": "Trim Castle",
+    "place": "Trim",
+    "region": "ireland-ancient-east",
+    "stops": 6,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "monasterboice",
+    "title": "Monasterboice",
+    "place": "County Louth",
+    "region": "ireland-ancient-east",
+    "stops": 5,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "glendalough",
+    "title": "Glendalough",
+    "place": "County Wicklow",
+    "region": "ireland-ancient-east",
+    "stops": 7,
+    "minutes": 13,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "powerscourt-estate-gardens",
+    "title": "Powerscourt Estate and Gardens",
+    "place": "Enniskerry",
+    "region": "ireland-ancient-east",
+    "stops": 6,
+    "minutes": 11,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "kilkenny-castle",
+    "title": "Kilkenny Castle",
+    "place": "Kilkenny",
+    "region": "ireland-ancient-east",
+    "stops": 6,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "rock-of-cashel",
+    "title": "Rock of Cashel",
+    "place": "Cashel",
+    "region": "ireland-ancient-east",
+    "stops": 7,
+    "minutes": 15,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "cahir-castle",
+    "title": "Cahir Castle",
+    "place": "Cahir",
+    "region": "ireland-ancient-east",
+    "stops": 6,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "waterford-viking-triangle",
+    "title": "Waterford Viking Triangle",
+    "place": "Waterford",
+    "region": "ireland-ancient-east",
+    "stops": 6,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "hook-lighthouse",
+    "title": "Hook Lighthouse",
+    "place": "Hook Peninsula",
+    "region": "ireland-ancient-east",
+    "stops": 6,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "kilkenny-medieval-mile-walk",
+    "title": "Kilkenny Medieval Mile Walk",
+    "place": "Kilkenny",
+    "region": "ireland-ancient-east",
+    "stops": 7,
+    "minutes": 13,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  },
+  {
+    "id": "blarney-castle",
+    "title": "Blarney Castle and Gardens",
+    "place": "Blarney",
+    "region": "ireland-cork-kerry",
+    "stops": 7,
+    "minutes": 14,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "cobh-titanic-experience",
+    "title": "Cobh and the Titanic Experience",
+    "place": "Cobh",
+    "region": "ireland-cork-kerry",
+    "stops": 6,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "cork-city-shandon",
+    "title": "Cork City: Shandon and St Fin Barre's Cathedral",
+    "place": "Cork",
+    "region": "ireland-cork-kerry",
+    "stops": 6,
+    "minutes": 12,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "charles-fort-kinsale",
+    "title": "Charles Fort, Kinsale",
+    "place": "Kinsale",
+    "region": "ireland-cork-kerry",
+    "stops": 6,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "killarney-national-park-muckross",
+    "title": "Killarney National Park and Muckross House",
+    "place": "Killarney",
+    "region": "ireland-cork-kerry",
+    "stops": 8,
+    "minutes": 14,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "gap-of-dunloe",
+    "title": "Gap of Dunloe",
+    "place": "Killarney",
+    "region": "ireland-cork-kerry",
+    "stops": 6,
+    "minutes": 8,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "skellig-michael",
+    "title": "Skellig Michael",
+    "place": "County Kerry",
+    "region": "ireland-cork-kerry",
+    "stops": 7,
+    "minutes": 12,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "dingle-peninsula-slea-head",
+    "title": "Dingle Peninsula and Slea Head",
+    "place": "Dingle Peninsula",
+    "region": "ireland-cork-kerry",
+    "stops": 7,
+    "minutes": 12,
+    "price": 3.99,
+    "priceLabel": "€3.99",
+    "prices": {
+      "EUR": 3.99,
+      "USD": 3.99,
+      "GBP": 3.49,
+      "ZAR": 79.99
+    }
+  },
+  {
+    "id": "ring-of-kerry",
+    "title": "Ring of Kerry",
+    "place": "County Kerry",
+    "region": "ireland-cork-kerry",
+    "stops": 7,
+    "minutes": 11,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "cliffs-of-moher",
+    "title": "Cliffs of Moher",
+    "place": "County Clare",
+    "region": "ireland-west",
+    "stops": 8,
+    "minutes": 17,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "bunratty-castle-folk-park",
+    "title": "Bunratty Castle and Folk Park",
+    "place": "Bunratty",
+    "region": "ireland-west",
+    "stops": 7,
+    "minutes": 15,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "the-burren-poulnabrone",
+    "title": "The Burren and Poulnabrone Dolmen",
+    "place": "The Burren",
+    "region": "ireland-west",
+    "stops": 7,
+    "minutes": 13,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "aran-islands-dun-aonghasa",
+    "title": "Aran Islands: Dún Aonghasa (Inis Mór)",
+    "place": "Inis Mór",
+    "region": "ireland-west",
+    "stops": 7,
+    "minutes": 12,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "kylemore-abbey",
+    "title": "Kylemore Abbey",
+    "place": "Connemara",
+    "region": "ireland-west",
+    "stops": 6,
+    "minutes": 11,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "connemara-national-park",
+    "title": "Connemara National Park",
+    "place": "Connemara",
+    "region": "ireland-west",
+    "stops": 6,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "clifden-sky-road",
+    "title": "Clifden and the Sky Road",
+    "place": "Clifden",
+    "region": "ireland-west",
+    "stops": 6,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "croagh-patrick",
+    "title": "Croagh Patrick",
+    "place": "County Mayo",
+    "region": "ireland-west",
+    "stops": 6,
+    "minutes": 10,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "achill-island",
+    "title": "Achill Island",
+    "place": "Achill Island",
+    "region": "ireland-west",
+    "stops": 7,
+    "minutes": 14,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "galway-latin-quarter-walk",
+    "title": "Galway Latin Quarter Walk",
+    "place": "Galway",
+    "region": "ireland-west",
+    "stops": 7,
+    "minutes": 12,
+    "price": 0,
+    "priceLabel": "Free",
+    "prices": {
+      "EUR": 0,
+      "USD": 0,
+      "GBP": 0,
+      "ZAR": 0
+    }
+  },
+  {
+    "id": "slieve-league-cliffs",
+    "title": "Sliabh Liag (Slieve League) Cliffs",
+    "place": "County Donegal",
+    "region": "ireland-northwest-midlands",
+    "stops": 7,
+    "minutes": 11,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "glenveagh-castle-national-park",
+    "title": "Glenveagh Castle and National Park",
+    "place": "County Donegal",
+    "region": "ireland-northwest-midlands",
+    "stops": 7,
+    "minutes": 12,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "donegal-castle",
+    "title": "Donegal Castle",
+    "place": "Donegal",
+    "region": "ireland-northwest-midlands",
+    "stops": 6,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "malin-head",
+    "title": "Malin Head",
+    "place": "County Donegal",
+    "region": "ireland-northwest-midlands",
+    "stops": 7,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "carrowmore-megalithic-cemetery",
+    "title": "Carrowmore Megalithic Cemetery",
+    "place": "County Sligo",
+    "region": "ireland-northwest-midlands",
+    "stops": 6,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "knocknarea-queen-maeves-cairn",
+    "title": "Knocknarea and Queen Maeve's Cairn",
+    "place": "County Sligo",
+    "region": "ireland-northwest-midlands",
+    "stops": 6,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  },
+  {
+    "id": "clonmacnoise",
+    "title": "Clonmacnoise",
+    "place": "County Offaly",
+    "region": "ireland-northwest-midlands",
+    "stops": 8,
+    "minutes": 13,
+    "price": 2.99,
+    "priceLabel": "€2.99",
+    "prices": {
+      "EUR": 2.99,
+      "USD": 2.99,
+      "GBP": 2.49,
+      "ZAR": 59.99
+    }
+  },
+  {
+    "id": "athlone-castle",
+    "title": "Athlone Castle",
+    "place": "Athlone",
+    "region": "ireland-northwest-midlands",
+    "stops": 6,
+    "minutes": 9,
+    "price": 1.99,
+    "priceLabel": "€1.99",
+    "prices": {
+      "EUR": 1.99,
+      "USD": 1.99,
+      "GBP": 1.99,
+      "ZAR": 39.99
+    }
+  }
+]
