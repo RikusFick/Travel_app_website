@@ -477,7 +477,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "roman forum palatine hill rome via sacra arch of titus vesta senate house augustus italy forum & palatine forum romain et palatin italie"
  },
  {
-  "title": "Navona, Trevi & the Spanish Steps",
+  "title": "Navone, Trevi et les escaliers de la Trinité-des-Monts",
   "place": "Rome",
   "country": "Italie",
   "href": "/fr/trevi-spanish-steps-navona-walk/",
@@ -617,7 +617,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "museo egizio turin egyptian museum kha merit ellesyia drovetti king list italy museo egizio musée égyptien de turin italie"
  },
  {
-  "title": "Naples",
+  "title": "Le centre historique de Naples et le musée archéologique national",
   "place": "Naples",
   "country": "Italie",
   "href": "/fr/naples-centre-mann/",
@@ -1499,7 +1499,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "konya mevlana rumi seljuk mosque museum turkey konya & mevlana konya : musée mevlana et monuments seldjoukides turquie"
  },
  {
-  "title": "Ankara: Anatolian Civilizations",
+  "title": "Ankara : musée des Civilisations anatoliennes",
   "place": "Ankara",
   "country": "Turquie",
   "href": "/fr/ankara-anatolian-civilizations/",
@@ -1940,7 +1940,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "jumeirah mosque dubai coast fatimid stone architecture uae jumeirah mosque & coast la mosquée de jumeirah et la côte émirats arabes unis"
  },
  {
-  "title": "Dubai Desert Conservation Reserve",
+  "title": "Réserve de conservation du désert de Dubaï",
   "place": "Dubai",
   "country": "Émirats arabes unis",
   "href": "/fr/dubai-desert-conservation-reserve/",
@@ -2052,7 +2052,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "jerash gerasa roman oval plaza cardo hadrian jordan jerash jerash jordanie"
  },
  {
-  "title": "Madaba",
+  "title": "Madaba, cité des mosaïques",
   "place": "Madaba",
   "country": "Jordanie",
   "href": "/fr/madaba/",
@@ -2094,7 +2094,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "petra monastery ad-deir ad deir climb jordan petra: the monastery pétra : la montée au monastère jordanie"
  },
  {
-  "title": "Petra: Royal Tombs",
+  "title": "Pétra : tombes royales et églises byzantines",
   "place": "Petra",
   "country": "Jordanie",
   "href": "/fr/petra-royal-tombs/",
@@ -2143,7 +2143,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "great sphinx and valley temples giza egypt great sphinx and valley temples, giza le grand sphinx et les temples de la vallée, gizeh égypte"
  },
  {
-  "title": "Grand Egyptian Museum: Grand Hall & Staircase",
+  "title": "Grand Musée égyptien : grand hall et escalier",
   "place": "Giza",
   "country": "Égypte",
   "href": "/fr/gem-grand-hall/",
@@ -2171,7 +2171,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "egyptian museum tahrir square cairo egypt egyptian museum, tahrir square, cairo musée égyptien, place tahrir, le caire égypte"
  },
  {
-  "title": "NMEC: The Royal Mummies Hall",
+  "title": "NMEC : salle des momies royales",
   "place": "Cairo",
   "country": "Égypte",
   "href": "/fr/nmec-royal-mummies/",
@@ -2213,14 +2213,14 @@ window.EARWISE_ATTRACTIONS = [
   "q": "sultan hassan mosque madrasa cairo egypt sultan hassan mosque-madrasa mosquée-madrasa du sultan hassan égypte"
  },
  {
-  "title": "Al-Muizz Street North, Islamic Cairo",
+  "title": "Rue al-Muizz nord, Le Caire islamique",
   "place": "Cairo",
   "country": "Égypte",
   "href": "/fr/islamic-cairo-muizz-north/",
   "q": "al muizz street north islamic cairo egypt al-muizz street north, islamic cairo al-muizz street north, islamic cairo égypte"
  },
  {
-  "title": "Al-Muizz Street South, Islamic Cairo",
+  "title": "Rue al-Muizz sud, Le Caire islamique",
   "place": "Cairo",
   "country": "Égypte",
   "href": "/fr/islamic-cairo-muizz-south/",
@@ -2255,14 +2255,14 @@ window.EARWISE_ATTRACTIONS = [
   "q": "saqqara step pyramid of djoser complex egypt saqqara: step pyramid of djoser complex saqqarah : le complexe de la pyramide à degrés de djéser égypte"
  },
  {
-  "title": "Saqqara: Pyramid of Teti & Nobles' Tombs",
+  "title": "Saqqarah : pyramide de Téti et tombes des nobles",
   "place": "Saqqara",
   "country": "Égypte",
   "href": "/fr/saqqara-teti/",
   "q": "saqqara pyramid of teti nobles tombs egypt saqqara: pyramid of teti & nobles' tombs saqqara: pyramid of teti & nobles' tombs égypte"
  },
  {
-  "title": "Saqqara: Pyramid of Unas & Causeway Tombs",
+  "title": "Saqqarah : pyramide d'Ounas et tombes de la chaussée",
   "place": "Saqqara",
   "country": "Égypte",
   "href": "/fr/saqqara-unas/",
@@ -2451,7 +2451,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "abu simbel great temple of ramesses ii egypt abu simbel: great temple of ramesses ii abou simbel : grand temple de ramsès deux égypte"
  },
  {
-  "title": "Abu Simbel: Small Temple of Nefertari",
+  "title": "Abou Simbel : petit temple d'Hathor et de Néfertari",
   "place": "Abu Simbel",
   "country": "Égypte",
   "href": "/fr/abu-simbel-small-temple/",
@@ -2507,7 +2507,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "ras mohammed national park sinai egypt ras mohammed national park, sinai parc national de ras mohammed, sinaï égypte"
  },
  {
-  "title": "Siwa: Temple of the Oracle",
+  "title": "Siwa : temple de l'Oracle",
   "place": "Siwa",
   "country": "Égypte",
   "href": "/fr/siwa-oracle-aghurmi/",
@@ -2759,7 +2759,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "cape point peninsula south africa cape point cape point et le cap de bonne-espérance afrique du sud"
  },
  {
-  "title": "Cape Town centre",
+  "title": "Le centre du Cap",
   "place": "Cape Town",
   "country": "Afrique du Sud",
   "href": "/fr/cape-town-centre/",
@@ -2836,7 +2836,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "tsitsikamma south africa tsitsikamma tsitsikamma afrique du sud"
  },
  {
-  "title": "Kruger Central",
+  "title": "Kruger central",
   "place": "Kruger National Park",
   "country": "Afrique du Sud",
   "href": "/fr/kruger-central/",
@@ -2857,7 +2857,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "kruger south national park africa kruger south kruger sud, skukuza, la rivière sabie afrique du sud"
  },
  {
-  "title": "Kruger south-west",
+  "title": "Kruger sud-ouest",
   "place": "Kruger National Park",
   "country": "Afrique du Sud",
   "href": "/fr/kruger-southwest/",

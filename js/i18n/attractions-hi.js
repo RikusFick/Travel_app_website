@@ -477,7 +477,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "roman forum palatine hill rome via sacra arch of titus vesta senate house augustus italy forum & palatine रोमन फ़ोरम और पैलेटाइन हिल इटली"
  },
  {
-  "title": "Navona, Trevi & the Spanish Steps",
+  "title": "पियाज़ा नवोना, ट्रेवी फ़ाउंटेन और स्पैनिश स्टेप्स",
   "place": "Rome",
   "country": "इटली",
   "href": "/hi/trevi-spanish-steps-navona-walk/",
@@ -1499,7 +1499,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "konya mevlana rumi seljuk mosque museum turkey konya & mevlana कोन्या: मेवलाना संग्रहालय और सेल्जुक स्मारक तुर्की"
  },
  {
-  "title": "Ankara: Anatolian Civilizations",
+  "title": "अंकारा: अनातोलियन सभ्यता संग्रहालय",
   "place": "Ankara",
   "country": "तुर्की",
   "href": "/hi/ankara-anatolian-civilizations/",
@@ -2143,7 +2143,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "great sphinx and valley temples giza egypt great sphinx and valley temples, giza गीज़ा का महान स्फ़िंक्स और घाटी मंदिर मिस्र"
  },
  {
-  "title": "Grand Egyptian Museum: Grand Hall & Staircase",
+  "title": "ग्रैंड इजिप्शियन म्यूज़ियम: ग्रैंड हॉल और सीढ़ियाँ",
   "place": "Giza",
   "country": "मिस्र",
   "href": "/hi/gem-grand-hall/",
@@ -2171,7 +2171,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "egyptian museum tahrir square cairo egypt egyptian museum, tahrir square, cairo मिस्री संग्रहालय, तहरीर चौक, काहिरा मिस्र"
  },
  {
-  "title": "NMEC: The Royal Mummies Hall",
+  "title": "एनएमईसी: शाही ममीज़ हॉल",
   "place": "Cairo",
   "country": "मिस्र",
   "href": "/hi/nmec-royal-mummies/",
@@ -2213,14 +2213,14 @@ window.EARWISE_ATTRACTIONS = [
   "q": "sultan hassan mosque madrasa cairo egypt sultan hassan mosque-madrasa सुल्तान हसन की मस्जिद और मदरसा मिस्र"
  },
  {
-  "title": "Al-Muizz Street North, Islamic Cairo",
+  "title": "अल-मुइज़ स्ट्रीट (उत्तर), इस्लामिक काहिरा",
   "place": "Cairo",
   "country": "मिस्र",
   "href": "/hi/islamic-cairo-muizz-north/",
   "q": "al muizz street north islamic cairo egypt al-muizz street north, islamic cairo al-muizz street north, islamic cairo मिस्र"
  },
  {
-  "title": "Al-Muizz Street South, Islamic Cairo",
+  "title": "अल-मुइज़ स्ट्रीट (दक्षिण), इस्लामिक काहिरा",
   "place": "Cairo",
   "country": "मिस्र",
   "href": "/hi/islamic-cairo-muizz-south/",
@@ -2759,7 +2759,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "cape point peninsula south africa cape point केप पॉइंट और केप ऑफ़ गुड होप दक्षिण अफ़्रीका"
  },
  {
-  "title": "Cape Town centre",
+  "title": "केप टाउन केंद्र",
   "place": "Cape Town",
   "country": "दक्षिण अफ़्रीका",
   "href": "/hi/cape-town-centre/",
@@ -2857,7 +2857,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "kruger south national park africa kruger south दक्षिणी क्रूगर दक्षिण अफ़्रीका"
  },
  {
-  "title": "Kruger south-west",
+  "title": "क्रूगर दक्षिण-पश्चिम",
   "place": "Kruger National Park",
   "country": "दक्षिण अफ़्रीका",
   "href": "/hi/kruger-southwest/",

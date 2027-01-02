@@ -211,7 +211,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "casa mila milà la pedrera gaudi gaudí rooftop chimneys passeig de gracia barcelona spain casa milà casa milà spanien"
  },
  {
-  "title": "Gothic Quarter",
+  "title": "Spaziergang durch das Gotische Viertel von Barcelona",
   "place": "Barcelona",
   "country": "Spanien",
   "href": "/de/gothic-quarter/",
@@ -477,7 +477,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "roman forum palatine hill rome via sacra arch of titus vesta senate house augustus italy forum & palatine forum romanum und palatin italien"
  },
  {
-  "title": "Navona, Trevi & the Spanish Steps",
+  "title": "Navona, Trevi und die Spanische Treppe",
   "place": "Rome",
   "country": "Italien",
   "href": "/de/trevi-spanish-steps-navona-walk/",
@@ -617,7 +617,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "museo egizio turin egyptian museum kha merit ellesyia drovetti king list italy museo egizio museo egizio italien"
  },
  {
-  "title": "Naples",
+  "title": "Neapels Altstadt und das Archäologische Nationalmuseum",
   "place": "Naples",
   "country": "Italien",
   "href": "/de/naples-centre-mann/",
@@ -1499,7 +1499,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "konya mevlana rumi seljuk mosque museum turkey konya & mevlana konya: mevlana-museum und seldschukische bauten türkei"
  },
  {
-  "title": "Ankara: Anatolian Civilizations",
+  "title": "Ankara: Museum für anatolische Zivilisationen",
   "place": "Ankara",
   "country": "Türkei",
   "href": "/de/ankara-anatolian-civilizations/",
@@ -1940,7 +1940,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "jumeirah mosque dubai coast fatimid stone architecture uae jumeirah mosque & coast jumeirah-moschee und küste vereinigte arabische emirate"
  },
  {
-  "title": "Dubai Desert Conservation Reserve",
+  "title": "Dubai-Wüstenschutzgebiet",
   "place": "Dubai",
   "country": "Vereinigte Arabische Emirate",
   "href": "/de/dubai-desert-conservation-reserve/",
@@ -2052,7 +2052,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "jerash gerasa roman oval plaza cardo hadrian jordan jerash jerash jordanien"
  },
  {
-  "title": "Madaba",
+  "title": "Madaba, Stadt der Mosaiken",
   "place": "Madaba",
   "country": "Jordanien",
   "href": "/de/madaba/",
@@ -2143,7 +2143,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "great sphinx and valley temples giza egypt great sphinx and valley temples, giza die große sphinx und die taltempel, gizeh ägypten"
  },
  {
-  "title": "Grand Egyptian Museum: Grand Hall & Staircase",
+  "title": "Großes Ägyptisches Museum: Große Halle und Treppe",
   "place": "Giza",
   "country": "Ägypten",
   "href": "/de/gem-grand-hall/",
@@ -2171,7 +2171,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "egyptian museum tahrir square cairo egypt egyptian museum, tahrir square, cairo ägyptisches museum, tahrir-platz, kairo ägypten"
  },
  {
-  "title": "NMEC: The Royal Mummies Hall",
+  "title": "NMEC: Saal der Königsmumien",
   "place": "Cairo",
   "country": "Ägypten",
   "href": "/de/nmec-royal-mummies/",
@@ -2213,14 +2213,14 @@ window.EARWISE_ATTRACTIONS = [
   "q": "sultan hassan mosque madrasa cairo egypt sultan hassan mosque-madrasa moschee-madrasa des sultans hasan ägypten"
  },
  {
-  "title": "Al-Muizz Street North, Islamic Cairo",
+  "title": "Al-Muizz-Straße Nord, Islamisches Kairo",
   "place": "Cairo",
   "country": "Ägypten",
   "href": "/de/islamic-cairo-muizz-north/",
   "q": "al muizz street north islamic cairo egypt al-muizz street north, islamic cairo al-muizz street north, islamic cairo ägypten"
  },
  {
-  "title": "Al-Muizz Street South, Islamic Cairo",
+  "title": "Al-Muizz-Straße Süd, Islamisches Kairo",
   "place": "Cairo",
   "country": "Ägypten",
   "href": "/de/islamic-cairo-muizz-south/",
@@ -2255,14 +2255,14 @@ window.EARWISE_ATTRACTIONS = [
   "q": "saqqara step pyramid of djoser complex egypt saqqara: step pyramid of djoser complex sakkara: der stufenpyramidenbezirk des djoser ägypten"
  },
  {
-  "title": "Saqqara: Pyramid of Teti & Nobles' Tombs",
+  "title": "Sakkara: Pyramide des Teti und Gräber der Vornehmen",
   "place": "Saqqara",
   "country": "Ägypten",
   "href": "/de/saqqara-teti/",
   "q": "saqqara pyramid of teti nobles tombs egypt saqqara: pyramid of teti & nobles' tombs saqqara: pyramid of teti & nobles' tombs ägypten"
  },
  {
-  "title": "Saqqara: Pyramid of Unas & Causeway Tombs",
+  "title": "Sakkara: Pyramide des Unas und Gräber am Aufweg",
   "place": "Saqqara",
   "country": "Ägypten",
   "href": "/de/saqqara-unas/",
@@ -2451,7 +2451,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "abu simbel great temple of ramesses ii egypt abu simbel: great temple of ramesses ii abu simbel: großer tempel ramses’ des zweiten ägypten"
  },
  {
-  "title": "Abu Simbel: Small Temple of Nefertari",
+  "title": "Abu Simbel: Kleiner Tempel der Hathor und Nefertari",
   "place": "Abu Simbel",
   "country": "Ägypten",
   "href": "/de/abu-simbel-small-temple/",
@@ -2507,7 +2507,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "ras mohammed national park sinai egypt ras mohammed national park, sinai nationalpark ras mohammed, sinai ägypten"
  },
  {
-  "title": "Siwa: Temple of the Oracle",
+  "title": "Siwa: Tempel des Orakels",
   "place": "Siwa",
   "country": "Ägypten",
   "href": "/de/siwa-oracle-aghurmi/",
@@ -2759,7 +2759,7 @@ window.EARWISE_ATTRACTIONS = [
   "q": "cape point peninsula south africa cape point cape point und das kap der guten hoffnung südafrika"
  },
  {
-  "title": "Cape Town centre",
+  "title": "Kapstadt-Zentrum",
   "place": "Cape Town",
   "country": "Südafrika",
   "href": "/de/cape-town-centre/",
