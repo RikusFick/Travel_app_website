@@ -6845,5 +6845,355 @@ window.EARWISE_ATTRACTIONS = [
   "country": "Écosse",
   "href": "/fr/st-magnus-cathedral-kirkwall/",
   "q": "st magnus cathedral kirkwall scotland st magnus cathedral cathédrale saint-magnus écosse"
+ },
+ {
+  "title": "Trinity College Dublin et le Livre de Kells",
+  "place": "Dublin",
+  "country": "Irlande",
+  "href": "/fr/trinity-college-book-of-kells/",
+  "q": "trinity college dublin and the book of kells dublin ireland trinity college dublin and the book of kells trinity college dublin et le livre de kells irlande"
+ },
+ {
+  "title": "Guinness Storehouse",
+  "place": "Dublin",
+  "country": "Irlande",
+  "href": "/fr/guinness-storehouse/",
+  "q": "guinness storehouse dublin ireland guinness storehouse guinness storehouse irlande"
+ },
+ {
+  "title": "Château de Dublin",
+  "place": "Dublin",
+  "country": "Irlande",
+  "href": "/fr/dublin-castle/",
+  "q": "dublin castle dublin ireland dublin castle château de dublin irlande"
+ },
+ {
+  "title": "Kilmainham Gaol",
+  "place": "Dublin",
+  "country": "Irlande",
+  "href": "/fr/kilmainham-gaol/",
+  "q": "kilmainham gaol dublin ireland kilmainham gaol kilmainham gaol irlande"
+ },
+ {
+  "title": "Cathédrale Christ Church",
+  "place": "Dublin",
+  "country": "Irlande",
+  "href": "/fr/christ-church-cathedral-dublin/",
+  "q": "christ church cathedral, dublin dublin ireland christ church cathedral, dublin cathédrale christ church irlande"
+ },
+ {
+  "title": "Cathédrale Saint-Patrick",
+  "place": "Dublin",
+  "country": "Irlande",
+  "href": "/fr/st-patricks-cathedral-dublin/",
+  "q": "st patrick's cathedral, dublin dublin ireland st patrick's cathedral, dublin cathédrale saint-patrick irlande"
+ },
+ {
+  "title": "Musée national d'Irlande, Archéologie",
+  "place": "Dublin",
+  "country": "Irlande",
+  "href": "/fr/national-museum-ireland-archaeology/",
+  "q": "national museum of ireland, archaeology dublin ireland national museum of ireland, archaeology musée national d'irlande, archéologie irlande"
+ },
+ {
+  "title": "Bibliothèque Chester Beatty",
+  "place": "Dublin",
+  "country": "Irlande",
+  "href": "/fr/chester-beatty-library/",
+  "q": "chester beatty dublin ireland chester beatty bibliothèque chester beatty irlande"
+ },
+ {
+  "title": "Cimetière de Glasnevin",
+  "place": "Dublin",
+  "country": "Irlande",
+  "href": "/fr/glasnevin-cemetery/",
+  "q": "glasnevin cemetery dublin ireland glasnevin cemetery cimetière de glasnevin irlande"
+ },
+ {
+  "title": "Sentier des falaises de Howth",
+  "place": "Howth",
+  "country": "Irlande",
+  "href": "/fr/howth-cliff-walk/",
+  "q": "howth head and harbour howth ireland howth head and harbour sentier des falaises de howth irlande"
+ },
+ {
+  "title": "Promenade géorgienne à Dublin",
+  "place": "Dublin",
+  "country": "Irlande",
+  "href": "/fr/dublin-georgian-walk/",
+  "q": "dublin georgian walk dublin ireland dublin georgian walk promenade géorgienne à dublin irlande"
+ },
+ {
+  "title": "Newgrange et Brú na Bóinne",
+  "place": "County Meath",
+  "country": "Irlande",
+  "href": "/fr/newgrange-bru-na-boinne/",
+  "q": "newgrange and brú na bóinne county meath ireland newgrange and brú na bóinne newgrange et brú na bóinne irlande"
+ },
+ {
+  "title": "Hill of Tara",
+  "place": "County Meath",
+  "country": "Irlande",
+  "href": "/fr/hill-of-tara/",
+  "q": "hill of tara county meath ireland hill of tara hill of tara irlande"
+ },
+ {
+  "title": "Trim Castle",
+  "place": "Trim",
+  "country": "Irlande",
+  "href": "/fr/trim-castle/",
+  "q": "trim castle trim ireland trim castle trim castle irlande"
+ },
+ {
+  "title": "Monasterboice",
+  "place": "County Louth",
+  "country": "Irlande",
+  "href": "/fr/monasterboice/",
+  "q": "monasterboice county louth ireland monasterboice monasterboice irlande"
+ },
+ {
+  "title": "Glendalough",
+  "place": "County Wicklow",
+  "country": "Irlande",
+  "href": "/fr/glendalough/",
+  "q": "glendalough county wicklow ireland glendalough glendalough irlande"
+ },
+ {
+  "title": "Powerscourt",
+  "place": "Enniskerry",
+  "country": "Irlande",
+  "href": "/fr/powerscourt-estate-gardens/",
+  "q": "powerscourt estate and gardens enniskerry ireland powerscourt estate and gardens powerscourt irlande"
+ },
+ {
+  "title": "Kilkenny Castle",
+  "place": "Kilkenny",
+  "country": "Irlande",
+  "href": "/fr/kilkenny-castle/",
+  "q": "kilkenny castle kilkenny ireland kilkenny castle kilkenny castle irlande"
+ },
+ {
+  "title": "Rock of Cashel",
+  "place": "Cashel",
+  "country": "Irlande",
+  "href": "/fr/rock-of-cashel/",
+  "q": "rock of cashel cashel ireland rock of cashel rock of cashel irlande"
+ },
+ {
+  "title": "Cahir Castle",
+  "place": "Cahir",
+  "country": "Irlande",
+  "href": "/fr/cahir-castle/",
+  "q": "cahir castle cahir ireland cahir castle cahir castle irlande"
+ },
+ {
+  "title": "Waterford Viking Triangle",
+  "place": "Waterford",
+  "country": "Irlande",
+  "href": "/fr/waterford-viking-triangle/",
+  "q": "waterford viking triangle waterford ireland waterford viking triangle waterford viking triangle irlande"
+ },
+ {
+  "title": "Hook Lighthouse",
+  "place": "Hook Peninsula",
+  "country": "Irlande",
+  "href": "/fr/hook-lighthouse/",
+  "q": "hook lighthouse hook peninsula ireland hook lighthouse hook lighthouse irlande"
+ },
+ {
+  "title": "Kilkenny Medieval Mile Walk",
+  "place": "Kilkenny",
+  "country": "Irlande",
+  "href": "/fr/kilkenny-medieval-mile-walk/",
+  "q": "kilkenny medieval mile walk kilkenny ireland kilkenny medieval mile walk kilkenny medieval mile walk irlande"
+ },
+ {
+  "title": "Blarney Castle and Gardens",
+  "place": "Blarney",
+  "country": "Irlande",
+  "href": "/fr/blarney-castle/",
+  "q": "blarney castle and gardens blarney ireland blarney castle and gardens blarney castle and gardens irlande"
+ },
+ {
+  "title": "Cobh and the Titanic Experience",
+  "place": "Cobh",
+  "country": "Irlande",
+  "href": "/fr/cobh-titanic-experience/",
+  "q": "cobh and the titanic experience cobh ireland cobh and the titanic experience cobh and the titanic experience irlande"
+ },
+ {
+  "title": "Cork City: Shandon and St Fin Barre's Cathedral",
+  "place": "Cork",
+  "country": "Irlande",
+  "href": "/fr/cork-city-shandon/",
+  "q": "cork city: shandon and st fin barre's cathedral cork ireland cork city: shandon and st fin barre's cathedral cork city: shandon and st fin barre's cathedral irlande"
+ },
+ {
+  "title": "Charles Fort, Kinsale",
+  "place": "Kinsale",
+  "country": "Irlande",
+  "href": "/fr/charles-fort-kinsale/",
+  "q": "charles fort, kinsale kinsale ireland charles fort, kinsale charles fort, kinsale irlande"
+ },
+ {
+  "title": "Killarney National Park and Muckross House",
+  "place": "Killarney",
+  "country": "Irlande",
+  "href": "/fr/killarney-national-park-muckross/",
+  "q": "killarney national park and muckross house killarney ireland killarney national park and muckross house killarney national park and muckross house irlande"
+ },
+ {
+  "title": "Gap of Dunloe",
+  "place": "Killarney",
+  "country": "Irlande",
+  "href": "/fr/gap-of-dunloe/",
+  "q": "gap of dunloe killarney ireland gap of dunloe gap of dunloe irlande"
+ },
+ {
+  "title": "Skellig Michael",
+  "place": "County Kerry",
+  "country": "Irlande",
+  "href": "/fr/skellig-michael/",
+  "q": "skellig michael county kerry ireland skellig michael skellig michael irlande"
+ },
+ {
+  "title": "Dingle Peninsula and Slea Head",
+  "place": "Dingle Peninsula",
+  "country": "Irlande",
+  "href": "/fr/dingle-peninsula-slea-head/",
+  "q": "dingle peninsula and slea head dingle peninsula ireland dingle peninsula and slea head dingle peninsula and slea head irlande"
+ },
+ {
+  "title": "Ring of Kerry",
+  "place": "County Kerry",
+  "country": "Irlande",
+  "href": "/fr/ring-of-kerry/",
+  "q": "ring of kerry county kerry ireland ring of kerry ring of kerry irlande"
+ },
+ {
+  "title": "Cliffs of Moher",
+  "place": "County Clare",
+  "country": "Irlande",
+  "href": "/fr/cliffs-of-moher/",
+  "q": "cliffs of moher county clare ireland cliffs of moher cliffs of moher irlande"
+ },
+ {
+  "title": "Bunratty Castle and Folk Park",
+  "place": "Bunratty",
+  "country": "Irlande",
+  "href": "/fr/bunratty-castle-folk-park/",
+  "q": "bunratty castle and folk park bunratty ireland bunratty castle and folk park bunratty castle and folk park irlande"
+ },
+ {
+  "title": "The Burren and Poulnabrone Dolmen",
+  "place": "The Burren",
+  "country": "Irlande",
+  "href": "/fr/the-burren-poulnabrone/",
+  "q": "the burren and poulnabrone dolmen the burren ireland the burren and poulnabrone dolmen the burren and poulnabrone dolmen irlande"
+ },
+ {
+  "title": "Aran Islands: Dún Aonghasa (Inis Mór)",
+  "place": "Inis Mór",
+  "country": "Irlande",
+  "href": "/fr/aran-islands-dun-aonghasa/",
+  "q": "aran islands: dún aonghasa (inis mór) inis mór ireland aran islands: dún aonghasa (inis mór) aran islands: dún aonghasa (inis mór) irlande"
+ },
+ {
+  "title": "Kylemore Abbey",
+  "place": "Connemara",
+  "country": "Irlande",
+  "href": "/fr/kylemore-abbey/",
+  "q": "kylemore abbey connemara ireland kylemore abbey kylemore abbey irlande"
+ },
+ {
+  "title": "Connemara National Park",
+  "place": "Connemara",
+  "country": "Irlande",
+  "href": "/fr/connemara-national-park/",
+  "q": "connemara national park connemara ireland connemara national park connemara national park irlande"
+ },
+ {
+  "title": "Clifden and the Sky Road",
+  "place": "Clifden",
+  "country": "Irlande",
+  "href": "/fr/clifden-sky-road/",
+  "q": "clifden and the sky road clifden ireland clifden and the sky road clifden and the sky road irlande"
+ },
+ {
+  "title": "Croagh Patrick",
+  "place": "County Mayo",
+  "country": "Irlande",
+  "href": "/fr/croagh-patrick/",
+  "q": "croagh patrick county mayo ireland croagh patrick croagh patrick irlande"
+ },
+ {
+  "title": "Achill Island",
+  "place": "Achill Island",
+  "country": "Irlande",
+  "href": "/fr/achill-island/",
+  "q": "achill island achill island ireland achill island achill island irlande"
+ },
+ {
+  "title": "Galway Latin Quarter Walk",
+  "place": "Galway",
+  "country": "Irlande",
+  "href": "/fr/galway-latin-quarter-walk/",
+  "q": "galway latin quarter walk galway ireland galway latin quarter walk galway latin quarter walk irlande"
+ },
+ {
+  "title": "Slieve League Cliffs",
+  "place": "County Donegal",
+  "country": "Irlande",
+  "href": "/fr/slieve-league-cliffs/",
+  "q": "sliabh liag (slieve league) cliffs county donegal ireland sliabh liag (slieve league) cliffs slieve league cliffs irlande"
+ },
+ {
+  "title": "Glenveagh Castle and National Park",
+  "place": "County Donegal",
+  "country": "Irlande",
+  "href": "/fr/glenveagh-castle-national-park/",
+  "q": "glenveagh castle and national park county donegal ireland glenveagh castle and national park glenveagh castle and national park irlande"
+ },
+ {
+  "title": "Donegal Castle",
+  "place": "Donegal",
+  "country": "Irlande",
+  "href": "/fr/donegal-castle/",
+  "q": "donegal castle donegal ireland donegal castle donegal castle irlande"
+ },
+ {
+  "title": "Malin Head",
+  "place": "County Donegal",
+  "country": "Irlande",
+  "href": "/fr/malin-head/",
+  "q": "malin head county donegal ireland malin head malin head irlande"
+ },
+ {
+  "title": "Carrowmore Megalithic Cemetery",
+  "place": "County Sligo",
+  "country": "Irlande",
+  "href": "/fr/carrowmore-megalithic-cemetery/",
+  "q": "carrowmore megalithic cemetery county sligo ireland carrowmore megalithic cemetery carrowmore megalithic cemetery irlande"
+ },
+ {
+  "title": "Knocknarea and Queen Maeve's Cairn",
+  "place": "County Sligo",
+  "country": "Irlande",
+  "href": "/fr/knocknarea-queen-maeves-cairn/",
+  "q": "knocknarea and queen maeve's cairn county sligo ireland knocknarea and queen maeve's cairn knocknarea and queen maeve's cairn irlande"
+ },
+ {
+  "title": "Clonmacnoise",
+  "place": "County Offaly",
+  "country": "Irlande",
+  "href": "/fr/clonmacnoise/",
+  "q": "clonmacnoise county offaly ireland clonmacnoise clonmacnoise irlande"
+ },
+ {
+  "title": "Athlone Castle",
+  "place": "Athlone",
+  "country": "Irlande",
+  "href": "/fr/athlone-castle/",
+  "q": "athlone castle athlone ireland athlone castle athlone castle irlande"
  }
 ];

@@ -6845,5 +6845,355 @@ window.EARWISE_ATTRACTIONS = [
   "country": "स्कॉटलैंड",
   "href": "/hi/st-magnus-cathedral-kirkwall/",
   "q": "st magnus cathedral kirkwall scotland st magnus cathedral सेंट मैग्नस कैथेड्रल स्कॉटलैंड"
+ },
+ {
+  "title": "डबलिन का ट्रिनिटी कॉलेज और केल्स की पुस्तक",
+  "place": "Dublin",
+  "country": "आयरलैंड",
+  "href": "/hi/trinity-college-book-of-kells/",
+  "q": "trinity college dublin and the book of kells dublin ireland trinity college dublin and the book of kells डबलिन का ट्रिनिटी कॉलेज और केल्स की पुस्तक आयरलैंड"
+ },
+ {
+  "title": "गिनीज़ स्टोरहाउस",
+  "place": "Dublin",
+  "country": "आयरलैंड",
+  "href": "/hi/guinness-storehouse/",
+  "q": "guinness storehouse dublin ireland guinness storehouse गिनीज़ स्टोरहाउस आयरलैंड"
+ },
+ {
+  "title": "डबलिन कैसल",
+  "place": "Dublin",
+  "country": "आयरलैंड",
+  "href": "/hi/dublin-castle/",
+  "q": "dublin castle dublin ireland dublin castle डबलिन कैसल आयरलैंड"
+ },
+ {
+  "title": "किलमेनम जेल",
+  "place": "Dublin",
+  "country": "आयरलैंड",
+  "href": "/hi/kilmainham-gaol/",
+  "q": "kilmainham gaol dublin ireland kilmainham gaol किलमेनम जेल आयरलैंड"
+ },
+ {
+  "title": "क्राइस्ट चर्च कैथेड्रल",
+  "place": "Dublin",
+  "country": "आयरलैंड",
+  "href": "/hi/christ-church-cathedral-dublin/",
+  "q": "christ church cathedral, dublin dublin ireland christ church cathedral, dublin क्राइस्ट चर्च कैथेड्रल आयरलैंड"
+ },
+ {
+  "title": "सेंट पैट्रिक कैथेड्रल",
+  "place": "Dublin",
+  "country": "आयरलैंड",
+  "href": "/hi/st-patricks-cathedral-dublin/",
+  "q": "st patrick's cathedral, dublin dublin ireland st patrick's cathedral, dublin सेंट पैट्रिक कैथेड्रल आयरलैंड"
+ },
+ {
+  "title": "आयरलैंड का राष्ट्रीय संग्रहालय, पुरातत्व",
+  "place": "Dublin",
+  "country": "आयरलैंड",
+  "href": "/hi/national-museum-ireland-archaeology/",
+  "q": "national museum of ireland, archaeology dublin ireland national museum of ireland, archaeology आयरलैंड का राष्ट्रीय संग्रहालय, पुरातत्व आयरलैंड"
+ },
+ {
+  "title": "चेस्टर बीटी लाइब्रेरी",
+  "place": "Dublin",
+  "country": "आयरलैंड",
+  "href": "/hi/chester-beatty-library/",
+  "q": "chester beatty dublin ireland chester beatty चेस्टर बीटी लाइब्रेरी आयरलैंड"
+ },
+ {
+  "title": "ग्लासनेविन कब्रिस्तान",
+  "place": "Dublin",
+  "country": "आयरलैंड",
+  "href": "/hi/glasnevin-cemetery/",
+  "q": "glasnevin cemetery dublin ireland glasnevin cemetery ग्लासनेविन कब्रिस्तान आयरलैंड"
+ },
+ {
+  "title": "हाउथ चट्टान सैर",
+  "place": "Howth",
+  "country": "आयरलैंड",
+  "href": "/hi/howth-cliff-walk/",
+  "q": "howth head and harbour howth ireland howth head and harbour हाउथ चट्टान सैर आयरलैंड"
+ },
+ {
+  "title": "डबलिन जॉर्जियाई सैर",
+  "place": "Dublin",
+  "country": "आयरलैंड",
+  "href": "/hi/dublin-georgian-walk/",
+  "q": "dublin georgian walk dublin ireland dublin georgian walk डबलिन जॉर्जियाई सैर आयरलैंड"
+ },
+ {
+  "title": "न्यूग्रेंज और ब्रू ना बोइन",
+  "place": "County Meath",
+  "country": "आयरलैंड",
+  "href": "/hi/newgrange-bru-na-boinne/",
+  "q": "newgrange and brú na bóinne county meath ireland newgrange and brú na bóinne न्यूग्रेंज और ब्रू ना बोइन आयरलैंड"
+ },
+ {
+  "title": "टारा की पहाड़ी",
+  "place": "County Meath",
+  "country": "आयरलैंड",
+  "href": "/hi/hill-of-tara/",
+  "q": "hill of tara county meath ireland hill of tara टारा की पहाड़ी आयरलैंड"
+ },
+ {
+  "title": "ट्रिम क़िला",
+  "place": "Trim",
+  "country": "आयरलैंड",
+  "href": "/hi/trim-castle/",
+  "q": "trim castle trim ireland trim castle ट्रिम क़िला आयरलैंड"
+ },
+ {
+  "title": "मोनास्टरबॉइस",
+  "place": "County Louth",
+  "country": "आयरलैंड",
+  "href": "/hi/monasterboice/",
+  "q": "monasterboice county louth ireland monasterboice मोनास्टरबॉइस आयरलैंड"
+ },
+ {
+  "title": "ग्लेनडालो",
+  "place": "County Wicklow",
+  "country": "आयरलैंड",
+  "href": "/hi/glendalough/",
+  "q": "glendalough county wicklow ireland glendalough ग्लेनडालो आयरलैंड"
+ },
+ {
+  "title": "पावरकोर्ट",
+  "place": "Enniskerry",
+  "country": "आयरलैंड",
+  "href": "/hi/powerscourt-estate-gardens/",
+  "q": "powerscourt estate and gardens enniskerry ireland powerscourt estate and gardens पावरकोर्ट आयरलैंड"
+ },
+ {
+  "title": "किलकेनी कैसल",
+  "place": "Kilkenny",
+  "country": "आयरलैंड",
+  "href": "/hi/kilkenny-castle/",
+  "q": "kilkenny castle kilkenny ireland kilkenny castle किलकेनी कैसल आयरलैंड"
+ },
+ {
+  "title": "रॉक ऑफ़ कैशल",
+  "place": "Cashel",
+  "country": "आयरलैंड",
+  "href": "/hi/rock-of-cashel/",
+  "q": "rock of cashel cashel ireland rock of cashel रॉक ऑफ़ कैशल आयरलैंड"
+ },
+ {
+  "title": "कैहर कैसल",
+  "place": "Cahir",
+  "country": "आयरलैंड",
+  "href": "/hi/cahir-castle/",
+  "q": "cahir castle cahir ireland cahir castle कैहर कैसल आयरलैंड"
+ },
+ {
+  "title": "वॉटरफ़ोर्ड वाइकिंग ट्रायंगल",
+  "place": "Waterford",
+  "country": "आयरलैंड",
+  "href": "/hi/waterford-viking-triangle/",
+  "q": "waterford viking triangle waterford ireland waterford viking triangle वॉटरफ़ोर्ड वाइकिंग ट्रायंगल आयरलैंड"
+ },
+ {
+  "title": "हुक लाइटहाउस",
+  "place": "Hook Peninsula",
+  "country": "आयरलैंड",
+  "href": "/hi/hook-lighthouse/",
+  "q": "hook lighthouse hook peninsula ireland hook lighthouse हुक लाइटहाउस आयरलैंड"
+ },
+ {
+  "title": "किलकेनी मेडिवल माइल वॉक",
+  "place": "Kilkenny",
+  "country": "आयरलैंड",
+  "href": "/hi/kilkenny-medieval-mile-walk/",
+  "q": "kilkenny medieval mile walk kilkenny ireland kilkenny medieval mile walk किलकेनी मेडिवल माइल वॉक आयरलैंड"
+ },
+ {
+  "title": "ब्लार्नी कैसल और बगीचे",
+  "place": "Blarney",
+  "country": "आयरलैंड",
+  "href": "/hi/blarney-castle/",
+  "q": "blarney castle and gardens blarney ireland blarney castle and gardens ब्लार्नी कैसल और बगीचे आयरलैंड"
+ },
+ {
+  "title": "कोभ और टाइटैनिक एक्सपीरियंस",
+  "place": "Cobh",
+  "country": "आयरलैंड",
+  "href": "/hi/cobh-titanic-experience/",
+  "q": "cobh and the titanic experience cobh ireland cobh and the titanic experience कोभ और टाइटैनिक एक्सपीरियंस आयरलैंड"
+ },
+ {
+  "title": "कॉर्क शहर: शैंडन और सेंट फ़िन बर कैथेड्रल",
+  "place": "Cork",
+  "country": "आयरलैंड",
+  "href": "/hi/cork-city-shandon/",
+  "q": "cork city: shandon and st fin barre's cathedral cork ireland cork city: shandon and st fin barre's cathedral कॉर्क शहर: शैंडन और सेंट फ़िन बर कैथेड्रल आयरलैंड"
+ },
+ {
+  "title": "चार्ल्स फ़ोर्ट, किन्सेल",
+  "place": "Kinsale",
+  "country": "आयरलैंड",
+  "href": "/hi/charles-fort-kinsale/",
+  "q": "charles fort, kinsale kinsale ireland charles fort, kinsale चार्ल्स फ़ोर्ट, किन्सेल आयरलैंड"
+ },
+ {
+  "title": "किलार्नी राष्ट्रीय उद्यान और मकरॉस हाउस",
+  "place": "Killarney",
+  "country": "आयरलैंड",
+  "href": "/hi/killarney-national-park-muckross/",
+  "q": "killarney national park and muckross house killarney ireland killarney national park and muckross house किलार्नी राष्ट्रीय उद्यान और मकरॉस हाउस आयरलैंड"
+ },
+ {
+  "title": "गैप ऑफ़ डनलो",
+  "place": "Killarney",
+  "country": "आयरलैंड",
+  "href": "/hi/gap-of-dunloe/",
+  "q": "gap of dunloe killarney ireland gap of dunloe गैप ऑफ़ डनलो आयरलैंड"
+ },
+ {
+  "title": "स्केलिग माइकल",
+  "place": "County Kerry",
+  "country": "आयरलैंड",
+  "href": "/hi/skellig-michael/",
+  "q": "skellig michael county kerry ireland skellig michael स्केलिग माइकल आयरलैंड"
+ },
+ {
+  "title": "डिंगल प्रायद्वीप और स्ले हेड",
+  "place": "Dingle Peninsula",
+  "country": "आयरलैंड",
+  "href": "/hi/dingle-peninsula-slea-head/",
+  "q": "dingle peninsula and slea head dingle peninsula ireland dingle peninsula and slea head डिंगल प्रायद्वीप और स्ले हेड आयरलैंड"
+ },
+ {
+  "title": "रिंग ऑफ़ केरी",
+  "place": "County Kerry",
+  "country": "आयरलैंड",
+  "href": "/hi/ring-of-kerry/",
+  "q": "ring of kerry county kerry ireland ring of kerry रिंग ऑफ़ केरी आयरलैंड"
+ },
+ {
+  "title": "क्लिफ़्स ऑफ़ मोहर",
+  "place": "County Clare",
+  "country": "आयरलैंड",
+  "href": "/hi/cliffs-of-moher/",
+  "q": "cliffs of moher county clare ireland cliffs of moher क्लिफ़्स ऑफ़ मोहर आयरलैंड"
+ },
+ {
+  "title": "बनरटी क़िला और लोक-संस्कृति पार्क",
+  "place": "Bunratty",
+  "country": "आयरलैंड",
+  "href": "/hi/bunratty-castle-folk-park/",
+  "q": "bunratty castle and folk park bunratty ireland bunratty castle and folk park बनरटी क़िला और लोक-संस्कृति पार्क आयरलैंड"
+ },
+ {
+  "title": "द बरेन और पोलनैब्रोन डोलमेन",
+  "place": "The Burren",
+  "country": "आयरलैंड",
+  "href": "/hi/the-burren-poulnabrone/",
+  "q": "the burren and poulnabrone dolmen the burren ireland the burren and poulnabrone dolmen द बरेन और पोलनैब्रोन डोलमेन आयरलैंड"
+ },
+ {
+  "title": "एरन द्वीप: डून एनगसा (इनिश मोर)",
+  "place": "Inis Mór",
+  "country": "आयरलैंड",
+  "href": "/hi/aran-islands-dun-aonghasa/",
+  "q": "aran islands: dún aonghasa (inis mór) inis mór ireland aran islands: dún aonghasa (inis mór) एरन द्वीप: डून एनगसा (इनिश मोर) आयरलैंड"
+ },
+ {
+  "title": "काइलमोर ऐबी",
+  "place": "Connemara",
+  "country": "आयरलैंड",
+  "href": "/hi/kylemore-abbey/",
+  "q": "kylemore abbey connemara ireland kylemore abbey काइलमोर ऐबी आयरलैंड"
+ },
+ {
+  "title": "कॉनेमारा राष्ट्रीय उद्यान",
+  "place": "Connemara",
+  "country": "आयरलैंड",
+  "href": "/hi/connemara-national-park/",
+  "q": "connemara national park connemara ireland connemara national park कॉनेमारा राष्ट्रीय उद्यान आयरलैंड"
+ },
+ {
+  "title": "क्लिफ़डेन और स्काई रोड",
+  "place": "Clifden",
+  "country": "आयरलैंड",
+  "href": "/hi/clifden-sky-road/",
+  "q": "clifden and the sky road clifden ireland clifden and the sky road क्लिफ़डेन और स्काई रोड आयरलैंड"
+ },
+ {
+  "title": "क्रॉ पैट्रिक",
+  "place": "County Mayo",
+  "country": "आयरलैंड",
+  "href": "/hi/croagh-patrick/",
+  "q": "croagh patrick county mayo ireland croagh patrick क्रॉ पैट्रिक आयरलैंड"
+ },
+ {
+  "title": "अकिल द्वीप",
+  "place": "Achill Island",
+  "country": "आयरलैंड",
+  "href": "/hi/achill-island/",
+  "q": "achill island achill island ireland achill island अकिल द्वीप आयरलैंड"
+ },
+ {
+  "title": "गॉलवे लैटिन क्वार्टर की सैर",
+  "place": "Galway",
+  "country": "आयरलैंड",
+  "href": "/hi/galway-latin-quarter-walk/",
+  "q": "galway latin quarter walk galway ireland galway latin quarter walk गॉलवे लैटिन क्वार्टर की सैर आयरलैंड"
+ },
+ {
+  "title": "स्लीव लीग की चट्टानें",
+  "place": "County Donegal",
+  "country": "आयरलैंड",
+  "href": "/hi/slieve-league-cliffs/",
+  "q": "sliabh liag (slieve league) cliffs county donegal ireland sliabh liag (slieve league) cliffs स्लीव लीग की चट्टानें आयरलैंड"
+ },
+ {
+  "title": "ग्लेनवे कैसल और राष्ट्रीय उद्यान",
+  "place": "County Donegal",
+  "country": "आयरलैंड",
+  "href": "/hi/glenveagh-castle-national-park/",
+  "q": "glenveagh castle and national park county donegal ireland glenveagh castle and national park ग्लेनवे कैसल और राष्ट्रीय उद्यान आयरलैंड"
+ },
+ {
+  "title": "डोनेगल कैसल",
+  "place": "Donegal",
+  "country": "आयरलैंड",
+  "href": "/hi/donegal-castle/",
+  "q": "donegal castle donegal ireland donegal castle डोनेगल कैसल आयरलैंड"
+ },
+ {
+  "title": "मैलिन हेड",
+  "place": "County Donegal",
+  "country": "आयरलैंड",
+  "href": "/hi/malin-head/",
+  "q": "malin head county donegal ireland malin head मैलिन हेड आयरलैंड"
+ },
+ {
+  "title": "कैरोमोर महापाषाण कब्रिस्तान",
+  "place": "County Sligo",
+  "country": "आयरलैंड",
+  "href": "/hi/carrowmore-megalithic-cemetery/",
+  "q": "carrowmore megalithic cemetery county sligo ireland carrowmore megalithic cemetery कैरोमोर महापाषाण कब्रिस्तान आयरलैंड"
+ },
+ {
+  "title": "नॉकनेरिया और रानी मेव का केयर्न",
+  "place": "County Sligo",
+  "country": "आयरलैंड",
+  "href": "/hi/knocknarea-queen-maeves-cairn/",
+  "q": "knocknarea and queen maeve's cairn county sligo ireland knocknarea and queen maeve's cairn नॉकनेरिया और रानी मेव का केयर्न आयरलैंड"
+ },
+ {
+  "title": "क्लोन्मॅकनॉइज़",
+  "place": "County Offaly",
+  "country": "आयरलैंड",
+  "href": "/hi/clonmacnoise/",
+  "q": "clonmacnoise county offaly ireland clonmacnoise क्लोन्मॅकनॉइज़ आयरलैंड"
+ },
+ {
+  "title": "एथलोन क़िला",
+  "place": "Athlone",
+  "country": "आयरलैंड",
+  "href": "/hi/athlone-castle/",
+  "q": "athlone castle athlone ireland athlone castle एथलोन क़िला आयरलैंड"
  }
 ];
