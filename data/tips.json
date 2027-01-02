@@ -1117,6 +1117,40 @@
         "field-museum",
         "frank-lloyd-wright-home-studio-oak-park"
       ]
+    },
+    {
+      "id": "edinburgh",
+      "href": "/tips/edinburgh/",
+      "title": "Meet Edinburgh through its volcanic hills",
+      "teaser": "A castle on a volcanic rock, painted ceilings hidden for generations, and a hilltop monument that ran out of money.",
+      "country": "Scotland",
+      "image": "/img/guides/edinburgh-castle.jpg",
+      "imageAlt": "Aerial view of Edinburgh Castle on its rocky crag, with the Esplanade in front and the city beyond",
+      "guides": [
+        "edinburgh-castle",
+        "royal-mile-edinburgh-walk",
+        "palace-of-holyroodhouse",
+        "arthur-seat-holyrood-park",
+        "national-museum-scotland",
+        "calton-hill-edinburgh"
+      ]
+    },
+    {
+      "id": "scottish-highlands",
+      "href": "/tips/scottish-highlands/",
+      "title": "Stories scattered across the Scottish Highlands",
+      "teaser": "Mountain ridges, a castle rebuilt in the twentieth century, and the strange pinnacles of Skye.",
+      "country": "Scotland",
+      "image": "/img/guides/urquhart-castle-loch-ness.jpg",
+      "imageAlt": "Visitors walking among the ruins of Urquhart Castle beside a tall stone tower, with Loch Ness and hills behind",
+      "guides": [
+        "glencoe",
+        "glenfinnan-monument-viaduct",
+        "culloden-battlefield",
+        "urquhart-castle-loch-ness",
+        "eilean-donan-castle",
+        "isle-of-skye-storr-quirang"
+      ]
     }
   ]
 }
